@@ -2,27 +2,27 @@
 
 * [Obsah](README.md)
 
-## I Spôsoby spracovania kovov tvárnením a ich kvalifikácia
+## I Spôsoby spracovania kovov tvárnením a ich klasifikácia
 
-* [Podstata a všeobecné znaky technologických tvárniacích pochodov](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/podstata_a_vseobecne_znaky/README.md)
-  * [Mechanická a fyzikálna povaha platických deformácií](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/podstata_a_vseobecne_znaky/mechanicka_a_fyzikalna_povaha.md)
+* [Podstata a všeobecné znaky technologických tvárniacich pochodov](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/podstata_a_vseobecne_znaky/README.md)
+  * [Mechanická a fyzikálna povaha plastických deformácií](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/podstata_a_vseobecne_znaky/mechanicka_a_fyzikalna_povaha.md)
   * [Všeobecné znaky technologických tvárniacich pochodov](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/podstata_a_vseobecne_znaky/vseobecne_znaky.md)
 * [Klasifikácia technologických tvárniacich pochodov](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/klasifikacia/README.md)
   * [Klasifikácia tvárniacich pochodov podľa teploty a tepelného efektu](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/klasifikacia/klasifikacia_tepolota/README.md)
     * [Tvárnenie za studena](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/klasifikacia/klasifikacia_tepolota/studena.md)
     * [Tvárnenie za tepla](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/klasifikacia/klasifikacia_tepolota/tepla.md)
-    * [Teplený efekt tvárniaceho procesu](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/klasifikacia/klasifikacia_tepolota/tepelny_efekt.md)
-  * [Klasifikácia tvárniacich pochodov za tepla podla možného stupňa deformácie](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/klasifikacia/klasif_podla_stupna_def.md)
+    * [Tepelný efekt tvárniaceho procesu](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/klasifikacia/klasifikacia_tepolota/tepelny_efekt.md)
+  * [Klasifikácia tvárniacich pochodov za tepla podľa možného stupňa deformácie](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/klasifikacia/klasif_podla_stupna_def.md)
 
 ## II Napätie a deformácia pri plastickom tvárnení
 
 * [Zvláštnosti mechaniky plastických telies](ii-napatie-a-deformacia-pri-plastickom-tvarneni/zvlastnosti_mechaniky_plast/README.md)
   * [Vonkajšie sily pri plastických deformáciách](ii-napatie-a-deformacia-pri-plastickom-tvarneni/zvlastnosti_mechaniky_plast/vonkajsie_sily.md)
-  * [Pôsobenie vonkajších síľ na tvárnený ojem telesa](ii-napatie-a-deformacia-pri-plastickom-tvarneni/zvlastnosti_mechaniky_plast/posobenie_vonkajsich_sil.md)
-  * [Plastická deformácia ideálnych a reálnych materálov](ii-napatie-a-deformacia-pri-plastickom-tvarneni/zvlastnosti_mechaniky_plast/plasticka_def_ideal_real.md)
+  * [Pôsobenie vonkajších síl na tvárnený objem telesa](ii-napatie-a-deformacia-pri-plastickom-tvarneni/zvlastnosti_mechaniky_plast/posobenie_vonkajsich_sil.md)
+  * [Plastická deformácia ideálnych a reálnych materiálov](ii-napatie-a-deformacia-pri-plastickom-tvarneni/zvlastnosti_mechaniky_plast/plasticka_def_ideal_real.md)
 * [Stav napätosti tvárneného telesa](ii-napatie-a-deformacia-pri-plastickom-tvarneni/stav_nap_tvar_telesa/README.md)
   * [Obecný stav napätosti](ii-napatie-a-deformacia-pri-plastickom-tvarneni/stav_nap_tvar_telesa/obecny_stav_napatosti.md)
-  * [Invariantnosť stvu napätosti](ii-napatie-a-deformacia-pri-plastickom-tvarneni/stav_nap_tvar_telesa/invariantnost_stavu_napatosti.md)
+  * [Invariantnosť stavu napätosti](ii-napatie-a-deformacia-pri-plastickom-tvarneni/stav_nap_tvar_telesa/invariantnost_stavu_napatosti.md)
   * [Hlavné tangenciálne napätia](ii-napatie-a-deformacia-pri-plastickom-tvarneni/stav_nap_tvar_telesa/hlavne_tangencialne_napatia.md)
 * [Napätie v oktaedrických rovinách](ii-napatie-a-deformacia-pri-plastickom-tvarneni/napatie_v_okata/README.md)
   * [Oktaedrické napätie](ii-napatie-a-deformacia-pri-plastickom-tvarneni/napatie_v_okata/oktaedricke_napatie/README.md)
@@ -37,8 +37,8 @@
   * [Tenzor a deviátor napätia](ii-napatie-a-deformacia-pri-plastickom-tvarneni/tenzorove_vyjadrenie_stavu_napatosti/tenzor_a_deviator_nap.md)
   * [Schéma hlavných napätí](ii-napatie-a-deformacia-pri-plastickom-tvarneni/tenzorove_vyjadrenie_stavu_napatosti/schema_hl_nap.md)
   * [Deviátorová schéma napätia](ii-napatie-a-deformacia-pri-plastickom-tvarneni/tenzorove_vyjadrenie_stavu_napatosti/deviator_schema_nap.md)
-  * [Hodnotenie stavu naptosti](ii-napatie-a-deformacia-pri-plastickom-tvarneni/tenzorove_vyjadrenie_stavu_napatosti/hodnotenie_st_nap/README.md)
-    * [Ukazateľ stavu napätosti](ii-napatie-a-deformacia-pri-plastickom-tvarneni/tenzorove_vyjadrenie_stavu_napatosti/hodnotenie_st_nap/ukazovatel_stavu_nap.md)
+  * [Hodnotenie stavu napätosti](ii-napatie-a-deformacia-pri-plastickom-tvarneni/tenzorove_vyjadrenie_stavu_napatosti/hodnotenie_st_nap/README.md)
+    * [Ukazovateľ stavu napätosti](ii-napatie-a-deformacia-pri-plastickom-tvarneni/tenzorove_vyjadrenie_stavu_napatosti/hodnotenie_st_nap/ukazovatel_stavu_nap.md)
     * [Pomerné oktaedrické napätie](ii-napatie-a-deformacia-pri-plastickom-tvarneni/tenzorove_vyjadrenie_stavu_napatosti/hodnotenie_st_nap/pomerne_oktaedricke.md)
     * [Graf tenzorov pomerných hlavných normálových napätí](ii-napatie-a-deformacia-pri-plastickom-tvarneni/tenzorove_vyjadrenie_stavu_napatosti/hodnotenie_st_nap/graf_tenzorov.md)
 
@@ -52,9 +52,9 @@
 * [Napätie a deformácie pri ťahaní v prievlaku](x-zaklady-teorie-tahania/napatia_a_deformacie/README.md)
   * [Priebeh deformácie v prievlaku](x-zaklady-teorie-tahania/napatia_a_deformacie/priebeh_deformacie.md)
     * [Pružné a plastické deformácie pri ťahaní](x-zaklady-teorie-tahania/napatia_a_deformacie/pruzne_a_plasticke.md)
-  * [Napätie v pásme deformácie pri ťahaní kruhovej tyče](x-zaklady-teorie-tahania/napatia_a_deformacie/napatie-v-pasme-deformacie-pri-tahani-kruhovej-tyce/README.md)
-    * [Rozdelenie napätia v pásme deformácie](x-zaklady-teorie-tahania/napatia_a_deformacie/napatie-v-pasme-deformacie-pri-tahani-kruhovej-tyce/rozdelenie-napatia-v-pasme-deformacie.md)
-    * [Vplyv protiťahu pri ťahaní](x-zaklady-teorie-tahania/napatia_a_deformacie/napatie-v-pasme-deformacie-pri-tahani-kruhovej-tyce/vplyv-protitahu-pri-tahani.md)
+  * [Napätie v pásme deformácie pri ťahaní kruhovej tyče](x-zaklady-teorie-tahania/napatia_a_deformacie/napatie_v_pasme.md)
+    * [Rozdelenie napätia v pásme deformácie](x-zaklady-teorie-tahania/napatia_a_deformacie/rozdelenie_napatia.md)
+    * [Vplyv protiťahu pri ťahaní](x-zaklady-teorie-tahania/napatia_a_deformacie/vplyv_protitahu.md)
   * [Veľkosť úberu prierezu pre jeden priechod](x-zaklady-teorie-tahania/napatia_a_deformacie/velkost_uberu.md)
 * [Výpočet ťažnej sily](x-zaklady-teorie-tahania/vypocet_taznej_sily/README.md)
   * [Napätia a sily v kužeľovitej časti prievlaku](x-zaklady-teorie-tahania/vypocet_taznej_sily/napatia_kuzelovita.md)

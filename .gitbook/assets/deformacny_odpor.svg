@@ -85,7 +85,7 @@
    id="tspan4">σ</tspan><tspan
    font-size="9"
    dy="3"
-   id="tspan5">t</tspan></text>
+   id="tspan5">l</tspan></text>
   <text
      x="51"
      y="200"
@@ -172,7 +172,7 @@
      id="text12">σ<tspan
    font-size="9"
    dy="3"
-   id="tspan12">t</tspan></text>
+   id="tspan12">l</tspan></text>
   <!-- k_d0 -->
   <line
      x1="92"
@@ -201,17 +201,17 @@
   <!-- at X: k_d, sigma_t, sigma_r -->
   <line
      x1="178"
-     y1="72"
-     x2="215"
-     y2="72"
+     y1="68"
+     x2="232"
+     y2="68"
      stroke="#000"
      stroke-dasharray="4,3"
      id="line14" />
   <line
      x1="178"
-     y1="103"
-     x2="234.27861"
-     y2="103"
+     y1="105"
+     x2="210"
+     y2="105"
      stroke="#000000"
      stroke-dasharray="4, 3"
      id="line15"
@@ -220,13 +220,13 @@
      x1="226.51741"
      y1="187"
      x2="226.51741"
-     y2="72"
+     y2="68"
      stroke="#000000"
      marker-end="url(#ah)"
      id="line16" />
   <text
-     x="209"
-     y="140"
+     x="231"
+     y="130"
      font-style="italic"
      id="text16">k<tspan
    font-size="9"
@@ -234,24 +234,24 @@
    id="tspan16">d</tspan></text>
   <line
      x1="200.13432"
-     y1="187.12437"
+     y1="187"
      x2="200.13432"
-     y2="103.12438"
+     y2="105"
      stroke="#000000"
      marker-end="url(#ah)"
      id="line17" />
   <!-- sigma_r between sigma_t and k_d at X -->
   <line
-     x1="165"
-     y1="103"
-     x2="165"
-     y2="72"
+     x1="178"
+     y1="105"
+     x2="178"
+     y2="68"
      stroke="#000"
      marker-start="url(#ah)"
      marker-end="url(#ah)"
      id="line18" />
   <text
-     x="168"
+     x="182"
      y="92"
      font-style="italic"
      font-size="12"
@@ -260,13 +260,13 @@
    dy="3"
    id="tspan18">r</tspan></text>
   <text
-     x="217.85075"
-     y="157.96021"
+     x="204"
+     y="160"
      font-style="italic"
      id="text19">σ<tspan
    font-size="9px"
    dy="3"
-   id="tspan19">t</tspan></text>
+   id="tspan19">l</tspan></text>
   <!-- k_d1 -->
   <line
      x1="305"
@@ -306,28 +306,28 @@
      x="70"
      y="219"
      font-style="italic"
-     id="text21">t′</text>
+     id="text21">l′</text>
   <line
-     x1="62"
+     x1="92"
      y1="220"
-     x2="178"
+     x2="305"
      y2="220"
      stroke="#000"
      marker-start="url(#ah)"
      marker-end="url(#ah)"
      id="line22" />
   <line
-     x1="178"
+     x1="92"
      y1="187"
-     x2="178"
+     x2="92"
      y2="226"
      stroke="#000"
      id="line23" />
   <text
-     x="112"
+     x="190"
      y="233"
      font-style="italic"
-     id="text24">t<tspan
+     id="text24">l<tspan
    font-size="9"
    dy="3"
    id="tspan23">d</tspan><tspan

@@ -9,4 +9,4 @@ kapitola: 10.2
 * [Napätie v pásme deformácie pri ťahaní kruhovej tyče](napatie_v_pasme.md)        
     * [Rozdelenie napätí v pásme deformácie](rozdelenie_napatia.md)
     * [Vplyv protiťahu pri ťahaní](vplyv_protitahu.md)
-* [Veľkosť úberu prierezu pre jeden priechod](velkost_uberu.mds)
+* [Veľkosť úberu prierezu pre jeden priechod](velkost_uberu.md)

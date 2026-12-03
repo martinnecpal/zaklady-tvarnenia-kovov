@@ -1,95 +1,103 @@
 # Obsah
 
-## Zpôsoby zpracovania kovov tvárnením a ich kvalifikácia
+Kapitoly s odkazom sú už napísané, ostatné sú pripravované.
 
-* [Podstata a všeobecné znaky technologických tvárniacích pochodov](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/podstata_a_vseobecne_znaky/)
-  * [Mechanická a fyzikální povaha plastických deformací](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/podstata_a_vseobecne_znaky/mechanicka_a_fyzikalna_povaha.md)
-  * [Všeobecné znaky technologických tvářecích pochodů](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/podstata_a_vseobecne_znaky/vseobecne_znaky.md)
-* [Klasifikace technologických tvářecích pochodů](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/klasifikacia/)
-  * [Klasifikace tvářecích pochodů podle teploty a tepelného efektu](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/klasifikacia/klasifikacia_tepolota/)
-    * [Tváření za studena](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/klasifikacia/klasifikacia_tepolota/studena.md)
-    * [Tváření za tepla](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/klasifikacia/klasifikacia_tepolota/tepla.md)
-    * [Tepelný efekt tvářecího procesu](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/klasifikacia/klasifikacia_tepolota/tepelny_efekt.md)
-  * [Klasifikace tvářecích pochodů za tepla podle možného stupně deformace](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/klasifikacia/klasif_podla_stupna_def.md)
+## I Spôsoby spracovania kovov tvárnením a ich klasifikácia
 
-## Napätie a deformácia pri plastickom tvárnení
+* [Podstata a všeobecné znaky technologických tvárniacich pochodov](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/podstata_a_vseobecne_znaky/README.md)
+  * [Mechanická a fyzikálna povaha plastických deformácií](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/podstata_a_vseobecne_znaky/mechanicka_a_fyzikalna_povaha.md)
+  * [Všeobecné znaky technologických tvárniacich pochodov](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/podstata_a_vseobecne_znaky/vseobecne_znaky.md)
+* [Klasifikácia technologických tvárniacich pochodov](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/klasifikacia/README.md)
+  * [Klasifikácia tvárniacich pochodov podľa teploty a tepelného efektu](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/klasifikacia/klasifikacia_tepolota/README.md)
+    * [Tvárnenie za studena](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/klasifikacia/klasifikacia_tepolota/studena.md)
+    * [Tvárnenie za tepla](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/klasifikacia/klasifikacia_tepolota/tepla.md)
+    * [Tepelný efekt tvárniaceho procesu](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/klasifikacia/klasifikacia_tepolota/tepelny_efekt.md)
+  * [Klasifikácia tvárniacich pochodov za tepla podľa možného stupňa deformácie](i-zposoby-spracovania-kovov-tvarnenim-a-ich-kvalifikacia/klasifikacia/klasif_podla_stupna_def.md)
+
+## II Napätie a deformácia pri plastickom tvárnení
 
 * [Zvláštnosti mechaniky plastických telies](ii-napatie-a-deformacia-pri-plastickom-tvarneni/zvlastnosti_mechaniky_plast/README.md)
-  * [Vnější síly při plastických deformacích](ii-napatie-a-deformacia-pri-plastickom-tvarneni/zvlastnosti_mechaniky_plast/vonkajsie_sily.md)
-  * [Působení vnějších sil na tvářený objem tělesa](ii-napatie-a-deformacia-pri-plastickom-tvarneni/zvlastnosti_mechaniky_plast/posobenie_vonkajsich_sil.md)
-  * [Plastická deformace ideálních a reálných materiálů](ii-napatie-a-deformacia-pri-plastickom-tvarneni/zvlastnosti_mechaniky_plast/plasticka_def_ideal_real.md)
-* [Stav napjatosti tvářeného tělesa](ii-napatie-a-deformacia-pri-plastickom-tvarneni/stav_nap_tvar_telesa/README.md)
-  * [Obecný stav napjatosti](ii-napatie-a-deformacia-pri-plastickom-tvarneni/stav_nap_tvar_telesa/obecny_stav_napatosti.md)
-  * [Invariantnost stavu napjatosti](ii-napatie-a-deformacia-pri-plastickom-tvarneni/stav_nap_tvar_telesa/invariantnost_stavu_napatosti.md)
-  * [Hlavní tangenciální napětí](ii-napatie-a-deformacia-pri-plastickom-tvarneni/stav_nap_tvar_telesa/hlavne_tangencialne_napatia.md)
-* [Napětí v oktaedrických rovinách](./)
-  * [Oktaedrické napětí](./)
-    * [Objasnění a vyjádření oktaedrického napětí](./)
-    * [Oktaedrické napětí v cylindrických souřadnicích](./)
-  * [Redukovaná napětí](./)
-  * [Intenzita napětí](./)
-    * [Poloha vektoru intenzity napětí ve stěně oktaedru](./)
-    * [Rozbor intenzity napětí](./)
-    * [Grafické stanovení intenzity napětí](./)
-* [Tenzorové vyjádření stavu napjatosti](./)
-  * [Tenzor a deviátor napětí](./)
-  * [Schéma hlavních napětí](./)
-  * [Deviátorové schéma napětí](./)
-  * [Hodnocení stavů napjatosti](./)
-    * [Ukazatel stavu napjatosti](./)
-    * [Poměrné oktaedrické napětí](./)
-    * [Graf tenzoru poměrných hlavních normálních napětí](./)
-* [Diferenciální rovnice rovnováhy stavu napjatosti](./)
-  * [Diferenciální rovnice rovnováhy v ortogonálních souřadnicích](./)
-  * [Diferenciální rovnice rovnováhy v cylindrických a ve sférických souřadnicích](./)
-* [Rovinná deformace](./)
-  * [Rovinný stav deformace](./)
-  * [Rovinný stav napjatosti](./)
-  * [Mohrův diagram napětí při rovinné deformaci](./)
-* [Stav deformacie v tv8rnenom telese](./)
-  * [Všeobecné znaky plastických deformací](./)
-    * [Způsob vyjádření deformace](./)
-    * [Monotónnost deformace](./)
-  * [Malé plastické deformace](./)
-    * [Obecný stav deformace](./)
-    * [Hlavní deformace](./)
-    * [Vztah hlavních lineárních deformací](./)
-  * [Logaritmické (skutečné) deformace](./)
-  * [Konečné smykové deformace](./)
-  * [Redukované lineární deformace](./)
-  * [Intenzita deformace](./)
-* [Tenzorové vyjádření stavu deformace](./)
-  * [Tenzor a deviátor deformace](./)
-  * [Geometrické znázornění tenzorů lineárních deformací](./)
-    * [Mechanické schéma deformací](./)
-* [Rychlost deformace při plastických deformacích](./)
-  * [Objasnění pojmu rychlosti deformace](./)
-  * [Složky rychlosti deformace](./)
-    * [Střední deformační rychlost](./)
-    * [Intenzita rychlostí deformace](./)
-* [Vztahy mezi napětími a deformacemi](./)
-  * [Malé pružně plastické deformace](./)
-    * [Obecné matematické závislosti napětí na pružně plastických deformacích](./)
-  * [Vztahy mezi napětími a rychlostmi deformace](./)
-  * [Velké plastické deformace](./)
-    * [Závislost intenzity napětí na intenzitě deformace](./)
-    * [Grafické znázornění vztahů mezi napětími a deformacemi](./)
+  * [Vonkajšie sily pri plastických deformáciách](ii-napatie-a-deformacia-pri-plastickom-tvarneni/zvlastnosti_mechaniky_plast/vonkajsie_sily.md)
+  * [Pôsobenie vonkajších síl na tvárnený objem telesa](ii-napatie-a-deformacia-pri-plastickom-tvarneni/zvlastnosti_mechaniky_plast/posobenie_vonkajsich_sil.md)
+  * [Plastická deformácia ideálnych a reálnych materiálov](ii-napatie-a-deformacia-pri-plastickom-tvarneni/zvlastnosti_mechaniky_plast/plasticka_def_ideal_real.md)
+* [Stav napätosti tvárneného telesa](ii-napatie-a-deformacia-pri-plastickom-tvarneni/stav_nap_tvar_telesa/README.md)
+  * [Obecný stav napätosti](ii-napatie-a-deformacia-pri-plastickom-tvarneni/stav_nap_tvar_telesa/obecny_stav_napatosti.md)
+  * [Invariantnosť stavu napätosti](ii-napatie-a-deformacia-pri-plastickom-tvarneni/stav_nap_tvar_telesa/invariantnost_stavu_napatosti.md)
+  * [Hlavné tangenciálne napätia](ii-napatie-a-deformacia-pri-plastickom-tvarneni/stav_nap_tvar_telesa/hlavne_tangencialne_napatia.md)
+* [Napätie v oktaedrických rovinách](ii-napatie-a-deformacia-pri-plastickom-tvarneni/napatie_v_okata/README.md)
+  * [Oktaedrické napätie](ii-napatie-a-deformacia-pri-plastickom-tvarneni/napatie_v_okata/oktaedricke_napatie/README.md)
+    * [Objasnenie a vyjadrenie oktaedrického napätia](ii-napatie-a-deformacia-pri-plastickom-tvarneni/napatie_v_okata/oktaedricke_napatie/objasnenie_a_vyjadrenie.md)
+    * [Oktaedrické napätie v cylindrických súradniciach](ii-napatie-a-deformacia-pri-plastickom-tvarneni/napatie_v_okata/oktaedricke_napatie/oktaedricke_napatie_v_cylindrických_suradniciach.md)
+  * [Redukované napätia](ii-napatie-a-deformacia-pri-plastickom-tvarneni/napatie_v_okata/redukovane_napatia.md)
+  * [Intenzita napätia](ii-napatie-a-deformacia-pri-plastickom-tvarneni/napatie_v_okata/intenzita_napatia/README.md)
+    * [Poloha vektora intenzity napätia v stene oktaédra](ii-napatie-a-deformacia-pri-plastickom-tvarneni/napatie_v_okata/intenzita_napatia/poloha_vektorov_intenzitz.md)
+    * [Rozbor intenzity napätia](ii-napatie-a-deformacia-pri-plastickom-tvarneni/napatie_v_okata/intenzita_napatia/rozbor_intenzity_napatia.md)
+    * [Grafické stanovenie intenzity napätia](ii-napatie-a-deformacia-pri-plastickom-tvarneni/napatie_v_okata/intenzita_napatia/graficke_tanovenie_intenzity_napatia.md)
+* Tenzorové vyjadrenie stavu napätosti
+  * Tenzor a deviátor napätia
+  * Schéma hlavných napätí
+  * Deviátorová schéma napätí
+  * Hodnotenie stavov napätosti
+    * Ukazovateľ stavu napätosti
+    * Pomerné oktaedrické napätie
+    * Graf tenzorov pomerných hlavných normálových napätí
+* Diferenciálne rovnice rovnováhy stavu napätosti
+  * Diferenciálne rovnice rovnováhy v ortogonálnych súradniciach
+  * Diferenciálne rovnice rovnováhy v cylindrických a sférických súradniciach
+* Rovinná deformácia
+  * Rovinný stav deformácie
+  * Rovinný stav napätosti
+  * Mohrov diagram napätí pri rovinnej deformácii
+* Stav deformácie v tvárnenom telese
+  * Všeobecné znaky plastických deformácií
+    * Spôsob vyjadrenia deformácie
+    * Monotónnosť deformácie
+  * Malé plastické deformácie
+    * Obecný stav deformácie
+    * Hlavné deformácie
+    * Vzťah hlavných lineárnych deformácií
+  * Logaritmické (skutočné) deformácie
+  * Konečné šmykové deformácie
+  * Redukované lineárne deformácie
+  * Intenzita deformácie
+* Tenzorové vyjadrenie stavu deformácie
+  * Tenzor a deviátor deformácie
+  * Geometrické znázornenie tenzorov lineárnych deformácií
+    * Mechanická schéma deformácií
+* Rýchlosť deformácie pri plastických deformáciách
+  * Objasnenie pojmu rýchlosti deformácie
+  * Zložky rýchlosti deformácie
+    * Stredná deformačná rýchlosť
+    * Intenzita rýchlostí deformácie
+* Vzťahy medzi napätiami a deformáciami
+  * Malé pružno-plastické deformácie
+    * Všeobecné matematické závislosti napätia od pružno-plastických deformácií
+  * Vzťahy medzi napätiami a rýchlosťami deformácie
+  * Veľké plastické deformácie
+    * Závislosť intenzity napätia od intenzity deformácie
+    * Grafické znázornenie vzťahov medzi napätiami a deformáciami
 
-## Mechanické podmienky plastičnosti
+## III Mechanické podmienky plastičnosti
 
-* [Všeobecně o mechanických podmínkách vzniku plastického stavu kovů](./)
-  * [Kov jako homogenní polykrystalická látka](./)
-  * [Všeobecné otázky mechanických podmínek plastičnosti](./)
-  * [Plochy plastičnosti](./)
-* [Hypotézy plastičnosti](./)
-  * [Hypotéza stálosti největšího smykového napětí](./)
-  * [Hypotéza stálosti intenzity tangenciálních napětí](./)
-  * [Hypotéza funkčního vztahu mezi smykovým a normálním napětím](./)
-  * [Viskožně plastická hypotéza](./)
-* [Mechanické podmínky plastičnosti](./)
-  * [Podmínka stálosti největšího smykového napětí](./)
-  * [Podmínka stálosti intenzity napětí](./)
-    * [Energetická podstata podmínky plastičnosti (S\_{D}) konst.](./)
-    * [Rozbor podmínek plastičnosti podle hypotézy stálosti intenzity napětí](./)
-  * [Porovnání obou hypotéz plastičnosti](./)
-  * [Podmínka viskózního tečení kovů](./)
+* Všeobecne o mechanických podmienkach vzniku plastického stavu kovov
+  * Kov ako homogénna polykryštalická látka
+  * Všeobecné otázky mechanických podmienok plastičnosti
+  * Plochy plastičnosti
+* Hypotézy plastičnosti
+  * Hypotéza stálosti najväčšieho šmykového napätia
+  * Hypotéza stálosti intenzity tangenciálnych napätí
+  * Hypotéza funkčného vzťahu medzi šmykovým a normálovým napätím
+  * Viskózno-plastická hypotéza
+* Mechanické podmienky plastičnosti
+  * Podmienka stálosti najväčšieho šmykového napätia
+  * Podmienka stálosti intenzity napätia
+    * Energetická podstata podmienky plastičnosti S<sub>σ</sub> = konšt.
+    * Rozbor podmienok plastičnosti podľa hypotézy stálosti intenzity napätia
+  * Porovnanie oboch hypotéz plastičnosti
+  * Podmienka viskózneho tečenia kovov
+
+## X Základy teórie ťahania
+
+* [Podstata a všeobecné znaky ťahania v prievlaku](x-zaklady-teorie-tahania/podstata_a_vseob/README.md)
+* [Napätie a deformácie pri ťahaní v prievlaku](x-zaklady-teorie-tahania/napatia_a_deformacie/README.md)
+* [Výpočet ťažnej sily](x-zaklady-teorie-tahania/vypocet_taznej_sily/README.md)
