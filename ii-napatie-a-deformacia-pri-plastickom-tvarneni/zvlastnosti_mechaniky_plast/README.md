@@ -1,7 +1,7 @@
 ---
 lang: sk-SK
 kapitola: 2.1
-------
+---
 
 ## Zvláštnosti mechaniky plastických telies
 

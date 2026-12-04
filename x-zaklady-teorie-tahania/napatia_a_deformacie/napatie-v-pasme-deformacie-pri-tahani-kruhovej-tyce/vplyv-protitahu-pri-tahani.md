@@ -1,2 +1,0 @@
-# Vplyv protiťahu pri ťahaní
-

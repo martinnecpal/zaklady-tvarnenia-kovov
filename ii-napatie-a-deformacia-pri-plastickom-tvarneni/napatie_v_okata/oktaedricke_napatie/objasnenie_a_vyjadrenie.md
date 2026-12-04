@@ -11,7 +11,7 @@ Normálové oktaedrické napätie sa svojím matematickým vyjadrením rovná pr
 
 Oktaedrické napätie ako matematická veličina má svojím účinkom rovnaký vplyv ako zložky napätia v smere súradnicových osí v prípade normálových napätí alebo v súradnicových rovinách v prípade tangenciálnych napätí.
 
-Poloha normálového oktaedrického napätia je v priestore jednoznačne určená smerom normály na plochu oktaedru. Ak je stav napätia $$\mathbf{v}$$ v bode telesa určený hlavnými normálovými napätiami $$\sigma_1, \sigma_2, \sigma_3$$, rovina oktaédra vyrezáva na súradnicových osiach $$\sigma_1, \sigma_2, \sigma_3$$ rovnako veľké úseky $$\overline{01}, \overline{02}, \overline{03}$$ (obr. 8). Normála $$N$$ tejto roviny zviera s osami súradníc rovnako veľké smerové uhly $$\alpha_1=\alpha_2=\alpha_3=\alpha$$. Keďže súčet štvorcov smerových kosínusov tejto normály sa rovná jednému,
+Poloha normálového oktaedrického napätia je v priestore jednoznačne určená smerom normály na plochu oktaedru. Ak je stav napätia v bode telesa určený hlavnými normálovými napätiami $$\sigma_1, \sigma_2, \sigma_3$$, rovina oktaédra vyrezáva na súradnicových osiach $$\sigma_1, \sigma_2, \sigma_3$$ rovnako veľké úseky $$\overline{01}, \overline{02}, \overline{03}$$ (obr. 8). Normála $$N$$ tejto roviny zviera s osami súradníc rovnako veľké smerové uhly $$\alpha_1=\alpha_2=\alpha_3=\alpha$$. Keďže súčet štvorcov smerových kosínusov tejto normály sa rovná jednej,
 
 <figure><img src="../../../.gitbook/assets/napatie_na_okt_rovine.png" alt=""><figcaption></figcaption></figure>
 <p align="center">Obr. 8. Napätie na oktaedrickej rovine</p>
@@ -26,9 +26,9 @@ $$
 |\cos \alpha|=\frac{1}{\sqrt{3}}
 $$
 
-Tomuto kosínusu ktorého číselná hodnota je 0,57733 , zodpovedá uhol $$\alpha=54^{\circ} 44^{\prime} 12^{\prime \prime}$$.
+Tomuto kosínusu ktorého číselná hodnota je 0,57735, zodpovedá uhol $$\alpha=54^{\circ} 44^{\prime} 08^{\prime \prime}$$.
 
-Výsledné napätie zo zložiek $$\sigma_1, \sigma_2$$ a $$\sigma_3$$, spadajúce do smeru normály $$N$$, rovná se podľa rovnice (2.4):
+Výsledné napätie zo zložiek $$\sigma_1, \sigma_2$$ a $$\sigma_3$$, spadajúce do smeru normály $$N$$, rovná sa podľa rovnice (2.3):
 
 $$
 \begin{align*}
@@ -41,7 +41,7 @@ Z tohto odvodenia a matematického vyjadrenia je zrejmé, že čo sa týka veľk
 
 Z hľadiska plastického správania a podľa spôsobu matematického vyjadrenia určuje normálne oktaedrické napätie veľkosť deformačného odporu častice materiálu pri zmene objemu. Všestranný rovnomerný ťah alebo tlak, ako je vyjadrený oktaedrickým napätím, môže vyvolať len takú deformáciu, pri ktorej sa objem zmení, t. j. zväčší alebo zmenší.
 
-Ak porovnáme výraz (2.14) s výrazom (2.9), vidíme, že oktaedrické (stredné) normálne napätie je tretinou lineárneho invariantu $\Delta_1$. Keďže ide o invariantnú veličinu, nezávislú od orientácie súradníc, veľkosť normálneho oktaedrického napätia možno vyjadriť aj ako aritmetický priemer všeobecných zložiek normálnych napätí $$\sigma_{\mathrm{x}}, \sigma_{\mathrm{y}}, \sigma_{\mathrm{z}}$$ :
+Ak porovnáme výraz (2.14) s výrazom (2.9), vidíme, že oktaedrické (stredné) normálne napätie je tretinou lineárneho invariantu $$A_1$$. Keďže ide o invariantnú veličinu, nezávislú od orientácie súradníc, veľkosť normálneho oktaedrického napätia možno vyjadriť aj ako aritmetický priemer všeobecných zložiek normálnych napätí $$\sigma_{\mathrm{x}}, \sigma_{\mathrm{y}}, \sigma_{\mathrm{z}}$$ :
 
 $$
 \begin{equation*}
@@ -53,7 +53,7 @@ Druhou zložkou výsledného napätia na ploche osemstenu 1-2-3 (obr. 8) je osem
 
 $$
 \begin{aligned}
-\tau_{\mathrm{oltc}}^2=\tau_{\mathrm{s}}^2 & =\sigma_1^2 \cdot \cos ^2 \alpha+\sigma_2^2 \cdot \cos ^2 \alpha+\sigma_3^2 \cdot \cos ^2 \alpha- \\
+\tau_{\mathrm{okt}}^2=\tau_8^2 & =\sigma_1^2 \cdot \cos ^2 \alpha+\sigma_2^2 \cdot \cos ^2 \alpha+\sigma_3^2 \cdot \cos ^2 \alpha- \\
 & -\left(\sigma_1 \cdot \cos ^2 \alpha+\sigma_2 \cdot \cos ^2 \alpha+\sigma_3 \cdot \cos ^2 \alpha\right)^2 \\
 \tau_8^2 & =\frac{2}{9}\left[\sigma_1^2+\sigma_2^2+\sigma_3^2-\left(\sigma_1 \sigma_2+\sigma_2 \sigma_3+\sigma_3 \sigma_1\right)\right]
 \end{aligned}
@@ -67,17 +67,17 @@ $$
 \end{equation*}
 $$
 
-Odstránením dvojčlenu pod odmocninou a ich úpravou dostávame výraz
+Umocnením dvojčlenov pod odmocninou a ich úpravou dostávame výraz
 
 $$
 2 \cdot\left(\sigma_1+\sigma_2+\sigma_3\right)^2-6 \cdot\left(\sigma_1 \sigma_2+\sigma_2 \sigma_3+\sigma_3 \sigma_1\right)
 $$
 
-Prvý člen tohto výrazu predstavuje podľa rovnice (2.9) dvojnásobok štvorca lineárneho invariantu napätia a druhý člen podľa rovnice (2.10) šesťnásobok kvadratického invariantu napätia. Preto môžeme rovnicu (2.15) pre tangenciálne oktaedrické napätie zapísať aj v tvare:
+Prvý člen tohto výrazu predstavuje podľa rovnice (2.9) dvojnásobok druhej mocniny lineárneho invariantu napätia a druhý člen podľa rovnice (2.10) šesťnásobok kvadratického invariantu napätia. Preto môžeme rovnicu (2.15) pre tangenciálne oktaedrické napätie zapísať aj v tvare:
 
 $$
 \begin{equation*}
-r_{\text {okt }} r_8=\frac{1}{3} / 2 A_1^2 \cdots 6 A_2 \tag{2.16}
+\tau_{\text {okt }} \equiv \tau_8=\frac{1}{3} \sqrt{2 A_1^2 - 6 A_2} \tag{2.16}
 \end{equation*}
 $$
 
@@ -90,14 +90,14 @@ $$
 sa rovná štvornásobku súčtu štvorcov hlavných tangenciálnych napätí
 
 $$
-4 .\left(\tau_1^2+\tau_2^2+\tau_3^3\right)
+4 .\left(\tau_1^2+\tau_2^2+\tau_3^2\right)
 $$
 
 Ak tento výraz dosadíme do rovnice (2.15), dostaneme vzťah medzi tangenciálnym oktaedrickým napätím a zložkami hlavných tangenciálnych napätí:
 
 $$
 \begin{equation*}
-\tau_{\mathrm{okt}} \equiv \tau_8=\frac{2}{3} \sqrt{\tau_1^2-\tau_2^2+\tau_3^2} \tag{2.17}
+\tau_{\mathrm{okt}} \equiv \tau_8=\frac{2}{3} \sqrt{\tau_1^2+\tau_2^2+\tau_3^2} \tag{2.17}
 \end{equation*}
 $$
 
