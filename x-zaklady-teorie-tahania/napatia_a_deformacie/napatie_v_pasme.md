@@ -3,7 +3,7 @@ lang: sk-SK
 kapitola: 10.2.2
 ---
 
-### Napätie v pásme deformácie pri ťahaní kruhovej tyče
+### Napätia v pásme deformácie pri ťahaní kruhovej tyče
 
 Proces ťahania tyče kruhového prierezu je osovo symetrická deformácia, u ktorej je možné stav napätostí skúmať v pozdĺžnej osovej rovine ako prípad rovinnej deformácie a dvojosého stavu napätosti. K riešeniu takejto úlohy sa hodí metóda sklzových čiar.
 
@@ -16,12 +16,12 @@ Keby neexistovalo vonkajšie trenie, pretínali by trajektórie radiálnych nap�
 
 Trajektórie obvodových napätí $$\sigma_0$$ v rovinných rezoch kolmých na os ťahania sú nutne sústredené kružnice.
 
-V mieste prechodu kužeľovitej časti prievlaku do valcovej časti, zaokrúhlenom polomerom $$r$$, budú trajektórie $$\xi$$ sledovať tento obrys prievlaku. Budú prechádzať vo vodorovnej vetve kruhovými oblúkmi, ktorých polomer sa bude smerom k osi prievlaku zväčšovať. Preto budú trajektórie druhého zväzku menej zakrivené než trajektórie vychádzajúce z kužeľovitého obrysu. V mieste, kde zaokrúhlenie obrysu prievlaku končí a prechádza do valcovitého tvaru, bude už trajektória kolmá na smer osi ťahanej tyče.
+V mieste prechodu kužeľovej časti prievlaku do valcovej časti, zaokrúhlenom polomerom $$r$$, budú trajektórie $$\xi$$ sledovať tento obrys prievlaku. Budú prechádzať vo vodorovnej vetve kruhovými oblúkmi, ktorých polomer sa bude smerom k osi prievlaku zväčšovať. Preto budú trajektórie druhého zväzku menej zakrivené než trajektórie vychádzajúce z kužeľového obrysu. V mieste, kde zaokrúhlenie obrysu prievlaku končí a prechádza do valcovitého tvaru, bude už trajektória kolmá na smer osi ťahanej tyče.
 
 Sklzové čiary, ako trajektórie hlavných tangenciálnych napätí, je možné do tohto systému ortogonálnych trajektórií normálových napätí zakresliť ako krivky prechádzajúce ich priesečníkmi a zvierajúce s nimi uhol 45°. Časť týchto kriviek je zakreslená v bodoch $$M, N$$.
 Uvažujme ľubovoľný priesečník $$A$$ ortogonálnych trajektórií. V tomto bode budú hlavné normálové napätia 
 $$\sigma_1,\sigma_r,\sigma_0$$. Medzi napätiami $$\sigma_r$$ a $$\sigma_0$$ a príslušnými deformáciami $$\varepsilon_r$$ a $$\varepsilon_0$$ platí podľa kapitoly [Priebeh deformácie v prievlaku](priebeh_deformacie.md) vzťah: $$\varepsilon_r=\varepsilon_0$$; $$\sigma_r=\sigma_0$$.
-Ak teraz uvažujeme rovinnú napätosť s napätiami $$\sigma_1$$ a $$\sigma_r$$, je možné podľa zásad objasnených v siedmom oddiele knihy písať túto podmienku plastičnosti:
+Ak teraz uvažujeme rovinnú napätosť s napätiami $$\sigma_1$$ a $$\sigma_r$$, je možné podľa zásad objasnených v siedmom oddiele knihy písať túto podmienku plasticity:
 
 $$
 \begin{aligned}

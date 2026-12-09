@@ -3,11 +3,11 @@ lang: sk-SK
 kapitola: 2.2.1
 ---
 
-### Obecný stav napätosti tvárneného telesa
+### Všeobecný stav napätosti
 
 Všeobecný stav napätosti v bode telesa sa mení v závislosti od roviny, ktorá týmto bodom prechádza. Na určenie polohy zvoleného bodu a roviny v priestore môžeme použiť rôzne súradnicové systémy: karteziánsky, valcový alebo sférický. Riešenia v týchto rôznych súradnicových systémoch sú ekvivalentné, ale líšia sa svojím matematickým vyjadrením. Spravidla volíme súradnice, ktoré podľa technologickej povahy tvárniaceho procesu poskytujú najilustratívnejšie a najjednoduchšie matematické vyjadrenie a riešenie. Napríklad pre kovanie medzi paralelnými plochými kovadlinami je vhodné použiť karteziánske súradnice, pre extrudovanie vo valcovom extrudéri valcové súradnice a pre ťahanie v kužeľovej matrici sférické súradnice.\
 V ďalšom uvedieme spôsob vyjadrenia všeobecného stavu napätosti v ortogonálnych súradniciach.\
-V oblasti plastických deformácií, ako aj v oblasti elastických deformácií, ktoré zohľadňujú pružnosť a pevnosť, je možné v ľubovoľnom bode telesa určiť všeobecný stav napätia  pomocou troch zložiek vektorov normálneho napätia $$\sigma_x, \sigma_y, \sigma_z$$ a šiestimi zložkami tangenciálnych (šmykových) napäťových vektorov $$\tau_{xy}, \tau_{yx}, \tau_{yz}, \tau_{zy}, \tau_{zx}, \tau_{xz}$$. Združené tangenciálne napätia  $$\tau_{xy}$$ a $$\tau_{yx}$$ atď. sú rovnaké čo do veľkosti. Preto môžeme pre vyjadrenie stavu napätosti uvažovať len s tromi zložkami napätia: $$\tau_{xy}, \tau_{yz}, \tau_{zx}$$. Obecný stav napätosti je teda definovaný šiestimi zložkami napätia.\
+V oblasti plastických deformácií, ako aj v oblasti elastických deformácií, ktoré zohľadňujú pružnosť a pevnosť, je možné v ľubovoľnom bode telesa určiť všeobecný stav napätia  pomocou troch zložiek vektorov normálneho napätia $$\sigma_x, \sigma_y, \sigma_z$$ a šiestimi zložkami tangenciálnych (šmykových) napäťových vektorov $$\tau_{xy}, \tau_{yx}, \tau_{yz}, \tau_{zy}, \tau_{zx}, \tau_{xz}$$. Združené tangenciálne napätia  $$\tau_{xy}$$ a $$\tau_{yx}$$ atď. sú rovnaké čo do veľkosti. Preto môžeme pre vyjadrenie stavu napätosti uvažovať len s tromi zložkami napätia: $$\tau_{xy}, \tau_{yz}, \tau_{zx}$$. Všeobecný stav napätosti je teda definovaný šiestimi zložkami napätia.\
 Pokiaľ je stav napätia rovnaký vo všetkých bodoch materiálu telesa alebo tvárneného objemu, tento stav označujeme ako stav homogénneho napätia. Takýto stav zvyčajne existuje len v jednoduchých prípadoch zaťaženia telesa a zvyčajne len v oblasti elastických a malých plastických deformácií. Príkladom je napätie v skúšobnej tyči počas ťahovej skúšky; pokiaľ sa tyč miestami nezúži, nevytvorí sa známy „krčok“. Vo všeobecnosti sa však napätia v jednotlivých bodoch materiálu telesa líšia veľkosťou a priestorovou orientáciou. Ide potom o nehomogénny stav napätia.\
 V ľubovoľnej rovine v karteziánskom súradnicovom systéme $$X, Y, Z$$, ktorá pretína bod telesa, v ktorom skúmame napätie, zložky normálového a tangenciálneho napäťového vektora dávajú výsledné normálne napätie $$\sigma$$ a výsledné tangenciálne napätie $$\tau$$ (obr. 6). 
 
@@ -47,7 +47,7 @@ $$
 \end{aligned}
 $$
 
-Po vyčíslení a úprave, při ktorých dosádzame $$\tau_{\mathrm{xy}}=\tau_{\mathrm{yx}} ; \tau_{\mathrm{yz}}=\tau_{\mathrm{zy}} ; \tau_{\mathrm{zx}}=\tau_{\mathrm{xz}}$$, dostaneme obecný tvar rovnice pre normálové napätia:
+Po vyčíslení a úprave, při ktorých dosádzame $$\tau_{\mathrm{xy}}=\tau_{\mathrm{yx}} ; \tau_{\mathrm{yz}}=\tau_{\mathrm{zy}} ; \tau_{\mathrm{zx}}=\tau_{\mathrm{xz}}$$, dostaneme všeobecný tvar rovnice pre normálové napätia:
 $$
 \begin{aligned}
 \sigma_{\mathrm{n}}= & \sigma_{\mathrm{x}} \cdot \cos ^2 \alpha_{\mathrm{x}}+\sigma_{\mathrm{y}} \cdot \cos ^2 \alpha_{\mathrm{y}}+\sigma_{\mathrm{z}} \cdot \cos ^2 \alpha_{\mathrm{z}}+ \\

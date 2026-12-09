@@ -8,7 +8,7 @@ kapitola: 10.2.1
 Z prevádzkovej praxe je známe, že pôvodne rovné čelné plochy ťahanej tyče majú po ťahaní tvar znázornený na obr. 258.
 
 <figure><img src="../../.gitbook/assets/koniec_tyce.png" alt=""><figcaption></figcaption></figure>
-<p align="center">Obr. 258. Tvar konca ťažnej tyče</p>
+<p align="center">Obr. 258. Tvar konca ťahovej tyče</p>
 
 Na tomto obrázku je nakreslený pozdĺžny rez, z ktorého je jasné, že povrchové vrstvy materiálu sa oneskorujú za vnútornými vrstvami. To je dôkazom nerovnomerného priebehu pozdĺžnej deformácie po výške prierezu ťahanej tyče. Veľkosť nerovnomernosti deformácie, stanovenej podľa hĺbky krátera na čelnej ploche, závisí od stupňa deformácie a od veľkosti súčiniteľa trenia. Oneskorovanie povrchových vrstiev za vrstvami stredovými možno vysvetliť účinkom vonkajšieho trenia. Toto oneskorenie bude tým väčšie, čím väčší bude koeficient trenia. Vnútorné vrstvy materiálu sa v pásme deformácie pohybujú rýchlejšie ako povrchové vrstvy.
 Priebeh toku materiálu v pásme deformácie je možné sledovať na obr. 259, ktorý znázorňuje deformáciu pôvodnej štvorcovej siete v pozdĺžnom reze tyče pri ťahaní. Obrázok je kreslený podľa pokusne získaných výsledkov.

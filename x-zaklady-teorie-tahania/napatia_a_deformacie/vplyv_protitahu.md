@@ -5,9 +5,9 @@ kapitola: 10.2.2.2
 
 #### Vplyv protiťahu pri ťahaní
 
-Pri ťahaní sa niekedy používa protiťah, ktorý pôsobí na zadný koniec ťahanej tyče v opačnom zmysle, ako účinok ťažnej sily. Týmto protiťahom sa v tyči vyvolávajú doplnkové pozdĺžne napätia $$\sigma_d$$.
+Pri ťahaní sa niekedy používa protiťah, ktorý pôsobí na zadný koniec ťahanej tyče v opačnom zmysle, ako účinok ťahovej sily. Týmto protiťahom sa v tyči vyvolávajú doplnkové pozdĺžne napätia $$\sigma_d$$.
 
-Podľa rovnice (10.2) $$\sigma_1+\sigma_r=\sigma_K$$ sa súčet pozdĺžneho napätia $$\sigma_1$$ vyvolaného ťažnou silou $$P$$, a radiálneho napätia $$\sigma_r$$ rovná v každom mieste pásma deformácie medzi klzu $$\sigma_K$$. Tento súčet napätia predstavuje deformačný odpor pri ťahaní $$k_d$$. Na počiatku pásma deformácie sa musí najskôr prekonať odpor proti pružným deformáciám. V tomto úseku $$l'$$ platí Hookeov zákon. Deformačný odpor $$k_d$$ tu má lineárny priebeh (obr. 266).
+Podľa rovnice (10.2) $$\sigma_1+\sigma_r=\sigma_K$$ sa súčet pozdĺžneho napätia $$\sigma_1$$ vyvolaného ťahovou silou $$P$$, a radiálneho napätia $$\sigma_r$$ rovná v každom mieste pásma deformácie medzi klzu $$\sigma_K$$. Tento súčet napätia predstavuje deformačný odpor pri ťahaní $$k_d$$. Na počiatku pásma deformácie sa musí najskôr prekonať odpor proti pružným deformáciám. V tomto úseku $$l'$$ platí Hookeov zákon. Deformačný odpor $$k_d$$ tu má lineárny priebeh (obr. 266).
 
 <figure><img src="../../.gitbook/assets/deformacny_odpor.svg" alt=""><figcaption></figcaption></figure>
 <p align="center">Obr. 266. Deformačný odpor a pozdĺžne napätie v pásme deformácie: k<sub>d</sub> – deformačný odpor, σ<sub>1</sub> – pozdĺžne napätie</p>

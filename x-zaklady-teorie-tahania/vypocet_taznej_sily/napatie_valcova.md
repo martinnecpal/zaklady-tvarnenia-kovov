@@ -3,7 +3,7 @@ lang: sk-SK
 kapitola: 10.3.2
 ---
 
-### Napätie a sily vo valcovej časti prievlaku
+### Napätia a sily vo valcovej časti prievlaku
 
 Vytkneme vo valcovej časti prievlaku element objemu o hrúbke $$dx$$ (obr. 273). Na tento elementárny objem pôsobí normálové napätie $$\sigma_n$$ a pozdĺžne napätie $$\sigma_1$$ a $$(\sigma_1+d\sigma_1)$$. Rovnica rovnováhy napätia má potom nasledovný tvar:
 
@@ -18,7 +18,7 @@ $$
 \tag{10.23}
 $$
 
-Pre normálové napätie $$\sigma_n$$ vo valcovej časti prievlaku je možné písať pri dodržaní podmienky plastičnosti tento výraz: $$\sigma_n=\sigma_K-\sigma_1$$. Ak tento výraz dosadíme do rovnice (10.23), dostaneme vzťah tvaru: $$d_1 \cdot d\sigma_1+4\mu \cdot (\sigma_K-\sigma_1) \cdot dx=0$$. Po úprave a integrovaní vychádza:
+Pre normálové napätie $$\sigma_n$$ vo valcovej časti prievlaku je možné písať pri dodržaní podmienky plasticity tento výraz: $$\sigma_n=\sigma_K-\sigma_1$$. Ak tento výraz dosadíme do rovnice (10.23), dostaneme vzťah tvaru: $$d_1 \cdot d\sigma_1+4\mu \cdot (\sigma_K-\sigma_1) \cdot dx=0$$. Po úprave a integrovaní vychádza:
 
 $$
 \begin{aligned}
