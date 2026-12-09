@@ -15,7 +15,7 @@ Tak napríklad tlakový účinok sily $$P$$ (obr.3) na valček bude iný, ak pô
 <p align="center">Obr. 4. Posunutie pôsobišta silovej dvojice</p>
 
 Pri jej pôsobení v bode $$O_2$$  sa časť valca $$I$$ nad rezom $$\xi - \xi$$ nedeformuje. To isté platí pre pôsobenie dvojice síl na prednú plochu valcovitého telesa a v reze $$\xi - \xi$$ (obr. 4). Ak moment dvojice síl $$P$$ pôsobí na prednú plochu, celé teleso sa skrúti, ak pôsobí v reze $$\xi - \xi$$, skrúti sa len časť $$II$$.\
-Tieto zvláštnosti pôsobenia vonkajších síl na plastické teleso majú veľký význam pre pomer síl a deformácií v technologických procesoch tvárnenia. Ich výsledkom sú trvalé deformácie, ktoré sú obmedzené iba na časť objemu tvárneného telesa, ktorá je v priamom kontakte s nástrojom. Napríklad pri priečnom valcovaní valca je plastická deformácia obmedzená iba na časť objemu znázornenú na obr. 5 šrafovaním. Preto pri riešení úloh tvárnenia v oblasti plastickej deformácie zavádzame pojem „tvárnený objem“.
+Tieto osobitosti pôsobenia vonkajších síl na plastické teleso majú veľký význam pre pomer síl a deformácií v technologických procesoch tvárnenia. Ich výsledkom sú trvalé deformácie, ktoré sú obmedzené iba na časť objemu tvárneného telesa, ktorá je v priamom kontakte s nástrojom. Napríklad pri priečnom valcovaní valca je plastická deformácia obmedzená iba na časť objemu znázornenú na obr. 5 šrafovaním. Preto pri riešení úloh tvárnenia v oblasti plastickej deformácie zavádzame pojem „tvárnený objem“.
 
 <figure><img src="../../.gitbook/assets/tvarneny_objem.png" alt=""><figcaption></figcaption></figure>
 <p align="center">Obr. 5. Tvárnený objem</p>

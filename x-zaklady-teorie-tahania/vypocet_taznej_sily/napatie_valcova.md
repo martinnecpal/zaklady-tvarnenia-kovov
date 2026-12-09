@@ -18,7 +18,7 @@ $$
 \tag{10.23}
 $$
 
-Pre normálové napätie $$\sigma_n$$ vo valcovej časti prievlaku je možné písať pri dodržaní podmienky plastičnosti tento výraz: $$\sigma_n=\sigma_K-\sigma_1$$. Ak tento výraz dosadíme do rovnice (10.23), dostaneme vzťah tvaru: $$d_1 \cdot d\sigma_1+4\mu \cdot (\sigma_K-\sigma_1) \cdot dx=0$$. Po úprave a integrovaní vychádza:
+Pre normálové napätie $$\sigma_n$$ vo valcovej časti prievlaku je možné písať pri dodržaní podmienky plasticity tento výraz: $$\sigma_n=\sigma_K-\sigma_1$$. Ak tento výraz dosadíme do rovnice (10.23), dostaneme vzťah tvaru: $$d_1 \cdot d\sigma_1+4\mu \cdot (\sigma_K-\sigma_1) \cdot dx=0$$. Po úprave a integrovaní vychádza:
 
 $$
 \begin{aligned}

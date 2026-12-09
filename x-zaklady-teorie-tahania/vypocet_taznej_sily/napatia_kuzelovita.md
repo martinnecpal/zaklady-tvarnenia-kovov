@@ -91,7 +91,7 @@ $$
 
 
 
-Pre veľkosť ťažnej sily je rozhodujúca vodorovná sila vo výstupnom priereze z pásma deformácie. Toto pásmo je podľa obr. 271 ohraničené dvomi guľovými vrchlíkmi, ktorých obrys tvoria trajektórie $$A-A$$ a $$B-B$$. Uvažujme zložitejší prípad ťahania s protiťahom $$P_d$$. Tento protiťah vyvolá na trajektórii $$A-A$$ pozdĺžne ťahové napätia $$\sigma_d$$. Vlastná ťažná sila sa vo výstupnom priečnom priereze $$B-B$$ rovná súčinu plochy tyče po ťahaní $$U_1$$ a stredného pozdĺžneho napätia $$\sigma_1$$: $$P=U_1 \cdot \sigma_1$$. Táto sila sa potom ešte zväčší o odpor trenia vo valcovitej kalibračnej časti prievlaku.
+Pre veľkosť ťahovej sily je rozhodujúca vodorovná sila vo výstupnom priereze z pásma deformácie. Toto pásmo je podľa obr. 271 ohraničené dvomi guľovými vrchlíkmi, ktorých obrys tvoria trajektórie $$A-A$$ a $$B-B$$. Uvažujme zložitejší prípad ťahania s protiťahom $$P_d$$. Tento protiťah vyvolá na trajektórii $$A-A$$ pozdĺžne ťahové napätia $$\sigma_d$$. Vlastná ťahová sila sa vo výstupnom priečnom priereze $$B-B$$ rovná súčinu plochy tyče po ťahaní $$U_1$$ a stredného pozdĺžneho napätia $$\sigma_1$$: $$P=U_1 \cdot \sigma_1$$. Táto sila sa potom ešte zväčší o odpor trenia vo valcovitej kalibračnej časti prievlaku.
 
 <figure><img src="../../.gitbook/assets/napatia_v_elemente_objemu.png" alt=""><figcaption></figcaption></figure>
 <p align="center">Obr. 271. Napätie na element objemu materiálu v pásme deformácie</p>
@@ -121,7 +121,7 @@ d\sigma_1+2\sigma_1 \cdot \frac{dD_x}{D_x}+\frac{2 \cdot dD_x}{D_x} \cdot \sigma
 \tag{10.15}
 $$
 
-Podmienku plastičnosti podľa rovnice (10.2) je možné tiež písať v tvare:
+Podmienku plasticity podľa rovnice (10.2) je možné tiež písať v tvare:
 
 $$
 \sigma_n=(\sigma_K-\sigma_1) \cdot \cos^2\beta
@@ -179,12 +179,12 @@ $$
 \tag{10.21}
 $$
 
-Výsledná ťažná sila v tomto priereze pásma deformácie sa musí počítať ako súčet elementárnych síl $$dP$$, pôsobiacich na elementárnej ploche $$dU_1$$ výstupného prierezu, pretože vodorovné zložky napätia $$\sigma_{1B}$$ nie sú v tomto priereze rozdelené rovnomerne. Napätia $$\sigma_{1B}$$ sú kolmé na trajektóriu $$B-B$$. Podľa obr. 272 sú skutočné pozdĺžne napätia rozdelené v priečnom priereze podľa nejakej krivky.
+Výsledná ťahová sila v tomto priereze pásma deformácie sa musí počítať ako súčet elementárnych síl $$dP$$, pôsobiacich na elementárnej ploche $$dU_1$$ výstupného prierezu, pretože vodorovné zložky napätia $$\sigma_{1B}$$ nie sú v tomto priereze rozdelené rovnomerne. Napätia $$\sigma_{1B}$$ sú kolmé na trajektóriu $$B-B$$. Podľa obr. 272 sú skutočné pozdĺžne napätia rozdelené v priečnom priereze podľa nejakej krivky.
 
 <figure><img src="../../.gitbook/assets/napatie_vo_vystupnom_priereze.png" alt=""><figcaption></figcaption></figure>
 <p align="center">Obr. 272. Napätie vo výstupnom priereze pásma deformácie</p>
 
-V ľubovoľnom bode trajektórie $$B-B$$ zviera  napätie $$\sigma_{1B}$$ s vodorovnou osou ťahania uhol $$\delta$$, ktorý sa mení od hodnoty $$\delta=0$$ do $$\delta=(\alpha+\beta)$$. Výsledná ťažná sila
+V ľubovoľnom bode trajektórie $$B-B$$ zviera  napätie $$\sigma_{1B}$$ s vodorovnou osou ťahania uhol $$\delta$$, ktorý sa mení od hodnoty $$\delta=0$$ do $$\delta=(\alpha+\beta)$$. Výsledná ťahová sila
 
 $$
 P=\sum{dP}=\sum\sigma_{1B} \cdot dU_{B}=\sigma_{1B} \cdot U_B
@@ -206,12 +206,12 @@ $$
 \tag{10.22}
 $$
 
-Výsledná ťažná sila potrebná na deformáciu v kužeľovej časti prievlaku je potom rovná 
+Výsledná ťahová sila potrebná na deformáciu v kužeľovej časti prievlaku je potom rovná 
 
 $$
 P=\frac{\pi \cdot d_1^2}{4} \cdot \sigma_1
 $$
 
-Celková ťažná sila sa ešte zväčší o odpor trenia vo valcovej časti prievlaku.
+Celková ťahová sila sa ešte zväčší o odpor trenia vo valcovej časti prievlaku.
 
 

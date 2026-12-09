@@ -5,7 +5,7 @@ kapitola: 2.1.1
 
 ### Vonkajšie sily pri plastických deformáciách
 
-Pri technologických tvárniacich pochodoch, ktorých základom sú plastické, tj. trvalé deformácie sa uplatňujú dva druhy vonkajších síl. Sú  to jednak síly vyvolané nástrojom, jednak sily trenia na dotykovej ploche medzi tvárneným kovom a nástrojom. Tieto sily trenia majú pri niektorých tvárniacich pochodoch, ako napríklad pri valcovaní, rovnakú aktívnu funkciu ako sily priamo vyvodzované nástrojom. U iných tvárniacich pochodoch, napríklad ťahaní v prievlaku sa uplatňujú sily trenia ako pasívne a k ich prekonaniu je potrebné vyvodiť vonkajšiu ťahovú silu.
+Pri technologických tvárniacich procesoch, ktorých základom sú plastické, tj. trvalé deformácie sa uplatňujú dva druhy vonkajších síl. Sú  to jednak síly vyvolané nástrojom, jednak sily trenia na dotykovej ploche medzi tvárneným kovom a nástrojom. Tieto sily trenia majú pri niektorých tvárniacich procesoch, ako napríklad pri valcovaní, rovnakú aktívnu funkciu ako sily priamo vyvodzované nástrojom. Pri iných tvárniacich procesoch, napríklad ťahaní v prievlaku sa uplatňujú sily trenia ako pasívne a k ich prekonaniu je potrebné vyvodiť vonkajšiu ťahovú silu.
 
 <figure><img src="../../.gitbook/assets/sly_matrica.webp" alt=""><figcaption></figcaption></figure>
 

@@ -16,4 +16,4 @@ U prievlakov s veľkou kužeľovitosťou $$2\alpha$$ sa nevytvorí vplyvom pruž
 <figure><img src="../../.gitbook/assets/priem02.png" alt=""><figcaption></figcaption></figure>
 <p align="center">Obr. 262. Napechovanie materiálu pri ťahaní</p>
 
-Pri výstupe z prievlaku, keď už nepôsobí jeho radiálny tlak, zmiznú pružné deformácie, ktoré sú v pásme deformácie spolu s plastickými deformáciami, čím sa priemer $$d_1$$ o niečo zväčší na priemer $$d_1'$$. Toto zväčšenie priemeru je malé a leží spravidla v prípustnom rozmedzí rozmerových odchýlok ťahanej tyče, drôtu alebo trubky. Výbehová časť valcovitej časti prievlaku sa okrem toho vyrába kužeľovitá, alebo s vybraním, poprípade s veľkým zaokrúhlením. 
+Pri výstupe z prievlaku, keď už nepôsobí jeho radiálny tlak, zmiznú pružné deformácie, ktoré sú v pásme deformácie spolu s plastickými deformáciami, čím sa priemer $$d_1$$ o niečo zväčší na priemer $$d_1'$$. Toto zväčšenie priemeru je malé a leží spravidla v prípustnom rozmedzí rozmerových odchýlok ťahanej tyče, drôtu alebo trubky. Výbehová časť valcovitej časti prievlaku sa okrem toho vyrába kužeľová, alebo s vybraním, poprípade s veľkým zaokrúhlením. 
