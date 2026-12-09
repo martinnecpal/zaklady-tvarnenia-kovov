@@ -3,7 +3,7 @@ lang: sk-SK
 kapitola: 2.3.3.2
 ---
 
-#### Rozbor intenzity napätia
+#### Rozbor intenzity napätí
 
 Vykonáme analýzu matematických výrazov pre intenzitu napätia.
 V prípade jednoduchého ťahu, ako prípadu jednoosového napätia, platí: $$\sigma_1>0, \sigma_2=\sigma_3=0$$. Intenzita tangenciálnych napätí sa potom vyjadrí z rovnice (2.21) vzťahom:

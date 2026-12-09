@@ -3,7 +3,7 @@ lang: sk-SK
 kapitola: 2.3.3.1
 ---
 
-#### Poloha vektora intenzity napätia v stene oktaédra
+#### Poloha vektora intenzity napätí v stene oktaédra
 
 Na úplné matematické vyjadrenie stavu napätia pomocou intenzity napätia musíme poznať polohu jeho vektora v oktaedrálnej rovine. Túto polohu určuje podľa obr. 12 kosínus uhla $$\omega_\sigma$$ :
 

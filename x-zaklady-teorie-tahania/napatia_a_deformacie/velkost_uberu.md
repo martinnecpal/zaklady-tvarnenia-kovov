@@ -3,7 +3,7 @@ lang: sk-SK
 kapitola: 10.2.3
 ---
 
-### Veľkosť úberu prierezu pre jeden priechod
+### Veľkosť úberu prierezu na jeden prechod
 
 Pri návrhoch technologických postupov ťahania za studena je nutné určiť maximálny možný úber prierezu pre jeden priechod. Veľkosť úberu závisí od spevnenia ťahaného kovu, od veľkosti trenia a od rýchlosti ťahania. Stupeň spevnenia sa určuje podľa medze klzu.
 

@@ -3,7 +3,7 @@ lang: sk-SK
 kapitola: 10.3.1
 ---
 
-### Napätia a sily v kužeľovitej časti prievlaku
+### Napätia a sily v kužeľovej časti prievlaku
 
 <figure><img src="../../.gitbook/assets/traj_norm_nap.jpg" alt=""><figcaption></figcaption></figure>
 <p align="center">Obr. 269. Trajektórie normálových napätí v kužeľovej časti prievlaku</p>

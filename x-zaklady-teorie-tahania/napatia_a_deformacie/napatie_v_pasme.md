@@ -3,7 +3,7 @@ lang: sk-SK
 kapitola: 10.2.2
 ---
 
-### Napätie v pásme deformácie pri ťahaní kruhovej tyče
+### Napätia v pásme deformácie pri ťahaní kruhovej tyče
 
 Proces ťahania tyče kruhového prierezu je osovo symetrická deformácia, u ktorej je možné stav napätostí skúmať v pozdĺžnej osovej rovine ako prípad rovinnej deformácie a dvojosého stavu napätosti. K riešeniu takejto úlohy sa hodí metóda sklzových čiar.
 

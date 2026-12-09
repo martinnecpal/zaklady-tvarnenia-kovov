@@ -3,7 +3,7 @@ lang: sk-SK
 kapitola: 1.1
 ---
 
-## Podstata a všeobecné znaky technologických tvárniacich pochodov
+## Podstata a všeobecné znaky technologických tvárniacich procesov
 
-  * [Mechanická a fyzikálna povaha plastických deformácií](mechanicka_a_fyzikalna_povaha.md)
-  * [Všeobecné znaky technologických tvárniacich pochodov](vseobecne_znaky.md)
+  * [Mechanická a fyzikálna podstata plastických deformácií](mechanicka_a_fyzikalna_povaha.md)
+  * [Všeobecné znaky technologických tvárniacich procesov](vseobecne_znaky.md)

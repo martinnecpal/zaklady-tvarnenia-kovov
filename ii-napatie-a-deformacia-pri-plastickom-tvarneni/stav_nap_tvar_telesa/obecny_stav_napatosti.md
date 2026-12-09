@@ -3,7 +3,7 @@ lang: sk-SK
 kapitola: 2.2.1
 ---
 
-### Obecný stav napätosti tvárneného telesa
+### Všeobecný stav napätosti
 
 Všeobecný stav napätosti v bode telesa sa mení v závislosti od roviny, ktorá týmto bodom prechádza. Na určenie polohy zvoleného bodu a roviny v priestore môžeme použiť rôzne súradnicové systémy: karteziánsky, valcový alebo sférický. Riešenia v týchto rôznych súradnicových systémoch sú ekvivalentné, ale líšia sa svojím matematickým vyjadrením. Spravidla volíme súradnice, ktoré podľa technologickej povahy tvárniaceho procesu poskytujú najilustratívnejšie a najjednoduchšie matematické vyjadrenie a riešenie. Napríklad pre kovanie medzi paralelnými plochými kovadlinami je vhodné použiť karteziánske súradnice, pre extrudovanie vo valcovom extrudéri valcové súradnice a pre ťahanie v kužeľovej matrici sférické súradnice.\
 V ďalšom uvedieme spôsob vyjadrenia všeobecného stavu napätosti v ortogonálnych súradniciach.\

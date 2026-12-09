@@ -3,7 +3,7 @@ lang: sk-SK
 kapitola: 10.2.2.1
 ---
 
-#### Rozdelenie napätia v pásme deformácie
+#### Rozdelenie napätí v pásme deformácie
 
 Veľkosť pozdĺžnych i radiálnych napätí sa mení po dĺžke i po výške prierezu pásma deformácie. Tlakové radiálne napätia sú najväčšie v dotykovej vrstve materiálu a zmenšujú sa smerom k osi tyče. V osi tyče majú najmenšiu veľkosť.
 
