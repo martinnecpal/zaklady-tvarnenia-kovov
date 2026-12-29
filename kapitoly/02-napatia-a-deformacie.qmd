@@ -1086,84 +1086,2644 @@ Tieto teoretické poznatky pomerne dobre súhlasia s experimentálne zistenými 
 
 ### Tenzor a deviátor napätia {#sec-2-4-1}
 
+Z matematiky je známe, že niektoré veličiny možno jednoznačne vyjadriť, t. j. matematicky úplne presne určiť jedným údajom, jedným číslom, ako napríklad objem, teplotu a pod. Takéto veličiny označujeme ako skaláry. Na matematický opis iných fyzikálnych veličín sú potrebné tri údaje, tri čísla. Napríklad pri sile musíme udať jej smer a ďalej zmysel a veľkosť. Tieto veličiny sa nazývajú vektory. Na matematický opis takých veličín, na vyjadrenie ktorých treba viac ako tri údaje, je nutné použiť spôsoby maticového počtu. Takéto veličiny sa označujú ako tenzorové veličiny (alebo tenzorové vlastnosti).
+
+Všeobecný stav napätosti sa určuje šiestimi zložkami napätia, t. j. tromi zložkami normálových a tromi zložkami tangenciálnych napätí. Preto je všeobecný stav napätosti v bode telesa tenzorovou veličinou.
+
+Maximálny počet hodnôt potrebných na určenie tenzora je $3^n$. Podľa toho môžeme považovať skalár za tenzor nultého rádu ($3^0 = 1$), vektor za tenzor prvého rádu ($3^1 = 3$) a všeobecnú napätosť za tenzor vyššieho rádu. V celkom všeobecnom prípade je stav napätosti určený tromi zložkami normálových a šiestimi zložkami tangenciálnych napätí (aj keď podľa veľkosti platí, že $\tau_{xy} = \tau_{yx}$, $\tau_{yz} = \tau_{zy}$ a $\tau_{zx} = \tau_{xz}$), teda celkovo deviatimi zložkami napätia. Stav napätosti je potom tenzorom druhého rádu ($3^2 = 9$).
+
+::: {#obr-15}
+![Obr. 15. Znázornenie všeobecného stavu napätosti](../obrazky/obr15.png){width=55%}
+:::
+
+V pravouhlom súradnicovom systéme rozkladáme napätia na zložky v smere súradnicových osí. Element telesa (hmotný bod), v ktorom napätie skúmame, si znázorňujeme ako elementárnu kocku alebo hranol. Normálové napätia pôsobia ako ťah alebo tlak kolmo na steny tejto kocky, tangenciálne (šmykové) napätia pôsobia v stenách kocky a majú smer kolmý na jej hrany ([obr. 15](#obr-15)). Z tejto geometrickej predstavy rozloženia zložiek vektorov napätia potom odvodzujeme tenzorovú symboliku matematického vyjadrenia všeobecného stavu napätosti. Indexy tangenciálnych napätí volíme tak, že prvý index označuje rovinu, v ktorej tangenciálne napätie pôsobí. Je to označenie smeru súradnicovej osi kolmej na uvažovanú stenu kocky. Druhý index označuje smer tangenciálneho napätia.
+
+Podobným spôsobom možno geometricky znázorniť a pomocou tenzorovej symboliky opísať stav napätosti aj v iných súradnicových systémoch, v cylindrických i sférických súradniciach.
+
+Napätia pôsobiace v ortogonálnych súradniciach v smere jednotlivých osí tvoria stĺpce príslušnej matice (tenzora), napätia pôsobiace v jednotlivých stenách elementárnej kocky tvoria jej riadky. Preto možno tenzor všeobecného stavu napätosti v tomto súradnicovom systéme napísať v tvare:
+
+::: {#rov-2-28}
+$$
+T_\sigma \equiv \left\|\begin{array}{ccc}
+\sigma_x & \tau_{xy} & \tau_{xz} \\
+\tau_{yx} & \sigma_y & \tau_{yz} \\
+\tau_{zx} & \tau_{zy} & \sigma_z
+\end{array}\right\|
+\tag{2.28}
+$$
+:::
+
+Ak je stav napätosti vyjadrený hlavnými normálovými napätiami, keď v príslušných súradnicových plochách nie sú žiadne tangenciálne napätia, dostaneme tenzor hlavných napätí:
+
+::: {#rov-2-29}
+$$
+T_\sigma \equiv \left\|\begin{array}{ccc}
+\sigma_1 & 0 & 0 \\
+0 & \sigma_2 & 0 \\
+0 & 0 & \sigma_3
+\end{array}\right\|
+\tag{2.29}
+$$
+:::
+
+V teórii tvárnenia kovov i v jej aplikácii na technologické tvárniace procesy má mimoriadnu dôležitosť praktické znázornenie tohto tenzora. Je ním schéma hlavných napätí.
+
+Každá zo zložiek všeobecnej schémy napätí predstavuje silový vektor. Každý z vektorov normálových napätí môžeme pritom považovať za súčet dvoch vektorov, t. j. dvoch zložiek ležiacich v jednom smere. Jedna z týchto zložiek normálových napätí, označená ako vektor $\sigma$, má tú vlastnosť, že má v každom smere súradnicových osí rovnakú veľkosť a rovnaký zmysel. Rovná sa strednému napätiu podľa rovnice [(2.14)](#rov-2-14), teda oktaedrickému napätiu $\sigma_8$. V tenzorovej symbolike označujeme taký systém veličín, ktoré majú rovnakú veľkosť a zmysel, ako guľový tenzor. Pre guľový tenzor napätia možno preto použiť toto matematické označenie:
+
+::: {#rov-2-30}
+$$
+T_0 \equiv \left\|\begin{array}{ccc}
+\sigma_8 & 0 & 0 \\
+0 & \sigma_8 & 0 \\
+0 & 0 & \sigma_8
+\end{array}\right\|
+\tag{2.30}
+$$
+:::
+
+Druhú zložku, ktorá je opäť vektorom, ale má v jednotlivých smeroch $X, Y, Z$ rôznu veľkosť a rôzny zmysel, označujeme ako deviátor. Príslušné tenzorové znázornenie týchto druhých zložiek je tzv. deviátor napätia:
+
+::: {#rov-2-31}
+$$
+D_\sigma \equiv \left\|\begin{array}{ccc}
+d_x & \tau_{xy} & \tau_{xz} \\
+\tau_{yx} & d_y & \tau_{yz} \\
+\tau_{zx} & \tau_{zy} & d_z
+\end{array}\right\|
+\tag{2.31}
+$$
+:::
+
+Podľa toho možno všeobecný stav napätosti vyjadriť matematicky ako súčet guľového tenzora a deviátora napätia týmto vzťahom:
+
+::: {#rov-2-32}
+$$
+T_\sigma = T_0 + D_\sigma
+\tag{2.32}
+$$
+:::
+
+Vektor $\sigma \equiv \sigma_8$ možno určiť ako súčin jednotkového vektora a skalárnej veličiny $\sigma$, ktorej veľkosť sa rovná, ako už bolo odvodené, oktaedrickému napätiu. Znamienko výsledného vektora $\sigma$ pritom určuje jednotkový vektor. Systém jednotkových vektorov môžeme znázorniť tenzorovou symbolikou ako jednotkový tenzor:
+
+$$
+T_1 \equiv \left\|\begin{array}{ccc}
+1 & 0 & 0 \\
+0 & 1 & 0 \\
+0 & 0 & 1
+\end{array}\right\|
+$$
+
+Guľový tenzor je potom súčinom jednotkového tenzora a skalárnej veličiny $\sigma$ (rovnej $\sigma_8$):
+
+$$
+T_0 = \sigma \cdot T_1
+$$
+
+S použitím tohto vzťahu možno všeobecný stav napätosti vyjadriť v tenzorovom počte podľa rovnice [(2.32)](#rov-2-32) výrazom:
+
+$$
+T_\sigma = \sigma \cdot T_1 + D_\sigma
+$$
+
+Podľa uvedenej definície sa deviátor každej zložky normálového napätia rovná rozdielu medzi normálovým napätím v uvažovanom smere súradnicovej osi a vektorom $\sigma \equiv \sigma_8$:
+
+$$
+\begin{aligned}
+&\text{v smere osi } X: & \sigma_x - \sigma_8 &= d_x \\
+&\text{v smere osi } Y: & \sigma_y - \sigma_8 &= d_y \\
+&\text{v smere osi } Z: & \sigma_z - \sigma_8 &= d_z
+\end{aligned}
+$$
+
+Ak je stav napätosti určený hlavnými normálovými napätiami, možno deviátor každej zložky normálového napätia vyjadriť rozdielmi:
+
+$$
+\begin{aligned}
+d_1 &= \sigma_1 - \sigma_8 \\
+d_2 &= \sigma_2 - \sigma_8 \\
+d_3 &= \sigma_3 - \sigma_8
+\end{aligned}
+$$
+
+Podľa rovnice [(2.19)](#rov-2-19) predstavujú tieto rozdiely redukované hlavné normálové napätia $s_1, s_2, s_3$. Analogicky k tomu vyjadrujú rozdiely
+
+$$
+\begin{aligned}
+\sigma_x - \sigma_8 &= s_x \\
+\sigma_y - \sigma_8 &= s_y \\
+\sigma_z - \sigma_8 &= s_z
+\end{aligned}
+$$
+
+všeobecné redukované normálové napätia $s_x, s_y, s_z$. Podľa toho môžeme vyjadriť deviátor napätia pri všeobecnej napätosti výrazom:
+
+$$
+D_\sigma \equiv \left\|\begin{array}{ccc}
+s_x & \tau_{xy} & \tau_{xz} \\
+\tau_{yx} & s_y & \tau_{yz} \\
+\tau_{zx} & \tau_{zy} & s_z
+\end{array}\right\|
+$$
+
+Deviátor hlavných napätí má tvar:
+
+$$
+D_\sigma \equiv \left\|\begin{array}{ccc}
+d_1 & 0 & 0 \\
+0 & d_2 & 0 \\
+0 & 0 & d_3
+\end{array}\right\|
+= \left\|\begin{array}{ccc}
+s_1 & 0 & 0 \\
+0 & s_2 & 0 \\
+0 & 0 & s_3
+\end{array}\right\|
+$$
+
+Z uvedenej definície deviátorov vyplýva v súlade s rovnicou [(2.20)](#rov-2-20) tento vzťah:
+
+::: {#rov-2-37}
+$$
+d_x + d_y + d_z = d_1 + d_2 + d_3 = 0
+\tag{2.37}
+$$
+:::
+
+Súčet zložiek deviátora sa rovná nule, rovnako ako súčet redukovaných napätí, ktoré deviátor predstavuje. Preto sa niekedy redukované napätia označujú aj ako deviátorové napätia.
+
+Poznatok o súčte zložiek tangenciálnych napätí, vyjadrený rovnicou [(2.13)](#rov-2-13), môžeme teraz zovšeobecniť takto:
+
+Súčet zložiek normálových napätí je vždy rozdielny od nuly. Avšak súčet zložiek tangenciálnych napätí, redukovaných napätí a deviátora sa vždy rovná nule:
+
+$$
+\begin{aligned}
+\tau_{xy} + \tau_{yz} + \tau_{zx} &= \tau_1 + \tau_2 + \tau_3 = 0 \\
+s_x + s_y + s_z &= s_1 + s_2 + s_3 = 0 \\
+d_x + d_y + d_z &= d_1 + d_2 + d_3 = 0
+\end{aligned}
+$$
+
 ### Schéma hlavných napätí {#sec-2-4-2}
 
+V tenzore hlavných napätí [(2.29)](#rov-2-29) môžu mať veličiny $\sigma_1, \sigma_2, \sigma_3$ hodnoty kladné, nulové alebo záporné. Preto dáva tento tenzor $3 \times 3 = 9$ možných kombinácií stavu napätí:
+
+a) Jedno napätie má kladnú alebo zápornú reálnu hodnotu a ďalšie dve napätia sú nulové.
+
+Takýto stav napätosti dáva priamkovú (jednoosovú) napätosť. Existujúce napätie leží v smere jednej z hlavných osí. Možné sú pritom dve kombinácie: jeden prípad s kladným (ťahovým) napätím, označený $S(+, 0, 0)$, druhý prípad so záporným (tlakovým) napätím, označený $S(-, 0, 0)$.
+
+b) Dve napätia majú reálne kladné alebo záporné hodnoty, tretie napätie je nulové.
+
+Takýto stav napätosti dáva rovinnú (dvojosovú) napätosť. Každé z dvoch existujúcich napätí leží v smere jednej z hlavných osí. Možné sú pritom tri kombinácie: jeden prípad s kladnými (ťahovými) napätiami, označený $S(+, +, 0)$, druhý prípad s jedným kladným (ťahovým) a druhým záporným (tlakovým) napätím, označený $S(+, -, 0)$, tretí prípad s oboma zápornými (tlakovými) napätiami, označený $S(-, -, 0)$.
+
+c) Všetky tri napätia majú reálne, kladné alebo záporné hodnoty.
+
+Takýto stav napätosti dáva priestorovú (trojosovú) napätosť. Každé z týchto napätí leží v smere jednej z hlavných osí. Možné sú pritom štyri kombinácie: prvý prípad, keď sú všetky napätia kladné (ťahové), označený $S(+, +, +)$, druhý prípad s dvoma kladnými (ťahovými) napätiami a tretím záporným (tlakovým), označený $S(+, +, -)$, tretí prípad s jedným kladným (ťahovým) napätím a dvoma zápornými (tlakovými), označený $S(+, -, -)$, a štvrtý prípad len so zápornými (tlakovými) napätiami, označený $S(-, -, -)$.
+
+::: {#obr-16}
+![Obr. 16. Schémy hlavných napätí](../obrazky/obr16.png){width=60%}
+:::
+
+Uvedených deväť prípadov stavov napätosti teda vyčerpáva všetky možné reálne kombinácie týchto stavov. Graficky sa znázorňujú schémami tenzorov. Keďže ide o tenzory hlavných napätí, nazýva sa takéto grafické znázornenie schéma hlavných napätí. [Obrázok 16](#obr-16) predstavuje všetkých deväť prípadov schém hlavných napätí.
+
+Pre technologické tvárniace procesy nemajú všetky schémy rovnaký význam. Dôležité sú len niektoré z nich.
+
+Predovšetkým sa neuplatňuje priamková (jednoosová) napätosť. Tá sa vyskytuje napríklad len v prvopočiatočnom štádiu skúšky ťahom, keď sa prekročila medza klzu, ale ešte sa nezačalo miestne zužovanie skúšobnej tyče.
+
+Pri technologických tvárniacich procesoch existuje vždy rovinná (dvojosová), ale najmä priestorová (trojosová) napätosť. Rovinný prípad napätosti možno uvažovať napríklad pri priečnom ohýbaní plechov a pásov, pri zakružovaní zváraných rúr a profilov na profilovacích strojoch a ohraňovacích lisoch. Inak sa však pri všetkých tvárniacich procesoch vyskytuje najmä trojosová napätosť.
+
+Prakticky nemožno pri tvárniacich procesoch využiť schému napätí vyznačenú trojosovým ťahom $S(+, +, +)$. Preto sa v technickej praxi vyskytujú najmä schémy $S(+, +, -)$, $S(+, -, -)$ a $S(-, -, -)$. Trojosový tlak existuje v zásobníku pri pretláčaní, schémy, kde je tlak aj ťah, sú bežné pri kovaní, valcovaní, ťahaní atď. Treba ešte pripomenúť, že v dôsledku nehomogenity deformácie, a tým aj nehomogenity napätí v tvárnenom objeme, je v rôznych častiach tohto objemu rôzny stav napätosti. Preto existujú v rôznych častiach tvárneného objemu rôzne schémy hlavných napätí. Keďže plastické vlastnosti látky závisia od stavu napätosti, je nutné pri technologických tvárniacich procesoch skúmať, aké schémy sú v rôznych častiach tvárneného objemu. Týka sa to najmä povrchu tvárneného objemu, kde môžu veľké ťahové napätia prekonať súdržnosť materiálu a spôsobiť jeho trhliny.
+
 ### Deviátorová schéma napätí {#sec-2-4-3}
+
+Tak ako možno tenzory hlavných napätí znázorniť graficky príslušnými schémami, môžeme obdobnými schémami znázorniť aj deviátory napätí. Schémy deviátorov napätí umožňujú kvalitatívne rozlíšenie rôznych prípadov tvárnenia v oblasti plastických deformácií. Odvodili sme už, že vektor každého hlavného normálového napätia je súčtom vektorov oktaedrického (stredného) napätia a deviátora. Preto možno tenzor napätosti $T_\sigma$ geometricky znázorniť schémou podľa [obr. 17](#obr-17).
+
+::: {#obr-17}
+![Obr. 17. Tenzor ako súčet stredného napätia a deviátora](../obrazky/obr17.png){width=60%}
+:::
+
+V danom prípade bol vektor stredného napätia $\sigma \equiv \sigma_8$ zvolený ako kladný. Rovnaký výsledok však vyjde, keď sa v guľovom tenzore zvolí vektor $\sigma$ záporný.
+
+Zo schémy na [obr. 17](#obr-17) je zrejmé, že tenzor $T_0$ má vplyv iba na veľkosť, t. j. skalárnu veličinu výsledného tenzora $T_\sigma$. Nie je však rozhodujúci pre to, či jednotlivé hlavné napätia $\sigma_1, \sigma_2, \sigma_3$ budú kladné alebo záporné. O tom rozhodujú zložky deviátora $d_1, d_2, d_3$. Preto je pre znamienka hlavných napätí v príslušnom tenzore (a tým aj v príslušnej schéme hlavných napätí) rozhodujúci deviátor napätia. Deviátor napätia rozhoduje o kvalitatívnej stránke schém hlavných napätí.
+
+Deviátor napätia, resp. jeho jednotlivé zložky $d_i$ ($i = 1, 2, 3$), sa môžu meniť od hodnoty $+d_i$ cez $d_i = 0$ do hodnoty $-d_i$. Podľa veľkosti maximálnej zložky deviátora môžu byť tri rôzne prípady schém deviátorov:
+
+::: {#obr-18}
+![Obr. 18. Deviátorové schémy: A – ťahová deviátorová schéma, B – tlaková deviátorová schéma, C – šmyková deviátorová schéma](../obrazky/obr18.png){width=60%}
+:::
+
+1\. Prípad, keď $|d_3| = |d_1| + |d_2|$, pričom maximálna zložka deviátora $d_3 > 0$ a predstavuje teda ťah.
+
+Aby sa vyhovelo rovnici [(2.37)](#rov-2-37) o súčte deviátorov, musí platiť $d_1 < 0$, $d_2 < 0$. Príslušná schéma takého deviátora je na [obr. 18 A](#obr-18).
+
+Keďže je v tomto prípade $d_3 > 0$, označuje sa príslušná schéma aj ako deviátorová schéma ťahu alebo ťahová deviátorová schéma.
+
+2\. Prípad, keď $|d_3| = |d_1| + |d_2|$, pričom maximálna zložka deviátora $d_3 < 0$ a predstavuje teda tlak.
+
+Ak opäť platí rovnica [(2.37)](#rov-2-37), musí byť $d_1 > 0$, $d_2 > 0$. Príslušná deviátorová schéma je na [obr. 18 B](#obr-18).
+
+V tomto prípade je $d_3 < 0$, a preto sa takáto schéma označuje ako deviátorová schéma tlaku alebo tlaková deviátorová schéma.
+
+3\. Prípad, keď $|d_1| = |d_2|$, pričom zložka deviátora $d_3 = 0$.
+
+Zo vzťahu podľa rovnice [(2.37)](#rov-2-37), že súčet deviátorov sa rovná nule, vychádza pri $d_3 = 0$ vzťah $d_1 + d_2 = 0$, čiže $d_1 = -d_2$.
+
+V takomto prípade neexistuje na jednej stene elementárnej kocky žiadne normálové napätie vyjadrené deviátorom ([obr. 18 C](#obr-18)). V tejto ploche je teda len šmykové napätie. Príslušná schéma sa preto nazýva deviátorová schéma šmyku alebo šmyková deviátorová schéma.
 
 ### Hodnotenie stavov napätosti {#sec-2-4-4}
 
 #### Ukazovateľ stavu napätosti {#sec-2-4-4-1}
 
+V mnohých úlohách z plasticity a pri skúmaní niektorých problémov technologických tvárniacich procesov, napríklad vplyvu stavu napätosti na veľkosť deformačného odporu, je dôležitým kritériom stavu napätosti tzv. ukazovateľ (súčiniteľ) stavu napätosti. Vyjadruje vzájomný vzťah hlavných normálových napätí $\sigma_1, \sigma_2, \sigma_3$. Tento ukazovateľ charakterizuje určitú kvalitu stavu napätosti. Jeho geometrický a súčasne aj fyzikálny význam vyplynie z Mohrovho diagramu priestorovej napätosti.
+
+Uvažujme taký prípad, že napätie $\sigma_1$ je absolútne najväčšie, $\sigma_3$ absolútne najmenšie a $\sigma_2$ je stredné hlavné napätie. Ak sú všetky tri napätia kladné, má Mohrov diagram tvar podľa [obr. 19](#obr-19). Koncové body napätí $\sigma_3, \sigma_2, \sigma_1$ sú tu označené písmenami $A, D, B$ v súlade s [obr. 14](#obr-14). Bod $N$ je stredom najväčšej kružnice nad priemerom $\overline{AB} = (\sigma_1 - \sigma_3)$. Tomuto bodu zodpovedá najväčšie tangenciálne napätie
+
+$$
+\tau_3 = \tau_{\max}
+$$
+
+ktoré je ako absolútne najväčšie šmykové napätie rozhodujúce pre prekonanie medze klzu $\tau_K$ a $\sigma_K$, a tým aj pre vznik plastickej deformácie.
+
+::: {#obr-19}
+![Obr. 19. Poloha stredného hlavného napätia v Mohrovom diagrame](../obrazky/obr19.png){width=60%}
+:::
+
+Ukazovateľ stavu napätosti určuje polohu bodu $D$ v diagrame. Vieme, že podľa druhu napätosti sa v jednom krajnom prípade môže bod $D$ stotožniť s bodom $A$, v druhom krajnom prípade s bodom $B$, pričom sa smerový uhol intenzity napätí zmení z hodnoty $\omega_\sigma = 0$ na hodnotu $\omega_\sigma = 60^\circ$.
+
+Ukazovateľ čiže koeficient stavu napätosti $\nu_\sigma$ vyjadríme ako pomer úsečiek $\overline{ND}$ a $\overline{NB}$:
+
+$$
+\nu_\sigma = \frac{\overline{ND}}{\overline{NB}} = \frac{\sigma_2 - \frac{\sigma_1 + \sigma_3}{2}}{\frac{\sigma_1 - \sigma_3}{2}} = \frac{2\sigma_2 - \sigma_1 - \sigma_3}{\sigma_1 - \sigma_3}
+$$
+
+Tento výraz platí pre takú veľkosť $\sigma_2$, že bod $D$ leží vpravo od stredu $N$. Ak má $\sigma_2$ takú veľkosť, že bod $D$ padne vľavo od $N$, vychádza pre $\nu_\sigma$ výraz:
+
+$$
+\nu_\sigma = \frac{\frac{\sigma_1 + \sigma_3}{2} - \sigma_2}{\frac{\sigma_1 - \sigma_3}{2}} = \frac{-2\sigma_2 + \sigma_1 + \sigma_3}{\sigma_1 - \sigma_3}
+$$
+
+Výrazy pre $\nu_\sigma$ možno zjednotiť do jednej rovnice
+
+::: {#rov-2-38}
+$$
+\nu_\sigma = \pm \frac{2\sigma_2 - \sigma_1 - \sigma_3}{\sigma_1 - \sigma_3}
+\tag{2.38}
+$$
+:::
+
+kde znamienko $+$ platí pre prípad $\sigma_2 > \frac{1}{2}(\sigma_1 + \sigma_3)$ a znamienko $-$ pre prípad $\sigma_2 < \frac{1}{2}(\sigma_1 + \sigma_3)$. Rozhranie medzi oboma prípadmi tvorí jednoduchý šmyk, pre ktorý platí $\sigma_2 = \frac{1}{2}(\sigma_1 + \sigma_3)$. Charakterizuje dôležitý prípad rovinnej napätosti.
+
+Keďže rozdiely $(\sigma_1 - \sigma_3) = 2\tau_3$, $(\sigma_2 - \sigma_3) = 2\tau_2$ a $(\sigma_1 - \sigma_2) = 2\tau_1$ určujú dvojnásobky hlavných šmykových napätí, môžeme ukazovateľ stavu napätosti stanoviť aj vo vzťahu k šmykovým napätiam. Riešením vychádza:
+
+$$
+\nu_\sigma = \pm\frac{\tau_2 - \tau_1}{\tau_3}
+$$
+
+Ak šmykové napätie $\tau_3 = \tau_{\max} = \frac{\sigma_K}{2}$, kde $\sigma_K$ je medza klzu, má v tomto prípade ukazovateľ stavu napätosti vzťah k medznému prípadu napätosti, ktorý vyvolá plastický stav látky. Povaha stavu napätosti je pritom rozhodujúca pre to, či sa kov bude správať ako plastický alebo ako krehký.
+
+Napätie ako vektor je súčtom vektorovej zložky oktaedrického napätia a vektorovej zložky deviátora napätia. Pomer podľa rovnice [(2.38)](#rov-2-38) možno písať aj ako pomer zložiek deviátora:
+
+::: {#rov-2-38b}
+$$
+\begin{aligned}
+\nu_\sigma &= \pm\frac{2(d_2 + \sigma_8) - (d_1 + \sigma_8) - (d_3 + \sigma_8)}{(d_1 + \sigma_8) - (d_3 + \sigma_8)} \\
+\nu_\sigma &= \pm\frac{2d_2 - d_1 - d_3}{d_1 - d_3}
+\end{aligned}
+\tag{2.38b}
+$$
+:::
+
+S prihliadnutím na vzťah [(2.37)](#rov-2-37), t. j.
+
+$$
+d_1 + d_2 + d_3 = 0
+$$
+
+možno rovnicu [(2.38b)](#rov-2-38b) prepísať do tvaru:
+
+::: {#rov-2-38c}
+$$
+\nu_\sigma = \pm\frac{3d_2}{d_1 - d_3}
+\tag{2.38c}
+$$
+:::
+
+Parameter $\nu_\sigma$ určuje, či deviátorová schéma napätí predstavuje ťahový, tlakový alebo šmykový deviátor.
+
+Pre vznik plastickej deformácie je rozhodujúca veľkosť šmykových napätí. Vieme, že výsledný účinok zložiek šmykových napätí možno nahradiť účinkom jediného oktaedrického šmykového napätia. Toto oktaedrické šmykové napätie môžeme vypočítať aj z deviátorových zložiek napätia:
+
+::: {#rov-2-39}
+$$
+\tau_8 = \frac{1}{3}\sqrt{(d_1 - d_2)^2 + (d_2 - d_3)^2 + (d_3 - d_1)^2}
+\tag{2.39}
+$$
+:::
+
+Riešením rovníc [(2.38c)](#rov-2-38c), [(2.39)](#rov-2-39) a [(2.37)](#rov-2-37) dostaneme tieto výrazy pre veľkosť zložiek deviátora napätia, vyjadrených v závislosti od bezrozmerného súčiniteľa $\nu_\sigma$:
+
+::: {#rov-2-40}
+$$
+\left.\begin{aligned}
+d_1 &= \tau_8 \cdot \frac{3 - \nu_\sigma}{\sqrt{2(3 + \nu_\sigma^2)}} \\
+d_2 &= \tau_8 \cdot \frac{2\nu_\sigma}{\sqrt{2(3 + \nu_\sigma^2)}} \\
+d_3 &= -\tau_8 \cdot \frac{3 + \nu_\sigma}{\sqrt{2(3 + \nu_\sigma^2)}}
+\end{aligned}\right\}
+\tag{2.40}
+$$
+:::
+
+Tvar týchto rovníc dokazuje, že deviátor je skutočne rozhodujúcou veličinou, ktorá určuje povahu stavu napätosti, pretože je jedine funkciou ukazovateľa stavu napätosti.
+
 #### Pomerné oktaedrické napätie {#sec-2-4-4-2}
+
+Do ďalších úvah zavedieme bezrozmernú veličinu, tzv. pomerné oktaedrické (stredné) napätie $\sigma^\circ$. Je to pomer oktaedrického normálového napätia a oktaedrického šmykového napätia:
+
+$$
+\sigma^\circ = \frac{\sigma_8}{\tau_8}
+$$
+
+Analogicky možno vyjadriť pomerné hlavné normálové napätia:
+
+$$
+\sigma_1^\circ = \frac{\sigma_1}{\tau_8}; \quad \sigma_2^\circ = \frac{\sigma_2}{\tau_8}; \quad \sigma_3^\circ = \frac{\sigma_3}{\tau_8}
+$$
+
+Keďže sa hlavné normálové napätie rovná súčtu oktaedrického normálového napätia a príslušnej zložky deviátora, platia rovnaké vzťahy aj pre pomerné normálové napätia. S použitím výrazov [(2.40)](#rov-2-40) dostaneme tieto rovnice na vyjadrenie pomerných hlavných normálových napätí:
+
+::: {#rov-2-41}
+$$
+\left.\begin{aligned}
+\sigma_1^\circ &= \sigma^\circ + \frac{3 - \nu_\sigma}{\sqrt{2(3 + \nu_\sigma^2)}} \\
+\sigma_2^\circ &= \sigma^\circ + \frac{2\nu_\sigma}{\sqrt{2(3 + \nu_\sigma^2)}} \\
+\sigma_3^\circ &= \sigma^\circ - \frac{3 + \nu_\sigma}{\sqrt{2(3 + \nu_\sigma^2)}}
+\end{aligned}\right\}
+\tag{2.41}
+$$
+:::
+
+Táto sústava rovníc predstavuje tenzor pomerných hlavných normálových napätí $T_{\sigma^\circ}$. Vyznačuje sa tým, že je funkciou bezrozmerných pomerných veličín $\sigma^\circ$ a $\nu_\sigma$:
+
+$$
+T_{\sigma^\circ} = \varphi(\sigma^\circ, \nu_\sigma)
+$$
+
+Rovnice [(2.41)](#rov-2-41) možno ešte upraviť tak, že ich vynásobíme veličinou $\tau_8$, čím dostaneme na ľavej strane rovníc priamo hlavné normálové napätia a na pravej strane oktaedrické napätia:
+
+$$
+\left.\begin{aligned}
+\sigma_1 &= \sigma_8 + \tau_8 \cdot \frac{3 - \nu_\sigma}{\sqrt{2(3 + \nu_\sigma^2)}} \\
+\sigma_2 &= \sigma_8 + \tau_8 \cdot \frac{2\nu_\sigma}{\sqrt{2(3 + \nu_\sigma^2)}} \\
+\sigma_3 &= \sigma_8 - \tau_8 \cdot \frac{3 + \nu_\sigma}{\sqrt{2(3 + \nu_\sigma^2)}}
+\end{aligned}\right\}
+$$
 
 #### Graf tenzora pomerných hlavných normálových napätí {#sec-2-4-4-3}
 
+Odvodený tenzor pomerných hlavných normálových napätí možno graficky znázorniť plošným diagramom, ktorého každému bodu bude zodpovedať určitá hodnota $\sigma^\circ$ a $\nu_\sigma$. Takýto diagram sa označuje ako diagram stavov napätosti. Je nakreslený na [obr. 20](#obr-20).
+
+::: {#obr-20}
+![Obr. 20. Diagram stavov napätosti](../obrazky/obr20.png){width=65%}
+:::
+
+Diagram je ohraničený dvoma zvislými priamkami pre extrémne hodnoty $\nu_\sigma = -1$ a $+1$, ako už boli stanovené v [kap. 2.3.3.3](#sec-2-3-3-3). Hodnota $\nu_\sigma = -1$ zodpovedá jednoduchému ťahu, $\nu_\sigma = +1$ jednoduchému tlaku. Body na osi úsečiek $\nu_\sigma$ preto vyjadrujú rôzne prípady dvojosovej napätosti, keď jedno z hlavných napätí je ťahové a druhé tlakové. Začiatok diagramu, kde je $\nu_\sigma = 0$ a $\sigma^\circ = 0$, znázorňuje prípad jednoduchého šmyku, pretože podľa rovnice [(2.38)](#rov-2-38)
+
+$$
+\begin{aligned}
+\nu_\sigma &= 0 = 2\sigma_2 - \sigma_1 - \sigma_3 \\
+\sigma_2 &= \frac{\sigma_1 + \sigma_3}{2}
+\end{aligned}
+$$
+
+čo podľa skoršieho odvodenia v [kap. 2.3.3.3](#sec-2-3-3-3) skutočne vyhovuje jednoduchému šmyku.
+
+Na osi poradníc $\sigma^\circ$ sú vynesené kladné a záporné číselné hodnoty $\frac{1}{2\sqrt{2}}$, $\frac{1}{\sqrt{2}}$, $\sqrt{\frac{3}{2}}$, $\frac{2}{\sqrt{2}}$. Týmto hodnotám $\sigma^\circ$ zodpovedajú na poradniciach $\nu_\sigma = \pm 1$ dôležité body s určitými stavmi napätosti:
+
+Bod $A$ zodpovedá jednoduchému ťahu, bod $B$ dvojosovej napätosti s dvoma ťahovými napätiami, bod $A'$ dvojosovej napätosti s dvoma tlakovými napätiami, bod $B'$ jednoduchému tlaku. Tieto body, ako aj body pre $\nu_\sigma = 0$ a $\sigma^\circ = \pm\sqrt{\frac{3}{2}}$ vymedzujú úsečky, ktorými je plocha diagramu rozdelená na jednotlivé polia s rôznymi stavmi napätosti. Stavy napätosti v jednotlivých poliach I až IV sú znázornené príslušnými schémami.
+
+Diagramy stavov napätosti majú predovšetkým teoretický význam. Umožňujú nám však aj pre potrebu praktickej aplikácie pri tvárniacich procesoch posúdiť, aké zmeny stavov napätosti môžu za určitých podmienok nastávať v celom tvárnenom objeme telesa.
+
 ## Diferenciálne rovnice rovnováhy stavu napätosti {#sec-2-5}
+
+Stav napätosti v jednotlivých bodoch tvárneného objemu je rôzny. Normálové a tangenciálne zložky napätia majú rôznu veľkosť, smer a zmysel. Ak skúmame plastické deformácie v celom tvárnenom objeme, musíme pri matematickom riešení stanoviť:
+
+a) vzťahy vyjadrujúce stavy napätosti v jednotlivých bodoch telesa,
+
+b) vzťahy vyjadrujúce zákonitosti zmien napätosti v tvárnenom objeme.
+
+Keďže je stav napätosti určený všeobecne šiestimi zložkami napätia, musia sa zmeny stavu napätosti vyjadriť šiestimi diferenciálnymi rovnicami. Integrovaním takýchto rovníc potom dostaneme výrazy, ktoré vyjadrujú zákonitosti skúmaných zmien napätosti. Na integrovanie diferenciálnych rovníc treba stanoviť medzné podmienky napätia. Budú nimi medzné napätia na voľnom povrchu tvárneného objemu, t. j. na povrchu, ktorý nie je v styku s nástrojom, a ďalej napätia na dotykovej ploche tvárneného materiálu a nástroja.
+
+Matematicky riešime úlohu tak, že zostavíme všeobecné diferenciálne rovnice rovnováhy napätosti v bode telesa. Ak izolujeme takýto hmotný bod, musíme účinok okolitej hmoty nahradiť silami, pre ktoré platia všeobecné podmienky rovnováhy. Všeobecné diferenciálne rovnice rovnováhy napätosti označujeme skrátene aj ako diferenciálne rovnice rovnováhy.
+
+Úlohu možno riešiť v rôznych súradnicových systémoch. Najčastejšie sa používajú ortogonálne súradnice, ale v mnohých prípadoch sú výhodnejšie cylindrické alebo sférické súradnice. Voľba súradnicového systému sa riadi povahou a geometrickými podmienkami tvárniaceho procesu.
 
 ### Diferenciálne rovnice rovnováhy v ortogonálnych súradniciach {#sec-2-5-1}
 
+Zmenu stavu napätosti v ľubovoľnom bode telesa $M[x, y, z]$ budeme skúmať na elementárnom hranole s rozmermi $\mathrm{d}x, \mathrm{d}y, \mathrm{d}z$. Na stenách tohto hranola pôsobia normálové a tangenciálne napätia, ako je znázornené na [obr. 21](#obr-21).
+
+::: {#obr-21}
+![Obr. 21. Stav napätosti elementárneho objemu telesa v ortogonálnych súradniciach](../obrazky/obr21.png){width=85%}
+:::
+
+Rovnováha síl pôsobiacich na uvažovaný element telesa vyžaduje, aby sa súčet ich priemetov v smeroch zvolených súradnicových osí rovnal nule.
+
+Pre smer osi $X$ platí:
+
+$$
+\begin{aligned}
+& -\sigma_x \cdot \mathrm{d}y \cdot \mathrm{d}z - \tau_{yx} \cdot \mathrm{d}x \cdot \mathrm{d}z - \tau_{zx} \cdot \mathrm{d}x \cdot \mathrm{d}y + \\
+& + \left(\sigma_x + \frac{\partial\sigma_x}{\partial x} \cdot \mathrm{d}x\right) \cdot \mathrm{d}y \cdot \mathrm{d}z + \left(\tau_{yx} + \frac{\partial\tau_{yx}}{\partial y} \cdot \mathrm{d}y\right) \cdot \mathrm{d}x \cdot \mathrm{d}z + \\
+& + \left(\tau_{zx} + \frac{\partial\tau_{zx}}{\partial z} \cdot \mathrm{d}z\right) \cdot \mathrm{d}x \cdot \mathrm{d}y = 0
+\end{aligned}
+$$
+
+Po vyčíslení týchto výrazov a úprave dostaneme túto rovnicu:
+
+$$
+\frac{\partial\sigma_x}{\partial x} + \frac{\partial\tau_{yx}}{\partial y} + \frac{\partial\tau_{zx}}{\partial z} = 0
+$$
+
+Analogické vzťahy sa odvodia aj pre smery osí $Y$ a $Z$, takže súbor diferenciálnych rovníc rovnováhy bude mať tento tvar:
+
+::: {#rov-2-42}
+$$
+\left.\begin{aligned}
+\frac{\partial\sigma_x}{\partial x} + \frac{\partial\tau_{yx}}{\partial y} + \frac{\partial\tau_{zx}}{\partial z} &= 0 \\
+\frac{\partial\tau_{xy}}{\partial x} + \frac{\partial\sigma_y}{\partial y} + \frac{\partial\tau_{zy}}{\partial z} &= 0 \\
+\frac{\partial\tau_{xz}}{\partial x} + \frac{\partial\tau_{yz}}{\partial y} + \frac{\partial\sigma_z}{\partial z} &= 0
+\end{aligned}\right\}
+\tag{2.42}
+$$
+:::
+
+Tento systém lineárnych parciálnych rovníc tvoria základné diferenciálne rovnice podmienok rovnováhy na vyjadrenie zmien napätosti v tvárnenom objeme. Sú to presné diferenciálne rovnice rovnováhy v ortogonálnych súradniciach.
+
+V systéme rovníc [(2.42)](#rov-2-42) je celkovo šesť neznámych, pretože platia vzťahy $|\tau_{xy}| = |\tau_{yx}|$; $|\tau_{yz}| = |\tau_{zy}|$; $|\tau_{zx}| = |\tau_{xz}|$. Ale ani pri šiestich neznámych nie sú uvedené tri parciálne diferenciálne rovnice všeobecne riešiteľné. Treba k nim vyjadriť ďalšie matematické vzťahy plastického stavu látky. Týmito vzťahmi sú rovnice plasticity, ktoré vyjadrujú podmienky prechodu materiálu do plastického stavu. Pojednáva sa o nich v ďalšej časti knihy ([kap. 3](03-podmienky-plasticity.qmd)).
+
 ### Diferenciálne rovnice rovnováhy v cylindrických a sférických súradniciach {#sec-2-5-2}
+
+V tvárnenom objeme telesa si opäť zvolíme elementárnu časticu, hmotný bod $M$, ktorý je geometricky výsekom valca a má v rovine $(r, \varphi) \perp Z$ rozmery naznačené na [obr. 22](#obr-22). Výška tohto výseku je $\mathrm{d}z$. Medzi združenými tangenciálnymi napätiami platia vzťahy:
+
+$$
+|\tau_{r\varphi}| = |\tau_{\varphi r}|; \quad |\tau_{z\varphi}| = |\tau_{\varphi z}|; \quad |\tau_{zr}| = |\tau_{rz}|
+$$
+
+Veľkosti plôch ohraničujúcich uvažovaný elementárny objem:
+
+valcová plocha na polomere $r$: $\; r \cdot \mathrm{d}\varphi \cdot \mathrm{d}z$;
+
+valcová plocha na polomere $(r + \mathrm{d}r)$: $\; (r + \mathrm{d}r) \cdot \mathrm{d}\varphi \cdot \mathrm{d}z$;
+
+bočné plochy: $\mathrm{d}r \cdot \mathrm{d}z$;
+
+horná a dolná plocha:
+
+$$
+\frac{1}{2}(r + \mathrm{d}r) \cdot \mathrm{d}\varphi \cdot (r + \mathrm{d}r) - \frac{1}{2} \cdot r \cdot \mathrm{d}\varphi \cdot r \doteq r \cdot \mathrm{d}r \cdot \mathrm{d}\varphi
+$$
+
+::: {#obr-22}
+![Obr. 22. Stav napätosti elementárneho objemu telesa v cylindrických súradniciach](../obrazky/obr22.png){width=75%}
+:::
+
+Rovnováha síl v radiálnom smere:
+
+$$
+\begin{aligned}
+& -\sigma_r \cdot r \cdot \mathrm{d}\varphi \cdot \mathrm{d}z - \tau_{\varphi r} \cdot \mathrm{d}r \cdot \mathrm{d}z \cdot \cos\frac{\mathrm{d}\varphi}{2} + \\
+& + \left(\sigma_r + \frac{\partial\sigma_r}{\partial r} \cdot \mathrm{d}r\right) \cdot (r + \mathrm{d}r) \cdot \mathrm{d}\varphi \cdot \mathrm{d}z + \\
+& + \left(\tau_{\varphi r} + \frac{\partial\tau_{\varphi r}}{\partial\varphi} \cdot \mathrm{d}\varphi\right) \cdot \mathrm{d}r \cdot \mathrm{d}z \cdot \cos\frac{\mathrm{d}\varphi}{2} - \\
+& - \sigma_\varphi \cdot \mathrm{d}r \cdot \mathrm{d}z \cdot \sin\frac{\mathrm{d}\varphi}{2} - \left(\sigma_\varphi + \frac{\partial\sigma_\varphi}{\partial\varphi} \cdot \mathrm{d}\varphi\right) \cdot \mathrm{d}r \cdot \mathrm{d}z \cdot \sin\frac{\mathrm{d}\varphi}{2} + \\
+& + \left(\tau_{zr} + \frac{\partial\tau_{zr}}{\partial z} \cdot \mathrm{d}z\right) \cdot r \cdot \mathrm{d}r \cdot \mathrm{d}\varphi - \tau_{zr} \cdot r \cdot \mathrm{d}r \cdot \mathrm{d}\varphi = 0
+\end{aligned}
+$$
+
+Po vyčíslení týchto výrazov, pri zjednodušení $\cos\frac{\mathrm{d}\varphi}{2} \doteq 1$, $\sin\frac{\mathrm{d}\varphi}{2} \doteq \frac{\mathrm{d}\varphi}{2}$ a zanedbaní výrazov s nekonečne malými členmi druhého rádu $(\mathrm{d}r)^2 \doteq 0$, $(\mathrm{d}\varphi)^2 \doteq 0$ dostaneme po úprave túto závislosť:
+
+$$
+\frac{\partial\sigma_r}{\partial r} + \frac{1}{r} \cdot \frac{\partial\tau_{\varphi r}}{\partial\varphi} + \frac{\partial\tau_{zr}}{\partial z} + \frac{\sigma_r - \sigma_\varphi}{r} = 0
+$$
+
+Rovnováha síl v smere kolmom na $r$:
+
+$$
+\begin{aligned}
+& -\sigma_\varphi \cdot \mathrm{d}r \cdot \mathrm{d}z \cdot \cos\frac{\mathrm{d}\varphi}{2} - \tau_{r\varphi} \cdot r \cdot \mathrm{d}\varphi \cdot \mathrm{d}z + \\
+& + \left(\tau_{\varphi r} + \frac{\partial\tau_{\varphi r}}{\partial\varphi} \cdot \mathrm{d}\varphi\right) \cdot \mathrm{d}r \cdot \mathrm{d}z \cdot \sin\frac{\mathrm{d}\varphi}{2} + \tau_{\varphi r} \cdot \mathrm{d}r \cdot \mathrm{d}z \cdot \sin\frac{\mathrm{d}\varphi}{2} + \\
+& + \left(\tau_{r\varphi} + \frac{\partial\tau_{r\varphi}}{\partial r} \cdot \mathrm{d}r\right) \cdot (r + \mathrm{d}r) \cdot \mathrm{d}\varphi \cdot \mathrm{d}z + \\
+& + \left(\sigma_\varphi + \frac{\partial\sigma_\varphi}{\partial\varphi} \cdot \mathrm{d}\varphi\right) \cdot \mathrm{d}r \cdot \mathrm{d}z \cdot \cos\frac{\mathrm{d}\varphi}{2} - \tau_{z\varphi} \cdot r \cdot \mathrm{d}r \cdot \mathrm{d}\varphi + \\
+& + \left(\tau_{z\varphi} + \frac{\partial\tau_{z\varphi}}{\partial z} \cdot \mathrm{d}z\right) \cdot r \cdot \mathrm{d}r \cdot \mathrm{d}\varphi = 0
+\end{aligned}
+$$
+
+Po vyčíslení týchto výrazov a pri rovnakom zjednodušení ako v predchádzajúcom prípade, ako aj pri zanedbaní výrazov s nekonečne malými členmi druhého rádu dostaneme po úprave túto závislosť:
+
+$$
+\frac{\partial\tau_{r\varphi}}{\partial r} + \frac{1}{r} \cdot \frac{\partial\sigma_\varphi}{\partial\varphi} + \frac{\partial\tau_{z\varphi}}{\partial z} + \frac{2\tau_{r\varphi}}{r} = 0
+$$
+
+Rovnováha síl v smere osi $Z$:
+
+$$
+\begin{aligned}
+& -\sigma_z \cdot r \cdot \mathrm{d}r \cdot \mathrm{d}\varphi - \tau_{rz} \cdot r \cdot \mathrm{d}\varphi \cdot \mathrm{d}z - \tau_{\varphi z} \cdot \mathrm{d}r \cdot \mathrm{d}z + \\
+& + \left(\sigma_z + \frac{\partial\sigma_z}{\partial z} \cdot \mathrm{d}z\right) \cdot r \cdot \mathrm{d}r \cdot \mathrm{d}\varphi + \\
+& + \left(\tau_{rz} + \frac{\partial\tau_{rz}}{\partial r} \cdot \mathrm{d}r\right) \cdot (r + \mathrm{d}r) \cdot \mathrm{d}\varphi \cdot \mathrm{d}z + \\
+& + \left(\tau_{\varphi z} + \frac{\partial\tau_{\varphi z}}{\partial\varphi} \cdot \mathrm{d}\varphi\right) \cdot \mathrm{d}r \cdot \mathrm{d}z = 0
+\end{aligned}
+$$
+
+Po vyčíslení týchto výrazov a po zanedbaní tých členov, v ktorých sa vyskytujú nekonečne malé veličiny druhého rádu $(\mathrm{d}r)^2 \doteq 0$, $(\mathrm{d}\varphi)^2 \doteq 0$, dostaneme po konečnej úprave túto rovnicu:
+
+$$
+\frac{\partial\tau_{rz}}{\partial r} + \frac{1}{r} \cdot \frac{\partial\tau_{\varphi z}}{\partial\varphi} + \frac{\partial\sigma_z}{\partial z} + \frac{\tau_{rz}}{r} = 0
+$$
+
+Tým sme vypočítali všetky parciálne diferenciálne rovnice rovnováhy síl na elemente telesa v cylindrických súradniciach:
+
+::: {#rov-2-43}
+$$
+\left.\begin{aligned}
+\frac{\partial\sigma_r}{\partial r} + \frac{1}{r} \cdot \frac{\partial\tau_{\varphi r}}{\partial\varphi} + \frac{\partial\tau_{zr}}{\partial z} + \frac{\sigma_r - \sigma_\varphi}{r} &= 0 \\
+\frac{\partial\tau_{r\varphi}}{\partial r} + \frac{1}{r} \cdot \frac{\partial\sigma_\varphi}{\partial\varphi} + \frac{\partial\tau_{z\varphi}}{\partial z} + \frac{2\tau_{r\varphi}}{r} &= 0 \\
+\frac{\partial\tau_{rz}}{\partial r} + \frac{1}{r} \cdot \frac{\partial\tau_{\varphi z}}{\partial\varphi} + \frac{\partial\sigma_z}{\partial z} + \frac{\tau_{rz}}{r} &= 0
+\end{aligned}\right\}
+\tag{2.43}
+$$
+:::
+
+Podobným postupom možno riešiť úlohu aj vo sférických súradniciach $[\varrho, \alpha, \varphi]$ podľa [obr. 23](#obr-23).
+
+::: {#obr-23}
+![Obr. 23. Stav napätosti elementárneho objemu telesa vo sférických súradniciach](../obrazky/obr23.png){width=80%}
+:::
+
+Riešením dostaneme pri podobných zjednodušeniach ako pri cylindrických súradniciach tieto parciálne diferenciálne rovnice rovnováhy síl pôsobiacich na element tvárneného objemu:
+
+::: {#rov-2-44}
+$$
+\left.\begin{aligned}
+\frac{\partial\sigma_\varrho}{\partial\varrho} & + \frac{1}{\varrho} \cdot \frac{\partial\tau_{\alpha\varrho}}{\partial\alpha} + \frac{1}{\varrho \cdot \sin\alpha} \cdot \frac{\partial\tau_{\varphi\varrho}}{\partial\varphi} + \\
+& + \frac{1}{\varrho}\left[2\sigma_\varrho - (\sigma_\alpha + \sigma_\varphi) + \tau_{\alpha\varrho} \cdot \operatorname{cotg}\alpha\right] = 0 \\
+\frac{\partial\tau_{\varrho\alpha}}{\partial\varrho} & + \frac{1}{\varrho} \cdot \frac{\partial\sigma_\alpha}{\partial\alpha} + \frac{1}{\varrho \cdot \sin\alpha} \cdot \frac{\partial\tau_{\varphi\alpha}}{\partial\varphi} + \\
+& + \frac{1}{\varrho}\left[3\tau_{\alpha\varrho} + (\sigma_\alpha - \sigma_\varphi) \cdot \operatorname{cotg}\alpha\right] = 0 \\
+\frac{\partial\tau_{\varrho\varphi}}{\partial\varrho} & + \frac{1}{\varrho} \cdot \frac{\partial\tau_{\alpha\varphi}}{\partial\alpha} + \frac{1}{\varrho \cdot \sin\alpha} \cdot \frac{\partial\sigma_\varphi}{\partial\varphi} + \\
+& + \frac{1}{\varrho}\left[3\tau_{\varphi\varrho} + 2\tau_{\varphi\alpha} \cdot \operatorname{cotg}\alpha\right] = 0
+\end{aligned}\right\}
+\tag{2.44}
+$$
+:::
+
+Odvodené systémy [(2.43)](#rov-2-43) a [(2.44)](#rov-2-44) parciálnych diferenciálnych rovníc v cylindrických a vo sférických súradniciach predstavujú, rovnako ako rovnice [(2.42)](#rov-2-42) v ortogonálnych súradniciach, presné diferenciálne rovnice rovnováhy. Všeobecne nie sú riešiteľné, ale v konkrétnych prípadoch tvárniacich procesov sú východiskom pre približné diferenciálne rovnice rovnováhy, z ktorých sa odvodzujú konečné vzorce pri technických výpočtoch.
 
 ## Rovinná deformácia {#sec-2-6}
 
+V technickej praxi sa niektoré úlohy pri tvárnení kovov môžu riešiť ako zvláštny prípad, ak možno dostatočne presne predpokladať, že priebeh deformácie je zhodný vo všetkých rovinách tvárneného objemu rovnobežných s niektorou zo súradnicových osí. Je to tak napríklad pri valcovaní plechu, keď šírenie vôbec nenastáva alebo je celkom zanedbateľné. Deformácia sa obmedzuje na zmenšovanie hrúbky vývalku a na jeho predlžovanie. Preto možno predpokladať, že vo všetkých zvislých rezoch pozdĺž pásma deformácie má deformácia rovnaký priebeh. Určité odchýlky môžu byť priamo na okrajoch plechov, ale tie môžeme zanedbať. Podobný priebeh má deformácia pri kovaní širokých dosiek alebo pri valcovaní v kalibroch.
+
+Vo všetkých uvedených prípadoch možno priestorový stav deformácie nahradiť dostatočne presne prípadom rovinnej, dvojosovej deformácie a úlohu potom riešiť v zjednodušenej forme, a to pri priestorovej napätosti, ale pri rovinnej deformácii.
+
+V iných prípadoch prebieha deformácia tak, že pri nej môžeme uvažovať aj zjednodušený rovinný stav napätosti. Je to napríklad pri namáhaní hrubostennej rúry vnútorným pretlakom, keď v smere osi rúry nie sú žiadne napätia alebo sú len zanedbateľné. Obdobný zjednodušený prípad dvojosovej napätosti možno uvažovať aj pri deformácii rotujúceho kotúča odstredivými silami.
+
+Uvedené zjednodušené prípady deformácie a napätosti možno preto riešiť:
+
+a) ako úlohu rovinného stavu deformácie,
+
+b) ako úlohu rovinného stavu napätosti.
+
 ### Rovinný stav deformácie {#sec-2-6-1}
+
+S takýmto prípadom deformácie sa stretávame pri valcovaní plechov a širokých pásov alebo pri kovaní, keď sa výkovok predlžuje len v osovom smere.
+
+Charakteristickým znakom takýchto tvárniacich procesov je, že deformácia v smere valcovania, t. j. v pozdĺžnom smere, ide celkom (alebo takmer celkom) na úkor zmeny hrúbky vývalku. V priečnom smere deformácia nenastáva. To však neznamená, že by v priečnom smere neexistovali ani žiadne napätia. Naopak, opísaný priebeh deformácie dokazuje, že v priečnom smere musí existovať určité napätie, ktoré bráni vzniku deformácie v smere šírky vývalku.
+
+Pre plastickú deformáciu platí medzi napätím a deformáciou (kde sa neuvažuje priečna deformácia) vzťah, ktorý odvodil H. Hencky v súlade s podobným známym vzťahom z pružnosti:
+
+$$
+\varepsilon_2 = \frac{\psi}{2G}(\sigma_2 - \sigma_8)
+$$
+
+kde $\varepsilon_2$ je pomerná priečna deformácia,
+
+$\sigma_2$ – napätie v priečnom smere,
+
+$\sigma_8 = \frac{\sigma_1 + \sigma_2 + \sigma_3}{3}$ – oktaedrické napätie,
+
+$G$ – modul pružnosti v šmyku,
+
+$\psi$ – veličina charakterizujúca plastický stav, ktorá je vo všeobecnosti premennou veličinou.
+
+Keďže sme predpokladali, že $\varepsilon_2 = 0$, vychádza z uvedenej rovnice:
+
+$$
+\begin{aligned}
+\sigma_2 - \sigma_8 &= 0 \\
+\sigma_2 &= \frac{\sigma_1 + \sigma_2 + \sigma_3}{3}
+\end{aligned}
+$$
+
+Riešením tohto vzťahu dostaneme rovnicu pre napätie v priečnom smere:
+
+$$
+\sigma_2 = \frac{\sigma_1 + \sigma_3}{2}
+$$
+
+kde $\sigma_1$ je hlavné napätie v pozdĺžnom smere, t. j. v smere valcovania,
+
+$\sigma_3$ je hlavné napätie vo zvislom smere, t. j. v smere hrúbky vývalku.
+
+::: {#obr-24}
+![Obr. 24. Rovinný stav deformácie](../obrazky/obr24.png){width=60%}
+:::
+
+Opísané stavy deformácie a napätosti sú schematicky znázornené na [obr. 24](#obr-24). Podľa týchto schém platí:
+
+$$
+\begin{aligned}
+& \varepsilon_1 + \varepsilon_2 + \varepsilon_3 = 0; \quad \varepsilon_2 = 0 \\
+& |\varepsilon_1| = |\varepsilon_3| \\
+& \varepsilon_1 > 0, \quad \varepsilon_3 < 0 \\
+& \sigma_1 > 0, \quad \sigma_3 < 0; \quad |\sigma_1| > |\sigma_3|; \quad \sigma_2 > 0
+\end{aligned}
+$$
+
+Diferenciálne rovnice rovnováhy napätí v pravouhlých súradniciach budú mať podľa rovnice [(2.42)](#rov-2-42) tento tvar:
+
+::: {#rov-2-45}
+$$
+\left.\begin{aligned}
+\frac{\partial\sigma_x}{\partial x} + \frac{\partial\tau_{yx}}{\partial y} &= 0 \\
+\frac{\partial\tau_{xy}}{\partial x} + \frac{\partial\sigma_y}{\partial y} &= 0 \\
+\frac{\partial\sigma_z}{\partial z} &= 0
+\end{aligned}\right\}
+\tag{2.45}
+$$
+:::
+
+Rovnaká rovnica rovnováhy v cylindrických súradniciach bude mať podľa všeobecnej rovnice [(2.43)](#rov-2-43) tento tvar:
+
+::: {#rov-2-46}
+$$
+\left.\begin{aligned}
+\frac{\partial\sigma_r}{\partial r} + \frac{1}{r} \cdot \frac{\partial\tau_{\varphi r}}{\partial\varphi} + \frac{\sigma_r - \sigma_\varphi}{r} &= 0 \\
+\frac{\partial\tau_{r\varphi}}{\partial r} + \frac{1}{r} \cdot \frac{\partial\sigma_\varphi}{\partial\varphi} + \frac{2\tau_{r\varphi}}{r} &= 0 \\
+\frac{\partial\sigma_z}{\partial z} &= 0
+\end{aligned}\right\}
+\tag{2.46}
+$$
+:::
+
+Teraz stanovíme výrazy pre hlavné normálové napätia skúmaného prípadu deformácie podľa [obr. 22](#obr-22). Determinant [(2.7)](#rov-2-7) všeobecného stavu napätosti možno pre nulové hodnoty členov $\tau_{zx}, \tau_{zy}, \tau_{xz}, \tau_{yz}$ upraviť do zjednodušeného tvaru:
+
+$$
+(\sigma_z - \sigma_n) \cdot \left|\begin{array}{cc}
+(\sigma_x - \sigma_n) & \tau_{yx} \\
+\tau_{xy} & (\sigma_y - \sigma_n)
+\end{array}\right| = 0
+$$
+
+Jeho vyčíslením dostaneme pre neznámu $\sigma_n$ rovnicu tretieho stupňa. Riešenie tejto rovnice dáva tieto reálne korene:
+
+$$
+\left.\begin{aligned}
+\sigma_1 &= \frac{\sigma_x + \sigma_y}{2} + \frac{1}{2}\sqrt{(\sigma_x - \sigma_y)^2 + 4\tau_{xy}^2} \\
+\sigma_2 &= \frac{\sigma_x + \sigma_y}{2} - \frac{1}{2}\sqrt{(\sigma_x - \sigma_y)^2 + 4\tau_{xy}^2} \\
+\sigma_3 &= \sigma_z
+\end{aligned}\right\}
+$$
 
 ### Rovinný stav napätosti {#sec-2-6-2}
 
+Pri bežných technologických tvárniacich procesoch, ako je kovanie alebo valcovanie, sa síce takýto prípad nevyskytuje, ale možno s ním s vyhovujúcou približnosťou počítať pri lisovaní, ohýbaní a hlbokom ťahaní plechov a pásov. Dôležitou podmienkou pritom je, aby hrúbka tvárneného materiálu bola malá. Úlohu potom môžeme zjednodušiť na tvárnenie strednej vrstvy nekonečne malej hrúbky. Napätia kolmé na plochu polotovaru sa potom rovnajú nule, t. j. $\sigma_z = \tau_{zx} = \tau_{zy} = 0$.
+
+Diferenciálne rovnice rovnováhy stavu napätosti, odvodené pre tento prípad zo všeobecnej rovnice [(2.42)](#rov-2-42) v ortogonálnych súradniciach, budú mať tvar zhodný s rovnicou [(2.45)](#rov-2-45):
+
+$$
+\left.\begin{aligned}
+\frac{\partial\sigma_x}{\partial x} + \frac{\partial\tau_{yx}}{\partial y} &= 0 \\
+\frac{\partial\tau_{xy}}{\partial x} + \frac{\partial\sigma_y}{\partial y} &= 0 \\
+\frac{\partial\sigma_z}{\partial z} &= 0
+\end{aligned}\right\}
+$$
+
+V cylindrických, resp. v polárnych súradniciach možno používať rovnice [(2.46)](#rov-2-46), pretože $\sigma_z = 0$, $\tau_{zr} = \tau_{z\varphi} = 0$:
+
+$$
+\left.\begin{aligned}
+\frac{\partial\sigma_r}{\partial r} + \frac{1}{r} \cdot \frac{\partial\tau_{\varphi r}}{\partial\varphi} + \frac{\sigma_r - \sigma_\varphi}{r} &= 0 \\
+\frac{\partial\tau_{r\varphi}}{\partial r} + \frac{1}{r} \cdot \frac{\partial\sigma_\varphi}{\partial\varphi} + \frac{2\tau_{r\varphi}}{r} &= 0 \\
+\frac{\partial\sigma_z}{\partial z} &= 0
+\end{aligned}\right\}
+$$
+
+V tejto rovnici je $\sigma_r$ normálové radiálne napätie v smere polomeru ([obr. 22](#obr-22)), $\sigma_\varphi$ je napätie v obvodovom smere, teda dotyčnicové normálové napätie, ktoré pri výpočtoch označujeme $\sigma_t$. Pokiaľ ide o tangenciálne napätie, je $\tau_{\varphi r}$, resp. $\tau_{r\varphi}$ šmykovým napätím v rezoch, ako je zrejmé z [obr. 25](#obr-25). Môžeme ho označiť $\tau$. Rovnicu [(2.46)](#rov-2-46) možno potom prepísať do tvaru:
+
+$$
+\left.\begin{aligned}
+\frac{\partial\sigma_r}{\partial r} + \frac{1}{r} \cdot \frac{\partial\tau}{\partial\varphi} + \frac{\sigma_r - \sigma_t}{r} &= 0 \\
+\frac{\partial\tau}{\partial r} + \frac{1}{r} \cdot \frac{\partial\sigma_t}{\partial\varphi} + \frac{2\tau}{r} &= 0 \\
+\frac{\partial\sigma_z}{\partial z} &= 0
+\end{aligned}\right\}
+$$
+
+::: {#obr-25}
+![Obr. 25. Rovinná napätosť v polárnych súradniciach](../obrazky/obr25.png){width=60%}
+:::
+
+Hlavné šmykové napätia pri rovinnej napätosti, keď $\sigma_3 = 0$, sa stanovia z týchto vzťahov:
+
+$$
+\begin{aligned}
+\tau_1 &= \frac{\sigma_1 - \sigma_2}{2} \\
+\tau_2 &= \frac{\sigma_2}{2} \\
+\tau_3 &= -\frac{\sigma_1}{2}
+\end{aligned}
+$$
+
+Oktaedrické normálové napätie sa rovná polovičnému súčtu oboch zložiek normálových napätí:
+
+$$
+\begin{aligned}
+\sigma_8 &= \frac{\sigma_1 + \sigma_2 + 0{,}5(\sigma_1 + \sigma_2)}{3} = \\
+&= \frac{\sigma_1 + \sigma_2}{2} = \frac{\sigma_x + \sigma_y}{2}
+\end{aligned}
+$$
+
 ### Mohrov diagram napätí pri rovinnej deformácii {#sec-2-6-3}
+
+Ak si prevedieme priestorovú schému hlavných normálových napätí $\sigma_1, \sigma_2, \sigma_3$ na rovinnú úlohu v rovine $\sigma_1\sigma_2$, ktorá je kolmá na smer $\sigma_3$, môžeme z vykonaného riešenia odvodiť matematické a geometrické vzťahy medzi normálovým a tangenciálnym napätím pre ľubovoľný rez kolmý na túto rovinu.
+
+Na [obrázku 26](#obr-26) zviera normála $N$ ľubovoľne zvoleného rezu s osou $\sigma_1$ uhol $\varphi$. Na tomto reze $\overline{ab}$ pôsobí normálové napätie, ktoré označíme $\sigma_x$, a tangenciálne napätie $\tau$. Na plochách $\overline{Oa}$ a $\overline{Ob}$ pôsobia iba hlavné normálové napätia $\sigma_1$ a $\sigma_2$. Zvoľme veľkosť plochy $\overline{ab}$ rovnú jednotke.
+
+::: {#obr-26}
+![Obr. 26. Napätie v ľubovoľnom reze pri rovinnej napätosti](../obrazky/obr26.png){width=50%}
+:::
+
+Podmienku rovnováhy síl pôsobiacich na naznačený výrez hranola v smere normály možno vyjadriť týmto vzťahom:
+
+::: {#rov-2-49}
+$$
+\begin{aligned}
+\sigma_x &= \sigma_1 \cdot \cos^2\varphi + \sigma_2 \cdot \sin^2\varphi = \\
+&= \sigma_1 \cdot \frac{1 + \cos 2\varphi}{2} + \sigma_2 \cdot \frac{1 - \cos 2\varphi}{2} \\
+\sigma_x &= \sigma + \tau_{\max} \cdot \cos 2\varphi
+\end{aligned}
+\tag{2.49}
+$$
+:::
+
+kde
+
+$$
+\sigma = \frac{\sigma_1 + \sigma_2}{2}; \quad \tau_{\max} = \frac{\sigma_1 - \sigma_2}{2}
+$$
+
+Z podmienky rovnováhy síl v dotyčnicovom smere k rezu $\overline{ab}$ vychádza táto rovnica pre $\tau$:
+
+::: {#rov-2-50}
+$$
+\begin{aligned}
+\tau &= \sigma_1 \cdot \cos\varphi \cdot \sin\varphi - \sigma_2 \cdot \sin\varphi \cdot \cos\varphi = \frac{\sigma_1 - \sigma_2}{2} \cdot \sin 2\varphi \\
+\tau &= \tau_{\max} \cdot \sin 2\varphi
+\end{aligned}
+\tag{2.50}
+$$
+:::
+
+::: {#obr-27}
+![Obr. 27. Napätie v ľubovoľnom reze pri rovinnej napätosti](../obrazky/obr27.png){width=45%}
+:::
+
+Ak vedieme šikmý rez tak, ako je znázornené na [obr. 27](#obr-27), dostaneme tieto rovnice rovnováhy:
+
+::: {#rov-2-49a}
+$$
+\begin{aligned}
+\sigma_y &= \sigma + \tau_{\max} \cdot \cos 2\left(\varphi + \frac{\pi}{2}\right) = \sigma + \tau_{\max} \cdot \cos(2\varphi + \pi) \\
+\sigma_y &= \sigma - \tau_{\max} \cdot \cos 2\varphi
+\end{aligned}
+\tag{2.49a}
+$$
+:::
+
+::: {#rov-2-50a}
+$$
+\begin{aligned}
+\tau &= \tau_{\max} \cdot \sin 2\left(\varphi + \frac{\pi}{2}\right) = \tau_{\max} \cdot \sin(2\varphi + \pi) \\
+\tau &= -\tau_{\max} \cdot \sin 2\varphi
+\end{aligned}
+\tag{2.50a}
+$$
+:::
+
+Rovnice [(2.49)](#rov-2-49), [(2.49a)](#rov-2-49a) a [(2.50)](#rov-2-50), [(2.50a)](#rov-2-50a) sa líšia iba znamienkami. Ak ich umocníme na druhú, možno zo súčtu druhých mocnín buď rovníc [(2.49)](#rov-2-49) a [(2.50)](#rov-2-50), alebo [(2.49a)](#rov-2-49a) a [(2.50a)](#rov-2-50a) vypočítať vzájomné vzťahy medzi $\sigma_x$ a $\tau$, resp. $\sigma_y$ a $\tau$. Dostaneme tieto rovnice:
+
+::: {#rov-2-51}
+$$
+(\sigma_x - \sigma)^2 + \tau^2 = \tau_{\max}^2
+\tag{2.51}
+$$
+:::
+
+::: {#rov-2-51a}
+$$
+(\sigma_y - \sigma)^2 + \tau^2 = \tau_{\max}^2
+\tag{2.51a}
+$$
+:::
+
+Rovnica [(2.51)](#rov-2-51) platí pre uhol $\varphi$ normály $N$ v rozmedzí
+
+$$
+\frac{\pi}{2} \geqq \varphi \geqq 0
+$$
+
+rovnica [(2.51a)](#rov-2-51a) pre uhol $\varphi_1$ v rozmedzí
+
+$$
+\pi \geqq \varphi_1 \geqq \frac{\pi}{2}
+$$
+
+Rovnice [(2.51)](#rov-2-51) a [(2.51a)](#rov-2-51a) môžeme nahradiť jednou rovnicou tohto tvaru:
+
+$$
+(\sigma_n - \sigma)^2 + \tau^2 = \tau_{\max}^2
+$$
+
+Táto rovnica predstavuje v súradnicovom systéme $\sigma_n, \tau$ kružnicu so stredom na osi $\sigma_n$ s polomerom $\tau_{\max}$. Takáto kružnica, známa ako Mohrova kružnica napätí, je na [obr. 28](#obr-28).
+
+::: {#obr-28}
+![Obr. 28. Mohrova kružnica napätí](../obrazky/obr28.png){width=60%}
+:::
+
+Ak na kružnici zvolíme ľubovoľný bod $A$, možno z tejto kružnice odvodiť priamo veľkosť napätia $\sigma_x$, resp. $\sigma_y$ a im príslušného napätia $\tau$. Spojnica tohto bodu so stredom kružnice $O_1$ určuje dvojnásobok uhla $2\varphi$ ľubovoľného rezu, ktorého napätosť je určená bodom $A$.
+
+Z kružnice je zrejmé, že bodu $M$ zodpovedajú napätia
+
+$$
+\begin{aligned}
+\sigma_x &= \sigma_y = \sigma = \frac{\sigma_1 + \sigma_2}{2} \\
+\tau &= \tau_{\max} = \frac{\sigma_1 - \sigma_2}{2}
+\end{aligned}
+$$
+
+Uhol ľubovoľného rezu sa podľa [obr. 28](#obr-28) vypočíta zo vzťahu:
+
+$$
+\operatorname{tg} 2\varphi = \frac{2\tau}{\sigma_x - \sigma_y}
+$$
+
+Maximálnemu šmykovému napätiu $\tau_{\max}$ zodpovedá uhol $2\varphi = \frac{\pi}{2}$, t. j. $\varphi = \frac{\pi}{4}$. Rezy, v ktorých má šmykové napätie maximálnu hodnotu, zvierajú so smermi hlavných normálových napätí uhol $45^\circ$. Ide o normálové napätia v bodoch $C$ a $D$. Týmto bodom zodpovedajú nulové šmykové napätia, čiže príslušné normálové napätia sú hlavné napätia $\sigma_1$ v bode $D$ a $\sigma_2$ v bode $C$. V rovinách, ktoré zvierajú so smermi $\sigma_1$ a $\sigma_2$ uhol $45^\circ$, je potom maximálne šmykové napätie.
+
+Naznačený spôsob stanovenia napätia v určitom rovinnom reze sa môže použiť pri hľadaní hlavných napätí, ak poznáme $\sigma_n$, $\tau$ a $\tau_{\max}$. Príkladom je grafický spôsob stanovenia týchto napätí v bode dotykovej plochy tvárneného materiálu a nástroja. Znalosť napätí na dotykových plochách je dôležitá na určenie medzných podmienok pri integrácii diferenciálnych rovníc rovnováhy.
+
+::: {#obr-29}
+![Obr. 29. Grafické určenie hlavného napätia na dotykovej ploche](../obrazky/obr29.png){width=40%}
+:::
+
+V bode $A$ dotykovej plochy pechovaného valčeka pôsobí normálové napätie $\sigma_n$ a tangenciálne napätie $\tau = \mu \cdot \sigma_n$, kde $\mu$ je súčiniteľ trenia ([obr. 29](#obr-29)). Za hodnotu $\sigma_n$ môžeme dosadiť priemernú hodnotu špecifického tlaku. Pre veľkosť trecej sily pripadajúcej na jednotku dotykovej plochy platí $\tau = \mu \cdot \sigma_n \leq \tau_{\max}$.
+
+Z bodu $B$, konca vektora $\sigma_n$, vynesieme vektor $\tau$, čím dostaneme bod $C$ kružnice napätí. Z bodu $C$ opíšeme oblúk s polomerom $\overline{OC} = \tau_{\max}$. Tým zistíme bod $O$, ktorý je stredom kružnice. Úsečka $\overline{AO}$ sa bude rovnať strednému normálovému napätiu $\sigma = \frac{\sigma_1 + \sigma_2}{2}$.
+
+Zo stredu $O$ potom opíšeme kružnicu s polomerom $\overline{OC} = \tau_{\max}$.
+
+Spojnica $\overline{DC}$ určuje uhol $\varphi$, ktorý zviera hlavné normálové napätie s vektorom $\sigma_n$. Hlavné napätie $\sigma_1$ má smer rovnobežný s úsečkou $\overline{DC}$. Ak preto vedieme z bodu $A$ rovnobežku s úsečkou $\overline{DC}$, znázorňuje nám úsečka $\overline{AF}$ vektor hlavného napätia, a to čo do smeru, zmyslu i veľkosti.
+
+Ako je zrejmé zo spôsobu zostrojenia vektora $\sigma_1$, najväčšie hlavné napätie neleží v smere normálového špecifického tlaku $\sigma_n$ a čo do veľkosti je väčšie ako tento tlak.
 
 ## Stav deformácie v tvárnenom telese {#sec-2-7}
 
 ### Všeobecné znaky plastických deformácií {#sec-2-7-1}
 
+V teórii tvárnenia treba deformáciu telesa chápať ako veličinu, ktorá má určitú veľkosť, smer a zmysel. Je to teda vektorová veličina. Uvažujeme pritom priebeh deformácie v určitom hmotnom bode telesa a podobne, ako stanovujeme stav napätosti, stanovíme aj stav deformácie v bode telesa.
+
+Plastická deformácia látky sa navonok prejavuje zmenou tvaru tvárneného telesa. Aby sme mohli skúmať, ako prebieha zmena tvaru, sledujeme zmenu vzájomnej polohy elementárnych hmotných bodov. Dva body sa počas deformácie buď od seba priamočiaro vzďaľujú, alebo sa približujú, alebo sa aj vzájomne pootočia. V prvom prípade je zmena vzdialenosti dvoch bodov vyvolaná ťahom alebo tlakom, v druhom prípade je zmena vzájomnej polohy bodov vyvolaná šmykom alebo krutom. Všeobecne teda možno z hľadiska mechaniky hovoriť o dvoch druhoch deformácií:
+
+a) o lineárnych deformáciách, ktoré môžu byť vyvolané len normálovými napätiami, ťahovými alebo tlakovými,
+
+b) o šmykových deformáciách, ktoré môžu byť vyvolané len tangenciálnymi napätiami (v šmyku alebo v krute).
+
+Matematické zákonitosti deformácie skúmame na malom objeme telesa, buď na elementárnych kockách (hranoloch), alebo na guliach. Predpokladáme pritom, že v takomto elemente telesa je deformácia homogénna, aj keď v celom tvárnenom objeme môže byť deformácia nehomogénna.
+
+::: {#obr-30}
+![Obr. 30. Deformácia štvorcovej siete na plochej skúšobnej tyči](../obrazky/obr30.png){width=60%}
+:::
+
+Podstatu homogénnej deformácie môžeme vysvetliť na deformácii plochej skúšobnej tyče namáhanej ťahom. Ak na takú tyč nakreslíme štvorcovú sieť orientovanú podľa osi tyče, zistíme, že na začiatku trvalých deformácií sa štvorcová sieť zmení na sieť obdĺžnikovú, ale naďalej je to pravouhlá sieť ([obr. 30](#obr-30)). To znamená, že jednotlivé štvorce sa iba pretiahli, ale ich vzájomne rovnobežné strany sú aj po deformácii naďalej rovnobežné. Pravouhlá sieť je naďalej pravouhlá, ako je zrejmé na časti skúšobnej tyče pri upínacej hlave, kde nenastalo miestne zúženie.
+
+Takto sa skúšobná tyč deformuje až do okamihu, keď sa začne miestne zužovať, t. j. keď sa začne tvoriť „krčok“. Od toho okamihu sa sieť v mieste miestneho zúženia zakrivuje, čo je znakom, že sa časti materiálu vzájomne pootáčajú. Ďalší priebeh zmeny tvaru telesa je spojený s nehomogénnou deformáciou.
+
+Nehomogénnosť deformácie možno zistiť aj pri tvárnení rôznymi technologickými postupmi, napríklad pri ťahaní rúr za studena. Tu sa na pozdĺžnom reze pôvodne štvorcová sieť zdeformuje tak, ako je znázornené na [obr. 31](#obr-31).
+
+::: {#obr-31}
+![Obr. 31. Deformácia štvorcovej siete pri ťahaní rúr za studena](../obrazky/obr31.png){width=60%}
+:::
+
+Iným príkladom je deformácia pri pretláčaní plného profilu. Pôvodne štvorcová sieť má po pretláčaní vzhľad, aký ukazuje [obr. 32](#obr-32). Podobne pri kovaní, valcovaní a pri iných tvárniacich procesoch je deformácia vždy nehomogénna. Na jej priebeh pôsobí aj vonkajšie trenie na dotykových plochách materiálu s nástrojom.
+
+::: {#obr-32}
+![Obr. 32. Deformácia štvorcovej siete pri pretláčaní](../obrazky/obr32.png){width=60%}
+:::
+
+Z opísaných javov možno stanoviť geometrické znaky homogénnej deformácie:
+
+a) všetky priame hrany a rovinné plochy elementárnych (hranolovitých) častí telesa zostávajú aj po deformácii priamkami a rovinnými plochami a nezakrivujú sa;
+
+b) všetky rovnobežné hrany a steny týchto elementárnych častíc zostávajú po deformácii rovnobežné;
+
+c) dĺžky dvoch ľubovoľných rovinných výrezov vnútri tvárneného objemu, ktoré sú pred deformáciou rovnobežné, sa po deformácii zmenia v rovnakom pomere, a preto zostanú rovnobežné.
+
 #### Spôsob vyjadrenia deformácie {#sec-2-7-1-1}
+
+Aby sme vylúčili vplyv rozmerov na veľkosť deformácie, používame na jej vyjadrenie pomerné deformácie. Je to deformácia vztiahnutá na jednotku rozmeru.
+
+Pri skúmaní elementárnej homogénnej deformácie sa za elementárnu časticu materiálu považuje hranol alebo kocka s veľmi malými alebo nekonečne malými rozmermi. Pri homogénnej deformácii bude pomerné predĺženie alebo skrátenie vzájomne rovnobežných hrán rovnako veľké, takže pôvodne rovnobežné plochy zostanú rovnobežné. Deformácia zostáva homogénna, aj keď sa účinkom šmyku alebo krutu hrany pootočia o určitý uhol. Aj vtedy zostanú hrany a plochy vzájomne rovnobežné, ale pôvodné pravé uhly, ktoré navzájom zvierali, sa po deformácii zmenia na kosé uhly.
+
+Mierou deformácie elementárnej častice tvárneného objemu je:
+
+1\. Pomerná zmena dĺžky hrán elementárneho hranola. Táto zmena rozmerov vyjadruje účinok normálových napätí. Je to pomerná lineárna deformácia a podľa znamienka normálového napätia ide buď o pomerné predĺženie, alebo o pomerné skrátenie.
+
+2\. Zmena uhla medzi hranami, ktorá vyjadruje účinok tangenciálnych napätí.
 
 #### Monotónnosť deformácie {#sec-2-7-1-2}
 
+Pri technologických tvárniacich procesoch musíme uvažovať veľké deformácie, spojené so značnou zmenou tvaru telesa. Aby bola takáto úloha matematicky riešiteľná, predpokladáme monotónny priebeh plastickej deformácie.
+
+Monotónnosť priebehu plastickej deformácie môžeme posúdiť tak, že skúmame dva na seba nadväzujúce časové úseky deformácie a prihliadame na celkovú veľkosť deformácie aj na jej rýchlosť. Monotónnosť deformácie sa potom vyznačuje týmito znakmi:
+
+a) Predpokladáme, že to isté vlákno materiálu v tvárnenom objeme, ktoré sa v predchádzajúcom časovom úseku deformácie najrýchlejšie predlžovalo alebo skracovalo, sa aj v nasledujúcom časovom úseku naďalej najrýchlejšie predlžuje alebo skracuje. Tento predpoklad vlastne vyjadruje podmienku, že hlavná os najväčšej rýchlosti deformácie sa stále stotožňuje so smerom toho istého vlákna.
+
+Logickým dôsledkom tohto predpokladu je, že hlavné osi deformácií sa vo všetkých časových úsekoch deformačného procesu stále stotožňujú s hlavnými osami rýchlosti deformácie.
+
+Táto podmienka monotónnosti deformácie však nevylučuje, že smer hlavných osí deformácie, a tým aj hlavných osí rýchlosti deformácie, sa zmení vzhľadom na osi zvoleného súradnicového systému. So zreteľom na reálne možnosti matematického riešenia tohto deja je však potrebné, aby hlavné osi deformácie zachovávali stále rovnaký smer so súradnicovými osami alebo aby ich pootočenie bolo také malé, že by bolo zanedbateľné. Podľa tejto požiadavky treba voliť polohu súradnicových osí.
+
+b) Dôležitou podmienkou monotónnosti deformácie je, aby sa pri zmene zložiek rýchlosti deformácie v smeroch hlavných osí každá zložka zmenila v rovnakom pomere. Tým sa síce zmení veľkosť výslednej rýchlosti deformácie, ale smer jej vektora zostane zachovaný.
+
 ### Malé plastické deformácie {#sec-2-7-2}
+
+Na bližšie objasnenie plastických deformácií vyjdeme z tejto úvahy:
+
+V tvárnenom telese si vytýčime dva body $M_0$, $N_0$, ktorých vzdialenosť pred deformáciou je $l_0$ ([obr. 33](#obr-33)). Po deformácii sa zmení poloha oboch bodov aj ich vzdialenosť. Vzdialenosť oboch uvažovaných bodov v novej polohe $M_1$, $N_1$ je $l_1$.
+
+Pomernú deformáciu oboch bodov môžeme vyjadriť buď pomerom
+
+$$
+\frac{l_1 - l_0}{l_0}
+$$
+
+alebo pomerom
+
+$$
+\frac{l_1 - l_0}{l_1}
+$$
+
+::: {#obr-33}
+![Obr. 33. Malé plastické deformácie](../obrazky/obr33.png){width=60%}
+:::
+
+Deformáciu budeme považovať za malú, ak sa oba pomery nebudú príliš líšiť, t. j. ak sa hodnota pomeru zmeny vzdialenosti oboch bodov $\Delta l = l_1 - l_0$, vztiahnutá na pôvodnú vzdialenosť $l_0$, bude približne rovnať pomeru tej istej veličiny $\Delta l$ k novej vzdialenosti $l_1$:
+
+$$
+\frac{l_1 - l_0}{l_0} \doteq \frac{l_1 - l_0}{l_1}
+$$
+
+Na základe tohto predpokladu budeme teraz skúmať deformáciu elementárnej častice materiálu, ktorou bude kocka s hranou $a_0$. Podľa predchádzajúceho výkladu považujeme deformáciu tejto elementárnej kocky za homogénnu.
 
 #### Všeobecný stav deformácie {#sec-2-7-2-1}
 
+Na [obrázku 34](#obr-34) je v súradnicovej rovine $OXY$ znázornený kolmý priemet elementárnej kocky s hranou $a_0$ v polohe pred deformáciou a priemet zdeformovanej kocky s hranou $a$ v polohe po deformácii. Vrchol $A_0[x_0, y_0]$ je po deformácii v polohe $A' \equiv A[x, y]$. Posunul sa v smere osi $X$ o vzdialenosť $u$ a v smere osi $Y$ o vzdialenosť $v$. Hrana sa pritom predĺžila na dĺžku $a$. Súčasne sa obe hrany v bode $A$ účinkom šmyku vychýlili o uhly $\alpha_{yx}$ a $\alpha_{xy}$, takže po deformácii zaujímajú polohu $\overline{AB}$ a $\overline{AD}$. Štvorcový priemet kocky má v novej polohe po deformácii tvar kosoštvorca $\overline{ABCD}$.
+
+::: {#obr-34}
+![Obr. 34. Deformácia priemetu elementárnej kocky](../obrazky/obr34.png){width=60%}
+:::
+
+Vrchol $B$ sa pri deformácii posunul zo svojej východiskovej polohy $B_0$ o vzdialenosť $u'$ v smere osi $X$ a vrchol $D$ o vzdialenosť $v'$ v smere osi $Y$. Toto premiestnenie vrcholov $B$ a $D$ nastalo súčasne s premiestnením vrcholu $A$. Preto sú zmeny polohy vrcholov elementárnej kocky len funkciami súradníc $u(x, y, z)$, $v(x, y, z)$, $w(x, y, z)$, a nie aj funkciou času. Úsečka $w$ je vzdialenosť, o ktorú sa vrchol $A$ posunul v smere osi $Z \perp OXY$.
+
+Vzdialenosť $u'$ je súčtom úsečky $u$ a prírastku dĺžky hrany kocky. Tento prírastok dĺžky hrany možno vypočítať ako súčin pomernej deformácie v smere osi $X$ a dĺžky $a$:
+
+$$
+\Delta u = \frac{\partial u}{\partial x} \cdot a
+$$
+
+Posuv bodu $B_0$ v smere tej istej osi sa určí z rovnice:
+
+$$
+u' = u + \frac{\partial u}{\partial x} \cdot a
+$$
+
+Ak má vrchol $A$ súradnice $x, y$, má tento vrchol vo svojej východiskovej polohe $A_0$ súradnice:
+
+$$
+\begin{aligned}
+x_0 &= x - u \\
+y_0 &= y - v
+\end{aligned}
+$$
+
+Pre súradnice vrcholu $B$ v jeho východiskovej polohe $B_0$ platia vzťahy:
+
+$$
+\begin{aligned}
+x_B &= (x + a) - \left(u + \frac{\partial u}{\partial x} \cdot a\right) \\
+y_B &= y - v = y_0
+\end{aligned}
+$$
+
+Dĺžka hrany $\overline{A_0B_0}$ pred deformáciou sa vypočíta z týchto výrazov:
+
+$$
+\begin{aligned}
+a_0 &= x_B - x_0 = (x + a) - \left(u + \frac{\partial u}{\partial x} \cdot a\right) - (x - u) \\
+a_0 &= a \cdot \left(1 - \frac{\partial u}{\partial x}\right)
+\end{aligned}
+$$
+
+Pomerné predĺženie dĺžky hrany v smere osi $X$:
+
+$$
+\begin{aligned}
+\varepsilon_x &= \frac{a - a_0}{a_0} = \frac{a}{a_0} - 1 = \frac{1}{1 - \frac{\partial u}{\partial x}} - 1 = \frac{\frac{\partial u}{\partial x}}{1 - \frac{\partial u}{\partial x}} \\
+\varepsilon_x &= \frac{\frac{\partial u}{\partial x} + \left(\frac{\partial u}{\partial x}\right)^2}{1 - \left(\frac{\partial u}{\partial x}\right)^2}
+\end{aligned}
+$$
+
+Ak v tomto výraze zanedbáme druhé mocniny nekonečne malých veličín, dostaneme tento zjednodušený vzťah pre pomernú lineárnu deformáciu, t. j. pre pomerné predĺženie hrany kocky v smere osi $X$:
+
+$$
+\varepsilon_x = \frac{\partial u}{\partial x}
+$$
+
+Analogicky k tomuto výrazu možno potom písať aj výrazy pre pomerné lineárne deformácie v smeroch osí $Y$ a $Z$:
+
+$$
+\begin{aligned}
+\varepsilon_y &= \frac{\partial v}{\partial y} \\
+\varepsilon_z &= \frac{\partial w}{\partial z}
+\end{aligned}
+$$
+
+Zložky šmykovej deformácie sa vypočítajú z uhlov $\alpha_{yx}$ a $\alpha_{xy}$ ([obr. 34](#obr-34)). Z trojuholníka $AB'B$ je zrejmé, že tangens uhla $\alpha_{yx}$ sa rovná pomeru parciálnych diferenciálov $\partial v$ a $\partial x$:
+
+$$
+\operatorname{tg}\alpha_{yx} = \frac{\partial v}{\partial x}
+$$
+
+Obdobne sa určí tangens uhla $\alpha_{xy}$:
+
+$$
+\operatorname{tg}\alpha_{xy} = \frac{\partial u}{\partial y}
+$$
+
+Keďže ide o veľmi malé uhly, možno ich tangensy nahradiť veľkosťou uhla v oblúkovej miere:
+
+$$
+\alpha_{yx} \doteq \frac{\partial v}{\partial x}; \quad \alpha_{xy} \doteq \frac{\partial u}{\partial y}
+$$
+
+Celková šmyková deformácia v rovine $OXY$ sa potom rovná súčtu oboch uhlov:
+
+$$
+\gamma_{xy} = \alpha_{yx} + \alpha_{xy} = \frac{\partial v}{\partial x} + \frac{\partial u}{\partial y}
+$$
+
+Šmykové deformácie v ďalších dvoch súradnicových rovinách možno vyjadriť podobnými výrazmi:
+
+$$
+\begin{aligned}
+\alpha_{xz} &= \frac{\partial u}{\partial z}; & \alpha_{zx} &= \frac{\partial w}{\partial x} \\
+\alpha_{yz} &= \frac{\partial v}{\partial z}; & \alpha_{zy} &= \frac{\partial w}{\partial y}
+\end{aligned}
+$$
+
+Z týchto výrazov potom vychádzajú tieto rovnice pre šmykové deformácie v ďalších dvoch súradnicových rovinách:
+
+$$
+\begin{aligned}
+\gamma_{zx} &= \frac{\partial u}{\partial z} + \frac{\partial w}{\partial x} \\
+\gamma_{yz} &= \frac{\partial v}{\partial z} + \frac{\partial w}{\partial y}
+\end{aligned}
+$$
+
+Týmto spôsobom boli za predpokladu vyššie uvedených predstáv o plastických deformáciách stanovené tri zložky lineárnych deformácií elementárnej častice telesa $\varepsilon_x$, $\varepsilon_y$ a $\varepsilon_z$ a šesť zložiek šmykových deformácií $\alpha_{xy}, \alpha_{yx}$; $\alpha_{yz}, \alpha_{zy}$; $\alpha_{zx}, \alpha_{xz}$. Týmito deviatimi zložkami je určený všeobecný stav deformácie v uvažovanom bode telesa.
+
+Je to analógia k vyjadreniu všeobecného stavu napätosti. Avšak na rozdiel od združených (párových) zložiek tangenciálnych napätí neplatí pri zložkách šmykových deformácií, že vždy dve zložky v tej istej súradnicovej rovine sú rovnako veľké.
+
+Aby aj pre šmykové deformácie platila úplná analógia so zložkami napätia, zavádzame stredné hodnoty zložiek šmykových deformácií alebo skrátene stredné zložky šmykových deformácií:
+
+$$
+\begin{aligned}
+\frac{\gamma_{xy}}{2} &= \frac{\gamma_{yx}}{2} = \frac{\alpha_{xy} + \alpha_{yx}}{2} = \frac{1}{2}\left(\frac{\partial u}{\partial y} + \frac{\partial v}{\partial x}\right) \\
+\frac{\gamma_{yz}}{2} &= \frac{\gamma_{zy}}{2} = \frac{\alpha_{yz} + \alpha_{zy}}{2} = \frac{1}{2}\left(\frac{\partial v}{\partial z} + \frac{\partial w}{\partial y}\right) \\
+\frac{\gamma_{zx}}{2} &= \frac{\gamma_{xz}}{2} = \frac{\alpha_{zx} + \alpha_{xz}}{2} = \frac{1}{2}\left(\frac{\partial u}{\partial z} + \frac{\partial w}{\partial x}\right)
+\end{aligned}
+$$
+
+Výsledný všeobecný stav deformácie je potom stanovený deviatimi zložkami deformácií:
+
+$$
+\begin{array}{ccc}
+\varepsilon_x, & \dfrac{\gamma_{yx}}{2}, & \dfrac{\gamma_{zx}}{2} \\[2ex]
+\dfrac{\gamma_{xy}}{2}, & \varepsilon_y, & \dfrac{\gamma_{zy}}{2} \\[2ex]
+\dfrac{\gamma_{xz}}{2}, & \dfrac{\gamma_{yz}}{2}, & \varepsilon_z
+\end{array}
+$$
+
+V týchto výrazoch sa vždy dve zložky šmykových deformácií čo do veľkosti rovnajú, čiže tvoria párové zložky. Tým sa v matematickom spôsobe vyjadrenia všeobecného stavu deformácie dosiahla úplná analógia so spôsobom vyjadrenia všeobecného stavu napätosti. Rozdiel je iba v tom, že zložky šmykových deformácií sú tu delené dvoma (t. j. násobené $\frac{1}{2}$).
+
 #### Hlavné deformácie {#sec-2-7-2-2}
+
+Systém zvolených pravouhlých súradnicových osí možno pootočiť tak, že v príslušných súradnicových rovinách nie sú žiadne šmykové deformácie. Stav deformácie je potom vyjadrený len tromi zložkami pomerných lineárnych deformácií, ktoré označujeme ako hlavné pomerné lineárne deformácie (v ťahu alebo v tlaku) $\varepsilon_1, \varepsilon_2, \varepsilon_3$.
+
+Analogicky k stavu napätosti existujú aj v tomto prípade roviny zvierajúce s hlavnými osami $\varepsilon_1, \varepsilon_2, \varepsilon_3$ uhly $45^\circ$, v ktorých sú najväčšie šmykové deformácie. Sú to hlavné šmykové deformácie $\gamma_1, \gamma_2, \gamma_3$.
+
+Keďže medzi matematickým vyjadrením stavu deformácie a napätosti je analógia, možno v zhode s rovnicou [(2.12)](#rov-2-12) pre tangenciálne napätia a s prihliadnutím na násobiteľ $\frac{1}{2}$ pri stredných šmykových deformáciách písať tieto vzťahy:
+
+::: {#rov-2-53}
+$$
+\left.\begin{aligned}
+\gamma_1 &= \varepsilon_1 - \varepsilon_2 \\
+\gamma_2 &= \varepsilon_2 - \varepsilon_3 \\
+\gamma_3 &= \varepsilon_3 - \varepsilon_1
+\end{aligned}\right\}
+\tag{2.53}
+$$
+:::
+
+Medzi zložkami hlavných šmykových deformácií vychádza z tohto systému rovníc tento vzťah:
+
+$$
+\gamma_1 + \gamma_2 + \gamma_3 = 0
+$$
+
+Aj to je analógia k stavu napätosti a k príslušnej rovnici, ktorá udáva súčet tangenciálnych napätí.
+
+Geometricky predstavuje rovnica pre všeobecný stav deformácie plochu druhého stupňa. Hlavné lineárne deformácie $\varepsilon_1, \varepsilon_2, \varepsilon_3$ potom vypĺňajú elipsoid hlavných deformácií.
 
 #### Vzťah hlavných lineárnych deformácií {#sec-2-7-2-3}
 
+Majme na mysli lineárne deformácie hranola s dĺžkami hrán $l, m, n$, ktoré sa zmenia o hodnoty $\Delta l, \Delta m, \Delta n$. Pôvodný objem tohto hranola je
+
+$$
+V = l \cdot m \cdot n
+$$
+
+Objem deformovaného hranola
+
+$$
+V + \Delta V = (l + \Delta l) \cdot (m + \Delta m) \cdot (n + \Delta n)
+$$
+
+Túto rovnicu môžeme prepísať do tvaru:
+
+$$
+V + \Delta V = l \cdot \left(1 + \frac{\Delta l}{l}\right) \cdot m \cdot \left(1 + \frac{\Delta m}{m}\right) \cdot n \cdot \left(1 + \frac{\Delta n}{n}\right)
+$$
+
+Pomery $\frac{\Delta l}{l}$, $\frac{\Delta m}{m}$, $\frac{\Delta n}{n}$ predstavujú pomerné lineárne deformácie $\varepsilon_1, \varepsilon_2, \varepsilon_3$. Preto má uvedená rovnica aj tento tvar:
+
+$$
+V + \Delta V = l(1 + \varepsilon_1) \cdot m(1 + \varepsilon_2) \cdot n(1 + \varepsilon_3)
+$$
+
+Pomerná deformácia objemu sa dá vyjadriť týmto vzťahom:
+
+$$
+\frac{\Delta V}{V} = \frac{l(1 + \varepsilon_1) \cdot m(1 + \varepsilon_2) \cdot n(1 + \varepsilon_3)}{l \cdot m \cdot n} - 1
+$$
+
+Po jej úprave a vyčíslení dostaneme tento výraz:
+
+$$
+\begin{aligned}
+\frac{\Delta V}{V} &= (1 + \varepsilon_1) \cdot (1 + \varepsilon_2) \cdot (1 + \varepsilon_3) - 1 = \\
+&= 1 + \varepsilon_1 + \varepsilon_2 + \varepsilon_3 + \varepsilon_1\varepsilon_2 + \varepsilon_2\varepsilon_3 + \varepsilon_3\varepsilon_1 + \varepsilon_1\varepsilon_2\varepsilon_3 - 1
+\end{aligned}
+$$
+
+Ak sa pri deformácii hrany uvažovaného hranola iba predĺžili alebo skrátili a ak v tejto rovnici zanedbáme členy druhého a tretieho rádu ako zanedbateľne malé veličiny, dostaneme túto približnú rovnicu pre pomernú zmenu objemu:
+
+::: {#rov-2-55}
+$$
+\frac{\Delta V}{V} \doteq \varepsilon_1 + \varepsilon_2 + \varepsilon_3
+\tag{2.55}
+$$
+:::
+
+Pri plastických deformáciách počítame iba so zmenou tvaru tvárneného telesa, kým celkový objem sa nemení, zostáva stály. Potom sa absolútna zmena objemu $\Delta V$ aj pomerná zmena objemu $\frac{\Delta V}{V}$ rovnajú nule. Z rovnice [(2.55)](#rov-2-55) potom vychádza tento vzťah medzi hlavnými lineárnymi deformáciami, platný pre malé plastické deformácie:
+
+::: {#rov-2-56}
+$$
+\varepsilon_1 + \varepsilon_2 + \varepsilon_3 = 0
+\tag{2.56}
+$$
+:::
+
+Toto je dôležitá rovnica pre riešenie úloh plastického tvárnenia látok. Platí však len s určitou približnosťou, vyplývajúcou zo zjednodušujúcich predpokladov, a pre malé deformácie. Veličiny $\varepsilon_1, \varepsilon_2, \varepsilon_3$ sú charakteristikami malých plastických deformácií.
+
 ### Logaritmické (skutočné) deformácie {#sec-2-7-3}
+
+Pri technologických tvárniacich procesoch musíme počítať s veľkými plastickými deformáciami. Pri riešení takýchto úloh vyjadrujeme deformácie inými charakteristikami ako pri malých plastických deformáciách. Používame na to tzv. logaritmické čiže skutočné deformácie. Sú to opäť pomerné lineárne deformácie, ale spôsob ich stanovenia je iný ako pri malých plastických deformáciách. Pri odvodzovaní príslušných matematických výrazov opäť predpokladáme, že objem tvárneného telesa sa nemení.
+
+Majme na mysli hranolovité teleso s východiskovou dĺžkou $l_0$, výškou $h_0$ a šírkou $b_0$, ktoré sa zdeformuje tak, že sa zmenia iba dĺžky jeho hrán, ale nenastane skosenie jeho stien. Ide teda iba o deformáciu pod účinkom normálových napätí. Dĺžky hrán sa predĺžia alebo skrátia o konečné a dostatočne veľké hodnoty $\Delta l, \Delta h, \Delta b$ na hodnoty $l_1, h_1, b_1$. Príkladom takej deformácie môže byť valcovanie polotovaru obdĺžnikového prierezu s dĺžkou $l_0$, hrúbkou (výškou) $h_0$ a šírkou $b_0$ na vývalok obdĺžnikového prierezu $h_1 \times b_1$ s dĺžkou $l_1$.
+
+Aby sme matematicky správne vyjadrili tieto konečné deformácie, musíme uvažovať elementárnu, nekonečne malú zmenu uvedených rozmerových veličín a výslednú deformáciu stanoviť integrovaním v rozsahu celkových tvarových zmien.
+
+Elementárna zmena dĺžky uvažovaného telesa je $\mathrm{d}l$. Keďže ide o veľmi malú deformáciu, možno pre ňu použiť pomerné hodnoty deformácie. Pomerná lineárna deformácia v ľubovoľnom časovom úseku tvárniaceho procesu, keď dĺžkový rozmer telesa dosiahol nejakú premenlivú hodnotu $l$, ktorá je väčšia ako $l_0$, ale menšia ako $l_1$, sa vyjadrí vzťahom $\frac{\mathrm{d}l}{l}$. Tento pomer je väčší ako nula, ak ide o predĺženie, a menší ako nula, ak ide o skrátenie dĺžky. Celková pomerná deformácia v smere dĺžky telesa sa vypočíta z integrálu:
+
+$$
+\int\limits_{l_0}^{l_1} \frac{\mathrm{d}l}{l} = \ln\frac{l_1}{l_0}
+$$
+
+Podobným spôsobom sa stanoví deformácia aj v smere šírky a hrúbky (výšky) telesa. V smere hrúbky bude mať pritom príslušný diferenciál $\mathrm{d}h$ hodnotu menšiu ako nula, pretože ide o zmenšenie tohto lineárneho rozmeru. Dostaneme tieto výrazy pre deformácie v oboch uvažovaných smeroch:
+
+$$
+\begin{aligned}
+& \int\limits_{b_0}^{b_1} \frac{\mathrm{d}b}{b} = \ln\frac{b_1}{b_0} \\
+& \int\limits_{h_0}^{h_1} \frac{-\mathrm{d}h}{h} = -\ln\frac{h_1}{h_0} = \ln\frac{h_0}{h_1}
+\end{aligned}
+$$
+
+Odvodené výrazy vyjadrujú skutočné deformácie. Podľa spôsobu svojho matematického stanovenia sa označujú aj ako logaritmické. Sú to charakteristiky konečných plastických deformácií, t. j. veľkých deformácií pri technologických tvárniacich procesoch:
+
+::: {#rov-2-57}
+$$
+\left.\begin{aligned}
+\delta_1 &= \ln\frac{l_1}{l_0} \\
+\delta_2 &= \ln\frac{b_1}{b_0} \\
+\delta_3 &= -\ln\frac{h_1}{h_0}
+\end{aligned}\right\}
+\tag{2.57}
+$$
+:::
+
+V technickej praxi pri technologických tvárniacich procesoch označujeme pomery lineárnych rozmerov po deformácii a pred deformáciou ako koeficienty lineárnych deformácií, a to:
+
+$$
+\begin{aligned}
+\lambda &= \frac{l_1}{l_0} && \text{– koeficient predĺženia} \\
+\beta &= \frac{b_1}{b_0} && \text{– koeficient šírenia} \\
+\zeta &= \frac{h_0}{h_1} && \text{– koeficient pechovania}
+\end{aligned}
+$$
+
+Tieto koeficienty majú hodnotu väčšiu ako jedna, preto sa pri koeficiente pechovania uvádza pomer východiskovej a konečnej hrúbky, keďže $h_0 > h_1$.
+
+V porovnaní s rovnicou [(2.57)](#rov-2-57) je
+
+$$
+\left.\begin{aligned}
+\delta_1 &= \ln\frac{l_1}{l_0} = \ln\lambda \\
+\delta_2 &= \ln\frac{b_1}{b_0} = \ln\beta \\
+\delta_3 &= -\ln\frac{h_1}{h_0} = \ln\zeta
+\end{aligned}\right\}
+$$
+
+Predpoklad stálosti tvárneného objemu dáva vzťah:
+
+$$
+\begin{aligned}
+& V_0 = V_1 = l_0 \cdot b_0 \cdot h_0 = l_1 \cdot b_1 \cdot h_1 = \text{konšt.} \\
+& l_0 \cdot b_0 \cdot h_0 = (l_0 + \Delta l) \cdot (b_0 + \Delta b) \cdot (h_0 + \Delta h)
+\end{aligned}
+$$
+
+Z tohto vzťahu dostaneme rovnicu
+
+::: {#rov-2-58}
+$$
+\frac{l_0 + \Delta l}{l_0} \cdot \frac{b_0 + \Delta b}{b_0} \cdot \frac{h_0 + \Delta h}{h_0} = 1
+\tag{2.58}
+$$
+:::
+
+ktorú môžeme upraviť na tvar:
+
+$$
+\left(1 + \frac{\Delta l}{l_0}\right) \cdot \left(1 + \frac{\Delta b}{b_0}\right) \cdot \left(1 + \frac{\Delta h}{h_0}\right) = 1
+$$
+
+Druhé členy v zátvorkách sú hlavné pomerné lineárne deformácie $\varepsilon_1, \varepsilon_2, \varepsilon_3$. Potom platí
+
+::: {#rov-2-59}
+$$
+(1 + \varepsilon_1) \cdot (1 + \varepsilon_2) \cdot (1 + \varepsilon_3) = 1
+\tag{2.59}
+$$
+:::
+
+Rovnica [(2.58)](#rov-2-58) je vlastne súčinom koeficientov lineárnych deformácií:
+
+$$
+\lambda \cdot \beta \cdot \frac{1}{\zeta} = 1
+$$
+
+Ak túto rovnicu logaritmujeme, aby sme dostali skutočné (logaritmické) deformácie $\delta_1, \delta_2, \delta_3$, dostaneme vzťah
+
+::: {#rov-2-60}
+$$
+\begin{aligned}
+& \ln\lambda + \ln\beta - \ln\zeta = 0 \\
+& \delta_1 + \delta_2 + \delta_3 = 0
+\end{aligned}
+\tag{2.60}
+$$
+:::
+
+S prihliadnutím na rovnicu [(2.59)](#rov-2-59) možno písať aj:
+
+$$
+\left.\begin{aligned}
+\delta_1 &= \ln(1 + \varepsilon_1) \\
+\delta_2 &= \ln(1 + \varepsilon_2) \\
+\delta_3 &= \ln(1 + \varepsilon_3)
+\end{aligned}\right\}
+$$
+
+Rovnica [(2.60)](#rov-2-60) vyjadruje pri veľkých plastických deformáciách rovnaký vzťah ako rovnica [(2.56)](#rov-2-56) pre malé plastické deformácie. Pre veľké plastické deformácie vyplýva ako dôsledok zákona stálosti objemu pravidlo, že súčet skutočných (logaritmických) deformácií v troch hlavných smeroch, kde existujú len lineárne deformácie, sa rovná nule.
+
+Pri odvodzovaní vzťahov medzi malými pomernými deformáciami $\varepsilon_1, \varepsilon_2, \varepsilon_3$, rovnako ako pri odvodení výrazov pre skutočné deformácie, sme mlčky predpokladali, že zmena polohy hmotných bodov tvárneného telesa je iba lineárnou funkciou súradníc. Tento predpoklad platí pre homogénne deformácie. Keďže malé plastické deformácie sú homogénne, možno na ich výpočet použiť tak pomerné deformácie $\varepsilon_1, \varepsilon_2, \varepsilon_3$, ako aj skutočné deformácie $\delta_1, \delta_2, \delta_3$. V oboch prípadoch dostaneme presné výsledky.
+
+Pri veľkých plastických deformáciách však nemožno všeobecne počítať s homogénnymi deformáciami. Väčšinou ide o nehomogénne deformácie, pri ktorých už nejde o lineárnu závislosť, ale o závislosť zložitejšiu, ktorej zákonitosť spravidla nepoznáme. Ak teda používame logaritmické deformácie aj pri výpočtoch veľkých nehomogénnych deformácií, ide len o približné výpočty. Táto približnosť však plne vyhovuje pri matematickej formulácii priebehu a veľkosti deformácie a pri technických a teoretických výpočtoch.
 
 ### Konečné šmykové deformácie {#sec-2-7-4}
 
+Stanovenie konečných, dostatočne veľkých šmykových deformácií je jednoduché pri homogénnych deformáciách. Na [obrázku 35](#obr-35) je znázornená takáto deformácia štvorca $ABCD$, ktorý sa zmení na kosoštvorec $A_1B_1C_1D_1$. Ide o rovinnú deformáciu v šmyku. Z obrázka je zrejmé, že
+
+$$
+\operatorname{tg}\left(\frac{\pi}{4} - \frac{\gamma}{2}\right) = \frac{\overline{OB_1}}{\overline{OA_1}} = \frac{\overline{OB} \cdot (1 + \varepsilon_2)}{\overline{OA} \cdot (1 + \varepsilon_1)} = \frac{1 + \varepsilon_2}{1 + \varepsilon_1}
+$$
+
+::: {#obr-35}
+![Obr. 35. Konečné šmykové deformácie](../obrazky/obr35.png){width=50%}
+:::
+
+Z tohto výrazu sa vypočíta
+
+$$
+\operatorname{tg}\frac{\gamma}{2} = \frac{\varepsilon_1 - \varepsilon_2}{2 + \varepsilon_1 + \varepsilon_2}
+$$
+
+Ak je rovinná deformácia dosť malá, platí:
+
+$$
+\operatorname{tg}\frac{\gamma}{2} \doteq \frac{\gamma}{2}; \quad \varepsilon_1 + \varepsilon_2 \doteq 0
+$$
+
+Potom dostaneme tento výraz pre veľkosť šmykovej deformácie:
+
+$$
+\gamma = \varepsilon_1 - \varepsilon_2
+$$
+
+Táto rovnica je v plnom súlade s rovnicou [(2.53)](#rov-2-53), ktorá platí pre všeobecný prípad deformácie a vyjadruje vzťah medzi šmykovými a lineárnymi deformáciami.
+
 ### Redukované lineárne deformácie {#sec-2-7-5}
 
+Podobne ako pri skúmaní stavu napätosti zavádzame aj pri skúmaní stavu deformácie pomocnú veličinu, redukovanú pomernú lineárnu deformáciu. Je to obdoba redukovaného normálového napätia. Za pomernú lineárnu deformáciu môžeme zvoliť pomerné predĺženie, pretože pomerné stlačenie sa čo do veľkosti vyjadrí rovnakým matematickým výrazom. Preto budeme ďalej hovoriť o redukovanom pomernom predĺžení. Vyjadruje sa týmto matematickým vzťahom:
+
+$$
+\left.\begin{aligned}
+e_x &= \varepsilon_x - \varepsilon \\
+e_y &= \varepsilon_y - \varepsilon \\
+e_z &= \varepsilon_z - \varepsilon
+\end{aligned}\right\}
+$$
+
+kde veličina $\varepsilon$ znamená strednú pomernú deformáciu. Platí pre ňu rovnica
+
+$$
+\varepsilon = \frac{\varepsilon_x + \varepsilon_y + \varepsilon_z}{3}
+$$
+
+Stredná pomerná deformácia je aritmetickým priemerom zložiek pomerných lineárnych deformácií $\varepsilon_x, \varepsilon_y, \varepsilon_z$, podobne ako je stredné normálové napätie (oktaedrické napätie) aritmetickým priemerom zložiek $\sigma_x, \sigma_y, \sigma_z$. Túto veličinu teda môžeme nazvať aj oktaedrickým pomerným predĺžením.
+
+Ak sa objem tvárneného telesa následkom deformácie zmení, ako je to v oblasti pružných deformácií, je oktaedrické pomerné predĺženie rozdielne od nuly. Avšak pri plastických deformáciách platí výraz [(2.56)](#rov-2-56), t. j. že súčet zložiek lineárnych deformácií sa rovná nule. Preto sa aj oktaedrické pomerné predĺženie bude rovnať nule.
+
+V systéme hlavných súradnicových osí dostaneme tieto rovnice pre redukované hlavné pomerné lineárne deformácie:
+
+$$
+\left.\begin{aligned}
+e_1 &= \varepsilon_1 - \varepsilon \\
+e_2 &= \varepsilon_2 - \varepsilon \\
+e_3 &= \varepsilon_3 - \varepsilon
+\end{aligned}\right\}
+$$
+
+Pre malé i veľké plastické deformácie, pre ktoré
+
+$$
+\varepsilon = \frac{\varepsilon_x + \varepsilon_y + \varepsilon_z}{3} = \frac{\varepsilon_1 + \varepsilon_2 + \varepsilon_3}{3} = 0
+$$
+
+vychádza:
+
+$$
+\left.\begin{aligned}
+e_1 &= \varepsilon_1 \\
+e_2 &= \varepsilon_2 \\
+e_3 &= \varepsilon_3
+\end{aligned}\right\}
+$$
+
+Z tejto rovnice potom vyplýva, že aj súčet redukovaných hlavných pomerných lineárnych deformácií (predĺžení) sa rovná nule:
+
+$$
+e_1 + e_2 + e_3 = 0
+$$
+
 ### Intenzita deformácie {#sec-2-7-6}
+
+Intenzita deformácie predstavuje výsledný deformačný účinok intenzity napätí. Charakterizuje veľkosť a priebeh zmeny tvaru plasticky tvárneného materiálu vo zvolenom bode telesa. Všeobecne sa v rôznych miestach tvárneného objemu mení, má rôzny smer i veľkosť. Vyznačuje deformáciu v oktaedrickej rovine, kde pôsobí vektor intenzity napätí, a predstavuje preto intenzitu šmykových deformácií.
+
+Na vyjadrenie veľkosti intenzity deformácie možno použiť tak zložky šmykových, ako aj zložky lineárnych deformácií, pretože je medzi nimi celkom určitá závislosť. Ako bolo odvodené, pri malých plastických deformáciách možno ako zložky lineárnych deformácií použiť pomerné deformácie $\varepsilon_1, \varepsilon_2, \varepsilon_3$ alebo skutočné (logaritmické) deformácie $\delta_1, \delta_2, \delta_3$. Avšak pri veľkých plastických deformáciách, ktoré sú bežné pri technologických tvárniacich procesoch, sa musia na vyjadrenie intenzity deformácie použiť presné zložky skutočných (logaritmických) deformácií $\delta_1, \delta_2, \delta_3$.
+
+Preto budeme v ďalších matematických vzťahoch uvažovať zložky deformácií $\delta_1, \delta_2, \delta_3$ s tým, že pri malých plastických deformáciách možno namiesto nich písať veličiny $\varepsilon_1, \varepsilon_2, \varepsilon_3$.
+
+Rovinou vektora intenzity deformácie je oktaedrická rovina. V tejto rovine zvierajú priemety hlavných osí pravouhlého súradnicového systému uhly $120^\circ$. Podobne ako sme pri intenzite napätí na tieto osi vynášali priamo hodnoty hlavných normálových napätí, budeme pri intenzite deformácie na tieto osi vynášať priamo hodnoty hlavných lineárnych deformácií $\delta_1, \delta_2, \delta_3$, resp. $\varepsilon_1, \varepsilon_2, \varepsilon_3$. Nesmieme pritom zabudnúť, že súčet týchto veličín sa podľa rovníc [(2.56)](#rov-2-56) a [(2.60)](#rov-2-60) rovná nule. Preto musia mať veličiny $\delta_1, \delta_2, \delta_3$, resp. $\varepsilon_1, \varepsilon_2, \varepsilon_3$ rôzne znamienka.
+
+::: {#obr-36}
+![Obr. 36. Intenzita šmykových deformácií](../obrazky/obr36.png){width=60%}
+:::
+
+V najjednoduchšom prípade homogénnej deformácie je intenzita deformácie stále priamo úmerná veľkosti zložiek hlavných deformácií. Veľkosť intenzity deformácie je v tomto prípade určená dĺžkou úsečky $\overline{OP}$, ktorá znázorňuje túto intenzitu ([obr. 36](#obr-36)). Na jednotlivé osi 1, 2, 3 sa vynášajú úsečky znázorňujúce veľkosť zložiek hlavných deformácií $\varepsilon_1, \varepsilon_2, \varepsilon_3$, popr. $\delta_1, \delta_2, \delta_3$. Poloha vektora intenzity deformácie sa stanoví vo vzťahu k niektorému z priemetov hlavných osí, napríklad uhlom $\omega_\varepsilon$, popr. $\omega_\delta$ vzhľadom na os 1.
+
+Z obrázka vyplýva tento vzťah medzi zložkami deformácií $\varepsilon_1, \varepsilon_2, \varepsilon_3$, popr. $\delta_1, \delta_2, \delta_3$ a intenzitou deformácie $S_\varepsilon$, popr. $S_\delta$:
+
+$$
+\begin{aligned}
+\delta_1 &= S_\delta \cdot \cos\omega_\delta \\
+\delta_2 &= S_\delta \cdot \cos(\omega_\delta - 120^\circ) \\
+\delta_3 &= S_\delta \cdot \cos(\omega_\delta - 240^\circ)
+\end{aligned}
+$$
+
+Toto sú pravouhlé priemety intenzity $S_\varepsilon$, popr. $S_\delta$ do smeru priemetov súradnicových osí.
+
+Ak ich uvažujeme ako zložky deformácií v pravouhlom súradnicovom systéme, možno ich výslednicu, t. j. intenzitu deformácie, vypočítať z tohto vzťahu:
+
+$$
+\begin{aligned}
+\delta_1^2 + \delta_2^2 + \delta_3^2 = {} & S_\delta^2 \cdot \cos^2\omega_\delta + S_\delta^2 \cdot \cos^2(\omega_\delta - 120^\circ) + \\
+& + S_\delta^2 \cdot \cos^2(\omega_\delta - 240^\circ)
+\end{aligned}
+$$
+
+Jeho riešením dostaneme túto rovnicu pre hľadanú intenzitu deformácie:
+
+::: {#rov-2-66}
+$$
+S_\delta = \sqrt{\frac{2}{3}} \cdot \sqrt{\delta_1^2 + \delta_2^2 + \delta_3^2}
+\tag{2.66}
+$$
+:::
+
+Polohu úsečky $\overline{OP}$, ktorej dĺžka určuje veľkosť intenzity deformácie, určíme tak, že z koncových bodov zložiek $\varepsilon_1, \varepsilon_2, \varepsilon_3$, popr. $\delta_1, \delta_2, \delta_3$ vedieme kolmice, ktoré sa musia pretínať v spoločnom koncovom bode úsečky $P$. Poloha je stanovená uhlom $\omega_\varepsilon$, popr. $\omega_\delta$.
+
+Vo všeobecnom prípade však nie je intenzita deformácie úmerná veľkosti zložiek deformácií. V príslušnom diagrame v systéme priemetov súradnicových osí do oktaedrickej roviny nemá priamkový, ale krivkový priebeh ([obr. 37](#obr-37)). Dĺžka príslušnej krivky znázorňuje opäť veľkosť intenzity deformácie, ale poloha jej vektora, dotyčnice k tejto krivke, sa mení. V takomto prípade sa mení okamžitá hodnota intenzity deformácie. Závisí nielen od počiatočného stavu deformácie (bod $O$ v diagrame) a určitého dosiahnutého stavu deformácie (bod $P$), ale aj od jej priebehu.
+
+::: {#obr-37}
+![Obr. 37. Krivkový priebeh intenzity deformácií](../obrazky/obr37.png){width=60%}
+:::
+
+Ak sa stav deformácie určený bodom $P$ zmení na stav určený bodom $P'$, zmení sa veľkosť intenzity deformácie o $\mathrm{d}S_\delta$. Medzi elementárnymi prírastkami zložiek deformácií v smere hlavných osí $\mathrm{d}\delta_1, \mathrm{d}\delta_2, \mathrm{d}\delta_3$ a elementárnym prírastkom intenzity pritom platia tieto vzťahy:
+
+$$
+\begin{aligned}
+\mathrm{d}\delta_1 &= \mathrm{d}S_\delta \cdot \cos\omega_\delta \\
+\mathrm{d}\delta_2 &= \mathrm{d}S_\delta \cdot \cos(\omega_\delta - 120^\circ) \\
+\mathrm{d}\delta_3 &= \mathrm{d}S_\delta \cdot \cos(\omega_\delta - 240^\circ)
+\end{aligned}
+$$
+
+Analogicky k rovnici [(2.66)](#rov-2-66) vychádza z týchto vzťahov pre elementárny prírastok intenzity deformácie rovnica tohto tvaru:
+
+$$
+\mathrm{d}S_\delta = \sqrt{\frac{2}{3}} \cdot \sqrt{\mathrm{d}\delta_1^2 + \mathrm{d}\delta_2^2 + \mathrm{d}\delta_3^2}
+$$
+
+Z tejto rovnice je zrejmé, že na určenie okamžitej intenzity musíme poznať časový priebeh deformácie, t. j. zmenu zložiek $\delta_1, \delta_2, \delta_3$. V zjednodušených prípadoch uvažujeme len počiatočný a konečný stav deformácie a úlohu potom riešime podľa rovnice [(2.66)](#rov-2-66).
+
+Zvláštnym prípadom priestorového stavu deformácie je taký prípad, keď sú, ako napríklad pri skúške ťahom, v dvoch navzájom kolmých smeroch rovnako veľké zúženia. Obdobným prípadom je ťahanie drôtu, rúr a kruhových tyčí v prievlaku. V týchto prípadoch platí:
+
+$$
+\begin{aligned}
+\delta_1 + \delta_2 + \delta_3 &= 0 \\
+\delta_2 &= \delta_3 \\
+\delta_1 &= -2\delta_2 > 0 \\
+\delta_1 &= -2\delta_3 > 0
+\end{aligned}
+$$
+
+::: {#obr-38}
+![Obr. 38. Intenzita deformácie pri rovnomernej deformácii v priečnom smere](../obrazky/obr38.png){width=60%}
+:::
+
+Diagram intenzity deformácie tohto spôsobu tvárnenia je znázornený na [obr. 38](#obr-38). Z rovnice [(2.66)](#rov-2-66) vyplýva:
+
+$$
+S_\delta = \sqrt{\frac{2}{3}} \cdot \sqrt{4\delta_2^2 + \delta_2^2 + \delta_2^2} = 2|\delta_2| = \delta_1
+$$
+
+Uhol $\omega_\delta$ sa pritom rovná nule. To znamená, že intenzita deformácie sa v tomto prípade stotožňuje so smerom najväčšej hlavnej deformácie $\delta_1$ a má jej veľkosť. Napríklad pri ťahaní zodpovedá veličina $\delta_1$ číselnej hodnote prirodzeného logaritmu koeficientu predĺženia.
+
+Iný zvláštny, avšak v technickej praxi častý, je prípad rovinnej deformácie. Keď je napr. $\delta_3 = 0$, je $\delta_1 = -\delta_2$. Z rovnice [(2.66)](#rov-2-66) vychádza veľkosť intenzity
+
+$$
+S_\delta = \sqrt{\frac{2}{3}} \cdot \sqrt{\delta_1^2 + \delta_1^2} = \frac{2}{\sqrt{3}} \cdot \delta_1
+$$
+
+::: {#obr-39}
+![Obr. 39. Intenzita deformácie pri rovinnej (dvojosovej) deformácii](../obrazky/obr39.png){width=60%}
+:::
+
+Grafické riešenie tejto úlohy a stanovenie uhla $\omega_\delta$ je zrejmé z [obr. 39](#obr-39). Napríklad pri valcovaní plechov a pásov bez šírenia, keď ide o prípad rovinnej deformácie, je veličinou $\delta_1$ prirodzený logaritmus koeficientu predĺženia $\lambda$ a $\delta_2$ prirodzený logaritmus koeficientu pechovania $\zeta$.
+
+Podobne ako pri intenzite napätí možno aj pre intenzitu deformácie použiť polárny diagram intenzity deformácie. Tento diagram však predpokladá, že ide o prípady homogénnych deformácií alebo o úseky deformačného procesu, v ktorých možno s homogénnou deformáciou počítať. Zostrojenie polárneho diagramu je odvodené z týchto rovníc:
+
+$$
+\begin{aligned}
+\delta_1 &= S_\delta \cdot \cos\omega_\delta \\
+\delta_2 &= S_\delta \cdot \cos(\omega_\delta - 120^\circ) \\
+\delta_3 &= S_\delta \cdot \cos(\omega_\delta - 240^\circ)
+\end{aligned}
+$$
+
+::: {#obr-40}
+![Obr. 40. Polárny diagram intenzity deformácie](../obrazky/obr40.png){width=50%}
+:::
+
+Samotný diagram je nakreslený na [obr. 40](#obr-40). Vo zvolenom začiatku súradníc $O$ na osi $\delta$ je opísaná kružnica s polomerom, ktorý sa v určitej mierke rovná intenzite deformácie. Body 1, 2, 3 na kružnici určujú zložky deformácie $\delta_1, \delta_2, \delta_3$, pričom spojnica $\overline{O1}$ zviera s osou $\delta$ uhol $\omega_\delta$.
+
+Rovnicu [(2.66)](#rov-2-66) možno ešte upraviť. Výraz $(\delta_1^2 + \delta_2^2 + \delta_3^2)$ sa rovná rozdielu
+
+$$
+(\delta_1 + \delta_2 + \delta_3)^2 - 2(\delta_1\delta_2 + \delta_2\delta_3 + \delta_3\delta_1)
+$$
+
+pričom
+
+$$
+\begin{aligned}
+2(\delta_1\delta_2 + \delta_2\delta_3 + \delta_3\delta_1) = {} & 2(\delta_1^2 + \delta_2^2 + \delta_3^2) - \\
+& - \left[(\delta_1 - \delta_2)^2 + (\delta_2 - \delta_3)^2 + (\delta_3 - \delta_1)^2\right]
+\end{aligned}
+$$
+
+Porovnaním oboch výrazov dostaneme:
+
+$$
+\begin{aligned}
+& (\delta_1 + \delta_2 + \delta_3)^2 - (\delta_1^2 + \delta_2^2 + \delta_3^2) = \\
+& = 2(\delta_1^2 + \delta_2^2 + \delta_3^2) - \left[(\delta_1 - \delta_2)^2 + (\delta_2 - \delta_3)^2 + (\delta_3 - \delta_1)^2\right]
+\end{aligned}
+$$
+
+Po vyčíslení a úprave a s prihliadnutím na to, že súčet $(\delta_1 + \delta_2 + \delta_3) = 0$, dostaneme túto rovnicu:
+
+$$
+3(\delta_1^2 + \delta_2^2 + \delta_3^2) = (\delta_1 - \delta_2)^2 + (\delta_2 - \delta_3)^2 + (\delta_3 - \delta_1)^2
+$$
+
+Ľavá strana tejto rovnice je trojnásobkom výrazu pod odmocninou v rovnici [(2.66)](#rov-2-66). Ak preto dosadíme odvodené vzťahy do rovnice [(2.66)](#rov-2-66), dostaneme po úprave tento vzťah pre intenzitu deformácie:
+
+::: {#rov-2-68}
+$$
+S_\delta = \frac{\sqrt{2}}{3} \cdot \sqrt{(\delta_1 - \delta_2)^2 + (\delta_2 - \delta_3)^2 + (\delta_3 - \delta_1)^2}
+\tag{2.68}
+$$
+:::
+
+Rozdiely v zátvorkách pod odmocninou sú hlavné šmykové deformácie $\gamma_1, \gamma_2, \gamma_3$. Intenzita bude potom vyjadrená aj rovnicou:
+
+::: {#rov-2-69}
+$$
+S_\delta = \frac{\sqrt{2}}{3} \cdot \sqrt{\gamma_1^2 + \gamma_2^2 + \gamma_3^2}
+\tag{2.69}
+$$
+:::
+
+Analogicky k všeobecnému stavu napätosti možno aj pre všeobecný stav deformácie odvodiť rovnicu pre intenzitu deformácie v podobnom vyjadrení, ako je rovnica [(2.23)](#rov-2-23). Rovnica [(2.68)](#rov-2-68) je jej zvláštnym prípadom pre hlavné lineárne deformácie pri $\gamma_{xy} = \gamma_{yz} = \gamma_{zx} = 0$. Všeobecná rovnica má tento tvar:
+
+::: {#rov-2-70}
+$$
+S_\delta = \frac{\sqrt{2}}{3} \cdot \sqrt{(\varepsilon_x - \varepsilon_y)^2 + (\varepsilon_y - \varepsilon_z)^2 + (\varepsilon_z - \varepsilon_x)^2 + \frac{3}{2}(\gamma_{xy}^2 + \gamma_{yz}^2 + \gamma_{zx}^2)}
+\tag{2.70}
+$$
+:::
 
 ## Tenzorové vyjadrenie stavu deformácie {#sec-2-8}
 
 ### Tenzor a deviátor deformácie {#sec-2-8-1}
 
+Všeobecný stav deformácie v ľubovoľnom bode telesa možno vyjadriť súmerným tenzorom deformácie tohto tvaru:
+
+::: {#rov-2-71}
+$$
+T_\varepsilon \equiv \left\|\begin{array}{ccc}
+\varepsilon_x & \dfrac{\gamma_{xy}}{2} & \dfrac{\gamma_{xz}}{2} \\[2ex]
+\dfrac{\gamma_{yx}}{2} & \varepsilon_y & \dfrac{\gamma_{yz}}{2} \\[2ex]
+\dfrac{\gamma_{zx}}{2} & \dfrac{\gamma_{zy}}{2} & \varepsilon_z
+\end{array}\right\|
+\tag{2.71}
+$$
+:::
+
+V tomto tenzore predstavujú stĺpce deformácie v smere súradnicových osí a riadky deformácie v súradnicových rovinách. Vzhľadom na analógiu so spôsobom vyjadrenia stavu napätosti možno stav deformácie vyjadriť aj v systéme hlavných ortogonálnych osí tenzorom hlavných deformácií:
+
+::: {#rov-2-72}
+$$
+T_\varepsilon \equiv \left\|\begin{array}{ccc}
+\varepsilon_1 & 0 & 0 \\
+0 & \varepsilon_2 & 0 \\
+0 & 0 & \varepsilon_3
+\end{array}\right\|
+\tag{2.72}
+$$
+:::
+
+Geometrickým obrazom tohto tenzora sú schémy hlavných lineárnych deformácií.
+
+Tenzor je súčtom guľového tenzora a deviátora. Guľový tenzor deformácie by mal byť zostavený zo stredných zložiek lineárnych deformácií, t. j. lineárnych deformácií v oktaedrickej rovine. Avšak pri plastických deformáciách sa súčet zložiek $\varepsilon_1, \varepsilon_2, \varepsilon_3$ rovná nule (pri pružných deformáciách je rozdielny od nuly). Preto sa aj príslušná stredná, t. j. oktaedrická lineárna deformácia bude rovnať nule:
+
+$$
+\varepsilon \equiv \varepsilon_8 = \frac{\varepsilon_1 + \varepsilon_2 + \varepsilon_3}{3} = 0
+$$
+
+Z uvedených dôvodov sa pri plastických deformáciách guľový tenzor rovná nule a stav deformácie určuje deviátor deformácií. V deviátore sa vyskytujú redukované zložky veličín, v deviátore deformácií sú to redukované zložky lineárnych deformácií:
+
+$$
+\begin{aligned}
+e_x &= \varepsilon_x - \varepsilon = \varepsilon_x \\
+e_y &= \varepsilon_y - \varepsilon = \varepsilon_y \\
+e_z &= \varepsilon_z - \varepsilon = \varepsilon_z
+\end{aligned}
+$$
+
+resp. pri hlavných pomerných lineárnych deformáciách:
+
+$$
+\begin{aligned}
+e_1 &= \varepsilon_1 \\
+e_2 &= \varepsilon_2 \\
+e_3 &= \varepsilon_3
+\end{aligned}
+$$
+
+Veličiny $e_1, e_2, e_3$ sú už skôr uvedené redukované predĺženia alebo vo všeobecnom poňatí redukované hlavné lineárne deformácie.
+
+Keďže tenzorové vyjadrenie všeobecného stavu deformácie je zhodné s tenzorovým vyjadrením napätosti, bude zhodný aj výpočet hlavných lineárnych deformácií $\varepsilon_1, \varepsilon_2, \varepsilon_3$. Vypočítajú sa ako korene kubickej rovnice, ktorej determinant má tvar:
+
+$$
+\left|\begin{array}{ccc}
+(\varepsilon_x - \varepsilon) & \dfrac{\gamma_{xy}}{2} & \dfrac{\gamma_{xz}}{2} \\[2ex]
+\dfrac{\gamma_{yx}}{2} & (\varepsilon_y - \varepsilon) & \dfrac{\gamma_{yz}}{2} \\[2ex]
+\dfrac{\gamma_{zx}}{2} & \dfrac{\gamma_{zy}}{2} & (\varepsilon_z - \varepsilon)
+\end{array}\right| = 0
+$$
+
+Vyčíslením tohto determinantu dostaneme túto rovnicu tretieho stupňa:
+
+$$
+-\varepsilon^3 + \Delta_1 \cdot \varepsilon^2 - \Delta_2 \cdot \varepsilon + \Delta_3 = 0
+$$
+
+v ktorej $\Delta_1, \Delta_2, \Delta_3$ sú lineárny, kvadratický a kubický invariant.
+
+1\. Lineárny invariant deformácie, analogický k lineárnemu invariantu napätosti podľa rovníc [(2.8)](#rov-2-8) a [(2.9)](#rov-2-9):
+
+$$
+\Delta_1 = \varepsilon_x + \varepsilon_y + \varepsilon_z = \varepsilon_1 + \varepsilon_2 + \varepsilon_3 = 0
+$$
+
+Nulová hodnota lineárneho invariantu je dôsledkom toho, že sa pri plastickej deformácii veľkosť tvárneného objemu nemení.
+
+2\. Kvadratický invariant deformácie, opäť analogický k rovnakému invariantu napätosti, má tento tvar:
+
+$$
+\begin{aligned}
+\Delta_2 &= \varepsilon_x\varepsilon_y + \varepsilon_y\varepsilon_z + \varepsilon_z\varepsilon_x - \frac{1}{4}\left(\gamma_{xy}^2 + \gamma_{yz}^2 + \gamma_{zx}^2\right) = \\
+&= \varepsilon_1\varepsilon_2 + \varepsilon_2\varepsilon_3 + \varepsilon_3\varepsilon_1
+\end{aligned}
+$$
+
+3\. Kubický invariant deformácie sa dá vyjadriť determinantom
+
+$$
+\Delta_3 = \left|\begin{array}{ccc}
+\varepsilon_x & \dfrac{\gamma_{xy}}{2} & \dfrac{\gamma_{xz}}{2} \\[2ex]
+\dfrac{\gamma_{yx}}{2} & \varepsilon_y & \dfrac{\gamma_{yz}}{2} \\[2ex]
+\dfrac{\gamma_{zx}}{2} & \dfrac{\gamma_{zy}}{2} & \varepsilon_z
+\end{array}\right|
+$$
+
+ktorého vyčíslením dostaneme rovnicu:
+
+$$
+\begin{aligned}
+\Delta_3 = {} & \varepsilon_x \cdot \varepsilon_y \cdot \varepsilon_z + \frac{1}{4}\gamma_{xy} \cdot \gamma_{yz} \cdot \gamma_{zx} - \\
+& - \frac{1}{4}\left(\varepsilon_x \cdot \gamma_{yz}^2 + \varepsilon_y \cdot \gamma_{zx}^2 + \varepsilon_z \cdot \gamma_{xy}^2\right)
+\end{aligned}
+$$
+
+Ak je stav deformácie určený hlavnými lineárnymi deformáciami, rovná sa kubický invariant súčinu týchto deformácií:
+
+$$
+\Delta_3 = \varepsilon_1 \cdot \varepsilon_2 \cdot \varepsilon_3
+$$
+
 ### Geometrické znázornenie tenzorov lineárnych deformácií {#sec-2-8-2}
 
+Priebeh lineárnych deformácií pri plastickom tvárnení, t. j. predlžovanie alebo skracovanie lineárnych rozmerov, znázorňujeme schémami deformácií. Je to vlastne geometrické znázornenie tenzorov hlavných lineárnych deformácií podľa výrazu [(2.72)](#rov-2-72). Treba však mať na mysli, že objem telesa sa nemení. Z deviatich matematicky možných kombinácií (ak sa uvažujú aj nulové hodnoty zložiek $\varepsilon_1, \varepsilon_2, \varepsilon_3$) sa preto musia vylúčiť kombinácie, keď majú zložky $\varepsilon_1, \varepsilon_2, \varepsilon_3$ rovnaké znamienka plus alebo mínus. To platí aj pre prípad, že má jedna zložka nulovú hodnotu. Tým sa počet možných reálnych kombinácií zníži na tri. Ak označíme schémy deformácie $D$, sú pri technologických tvárniacich procesoch možné len tieto kombinácie:
+
+1\. Kombinácia ťahových deformácií, t. j. predĺženia v dvoch smeroch, a tlakovej deformácie, t. j. skrátenia v treťom smere. Túto kombináciu označíme $D(+, +, -)$.
+
+2\. Kombinácia ťahovej deformácie, t. j. predĺženia v jednom smere, a tlakových deformácií, t. j. skrátenia v dvoch smeroch. Túto kombináciu označíme $D(-, -, +)$.
+
+3\. Kombinácia ťahovej deformácie, t. j. predĺženia v jednom smere, tlakovej deformácie, t. j. skrátenia v druhom smere, a nulovej deformácie v treťom smere. Túto kombináciu označíme $D(0, +, -)$.
+
+Nemôžu existovať kombinácie $D(+, +, +)$, $D(-, -, -)$, $D(+, +, 0)$, $D(-, -, 0)$, $D(+, 0, 0)$, $D(-, 0, 0)$.
+
+::: {#obr-41}
+![Obr. 41. Schémy deformácií](../obrazky/obr41.png){width=60%}
+:::
+
+Na [obrázku 41](#obr-41) sú naznačené možné schémy deformácií spolu s príkladmi príslušných zmien tvaru telesa. Technologické tvárniace procesy sa väčšinou vyznačujú tým, že lineárne deformácie prebiehajú v troch navzájom kolmých smeroch. Je to priestorová (trojosová) deformácia. V niektorých špeciálnych prípadoch nastáva deformácia len v dvoch smeroch. Sú to prípady rovinnej (dvojosovej) deformácie, napríklad pri valcovaní plechov a širokých pásov bez šírenia.
+
 #### Mechanická schéma deformácií {#sec-2-8-2-1}
+
+Skúmanie otázok tvárnenia kovov vyžaduje skúmanie vzájomnej súvislosti stavu napätosti a stavu deformácie. Preto sa k schémam hlavných napätí, ktoré kvalitatívne vyjadrujú napätosť v bode telesa, pričleňujú schémy hlavných deformácií, ktoré znázorňujú priebeh deformácie v tomto bode. Súhrn oboch schém sa nazýva mechanická schéma deformácií. Keďže je možných deväť schém napätí a tri schémy deformácií, vyplýva z toho 27 možných mechanických schém deformácií. Vzhľadom na obmedzenejší počet schém hlavných napätí pri technologických tvárniacich procesoch sa však pri týchto procesoch neuplatňuje ani všetkých 27 možných mechanických schém deformácií.
+
+Deformačné procesy, ktoré majú tú istú mechanickú schému deformácií, môžeme ešte triediť podľa veľkosti charakteristík mechanických schém. Tieto charakteristiky sa vzťahujú na schému napätosti a deformácie a vyjadrujú ich charakteristické znaky. Sú to:
+
+**1. Ukazovateľ najväčšej hlavnej deformácie**
+
+Tento ukazovateľ určuje, v ktorom smere prebieha najväčšia hlavná deformácia a aké má znamienko. Tak napríklad pri valcovaní určuje charakter tvárniaceho procesu predlžovanie vývalku v smere valcovania, pri kovaní zasa pechovanie materiálu v smere jeho výšky (hrúbky) a pod.
+
+**2. Ukazovateľ deformačného odporu**
+
+V kapitole o intenzite napätí ([kap. 2.3.3](#sec-2-3-3)) sa už uviedlo, že meradlom veľkosti deformačného odporu je intenzita tangenciálnych napätí $S_\sigma$. Táto intenzita predstavuje výsledné napätie v bode telesa, ktoré prekoná deformačný odpor na sklzových rovinách kryštálových zŕn a tým vyvolá plastický stav kovu. Ako ukazovateľ deformačného odporu sa volí pomer intenzity napätí k absolútne najväčšiemu normálovému napätiu $\sigma_{\max}$ alebo ešte lepšie druhá mocnina tohto pomeru:
+
+$$
+\varkappa = \left(\frac{S_\sigma}{\sigma_{\max}}\right)^2 = \frac{(\sigma_1 - \sigma_2)^2 + (\sigma_2 - \sigma_3)^2 + (\sigma_3 - \sigma_1)^2}{2\sigma_{\max}^2}
+$$
+
+Podľa tohto spôsobu vyjadrenia má tento ukazovateľ vždy kladnú hodnotu. Čím má väčšiu číselnú hodnotu, tým je pri určitej schéme hlavných napätí menší odpor materiálu proti plastickej deformácii. Vyplýva to z toho, že pri určitej veľkosti $\sigma_{\max}$, ale pri väčšej hodnote $S_\sigma$, vznikne plastická deformácia skôr.
+
+**3. Ukazovateľ vplyvu tlakových napätí**
+
+Prevažujúce tlakové napätia v schémach napätí majú priaznivý vplyv na plastické vlastnosti kovov. Ak prevažujú tlakové napätia, možno kovy tvárniť s väčšími stupňami deformácie bez nebezpečenstva, že sa poruší súdržnosť materiálu. Prevažujúce tlakové napätia umožňujú tvárniť aj kovy so zhoršenými plastickými vlastnosťami. Príkladom týchto priaznivých vplyvov na tvárniteľnosť kovov je kovanie v zápustkách, valcovanie v uzavretých kalibroch a pretláčanie v uzavretej prietlačnici.
+
+Na posúdenie tohto vplyvu je vhodné používať pomer medzi hodnotou normálového oktaedrického napätia $\sigma_8$, ktoré, ako vieme, vyjadruje veľkosť hydrostatického tlaku, a absolútne najväčším hlavným napätím $\sigma_{\max}$:
+
+$$
+\alpha_\sigma = \frac{\sigma_1 + \sigma_2 + \sigma_3}{3|\sigma_{\max}|} = \frac{\sigma_8}{|\sigma_{\max}|}
+$$
+
+Do tohto vzorca dosadzujeme $\sigma_8$ aj so zreteľom na znamienko. Preto môže mať tento ukazovateľ kladnú i zápornú hodnotu. Ak má kladnú hodnotu, svedčí to o ťahovom účinku oktaedrického normálového napätia, ak má zápornú hodnotu, uplatňuje sa oktaedrické normálové napätie ako tlak, čo je pre plastické vlastnosti výhodné.
 
 ## Rýchlosť deformácie pri plastických deformáciách {#sec-2-9}
 
 ### Objasnenie pojmu rýchlosti deformácie {#sec-2-9-1}
 
+Zmeny tvaru telesa pri plastických deformáciách majú za následok, že medzi jednotlivými časticami tvárneného materiálu nastáva relatívny pohyb. Tento relatívny pohyb je nutný, aby sa tvar telesa zmenil. Rýchlosť relatívneho pohybu častíc materiálu sa označuje ako rýchlosť deformácie alebo aj deformačná rýchlosť. Všeobecne sa nemôže zamieňať s rýchlosťou účinku sily, ktorá deformáciu vyvolala, t. j. s rýchlosťou pohybu nástroja. Keby sa všetky častice materiálu vystaveného účinku nástroja pohybovali v tvárnenom objeme rovnakou rýchlosťou ako nástroj, tvar telesa by sa nezmenil.
+
+Na základe uvedenej definície rýchlosti deformácie možno odvodiť jej matematické vyjadrenie. Uvažujme dve elementárne častice materiálu s malou vzdialenosťou $l$, ktorá sa v malom časovom úseku $\mathrm{d}t$ predĺži alebo skráti o veľmi malú hodnotu $\mathrm{d}l$. Takáto deformácia je homogénna a určuje ju elementárna pomerná zmena lineárnej deformácie $\frac{\mathrm{d}l}{l}$. Aby táto zmena vzdialenosti nastala, musí byť medzi oboma uvažovanými bodmi určitý rozdiel ich vzájomnej rýchlosti $\mathrm{d}v$. Rýchlosť deformácie $c$ pri predĺžení alebo skrátení vzdialenosti o nekonečne malý úsek $\mathrm{d}l$ sa stanoví ako pomer elementárnej zmeny rýchlosti $\mathrm{d}v$ pripadajúcej na jednotku vzdialenosti $l$:
+
+$$
+c = \frac{\mathrm{d}v}{l}
+$$
+
+Relatívna rýchlosť $v$ sa rovná podielu
+
+$$
+v = \frac{\mathrm{d}l}{\mathrm{d}t}
+$$
+
+Porovnaním oboch výrazov dostaneme tento vzťah na vyjadrenie rýchlosti deformácie pri nekonečne malej lineárnej deformácii v smere $l$:
+
+::: {#rov-2-73}
+$$
+c = \mathrm{d}\left(\frac{\mathrm{d}l}{\mathrm{d}t}\right) \cdot \frac{1}{l} = \frac{\mathrm{d}}{\mathrm{d}t}\left(\frac{\mathrm{d}l}{l}\right) = \frac{\mathrm{d}\varepsilon}{\mathrm{d}t}
+\tag{2.73}
+$$
+:::
+
+Z odvodeného vzťahu vyplýva, že deformačná rýchlosť sa matematicky vyjadrí ako prvá derivácia pomernej lineárnej deformácie podľa času.
+
+Z rovnice [(2.73)](#rov-2-73) vyplýva aj rozmer deformačnej rýchlosti. Ak označíme rozmer času $T$, je rozmer deformačnej rýchlosti:
+
+$$
+[c] = T^{-1}, \text{ resp. } \% \cdot T^{-1}
+$$
+
+napr. $\% \cdot \mathrm{s}^{-1}$. Naproti tomu rýchlosť účinku deformačnej sily (rýchlosť nástroja) má rozmer $L \cdot T^{-1}$. V tom sa obe rýchlosti líšia.
+
+Význam deformačnej rýchlosti možno objasniť na príklade predlžovania skúšobnej tyče pri skúške ťahom. V počiatočnom období pokusu je deformácia rozdelená rovnomerne po celej dĺžke skúšobnej tyče. Je to homogénna deformácia. Rýchlosť pohybu častíc v jednotlivých priečnych rezoch sa rovnomerne zväčšuje od prierezu v mieste pevného upnutia skúšobnej tyče k zaťaženému koncu ([obr. 42](#obr-42)). Preto je rýchlosť $v$ lineárnou funkciou dĺžky $L$. Na konci skúšobnej tyče dosahuje hodnotu $v_m$, zhodnú s rýchlosťou pohybu upínacej hlavy. V tomto období pokusu je rýchlosť deformácie medzi dvoma susednými rezmi tyče, vzdialenými od seba o mieru $l$:
+
+$$
+c = \frac{\mathrm{d}v}{l} = \operatorname{tg}\alpha = \text{konšt.}
+$$
+
+::: {#obr-42}
+![Obr. 42. Rozdelenie rýchlosti po dĺžke skúšobnej tyče (prvé štádium homogénnej deformácie)](../obrazky/obr42.png){width=50%}
+:::
+
+V ďalšom období pokusu, keď nastalo miestne zužovanie tyče, sa deformácia obmedzuje len na miesto, kde sa tvorí krčok. Dĺžka tyče $L$ má tri úseky I, II, III s rôznym priebehom deformácie ([obr. 43](#obr-43)). Úsek I pri pevnej upínacej hlave sa nedeformuje, $v = 0$. Úsek III pri druhej, pohybujúcej sa upínacej hlave sa síce nedeformuje, ale pohybuje sa konštantnou rýchlosťou $v_m$, akou sa pohybuje táto hlava. Deformácia je obmedzená na úsek II.
+
+::: {#obr-43}
+![Obr. 43. Rozdelenie rýchlosti po dĺžke skúšobnej tyče (druhé štádium nehomogénnej deformácie)](../obrazky/obr43.png){width=55%}
+:::
+
+V častiach I a III je rýchlosť deformácie nulová:
+
+$$
+c_{\mathrm{I}} = c_{\mathrm{III}} = \frac{\mathrm{d}v}{l} = 0
+$$
+
+V časti II je rýchlosť deformácie premenlivá, rovná sa podielu $\mathrm{d}v : l$, pričom jej maximum zodpovedá inflexnému bodu, v ktorom má dotyčnica uhol $\beta$:
+
+$$
+c_{\max} = \frac{\mathrm{d}v}{l} = \operatorname{tg}\beta
+$$
+
+Podľa obrázka sa rýchlosť $c_{\mathrm{II}}$ mení od nulovej hodnoty na začiatku krčka do $c_{\max}$ uprostred a opäť k nulovej hodnote na konci krčka.
+
+Pri pechovaní na pevnej kovadline možno uvažovať pomernú hodnotu rýchlosti kovadliny $v$ vzhľadom na okamžitú výšku $h$ pechovaného materiálu, ktorá udáva okamžitú vzdialenosť oboch kovadlín. Okamžitá rýchlosť deformácie v smere pechovania, ktorý sa zhoduje so smerom pohybu kovadliny, je potom vyjadrená vzťahom
+
+$$
+c = \frac{v}{h}
+$$
+
+Takto sa určuje rýchlosť deformácie pri pechovacích skúškach, ktorými sa zisťuje závislosť deformačného odporu materiálu od rýchlosti deformácie. Táto rýchlosť sa stanoví v percentách za sekundu.
+
 ### Zložky rýchlosti deformácie {#sec-2-9-2}
+
+Absolútna rýchlosť pohybu častíc tvárneného materiálu je funkciou súradníc a času, $v = f(x, y, z, t)$. Avšak v určitom zvolenom časovom okamihu je táto rýchlosť len funkciou súradníc, $v = \varphi(x, y, z)$. Vektor absolútnej rýchlosti častice možno rozložiť na zložky v smere súradnicových osí. Každá z týchto zložiek je funkciou súradníc:
+
+::: {#rov-2-74}
+$$
+\left.\begin{aligned}
+v_x &= \varphi_1(x, y, z) \\
+v_y &= \varphi_2(x, y, z) \\
+v_z &= \varphi_3(x, y, z)
+\end{aligned}\right\}
+\tag{2.74}
+$$
+:::
+
+Pohyb častíc je všeobecne krivočiary. Preto bude mať vektor rýchlosti tohto všeobecného pohybu zložky rýchlosti posuvného a zložky rýchlosti otáčavého pohybu. Zložky rýchlosti posuvného pohybu zodpovedajú lineárnym a zložky rýchlosti otáčavého pohybu šmykovým deformáciám. Zložky rýchlosti deformácie oboch druhov pohybu možno vyjadriť parciálnymi diferenciálmi rýchlostí z rovníc [(2.74)](#rov-2-74).
+
+Zložky deformačnej rýchlosti lineárnej deformácie v smeroch súradnicových osí $X, Y, Z$:
+
+::: {#rov-2-75}
+$$
+\left.\begin{aligned}
+c_x &= \frac{\partial v_x}{\partial x} \\
+c_y &= \frac{\partial v_y}{\partial y} \\
+c_z &= \frac{\partial v_z}{\partial z}
+\end{aligned}\right\}
+\tag{2.75}
+$$
+:::
+
+Zložky deformačnej rýchlosti šmykovej deformácie v súradnicových rovinách $XY, YZ, ZX$:
+
+::: {#rov-2-76}
+$$
+\left.\begin{aligned}
+u_{xy} &= \frac{\partial v_x}{\partial y} + \frac{\partial v_y}{\partial x} \\
+u_{yz} &= \frac{\partial v_y}{\partial z} + \frac{\partial v_z}{\partial y} \\
+u_{zx} &= \frac{\partial v_z}{\partial x} + \frac{\partial v_x}{\partial z}
+\end{aligned}\right\}
+\tag{2.76}
+$$
+:::
+
+Všeobecne preto možno podľa rovníc [(2.75)](#rov-2-75) a [(2.76)](#rov-2-76) vyjadriť stav rýchlosti deformácie (stav deformačnej rýchlosti) tromi zložkami rýchlosti lineárnej deformácie $c_x, c_y, c_z$ a šiestimi zložkami rýchlosti šmykovej deformácie $|u_{xy}| = |u_{yx}|$; $|u_{yz}| = |u_{zy}|$; $|u_{zx}| = |u_{xz}|$. Všetky tieto zložky rýchlosti deformácie možno napísať v homogénnom tvare súmerného tenzora deformačnej rýchlosti:
+
+::: {#rov-2-77}
+$$
+T_c \equiv \left\|\begin{array}{ccc}
+c_x & \dfrac{u_{xy}}{2} & \dfrac{u_{xz}}{2} \\[2ex]
+\dfrac{u_{yx}}{2} & c_y & \dfrac{u_{yz}}{2} \\[2ex]
+\dfrac{u_{zx}}{2} & \dfrac{u_{zy}}{2} & c_z
+\end{array}\right\|
+\tag{2.77}
+$$
+:::
+
+Stĺpce tohto tenzora predstavujú vektory zložiek deformačnej rýchlosti v smeroch súradnicových osí a riadky vyjadrujú vektory zložiek tejto rýchlosti v súradnicových rovinách. Pri transformácii súradnicových osí do hlavných smerov odpadnú v príslušných súradnicových rovinách šmykové deformácie. Stav rýchlosti deformácie možno potom vyjadriť pomocou hlavných posuvných rýchlostí deformácie $c_1, c_2, c_3$, teda iba zložiek rýchlosti lineárnych deformácií v smere hlavných osí. Tenzor [(2.77)](#rov-2-77) bude mať potom tento tvar:
+
+$$
+T_c \equiv \left\|\begin{array}{ccc}
+c_1 & 0 & 0 \\
+0 & c_2 & 0 \\
+0 & 0 & c_3
+\end{array}\right\|
+$$
+
+Je to tenzor hlavných rýchlostí deformácie.
+
+Z analógie s tenzorom napätia a deformácie možno tenzor deformačnej rýchlosti považovať za súčet guľového tenzora a deviátora:
+
+$$
+T_c = T_0 + D_c
+$$
+
+pričom guľový tenzor je súčinom skalárnej veličiny $c$ strednej deformačnej rýchlosti a jednotkového tenzora tejto rýchlosti, ktorý predstavuje vektor. Predchádzajúca rovnica bude mať potom tento tvar:
+
+$$
+T_c = c \cdot T_1 + D_c
+$$
+
+Strednou deformačnou rýchlosťou je pritom rýchlosť deformácie na oktaedrickej rovine. Je to teda oktaedrická deformačná rýchlosť.
 
 #### Stredná deformačná rýchlosť {#sec-2-9-2-1}
 
+Z rovnakého spôsobu tenzorového vyjadrenia deformačných rýchlostí a tenzorov napätí a deformácií vyplýva, že hlavné posuvné rýchlosti $c_1, c_2, c_3$ sa dajú vypočítať ako korene kubickej rovnice, ktorej determinant má tento tvar:
+
+$$
+\left|\begin{array}{ccc}
+(c_x - c) & \dfrac{u_{xy}}{2} & \dfrac{u_{xz}}{2} \\[2ex]
+\dfrac{u_{yx}}{2} & (c_y - c) & \dfrac{u_{yz}}{2} \\[2ex]
+\dfrac{u_{zx}}{2} & \dfrac{u_{zy}}{2} & (c_z - c)
+\end{array}\right| = 0
+$$
+
+v ktorom $c \equiv c_8$ je stredná (oktaedrická) deformačná rýchlosť. Vyčíslením tohto determinantu dostaneme rovnicu:
+
+$$
+-c^3 + \Delta_1 \cdot c^2 - \Delta_2 \cdot c + \Delta_3 = 0
+$$
+
+Koeficienty pri neznámej $c$ sú invariantné veličiny.
+
+Lineárny invariant má túto hodnotu:
+
+$$
+\Delta_1 = c_x + c_y + c_z = c_1 + c_2 + c_3 = 3 \cdot c
+$$
+
+Stredná deformačná rýchlosť sa potom rovná veličine
+
+$$
+c = \frac{c_x + c_y + c_z}{3} = \frac{c_1 + c_2 + c_3}{3}
+$$
+
+Pri pružných deformáciách, keď je stredná (oktaedrická) pomerná lineárna deformácia rozdielna od nuly, je rozdielna od nuly aj jej príslušná stredná posuvná deformačná rýchlosť. Avšak pri plastických deformáciách, keď sa z dôvodu stálosti objemu oktaedrická deformácia rovná nule, musí sa rovnať nule aj stredná posuvná deformačná rýchlosť:
+
+$$
+3c = c_x + c_y + c_z = c_1 + c_2 + c_3 = 0
+$$
+
+Preto sa v uvedenej kubickej rovnici invariantný koeficient $\Delta_1$ rovná nule a rovnica má potom tvar:
+
+$$
+-c^3 - \Delta_2 \cdot c + \Delta_3 = 0
+$$
+
 #### Intenzita rýchlostí deformácie {#sec-2-9-2-2}
+
+Druhý invariantný koeficient $\Delta_2$ charakterizuje intenzitu rýchlosti deformácie. Ide o intenzitu rýchlosti deformácií v oktaedrickej rovine, čo je intenzita rýchlosti šmykových deformácií. Možno ju vyjadriť podobnými výrazmi ako intenzitu deformácií. Vo všeobecnom prípade, keď treba okrem posuvných rýchlostí lineárnych deformácií uvažovať aj rýchlosti šmykových deformácií, bude mať rovnica pre intenzitu rýchlosti deformácie tvar podobný rovnici [(2.70)](#rov-2-70):
+
+::: {#rov-2-80}
+$$
+S_c = \frac{\sqrt{2}}{3} \cdot \sqrt{(c_x - c_y)^2 + (c_y - c_z)^2 + (c_z - c_x)^2 + \frac{3}{2}(u_{xy}^2 + u_{yz}^2 + u_{zx}^2)}
+\tag{2.80}
+$$
+:::
+
+Ak je stav rýchlosti deformácie určený hlavnými zložkami rýchlosti deformácie, odpadnú zložky rýchlosti šmykových deformácií a rovnica bude mať tento tvar:
+
+::: {#rov-2-81}
+$$
+S_c = \frac{\sqrt{2}}{3} \cdot \sqrt{(c_1 - c_2)^2 + (c_2 - c_3)^2 + (c_3 - c_1)^2}
+\tag{2.81}
+$$
+:::
+
+Túto rovnicu môžeme upraviť na tvar obdobný rovnici [(2.66)](#rov-2-66) pre intenzitu deformácie, pretože aj pre rýchlosti lineárnych deformácií, t. j. pre posuvné deformačné rýchlosti, platí, že sa ich súčet rovná nule:
+
+$$
+c_1 + c_2 + c_3 = 0
+$$
+
+Za tejto podmienky možno intenzitu rýchlosti deformácie vyjadriť aj rovnicou:
+
+$$
+S_c = \sqrt{\frac{2}{3}} \cdot \sqrt{c_1^2 + c_2^2 + c_3^2}
+$$
+
+Z rovnakých tvarov rovníc pre intenzitu rýchlosti deformácie a intenzitu deformácie vyplýva, že intenzitu rýchlosti deformácie možno stanoviť graficky rovnakým spôsobom ako intenzitu deformácie. Možno použiť aj polárny diagram.
 
 ## Vzťahy medzi napätiami a deformáciami {#sec-2-10}
 
+Pri riešení úloh plastického tvárnenia treba skúmať vzájomný vzťah napätia a deformácie, prípadne aj rýchlosti deformácie. Možno pritom rozoznávať tieto prípady:
+
+a) Prípady pružno-plastických deformácií, ktoré sa vyznačujú tým, že v uvažovanom objeme telesa sú časti vystavené plastickej deformácii a časti vystavené pružnej deformácii. Plastické deformácie môžu byť pritom len malé, popr. veľmi malé, takže možno uvažovať stav homogénnej plastickej deformácie. Môžu však byť aj veľké, a potom treba počítať so skutočnými (logaritmickými) deformáciami.
+
+Prípady pružno-plastických deformácií sú v technickej praxi veľmi časté. Vyskytujú sa napríklad pri ohýbaní plechov, pásov a profilov, pri výrobe tenkostenných profilov na profilovacích strojoch a ohraňovacích lisoch, na rozhraní tvárneného a netvárneného objemu pri valcovaní za studena a pri iných tvárniacich procesoch.
+
+b) Prípady veľkých plastických deformácií pri najrôznejších technologických tvárniacich procesoch za tepla i za studena, keď ide všeobecne o nehomogénne deformácie. V mnohých prípadoch však možno dostatočne presne aplikovať zákonitosti homogénnych deformácií, čím sa riešenie úlohy zjednodušuje. Ďalším predpokladom, ktorý umožňuje matematické riešenie vzťahov medzi napätiami a deformáciami, je predpoklad monotónnosti priebehu deformácie pri celom tvárniacom procese alebo v jeho čiastkových časových úsekoch.
+
 ### Malé pružno-plastické deformácie {#sec-2-10-1}
+
+V tých častiach objemu telesa, ktoré sa deformujú len pružne, platia pri predpoklade izotropnej látky vzťahy medzi zložkami lineárnych deformácií a zložkami normálových napätí, vyplývajúce z Hookovho zákona:
+
+$$
+\begin{aligned}
+\varepsilon_x &= \frac{1}{E}\left(\sigma_x - \frac{\sigma_y + \sigma_z}{m}\right) \\
+\varepsilon_y &= \frac{1}{E}\left(\sigma_y - \frac{\sigma_z + \sigma_x}{m}\right) \\
+\varepsilon_z &= \frac{1}{E}\left(\sigma_z - \frac{\sigma_x + \sigma_y}{m}\right)
+\end{aligned}
+$$
+
+V týchto vzťahoch je $m$ Poissonova konštanta vyjadrujúca vzájomný vzťah medzi pozdĺžnou a priečnou deformáciou.
+
+Vzťahy medzi zložkami šmykových deformácií a príslušnými zložkami tangenciálnych napätí vyjadrujú tieto rovnice:
+
+$$
+\gamma_{xy} = \frac{\tau_{xy}}{G}; \quad \gamma_{yz} = \frac{\tau_{yz}}{G}; \quad \gamma_{zx} = \frac{\tau_{zx}}{G}
+$$
+
+Medzi modulom pružnosti v šmyku $G$ a v ťahu (tlaku) $E$ je závislosť:
+
+$$
+G = \frac{m}{2(m + 1)} \cdot E
+$$
+
+Ďalej je známe, že pri platnosti Hookovho zákona platia medzi deformáciami a napätiami ešte tieto vzťahy, ktoré možno odvodiť z uvedených rovníc:
+
+::: {#rov-2-83}
+$$
+\varepsilon_x + \varepsilon_y + \varepsilon_z = \frac{m - 2}{m} \cdot \frac{1}{E}(\sigma_x + \sigma_y + \sigma_z)
+\tag{2.83}
+$$
+:::
+
+Tenzorový spôsob znázornenia stavu deformácie, analogický k tenzorom stavu napätosti, ukazuje, že pre priestorový stav deformácie možno takisto použiť Mohrove kružnice, avšak len pri plastických deformáciách a s tým obmedzením, aby sa zachovala podmienka:
+
+$$
+\varepsilon_x + \varepsilon_y + \varepsilon_z = \varepsilon_1 + \varepsilon_2 + \varepsilon_3 = 0
+$$
+
+::: {#obr-44}
+![Obr. 44. Diagramy stavu napätosti a deformácie](../obrazky/obr44.png){width=75%}
+:::
+
+Táto podmienka obmedzuje znamienka a veľkosť jednotlivých zložiek deformácie. Ak zložky pomerných lineárnych deformácií $\varepsilon_x, \varepsilon_y, \varepsilon_z$, resp. $\varepsilon_1, \varepsilon_2, \varepsilon_3$ ležia v smere zložiek normálových napätí $\sigma_x, \sigma_y, \sigma_z$, resp. $\sigma_1, \sigma_2, \sigma_3$ a sú úmerné týmto napätiam, je Mohrov diagram deformácií podobný diagramu napätí ([obr. 44](#obr-44)). To znamená, že absolútne veľkosti úsečiek, ktoré určujú rozdiely $(\sigma_x - \sigma_y)$, $(\sigma_y - \sigma_z)$ a $(\sigma_z - \sigma_x)$, resp. $(\sigma_1 - \sigma_2)$, $(\sigma_2 - \sigma_3)$, $(\sigma_3 - \sigma_1)$, sú úmerné absolútnym veľkostiam úsečiek $(\varepsilon_x - \varepsilon_y)$, $(\varepsilon_y - \varepsilon_z)$, $(\varepsilon_z - \varepsilon_x)$, resp. $(\varepsilon_1 - \varepsilon_2)$, $(\varepsilon_2 - \varepsilon_3)$, $(\varepsilon_3 - \varepsilon_1)$.
+
+Z toho vyplýva vzťah:
+
+$$
+\begin{aligned}
+& (\varepsilon_x - \varepsilon_y) : (\varepsilon_y - \varepsilon_z) : (\varepsilon_z - \varepsilon_x) = \\
+& = (\sigma_x - \sigma_y) : (\sigma_y - \sigma_z) : (\sigma_z - \sigma_x)
+\end{aligned}
+$$
+
+Z tohto vzťahu potom vyplýva
+
+::: {#rov-2-84}
+$$
+\begin{aligned}
+& \frac{\varepsilon_x - \varepsilon_y}{\sigma_x - \sigma_y} = \frac{\varepsilon_y - \varepsilon_z}{\sigma_y - \sigma_z} = \frac{\varepsilon_z - \varepsilon_x}{\sigma_z - \sigma_x} = \frac{\varepsilon_1 - \varepsilon_2}{\sigma_1 - \sigma_2} = \\
+& = \frac{\varepsilon_2 - \varepsilon_3}{\sigma_2 - \sigma_3} = \frac{\varepsilon_3 - \varepsilon_1}{\sigma_3 - \sigma_1} = \text{konšt.}
+\end{aligned}
+\tag{2.84}
+$$
+:::
+
+V týchto pomeroch možno rozdiely lineárnych deformácií nahradiť šmykovými deformáciami a rozdiely normálových napätí dvojnásobkami šmykových napätí:
+
+::: {#rov-2-84a}
+$$
+\frac{\gamma_{xy}}{2\tau_{xy}} = \frac{\gamma_{yz}}{2\tau_{yz}} = \frac{\gamma_{zx}}{2\tau_{zx}} = \frac{\gamma_1}{2\tau_1} = \frac{\gamma_2}{2\tau_2} = \frac{\gamma_3}{2\tau_3} = \frac{1}{2G}
+\tag{2.84a}
+$$
+:::
+
+Pri pružných deformáciách má teda konštanta v rovnici [(2.84)](#rov-2-84) hodnotu $\frac{1}{2G}$.
+
+Výrazy [(2.84)](#rov-2-84) možno použiť na určenie intenzity pružných deformácií. Dosadením do rovnice [(2.70)](#rov-2-70) a s prihliadnutím na rovnicu [(2.23)](#rov-2-23) pre intenzitu všeobecného stavu napätosti dostaneme tento vzťah:
+
+$$
+S_\varepsilon = \frac{S_\sigma}{3G}; \quad \frac{S_\varepsilon}{S_\sigma} = \frac{1}{3G} = \text{konšt.}
+$$
+
+kde $S_\varepsilon$ je intenzita pružných deformácií. Rovnako označíme aj intenzitu malých plastických deformácií.
+
+Porovnaním tohto výrazu s rovnicami [(2.84)](#rov-2-84) a [(2.84a)](#rov-2-84a) zistíme, že pomery rozdielov lineárnych deformácií a rozdielov normálových napätí, rovné pomerom šmykových deformácií a im príslušných šmykových napätí, sa rovnajú trom polovinám pomeru intenzity deformácií a intenzity napätí:
+
+::: {#rov-2-85}
+$$
+\begin{aligned}
+& \frac{\varepsilon_x - \varepsilon_y}{\sigma_x - \sigma_y} = \frac{\varepsilon_y - \varepsilon_z}{\sigma_y - \sigma_z} = \frac{\varepsilon_z - \varepsilon_x}{\sigma_z - \sigma_x} = \\
+& = \frac{\gamma_{xy}}{2\tau_{xy}} = \frac{\gamma_{yz}}{2\tau_{yz}} = \frac{\gamma_{zx}}{2\tau_{zx}} = \frac{3}{2} \cdot \frac{S_\varepsilon}{S_\sigma}
+\end{aligned}
+\tag{2.85}
+$$
+:::
+
+Z odvodených matematických vzťahov medzi pomernými deformáciami a napätiami vyjdeme pri stanovení matematickej závislosti medzi malými plastickými deformáciami a napätiami. Treba však mať pritom na zreteli, že plastická deformácia je nevratný dej, na rozdiel od vratných pružných deformácií. Preto je matematické vyjadrenie uvedených vzťahov možné len za určitých obmedzujúcich podmienok. Touto obmedzujúcou podmienkou pri malých plastických deformáciách je, že pri nich platia rovnaké vzťahy podľa rovníc [(2.83)](#rov-2-83) a [(2.85)](#rov-2-85) ako pri pružných deformáciách. Výraz $\frac{3}{2} \cdot \frac{S_\varepsilon}{S_\sigma}$, ktorý predstavuje koeficient závislosti deformácií a napätí, presnejšie povedané ich intenzít, nie je konštantný ako pri pružných deformáciách, ale mení sa podľa stupňa deformácie. Pri pružných deformáciách je tento koeficient iba materiálovou konštantou, a preto má rovnakú veľkosť v celom tvárnenom objeme. Pri plastických deformáciách má v rôznych miestach tvárneného objemu rôznu veľkosť. Pri pružno-plastických deformáciách predpokladáme, že charakter stavu deformácií zodpovedá charakteru stavu napätosti. Z tenzorového znázornenia stavu napätí a deformácie je známe, že určujúcou veličinou pre charakter týchto stavov je ich deviátor. Preto možno v súlade s rovnicou [(2.85)](#rov-2-85) písať:
+
+$$
+\varepsilon_x - \frac{\varepsilon_x + \varepsilon_y + \varepsilon_z}{3} = \frac{3}{2} \cdot \frac{S_\varepsilon}{S_\sigma} \cdot \left(\sigma_x - \frac{\sigma_x + \sigma_y + \sigma_z}{3}\right)
+$$
+
+Výraz na ľavej strane rovnice sa rovná deviátorovej zložke lineárnej deformácie (čiže zložke redukovanej lineárnej deformácie), výraz v zátvorke na pravej strane rovnice deviátorovej zložke napätia (čiže zložke redukovaného napätia). Keďže záporné oktaedrické napätie predstavuje hydrostatický tlak v uvažovanom bode tvárneného objemu, môžeme uvedený výraz písať v tomto tvare:
+
+$$
+e_x = \frac{3}{2} \cdot \frac{S_\varepsilon}{S_\sigma}(\sigma_x + p)
+$$
+
+Obdobné vzťahy platia aj pre zložky redukovaných lineárnych deformácií $e_y, e_z$.
+
+Vzťah medzi napätiami pri priestorovom stave napätosti a príslušnými deformáciami pri malých plastických deformáciách, keď existujú ešte pružné deformácie, možno teda vyjadriť týmto systémom lineárnych rovníc:
+
+::: {#rov-2-86}
+$$
+\left.\begin{aligned}
+\sigma_x + p &= \frac{2}{3} \cdot \frac{S_\sigma}{S_\varepsilon} \cdot e_x \\
+\sigma_y + p &= \frac{2}{3} \cdot \frac{S_\sigma}{S_\varepsilon} \cdot e_y \\
+\sigma_z + p &= \frac{2}{3} \cdot \frac{S_\sigma}{S_\varepsilon} \cdot e_z
+\end{aligned}\right\}
+\tag{2.86}
+$$
+:::
+
+Z rovníc [(2.85)](#rov-2-85) vyplýva aj priamo vzťah medzi šmykovými deformáciami a napätiami:
+
+::: {#rov-2-87}
+$$
+\left.\begin{aligned}
+\tau_{xy} &= \frac{1}{3} \cdot \frac{S_\sigma}{S_\varepsilon} \cdot \gamma_{xy} \\
+\tau_{yz} &= \frac{1}{3} \cdot \frac{S_\sigma}{S_\varepsilon} \cdot \gamma_{yz} \\
+\tau_{zx} &= \frac{1}{3} \cdot \frac{S_\sigma}{S_\varepsilon} \cdot \gamma_{zx}
+\end{aligned}\right\}
+\tag{2.87}
+$$
+:::
+
+Do rovnice [(2.83)](#rov-2-83) môžeme za výraz v zátvorke na pravej strane rovnice dosadiť hydrostatický tlak $p$ a namiesto veličiny $E$ modul pružnosti v šmyku. Potom dostaneme pre súčet zložiek pomerných lineárnych deformácií tento výraz:
+
+::: {#rov-2-88}
+$$
+\varepsilon_x + \varepsilon_y + \varepsilon_z = \frac{2 - m}{2(m + 1)} \cdot \frac{3p}{G}
+\tag{2.88}
+$$
+:::
+
+S prihliadnutím na tento vzťah a na rovnice pre zložky redukovaných lineárnych deformácií sa rovnica [(2.86)](#rov-2-86) môže upraviť na tento tvar:
+
+::: {#rov-2-89}
+$$
+\left.\begin{aligned}
+\sigma_x + p &= \frac{2}{3} \cdot \frac{S_\sigma}{S_\varepsilon} \cdot \left[\varepsilon_x - \frac{2 - m}{2(m + 1)} \cdot \frac{p}{G}\right] \\
+\sigma_y + p &= \frac{2}{3} \cdot \frac{S_\sigma}{S_\varepsilon} \cdot \left[\varepsilon_y - \frac{2 - m}{2(m + 1)} \cdot \frac{p}{G}\right] \\
+\sigma_z + p &= \frac{2}{3} \cdot \frac{S_\sigma}{S_\varepsilon} \cdot \left[\varepsilon_z - \frac{2 - m}{2(m + 1)} \cdot \frac{p}{G}\right]
+\end{aligned}\right\}
+\tag{2.89}
+$$
+:::
+
+Rovnice [(2.88)](#rov-2-88) a [(2.89)](#rov-2-89) spolu s rovnicou [(2.87)](#rov-2-87) predstavujú základné rovnice pre vzájomné vzťahy napätí a deformácií všeobecnej napätosti pri pružno-plastickom stave telesa. Pre tie časti objemu, kde je pružná deformácia, pritom berieme veličinu $\frac{2}{3} \cdot \frac{S_\sigma}{S_\varepsilon}$ ako konštantu rovnú veličine $2G$. V častiach objemu, kde je plastická deformácia, musíme intenzitu napätí $S_\sigma$ počítať z rovnice [(2.23)](#rov-2-23).
+
+Pri hlavných zložkách normálového napätia a zodpovedajúcich zložkách lineárnych deformácií dostaneme pre vzťahy medzi deformáciami a napätiami tieto rovnice:
+
+$$
+\begin{aligned}
+\varepsilon_1 + \varepsilon_2 + \varepsilon_3 &= \frac{2 - m}{2(m + 1)} \cdot \frac{3p}{G} \\
+\sigma_1 + p &= \frac{2}{3} \cdot \frac{S_\sigma}{S_\varepsilon}\left[\varepsilon_1 - \frac{2 - m}{2(m + 1)} \cdot \frac{p}{G}\right] \\
+\sigma_2 + p &= \frac{2}{3} \cdot \frac{S_\sigma}{S_\varepsilon}\left[\varepsilon_2 - \frac{2 - m}{2(m + 1)} \cdot \frac{p}{G}\right] \\
+\sigma_3 + p &= \frac{2}{3} \cdot \frac{S_\sigma}{S_\varepsilon}\left[\varepsilon_3 - \frac{2 - m}{2(m + 1)} \cdot \frac{p}{G}\right]
+\end{aligned}
+$$
+
+Hydrostatický tlak je záporným oktaedrickým normálovým napätím:
+
+$$
+p = -\frac{\sigma_1 + \sigma_2 + \sigma_3}{3}
+$$
+
+Intenzitu napätí vypočítame z rovnice [(2.21)](#rov-2-21).
+
+Intenzita napätí, ako sa už uviedlo, závisí od stupňa deformácie. Túto závislosť vyjadríme zatiaľ všeobecným funkčným vzťahom
+
+::: {#rov-2-90}
+$$
+S_\sigma = \Phi(S_\varepsilon)
+\tag{2.90}
+$$
+:::
+
+Túto závislosť treba pri rôznych podmienkach plastickej deformácie určiť pokusne. Na tento účel je vhodná skúška ťahom, pri ktorej sa intenzita napätí, pokiaľ existuje jednoosová napätosť, rovná napätiu $\sigma_1$.
 
 #### Všeobecné matematické závislosti napätí od pružno-plastických deformácií {#sec-2-10-1-1}
 
+Pri analýze vzťahov medzi napätiami a pružno-plastickými deformáciami treba vychádzať zo stavu napätia a deformácie v bode telesa. Tento stav sa vyjadrí parciálnymi diferenciálnymi rovnicami. Ich integráciou dostaneme matematické závislosti týchto vzťahov pre celý objem telesa.
+
+Východiskovými parciálnymi diferenciálnymi rovnicami sú príslušné rovnice rovnováhy. Napríklad v ortogonálnych súradniciach podľa vzťahov [(2.42)](#rov-2-42) sú to tieto rovnice (1 až 3):
+
+::: {#rov-2-91a}
+$$
+\left.\begin{aligned}
+\frac{\partial\sigma_x}{\partial x} + \frac{\partial\tau_{yx}}{\partial y} + \frac{\partial\tau_{zx}}{\partial z} &= 0 \\
+\frac{\partial\tau_{xy}}{\partial x} + \frac{\partial\sigma_y}{\partial y} + \frac{\partial\tau_{zy}}{\partial z} &= 0 \\
+\frac{\partial\tau_{xz}}{\partial x} + \frac{\partial\tau_{yz}}{\partial y} + \frac{\partial\sigma_z}{\partial z} &= 0
+\end{aligned}\right\}
+\tag{2.91a}
+$$
+:::
+
+Ďalšia rovnica (4) vyplýva zo vzťahov pre malé deformácie v [kap. 2.7.2.1](#sec-2-7-2-1). S prihliadnutím na rovnicu [(2.88)](#rov-2-88) možno písať túto matematickú závislosť:
+
+::: {#rov-2-91b}
+$$
+\frac{\partial u}{\partial x} + \frac{\partial v}{\partial y} + \frac{\partial w}{\partial z} = \frac{2 - m}{2(m + 1)} \cdot \frac{3p}{G}
+\tag{2.91b}
+$$
+:::
+
+Ďalej sa použijú rovnice [(2.89)](#rov-2-89), ktoré majú vo forme parciálnych diferenciálnych rovníc tento tvar (5 až 7), ak použijeme aj vzťah [(2.90)](#rov-2-90):
+
+::: {#rov-2-91c}
+$$
+\left.\begin{aligned}
+\sigma_x + p &= \frac{1}{3} \cdot \frac{\Phi(S_\varepsilon)}{S_\varepsilon}\left[2 \cdot \frac{\partial u}{\partial x} - \frac{2 - m}{m + 1} \cdot \frac{p}{G}\right] \\
+\sigma_y + p &= \frac{1}{3} \cdot \frac{\Phi(S_\varepsilon)}{S_\varepsilon}\left[2 \cdot \frac{\partial v}{\partial y} - \frac{2 - m}{m + 1} \cdot \frac{p}{G}\right] \\
+\sigma_z + p &= \frac{1}{3} \cdot \frac{\Phi(S_\varepsilon)}{S_\varepsilon}\left[2 \cdot \frac{\partial w}{\partial z} - \frac{2 - m}{m + 1} \cdot \frac{p}{G}\right]
+\end{aligned}\right\}
+\tag{2.91c}
+$$
+:::
+
+Rovnako treba použiť aj vzťahy [(2.87)](#rov-2-87). Za zložky šmykových deformácií tu dosadíme príslušné hodnoty z výrazov v [kap. 2.7.2.1](#sec-2-7-2-1), čím dostaneme tento systém rovníc (8 až 10):
+
+::: {#rov-2-91d}
+$$
+\left.\begin{aligned}
+\tau_{xy} &= \frac{1}{3} \cdot \frac{\Phi(S_\varepsilon)}{S_\varepsilon}\left[\frac{\partial u}{\partial y} + \frac{\partial v}{\partial x}\right] \\
+\tau_{yz} &= \frac{1}{3} \cdot \frac{\Phi(S_\varepsilon)}{S_\varepsilon}\left[\frac{\partial v}{\partial z} + \frac{\partial w}{\partial y}\right] \\
+\tau_{zx} &= \frac{1}{3} \cdot \frac{\Phi(S_\varepsilon)}{S_\varepsilon}\left[\frac{\partial u}{\partial z} + \frac{\partial w}{\partial x}\right]
+\end{aligned}\right\}
+\tag{2.91d}
+$$
+:::
+
+Poslednou, jedenástou diferenciálnou rovnicou je rovnica pre intenzitu deformácie, ktorá bude mať podľa výrazu [(2.70)](#rov-2-70) tento tvar:
+
+::: {#rov-2-91e}
+$$
+\begin{aligned}
+S_\varepsilon = \Bigg\{ & \left[\frac{\partial w}{\partial z} - \frac{1}{3}\left(\frac{\partial u}{\partial x} + \frac{\partial v}{\partial y} + \frac{\partial w}{\partial z}\right)\right]^2 + \\
+& + \frac{1}{3}\Bigg[\left(\frac{\partial u}{\partial x} - \frac{\partial v}{\partial y}\right)^2 + \left(\frac{\partial u}{\partial y} + \frac{\partial v}{\partial x}\right)^2 + \\
+& + \left(\frac{\partial v}{\partial z} + \frac{\partial w}{\partial y}\right)^2 + \left(\frac{\partial w}{\partial x} + \frac{\partial u}{\partial z}\right)^2\Bigg]\Bigg\}^{\frac{1}{2}}
+\end{aligned}
+\tag{2.91e}
+$$
+:::
+
+Tento systém jedenástich rovníc [(2.91a)](#rov-2-91a) až [(2.91e)](#rov-2-91e) je riešiteľný, ak z jeho členov sú neznámymi iba veličiny $\sigma_x, \sigma_y, \sigma_z$; $\tau_{xy}, \tau_{yz}, \tau_{zx}$; $u, v, w$; $S_\varepsilon$; $p$. Platí to predovšetkým pre pružné deformácie, pri ktorých možno za funkciu $\Phi(S_\varepsilon)$ dosadiť veličinu $3G \cdot S_\varepsilon$, takže výraz pred hranatou zátvorkou v [(2.91c)](#rov-2-91c) a [(2.91d)](#rov-2-91d) je potom konštantný a rovný modulu pružnosti v šmyku $G$. Pri plastických deformáciách je na riešenie uvedených rovníc nutné poznať funkciu $\Phi(S_\varepsilon)$.
+
+Systém týchto rovníc sa integruje v medzných podmienkach závislých od tvaru a rozmerov tvárneného telesa a od spôsobu pôsobenia vonkajších síl.
+
+Treba podotknúť, že vo všeobecnom prípade deformácií nemusia hlavné osi stavu napätosti súhlasiť s hlavnými osami stavu deformácie. Potom nie je riešenie uvedených diferenciálnych rovníc možné. Ak však môžeme podľa povahy deformácie predpokladať, že oboje hlavné osi sa stotožňujú, možno v príslušných rovniciach uvažovať len hlavné normálové napätia a hlavné lineárne deformácie. Rovnice budú mať značne jednoduchší tvar.
+
 ### Vzťahy medzi napätiami a rýchlosťami deformácie {#sec-2-10-2}
+
+Pri odvodení matematických vzťahov medzi zložkami napätia a zložkami rýchlosti deformácie vychádzame z týchto predpokladov:
+
+1\. Hlavné osi napätia a hlavné osi rýchlosti deformácie majú rovnaký smer. Tento predpoklad sa v matematickej plasticite prijíma ako celkom presný. Ale aj pri technologických tvárniacich procesoch možno s dostatočnou presnosťou uvažovať zhodu smeru oboch druhov hlavných osí. Tento predpoklad je jedným zo základov technických výpočtov pri technologických tvárniacich procesoch. Spresňuje sa ešte tým, že algebraicky najväčšiemu normálovému napätiu, t. j. ťahu, sa priraďuje najväčšia rýchlosť predlžovania vlákna v uvažovanom bode telesa a algebraicky najmenšiemu normálovému napätiu, t. j. tlaku, sa priraďuje najväčšia rýchlosť skracovania vlákna.
+
+2\. Rozdiely hlavných napätí sú úmerné rozdielom zložiek hlavných rýchlostí lineárnej deformácie:
+
+$$
+(\sigma_1 - \sigma_2) : (\sigma_2 - \sigma_3) : (\sigma_3 - \sigma_1) = (c_1 - c_2) : (c_2 - c_3) : (c_3 - c_1)
+$$
+
+Z tohto pomeru vyplýva vzťah
+
+::: {#rov-2-92}
+$$
+\frac{\sigma_1 - \sigma_2}{c_1 - c_2} = \frac{\sigma_2 - \sigma_3}{c_2 - c_3} = \frac{\sigma_3 - \sigma_1}{c_3 - c_1}
+\tag{2.92}
+$$
+:::
+
+Z uvedených pomerov možno odvodiť výrazy pre ukazovatele stavu napätosti $\nu_\sigma$ a rýchlosti deformácie $\nu_c$:
+
+$$
+\begin{aligned}
+\nu_\sigma &= \frac{2\sigma_2 - \sigma_1 - \sigma_3}{\sigma_1 - \sigma_3} \\
+\nu_c &= \frac{2c_2 - c_1 - c_3}{c_1 - c_3}
+\end{aligned}
+$$
+
+Vzhľadom na uvedené vzťahy a na rovnice [(2.92)](#rov-2-92) platí:
+
+$$
+\nu_\sigma = \frac{2\sigma_2 - \sigma_1 - \sigma_3}{\sigma_1 - \sigma_3} = \nu_c = \frac{2c_2 - c_1 - c_3}{c_1 - c_3}
+$$
+
+Matematické vzťahy medzi napätiami a rýchlosťami deformácií možno odvodiť z rovnice v [kap. 2.9.2.2](#sec-2-9-2-2), podľa ktorej sa súčet zložiek lineárnych rýchlostí rovná nule, ďalej z rovnice [(2.81)](#rov-2-81) pre intenzitu rýchlosti deformácie, z rovnice [(2.21)](#rov-2-21) pre intenzitu napätí a z rovnice [(2.92)](#rov-2-92). Dostaneme tieto výrazy:
+
+::: {#rov-2-94}
+$$
+\left.\begin{aligned}
+\sigma_1 - \frac{\sigma_2 + \sigma_3}{2} &= c_1 \cdot \frac{S_\sigma}{S_c} \\
+\sigma_2 - \frac{\sigma_3 + \sigma_1}{2} &= c_2 \cdot \frac{S_\sigma}{S_c} \\
+\sigma_3 - \frac{\sigma_1 + \sigma_2}{2} &= c_3 \cdot \frac{S_\sigma}{S_c}
+\end{aligned}\right\}
+\tag{2.94}
+$$
+:::
+
+Systém rovníc [(2.94)](#rov-2-94) možno upraviť tak, že na ľavej strane budú zložky redukovaných napätí, t. j. deviátorové zložky napätia:
+
+$$
+\sigma_1 - \frac{\sigma_1 + \sigma_2 + \sigma_3}{3} = \sigma_1 + p \quad \text{atď.}
+$$
+
+Rovnica [(2.94)](#rov-2-94) bude mať potom po úprave tento tvar:
+
+::: {#rov-2-95}
+$$
+\left.\begin{aligned}
+\sigma_1 + p &= \frac{2}{3} \cdot \frac{S_\sigma}{S_c} \cdot c_1 \\
+\sigma_2 + p &= \frac{2}{3} \cdot \frac{S_\sigma}{S_c} \cdot c_2 \\
+\sigma_3 + p &= \frac{2}{3} \cdot \frac{S_\sigma}{S_c} \cdot c_3
+\end{aligned}\right\}
+\tag{2.95}
+$$
+:::
+
+Pri plastických deformáciách platí zákon stálosti objemu tvárneného telesa, podľa ktorého sa súčet zložiek hlavných deformačných rýchlostí $c_1, c_2, c_3$ aj súčet ľubovoľných zložiek lineárnych rýchlostí $c_x, c_y, c_z$ rovná nule. Keďže stav deformácie a rýchlosti deformácie sú invariantné veličiny, možno rovnicu [(2.95)](#rov-2-95) písať aj pre všeobecný prípad deformácie:
+
+::: {#rov-2-96}
+$$
+\left.\begin{aligned}
+\sigma_x + p &= \frac{2}{3} \cdot \frac{S_\sigma}{S_c} \cdot c_x \\
+\sigma_y + p &= \frac{2}{3} \cdot \frac{S_\sigma}{S_c} \cdot c_y \\
+\sigma_z + p &= \frac{2}{3} \cdot \frac{S_\sigma}{S_c} \cdot c_z
+\end{aligned}\right\}
+\tag{2.96}
+$$
+:::
+
+V tomto prípade treba uvažovať aj šmykové deformácie, pre ktoré analogicky k rovniciam [(2.87)](#rov-2-87) platia tieto vzťahy:
+
+::: {#rov-2-97}
+$$
+\left.\begin{aligned}
+\tau_{xy} &= \frac{1}{3} \cdot \frac{S_\sigma}{S_c} \cdot u_{xy} \\
+\tau_{yz} &= \frac{1}{3} \cdot \frac{S_\sigma}{S_c} \cdot u_{yz} \\
+\tau_{zx} &= \frac{1}{3} \cdot \frac{S_\sigma}{S_c} \cdot u_{zx}
+\end{aligned}\right\}
+\tag{2.97}
+$$
+:::
+
+Takisto rovnicu [(2.80)](#rov-2-80) pre intenzitu treba upraviť na tvar parciálnej diferenciálnej rovnice s prihliadnutím na všeobecné výrazy na stanovenie derivácií zložiek rýchlosti deformácie (rovnice [(2.75)](#rov-2-75) a [(2.76)](#rov-2-76)):
+
+::: {#rov-2-98}
+$$
+\begin{aligned}
+S_c = \frac{\sqrt{2}}{3} \cdot \Bigg\{ & \left(\frac{\partial v_x}{\partial x} - \frac{\partial v_y}{\partial y}\right)^2 + \left(\frac{\partial v_y}{\partial y} - \frac{\partial v_z}{\partial z}\right)^2 + \left(\frac{\partial v_z}{\partial z} - \frac{\partial v_x}{\partial x}\right)^2 + \\
+& + \frac{3}{2}\Bigg[\left(\frac{\partial v_x}{\partial y} + \frac{\partial v_y}{\partial x}\right)^2 + \left(\frac{\partial v_y}{\partial z} + \frac{\partial v_z}{\partial y}\right)^2 + \\
+& + \left(\frac{\partial v_z}{\partial x} + \frac{\partial v_x}{\partial z}\right)^2\Bigg]\Bigg\}^{\frac{1}{2}}
+\end{aligned}
+\tag{2.98}
+$$
+:::
+
+Zákon stálosti objemu a vzťahy vyjadrené rovnicami [(2.96)](#rov-2-96), [(2.97)](#rov-2-97) a [(2.98)](#rov-2-98) sú základné matematické podmienky plastického tečenia materiálu.
+
+Tak ako pri pružno-plastických deformáciách možno všeobecné matematické závislosti napätia a deformácie v bode telesa vyjadriť jedenástimi rovnicami [(2.91a)](#rov-2-91a) až [(2.91e)](#rov-2-91e), môžeme aj závislosti medzi zložkami napätia a rýchlosti deformácie vyjadriť jedenástimi diferenciálnymi rovnicami.
+
+Je to predovšetkým sústava troch diferenciálnych rovníc rovnováhy, rovnakého tvaru, ako sú rovnice [(2.91a)](#rov-2-91a). Ďalej je to jedna rovnica rovnakého tvaru ako rovnica [(2.91b)](#rov-2-91b), ktorá vyjadruje súčet parciálnych derivácií lineárnych zložiek rýchlosti dráhy bodu telesa pri zmene jeho polohy pri plastickej deformácii. Súčet týchto zložiek rýchlosti sa podľa predchádzajúceho rovná nule, pretože platí zákon stálosti objemu.
+
+Ďalšia skupina troch rovníc vyjadruje vzájomný vzťah medzi deviátorovými zložkami normálových napätí a príslušnými zložkami rýchlosti deformácie. Sú to rovnice [(2.96)](#rov-2-96), v ktorých sa veličiny $c_x, c_y, c_z$ nahradia príslušnými parciálnymi deriváciami relatívnych rýchlostí podľa jednotlivých súradníc. K nim sa pripája skupina ďalších troch rovníc [(2.97)](#rov-2-97), ktorá vyjadruje vzťah medzi šmykovými napätiami a príslušnými deformačnými rýchlosťami. Poslednou rovnicou je diferenciálna rovnica [(2.98)](#rov-2-98) pre intenzitu deformačných rýchlostí.
+
+::: {#rov-2-99}
+$$
+\left.\begin{aligned}
+1. \quad & \frac{\partial\sigma_x}{\partial x} + \frac{\partial\tau_{yx}}{\partial y} + \frac{\partial\tau_{zx}}{\partial z} = 0 \\
+2. \quad & \frac{\partial\tau_{xy}}{\partial x} + \frac{\partial\sigma_y}{\partial y} + \frac{\partial\tau_{zy}}{\partial z} = 0 \\
+3. \quad & \frac{\partial\tau_{xz}}{\partial x} + \frac{\partial\tau_{yz}}{\partial y} + \frac{\partial\sigma_z}{\partial z} = 0 \\
+4. \quad & \frac{\partial v_x}{\partial x} + \frac{\partial v_y}{\partial y} + \frac{\partial v_z}{\partial z} = 0 \\
+5. \quad & \sigma_x + p = \frac{2}{3} \cdot \frac{S_\sigma}{S_c} \cdot \frac{\partial v_x}{\partial x} \\
+6. \quad & \sigma_y + p = \frac{2}{3} \cdot \frac{S_\sigma}{S_c} \cdot \frac{\partial v_y}{\partial y} \\
+7. \quad & \sigma_z + p = \frac{2}{3} \cdot \frac{S_\sigma}{S_c} \cdot \frac{\partial v_z}{\partial z} \\
+8. \quad & \tau_{xy} = \frac{1}{3} \cdot \frac{S_\sigma}{S_c}\left(\frac{\partial v_x}{\partial y} + \frac{\partial v_y}{\partial x}\right) \\
+9. \quad & \tau_{yz} = \frac{1}{3} \cdot \frac{S_\sigma}{S_c}\left(\frac{\partial v_y}{\partial z} + \frac{\partial v_z}{\partial y}\right) \\
+10. \quad & \tau_{zx} = \frac{1}{3} \cdot \frac{S_\sigma}{S_c}\left(\frac{\partial v_z}{\partial x} + \frac{\partial v_x}{\partial z}\right) \\
+11. \quad & S_c = \frac{\sqrt{2}}{3} \cdot \Bigg\{\left(\frac{\partial v_x}{\partial x} - \frac{\partial v_y}{\partial y}\right)^2 + \left(\frac{\partial v_y}{\partial y} - \frac{\partial v_z}{\partial z}\right)^2 + \\
+& + \left(\frac{\partial v_z}{\partial z} - \frac{\partial v_x}{\partial x}\right)^2 + \frac{3}{2}\Bigg[\left(\frac{\partial v_x}{\partial y} + \frac{\partial v_y}{\partial x}\right)^2 + \\
+& + \left(\frac{\partial v_y}{\partial z} + \frac{\partial v_z}{\partial y}\right)^2 + \left(\frac{\partial v_z}{\partial x} + \frac{\partial v_x}{\partial z}\right)^2\Bigg]\Bigg\}^{\frac{1}{2}}
+\end{aligned}\right\}
+\tag{2.99}
+$$
+:::
+
+V systéme jedenástich rovníc [(2.99)](#rov-2-99) je 11 neznámych: $\sigma_x, \sigma_y, \sigma_z$; $\tau_{xy}, \tau_{yz}, \tau_{zx}$; $v_x, v_y, v_z$; $p$; $S_c$. Úloha je teda matematicky riešiteľná, ale len v tom prípade, keď má intenzita napätí $S_\sigma$ stálu hodnotu v celom tvárnenom objeme. Potom možno rovnice [(2.99)](#rov-2-99) integrovať v medzných podmienkach podľa tvaru a rozmerov tvárneného objemu a podľa spôsobu účinku vonkajších tvárniacich síl.
+
+Ak však intenzita napätí $S_\sigma$ nie je v tvárnenom objeme stála, čo je všeobecný a bežný prípad pri technologických tvárniacich procesoch, najmä pri tvárnení za studena, je na to, aby bola úloha riešiteľná, potrebný ďalší, dvanásty matematický výraz. Táto dvanásta podmienka sa týka funkčnej závislosti intenzity napätí od intenzity deformácie.
 
 ### Veľké plastické deformácie {#sec-2-10-3}
 
+Vzťah napätí a deformácií pri veľkých plastických deformáciách, aké prichádzajú do úvahy pri technologických tvárniacich procesoch, možno matematicky vyjadriť vtedy, keď uvažujeme monotónnosť priebehu deformácie. Musíme však pritom poznať (presne alebo približne) smery hlavných osí stavu napätosti. Matematická formulácia vzťahov medzi napätiami a deformáciami sa potom týka vzťahov zložiek hlavných napätí a im príslušných zložiek hlavných deformácií.
+
+Pri monotónnom priebehu plastickej deformácie platí, že hlavné osi výslednej deformácie sú totožné s hlavnými osami rýchlosti deformácie, a tým aj s hlavnými osami stavu napätosti. Veľkosť deformácie sa pri monotónnom priebehu veľkých plastických deformácií vyjadruje pomocou skutočných (logaritmických) deformácií, ako je uvedené v rovniciach [(2.57)](#rov-2-57). Tieto skutočné deformácie sú úmerné príslušným zložkám rýchlosti deformácie, čo možno vyjadriť týmito vzťahmi:
+
+::: {#rov-2-100}
+$$
+\frac{\delta_1}{c_1} = \frac{\delta_2}{c_2} = \frac{\delta_3}{c_3}
+\tag{2.100}
+$$
+:::
+
+Ak prihliadneme na rovnicu [(2.68)](#rov-2-68) pre intenzitu deformácií vyjadrenú v závislosti od skutočných deformácií a na rovnicu [(2.80)](#rov-2-80) pre intenzitu rýchlosti deformácie, môžeme v rovniciach [(2.100)](#rov-2-100) písať aj pomery rozdielov deformácií a rýchlostí deformácií:
+
+$$
+\frac{\delta_1}{c_1} = \frac{\delta_2}{c_2} = \frac{\delta_3}{c_3} = \frac{\delta_1 - \delta_2}{c_1 - c_2} = \frac{\delta_2 - \delta_3}{c_2 - c_3} = \frac{\delta_3 - \delta_1}{c_3 - c_1} = \frac{S_\delta}{S_c}
+$$
+
+Je to rovnaký vzťah, aký bol už zdôvodnený pri malých plastických deformáciách.
+
+Z uvedených vzťahov vychádzajú pre deformácie a rýchlosti deformácie a ich intenzity tieto rovnice:
+
+$$
+\left.\begin{aligned}
+\frac{\delta_1}{S_\delta} &= \frac{c_1}{S_c} \\
+\frac{\delta_2}{S_\delta} &= \frac{c_2}{S_c} \\
+\frac{\delta_3}{S_\delta} &= \frac{c_3}{S_c}
+\end{aligned}\right\}
+$$
+
+Uvedené výrazy možno dosadiť do rovníc [(2.95)](#rov-2-95), čím dostávame pre závislosť hlavných napätí od hlavných skutočných (logaritmických) deformácií a od intenzity napätí tieto rovnice:
+
+::: {#rov-2-102}
+$$
+\left.\begin{aligned}
+\sigma_1 + p &= \frac{2}{3} \cdot \frac{S_\sigma}{S_\delta} \cdot \delta_1 \\
+\sigma_2 + p &= \frac{2}{3} \cdot \frac{S_\sigma}{S_\delta} \cdot \delta_2 \\
+\sigma_3 + p &= \frac{2}{3} \cdot \frac{S_\sigma}{S_\delta} \cdot \delta_3
+\end{aligned}\right\}
+\tag{2.102}
+$$
+:::
+
+To sú základné rovnice vyjadrujúce vzťah hlavných napätí a hlavných skutočných deformácií pri monotónnom priebehu tvárniaceho procesu. Vyskytuje sa v nich intenzita napätí a intenzita deformácie. Aby bolo možné uvedený systém rovníc riešiť, musíme poznať funkčný vzťah medzi $S_\sigma$ a $S_\delta$, $S_\sigma = \Phi(S_\delta)$. Potom majú rovnice [(2.102)](#rov-2-102) tento zovšeobecnený tvar:
+
+$$
+\left.\begin{aligned}
+\sigma_1 + p &= \frac{2}{3} \cdot \frac{\Phi(S_\delta)}{S_\delta} \cdot \delta_1 \\
+\sigma_2 + p &= \frac{2}{3} \cdot \frac{\Phi(S_\delta)}{S_\delta} \cdot \delta_2 \\
+\sigma_3 + p &= \frac{2}{3} \cdot \frac{\Phi(S_\delta)}{S_\delta} \cdot \delta_3
+\end{aligned}\right\}
+$$
+
+Na pravej strane týchto rovníc sú iba skutočné (logaritmické) deformácie $\delta_1, \delta_2, \delta_3$ a ich intenzita.
+
+Naznačený postup riešenia vzťahov medzi napätiami, deformáciami a rýchlosťami deformácií pre uvedené predpoklady priebehu deformácie (najmä pokiaľ ide o monotónnosť pri veľkých deformáciách) je matematicky presný spôsob, ale nie vždy všeobecne riešiteľný. Záleží na matematickom vyjadrení medzných podmienok na integráciu uvedených diferenciálnych rovníc a na funkcii $\Phi(S_\delta)$. Na konkrétne riešenie teoretických úloh plastických deformácií a najmä na technické výpočty sú preto nutné ďalšie zjednodušujúce predpoklady. Ale aj pri približných výpočtoch sa treba riadiť uvedeným návodom ako jedine technicky správnym postupom.
+
 #### Závislosť intenzity napätí od intenzity deformácie {#sec-2-10-3-1}
 
+Pri matematickom riešení úloh plastického stavu tuhých látok uvažujeme idealizované tuhé teleso, a to podľa priebehu deformácie buď ideálne viskózne teleso, alebo ideálne plastické teleso. Pri ideálne viskóznom telese závisí napätie, ktoré vyvoláva plastickú deformáciu, od rýchlosti priebehu deformácie. Pri ideálne plastickom telese vzniká plastická deformácia, keď napätie dosiahne určitú medznú hodnotu, ktorá sa pri ďalšom zväčšovaní deformácie nemení. Pri tvárnení kovov ide predovšetkým o predstavu ideálne plastického telesa.
+
+Hlavnou úlohou riešenia úloh plastického stavu telesa je objasniť obraz vnútorných síl v uvažovanom objeme. Ide o určenie stavu napätosti v tvárnenom objeme telesa. Tento stav vyjadruje intenzita napätí. Intenzita napätí môže mať v celom tvárnenom objeme alebo v jeho hlavných častiach buď stálu hodnotu, alebo sa jej veľkosť môže meniť podľa veľkosti deformácie v jednotlivých častiach tvárneného objemu aj v časovom priebehu deformácie.
+
+Za stálu možno intenzitu napätí považovať v tých prípadoch, keď tvárnenie prebieha pri takej teplote (alebo v rozmedzí teplôt), že sa neuplatní vplyv zmeny mechanických vlastností. Sú to prípady tvárnenia za tepla, keď intenzita napätí závisí iba od výšky teploty a od rýchlosti deformácie.
+
+Pri tvárnení za studena, keď nastáva spevňovanie kovov, sa intenzita napätí počas deformácie mení. Na jej veľkosť má vplyv veľkosť spevnenia, ktoré samo závisí od stupňa deformácie. Preto intenzita napätí nemôže byť pri tvárnení za studena v tvárnenom objeme rovnako veľká, pretože stupeň deformácie je v rôznych miestach tohto objemu rôzny. Vplyv stupňa spevnenia je taký výrazný, že pri obvyklých spôsoboch tvárnenia možno vplyv rýchlosti deformácie zanedbať.
+
+Funkčná závislosť medzi intenzitou napätí a intenzitou deformácie
+
+$$
+S_\sigma = \Phi(S_\varepsilon)
+$$
+
+sa dá znázorniť všeobecným diagramom deformácie, v ktorom na vodorovnú os vynášame intenzitu deformácie $S_\varepsilon$ ($S_\delta$) a na zvislú os intenzitu napätí $S_\sigma$. Tvarom sa tento diagram podobá známemu diagramu skúšky ťahom, ktorý je vlastne jeho zvláštnym prípadom pre jednoosový stav napätosti.
+
+::: {#obr-45}
+![Obr. 45. Všeobecné diagramy deformácie](../obrazky/obr45.png){width=75%}
+:::
+
+Všeobecné diagramy deformácie môžu mať rôzny tvar, závislý od akosti kovu a od teploty deformácie, ale nie od druhu zaťaženia. Väčšinou preto uvažujeme určité zjednodušené typy týchto diagramov, ako ich získame skúškou ťahom alebo šmykom.
+
+Na [obrázku 45 A](#obr-45) je typ všeobecného diagramu deformácie, ktorý sa vyznačuje tým, že intenzita napätí má stálu veľkosť nezávislú od veľkosti intenzity deformácie. Vetva $\overline{OA}$ diagramu predstavuje intenzitu napätí pružných deformácií. Pri platnosti Hookovho zákona je intenzita napätí v oblasti pružných deformácií priamo úmerná intenzite deformácií. Keď intenzita napätí dosiahla takú veľkosť, že vyvolala plastické deformácie, jej hodnota sa už s ďalším zväčšovaním intenzity deformácie nemení. Jej priebeh potom znázorňuje vodorovná vetva krivky $\overline{AB}$.
+
+Až do bodu $A$ platí vzťah odvodený v [kap. 2.10.1](#sec-2-10-1):
+
+$$
+S_\sigma = 3G \cdot S_\varepsilon
+$$
+
+Pri deformácii, ktorá je väčšia, než určuje bod $A$, je $S_\sigma = \text{konšt.} = \tau_K$, kde $\tau_K$ je výsledné kritické napätie v šmyku, pri ktorom nastáva plastická deformácia.
+
+Takýto prípad diagramu uvažujeme pri tvárnení za tepla.
+
+Iný typ diagramu je na [obr. 45 B](#obr-45). Vetva $\overline{OA}$ zodpovedá opäť pružným deformáciám. Pri plastických deformáciách sa intenzita napätí mení s intenzitou deformácie podľa určitej krivky $AB$. Tu je
+
+$$
+S_\sigma = \Phi(S_\varepsilon)
+$$
+
+V bode $A$ dosiahla intenzita napätí $S_\sigma$ hodnotu kritického šmykového napätia $\tau_K$. Pri ďalšom postupe tvárnenia veľkosť tohto výsledného kritického šmykového napätia vzrastá. Uvedený tvar diagramu platí pre tvárnenie za studena.
+
+V mnohých prípadoch predpokladáme, že v oblasti plastických deformácií vzrastá intenzita napätí úmerne s intenzitou deformácie. Všeobecný diagram deformácie má potom tvar podľa [obr. 45 C](#obr-45). V tomto prípade možno pre intenzitu napätí písať tento funkčný vzťah:
+
+$$
+S_\sigma = \tau_K + 3G_1 \cdot (S_\varepsilon - S_{\varepsilon K})
+$$
+
+Tu je $G_1$ modul pružnosti v šmyku po prekročení východiskovej medze klzu, teda modul pružnosti spevneného materiálu. Aj tento diagram platí pre tvárnenie so spevnením, teda za studena.
+
+Najvšeobecnejší prípad funkčnej závislosti intenzity napätí od intenzity deformácie je znázornený diagramom na [obr. 45 D](#obr-45). V tomto prípade intenzita napätí od začiatku deformácie monotónne vzrastá. Príslušnú závislosť možno vyjadriť polytropickou funkciou
+
+$$
+S_\sigma = K \cdot S_\varepsilon^n
+$$
+
+kde $K$ a $n$ sú konštanty závislé od činiteľov, od ktorých závisí spevnenie kovov. Sú to najmä chemické zloženie a fyzikálne vlastnosti kovov.
+
 #### Grafické znázornenie vzťahov medzi napätiami a deformáciami {#sec-2-10-3-2}
+
+Intenzity napätí a deformácií používame na grafické znázornenie vzájomných vzťahov medzi stavom napätia a deformácie. Predpokladáme pritom, že ukazovatele stavu napätia a stavu deformácie sú rovnaké, čo platí pre izotropné látky. Potom sú smerové uhly oboch intenzít rovnako veľké:
+
+$$
+\omega_\sigma = \omega_\delta
+$$
+
+Znamená to, že dotyčnica v nejakom bode krivky intenzity deformácie má rovnaký smer, aký má v danom okamihu vektor intenzity napätí ([obr. 46](#obr-46)).
+
+::: {#obr-46}
+![Obr. 46. Spoločný diagram intenzity deformácie a intenzity napätí](../obrazky/obr46.png){width=65%}
+:::
+
+Podľa rovnice [(2.22b)](#rov-2-22b) možno intenzitu napätí vyjadriť vzťahom
+
+$$
+S_\sigma = \sqrt{\frac{3}{2}(s_1^2 + s_2^2 + s_3^2)}
+$$
+
+pričom sa tento výraz musí rovnať medzi klzu $\sigma_K$, aby bola vyvolaná plastická deformácia:
+
+$$
+\sigma_K = \sqrt{\frac{3}{2}(s_1^2 + s_2^2 + s_3^2)}
+$$
+
+V uvažovanom okamžitom stave napätia a deformácie musia v dôsledku rovnosti $\omega_\sigma = \omega_\delta$ platiť tieto vzťahy:
+
+::: {#rov-2-103}
+$$
+\frac{\mathrm{d}\delta_1}{s_1} = \frac{\mathrm{d}\delta_2}{s_2} = \frac{\mathrm{d}\delta_3}{s_3} = \frac{\mathrm{d}S_\delta}{\frac{2}{3}\sigma_K}
+\tag{2.103}
+$$
+:::
+
+V zvláštnom prípade, keď má intenzita deformácie lineárny priebeh ([obr. 47](#obr-47)), možno namiesto pomeru diferenciálov skutočných deformácií a deviátorových zložiek napätia (redukovaných napätí) písať tieto výrazy:
+
+::: {#rov-2-104}
+$$
+\frac{\delta_1}{s_1} = \frac{\delta_2}{s_2} = \frac{\delta_3}{s_3} = \frac{S_\delta}{\frac{2}{3}\sigma_K}
+\tag{2.104}
+$$
+:::
+
+::: {#obr-47}
+![Obr. 47. Spoločný diagram intenzity deformácie a intenzity napätí](../obrazky/obr47.png){width=65%}
+:::
+
+Pomocou rovníc [(2.103)](#rov-2-103) a [(2.104)](#rov-2-104) možno určiť vzájomný pomer hlavných deformácií, a tým aj schémy deformácií, ktoré sú vyvolané uvažovaným stavom napätosti vyjadreným hlavnými napätiami $\sigma_1, \sigma_2, \sigma_3$. Napätosť stanovená hlavnými napätiami určuje jednoznačne schému deformácie $\delta_1, \delta_2, \delta_3$. Naproti tomu však samotná schéma deformácie nestačí na jednoznačné určenie stavu napätosti. Tej istej schéme deformácií môže zodpovedať mnoho rovnocenných schém napätí, ktoré sa líšia hodnotou oktaedrického napätia, pretože podľa uvedených rovníc ide o pomer k deviátorovým zložkám napätia. Pri tých istých deviátorových zložkách napätia, ale rôznom oktaedrickom napätí, budeme mať rôzne hlavné napätia $\sigma_1, \sigma_2, \sigma_3$, a tým aj rôzne schémy týchto napätí.
+
+Aby bol pri určitom stave deformácie stav napätosti určený jednoznačne, treba poznať veľkosť aspoň jedného hlavného napätia.
+
+Pri rovinnej napätosti je $\sigma_3 = 0$. Ak je pritom $\sigma_1 = 2 \cdot \sigma_2$, ako je to napríklad pri tenkostennej rúre namáhanej vnútorným pretlakom, je oktaedrické napätie
+
+$$
+\sigma_8 = \frac{2\sigma_2 + \sigma_2 + 0}{3} = \sigma_2
+$$
+
+a deviátorové zložky hlavných napätí
+
+$$
+\begin{aligned}
+s_1 &= \sigma_1 - \sigma_8 = \sigma_1 - \sigma_2 = \sigma_2 \\
+s_2 &= \sigma_2 - \sigma_8 = \sigma_2 - \sigma_2 = 0 \\
+s_3 &= \sigma_3 - \sigma_8 = 0 - \sigma_2 = -\sigma_2 = -s_1
+\end{aligned}
+$$
+
+Podľa rovnice [(2.104)](#rov-2-104) sa pomer hlavných deformácií rovná pomeru deviátorových zložiek napätia:
+
+$$
+\begin{aligned}
+\frac{\delta_2}{\delta_1} &= \frac{s_2}{s_1} = \frac{0}{s_1} = 0, \quad \text{t. j. } \delta_2 = 0 \\
+\frac{\delta_3}{\delta_1} &= \frac{s_3}{s_1} = \frac{-s_1}{s_1} = -1, \quad \text{t. j. } \delta_1 = -\delta_3
+\end{aligned}
+$$
+
+::: {#obr-48}
+![Obr. 48. Diagramy intenzít napätia a deformácie pri rovinnom stave napätosti (pre $\sigma_3 = 0$, $\sigma_1 = 2\sigma_2$)](../obrazky/obr48.png){width=65%}
+:::
+
+Diagramy intenzít napätia a deformácie pre tento prípad deformácie sú na [obr. 48](#obr-48). Pre $\sigma_2 = 0{,}5 \cdot \sigma_1$ vychádza smerový uhol $\omega_\sigma = 30^\circ$.
