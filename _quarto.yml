@@ -6,6 +6,8 @@ lang: sk
 
 book:
   title: "Základy tvárnenia kovov"
+  output-file: zaklady-tvarnenia-kovov
+  site-url: https://martinnecpal.github.io/zaklady-tvarnenia-kovov/
   repo-url: https://github.com/martinnecpal/zaklady-tvarnenia-kovov
   repo-actions: [edit]
   downloads: [pdf]
