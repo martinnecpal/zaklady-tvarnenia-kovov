@@ -1,0 +1,50 @@
+project:
+  type: book
+  output-dir: _book
+
+lang: sk
+
+book:
+  title: "Základy tvárnenia kovov"
+  repo-url: https://github.com/martinnecpal/zaklady-tvarnenia-kovov
+  repo-actions: [edit]
+  downloads: [pdf]
+  search: true
+  page-navigation: true
+  chapters:
+    - index.qmd
+    - kapitoly/01-sposoby-spracovania.qmd
+    - kapitoly/02-napatia-a-deformacie.qmd
+    - kapitoly/03-podmienky-plasticity.qmd
+    - kapitoly/04-fyzikalna-podstata.qmd
+    - kapitoly/05-tvarnitelnost.qmd
+    - kapitoly/06-vonkajsie-trenie.qmd
+    - kapitoly/07-vypocet-napati-a-sil.qmd
+    - kapitoly/08-zmena-tvaru.qmd
+    - kapitoly/09-teoria-valcovania.qmd
+    - kapitoly/10-teoria-tahania.qmd
+
+# Číslovanie sekcií (napr. 10.2.2.1) zodpovedá číslovaniu v predlohe.
+number-sections: true
+number-depth: 4
+toc: true
+toc-depth: 4
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    html-math-method: mathjax
+    default-image-extension: svg
+  pdf:
+    documentclass: scrreprt
+    papersize: a4
+    default-image-extension: pdf
+    fig-pos: H
+    include-in-header:
+      text: |
+        % Čísla obrázkov sú súčasťou popisu (Obr. 256.), automatické sa nevypisujú.
+        \usepackage{caption}
+        \captionsetup{labelformat=empty}

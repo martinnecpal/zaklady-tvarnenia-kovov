@@ -1,0 +1,43 @@
+# Základy teórie valcovania {#sec-9}
+
+## Porovnanie valcovania s kovaním {#sec-9-1}
+
+## Geometrické podmienky valcovania s voľným šírením {#sec-9-2}
+
+### Pásmo deformácie pri valcovaní {#sec-9-2-1}
+
+### Poloha neutrálneho rezu pásma deformácie {#sec-9-2-2}
+
+## Nerovnomernosť deformácie pri valcovaní s voľným šírením {#sec-9-3}
+
+### Koeficient tvaru nástroja {#sec-9-3-1}
+
+### Šírenie pri valcovaní na hladkých valcoch {#sec-9-3-2}
+
+#### Závislosť šírenia od priemeru valcov a úberu hrúbky valcovaného materiálu {#sec-9-3-2-1}
+
+#### Vplyv vonkajšieho trenia na šírenie pri valcovaní {#sec-9-3-2-2}
+
+### Vplyv predstihu a oneskorenia na pozdĺžnu deformáciu pri valcovaní {#sec-9-3-3}
+
+#### Predstih pri valcovaní {#sec-9-3-3-1}
+
+#### Oneskorenie pri valcovaní {#sec-9-3-3-2}
+
+### Priebeh šírenia v pásme deformácie pri valcovaní {#sec-9-3-4}
+
+## Priebeh deformácie v tvárnenom objeme {#sec-9-4}
+
+### Pásmo prilnutia a oblasť utlmenej deformácie {#sec-9-4-1}
+
+### Priebeh rýchlostí v pásme deformácie {#sec-9-4-2}
+
+## Výpočet tlaku materiálu na valce {#sec-9-5}
+
+### Diferenciálne rovnice rovnováhy napätí pri valcovaní {#sec-9-5-1}
+
+### Výpočet napätí a merného tlaku v pásme deformácie {#sec-9-5-2}
+
+#### Priebeh napätí na záberovom oblúku {#sec-9-5-2-1}
+
+#### Výpočet stredného merného tlaku {#sec-9-5-2-2}

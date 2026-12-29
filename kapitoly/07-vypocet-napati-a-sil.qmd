@@ -1,0 +1,107 @@
+# Výpočet napätí a síl pri plastickom tvárnení kovov {#sec-7}
+
+## Všeobecné otázky výpočtov pri tvárnení kovov {#sec-7-1}
+
+### Predpoklady výpočtov {#sec-7-1-1}
+
+### Metodika výpočtov technologických tvárniacich procesov {#sec-7-1-2}
+
+## Odvodenie približných diferenciálnych rovníc rovnováhy {#sec-7-2}
+
+### Zásady metodiky výpočtov {#sec-7-2-1}
+
+### Odvodenie približnej diferenciálnej rovnice rovnováhy pre prípad rovinnej deformácie medzi dvoma rovnobežnými doskami {#sec-7-2-2}
+
+### Odvodenie približnej diferenciálnej rovnice rovnováhy pre prípad deformácie medzi dvoma šikmými doskami {#sec-7-2-3}
+
+### Odvodenie približnej diferenciálnej rovnice rovnováhy pre prípad pechovania kruhovej dosky medzi rovnobežnými kovadlami {#sec-7-2-4}
+
+### Odvodenie približnej diferenciálnej rovnice rovnováhy pre prípad lisovania vo valcovom zásobníku {#sec-7-2-5}
+
+### Odvodenie približnej diferenciálnej rovnice rovnováhy pre prípad pretláčania v kužeľovej matrici {#sec-7-2-6}
+
+### Presnosť odvodených približných diferenciálnych rovníc rovnováhy {#sec-7-2-7}
+
+## Približné podmienky plasticity {#sec-7-3}
+
+### Odvodenie všeobecných približných rovníc plasticity {#sec-7-3-1}
+
+### Vplyv tangenciálnych napätí na podmienky plasticity {#sec-7-3-2}
+
+#### Vonkajšie trenie a podmienky plasticity na dotykovej ploche {#sec-7-3-2-1}
+
+## Okrajové podmienky výpočtov {#sec-7-4}
+
+### Tangenciálne napätia na dotykových plochách {#sec-7-4-1}
+
+## Pechovanie hranola medzi rovnobežnými kovadlami {#sec-7-5}
+
+### Rozdelenie normálových a tangenciálnych napätí {#sec-7-5-1}
+
+### Odvodenie rovníc pre napätia na dotykovej ploche {#sec-7-5-2}
+
+#### Výpočet normálových napätí {#sec-7-5-2-1}
+
+#### Výpočet tangenciálnych napätí {#sec-7-5-2-2}
+
+### Výpočet merných tlakov na dotykovej ploche {#sec-7-5-3}
+
+#### Pásma deformácie v povrchovej vrstve na dotykovej ploche {#sec-7-5-3-1}
+
+#### Výpočet merných tlakov {#sec-7-5-3-2}
+
+#### Približné rovnice na výpočet merných tlakov {#sec-7-5-3-3}
+
+## Predlžovanie pri kovaní {#sec-7-6}
+
+### Predlžovanie na plochých kovadlách {#sec-7-6-1}
+
+### Predlžovanie v tvarových kovadlách {#sec-7-6-2}
+
+## Pechovanie valcových výkovkov {#sec-7-7}
+
+### Rozdelenie deformácie a napätí v telese pri pechovaní {#sec-7-7-1}
+
+### Výpočet tangenciálnych a normálových napätí pri pechovaní valcových telies {#sec-7-7-2}
+
+### Výpočet merných tlakov a síl pri pechovaní valcových telies {#sec-7-7-3}
+
+#### Na čelnej dotykovej ploche existujú tri pásma deformácie {#sec-7-7-3-1}
+
+#### Na čelnej dotykovej ploche existuje len pásmo prilnutia a pásmo sklzu {#sec-7-7-3-2}
+
+#### Na čelnej ploche existuje len pásmo prilnutia {#sec-7-7-3-3}
+
+#### Zjednodušenie a rozbor rovníc na výpočet stredného merného tlaku {#sec-7-7-3-4}
+
+## Výpočty pri plastickom tvárnení kovov metódou charakteristík {#sec-7-8}
+
+### Základy teórie čiar sklzu {#sec-7-8-1}
+
+#### Vlastnosti čiar sklzu {#sec-7-8-1-1}
+
+### Základné spôsoby výpočtov pomocou metódy charakteristík {#sec-7-8-2}
+
+#### Vtláčanie tŕňa s rovnou čelnou plochou {#sec-7-8-2-1}
+
+#### Aplikácia základného spôsobu výpočtu metódou charakteristík {#sec-7-8-2-2}
+
+#### Výpočet merného tlaku pri dierovaní tŕňom s guľovým zakončením {#sec-7-8-2-3}
+
+### Pechovanie plochej dosky s jednou ohraničujúcou bočnou stenou {#sec-7-8-3}
+
+#### Poloha čiar sklzu vzhľadom na dotykovú plochu {#sec-7-8-3-1}
+
+#### Stanovenie čiar sklzu a výpočet napätí {#sec-7-8-3-2}
+
+#### Rovnice čiar sklzu (charakteristík) pri pechovaní dosky {#sec-7-8-3-3}
+
+### Pechovanie plochej dosky konečnej šírky s dvoma ohraničujúcimi stenami {#sec-7-8-4}
+
+#### Výpočet napätí na dotykovej ploche {#sec-7-8-4-1}
+
+#### Výpočet napätí na dotykovej ploche z podmienok plasticity {#sec-7-8-4-2}
+
+#### Výpočet napätí na dotykovej ploche z diferenciálnych rovníc rovnováhy napätí {#sec-7-8-4-3}
+
+#### Stanovenie čiar sklzu pri pechovaní plochej dosky ohraničenej dvoma bočnými rovinami {#sec-7-8-4-4}

@@ -1,0 +1,112 @@
+# Spôsoby spracovania kovov tvárnením a ich klasifikácia {#sec-1}
+
+## Podstata a všeobecné znaky technologických tvárniacich procesov {#sec-1-1}
+
+### Mechanická a fyzikálna podstata plastických deformácií {#sec-1-1-1}
+
+Základom technologických tvárniacich procesov je veľká plastická deformácia, t. j. deformácia, pri ktorej dochádza k trvalej zmene tvaru a rozmerov telesa. Procesy, ktoré pri tom prebiehajú, majú mechanický a fyzikálny základ a môžu byť sprevádzané aj zmenami chemickej povahy. Tvar a rozmery tvarovaného telesa sa menia pod vplyvom vonkajších síl pôsobiacich na spracovávaný kov prostredníctvom pracovných plôch nástrojov. Ide teda predovšetkým o mechanický proces, ktorý sa prejavuje rôznymi stavmi napätia a deformácie v tvárnenom objeme telesa, ovplyvnenými vonkajším trením na kontaktných plochách materiálu a nástroja. Keďže kovy a zliatiny sú kryštalické látky, fyzikálne procesy, ktoré ovplyvňujú štrukturálne zmeny, a tým aj fyzikálne a mechanické vlastnosti, majú tiež veľký význam pre štúdium veľkých plastických deformácií v technologických procesoch tvárnenia.
+
+Štúdium plasticity kryštalických materiálov, ktoré tvorí širší vedecký základ teórie tvárniacich procesov, má v podstate dve zamerania:
+
+a) Mechanicko-matematický prístup, ktorý je predmetom vedy o plasticite kovov a predpokladá, že kov je izotropná a homogénna kryštalická látka. Zohľadňuje stav napätia, deformácie a rýchlosti deformácie vo vzťahu k vonkajším silám. Hľadá matematické zákony, ktoré riadia zmeny tvaru telies, a odvodzuje vzťahy a rovnice na výpočet napätí, síl a energie potrebnej na tvárniace procesy.
+
+b) Fyzikálny aspekt vedy o plasticite skúma fyzikálnu povahu plastickej deformácie. Zaoberá sa vysvetľovaním reverzibilnej (t. j. elastickej) a ireverzibilnej (t. j. plastickej) deformácie z fyzikálneho hľadiska. Skúma javy plastického a viskózno plastického toku kovov a vplyvy vonkajšieho prostredia, ako napríklad vplyvy vonkajšieho trenia. Osobitný význam má skúmanie tepelných vplyvov plastickej deformácie a súvisiacich štrukturálnych zmien, ako aj zmien mechanických vlastností tvárneného materiálu.
+
+Fyzikálne skúmanie plastických deformácií úzko súvisí so skúmaním chemických javov, ktoré sprevádzajú trvalé deformácie kovov za určitých okolností. Preto je vhodné hovoriť o fyzikálno-chemickom zameraní vedy o plasticite.
+
+Rovnako dôležitá je kinematika veľkých plastických deformácií, ktorá sleduje trajektórie a rýchlosti častíc materiálu počas technologických procesov tvárnenia. Odvodzuje teoretické vzťahy, ktoré tvoria základ pre technické výpočty pri navrhovaní dutín foriem a pri kalibrácii valcov valcovacích stolic.
+
+Štúdium teórie tvárnenia kovov a špecifických technologických procesov tvárnenia si preto vyžaduje, aby sa mechanická a fyzikálna povaha plasticity skúmala vo vzájomnej súvislosti. Vysvetlenie týchto otázok si vyžaduje nielen hlbšie znalosti určitých problémov fyziky kovov, ako sú dislokácie, mechanizmus deformácie kryštalických materiálov, štrukturálne zmeny atď., ale aj hlbšie pochopenie matematiky. Presnosť a všeobecná platnosť teórie deformácie a jej význam pre inžiniersku prax spočíva práve v tom, že za určitých zjednodušujúcich predpokladov a daných okrajových podmienok dokáže riešiť zložité fyzikálne a mechanické procesy plastické deformácie.
+
+### Všeobecné znaky technologických tvárniacich procesov {#sec-1-1-2}
+
+V technologických procesoch tvárnenia, ako je kovanie, lisovanie, ohýbanie, valcovanie, ťahanie atď., využívame plastické vlastnosti kovov na výrobu rôznych polotovarov a hotových výrobkov. Zmeny tvaru a rozmerov, ku ktorým dochádza počas týchto procesov, sú spôsobené vonkajšími silami, ktoré vyvolávajú taký stav napätia v tvárnenom telese, že sa prekročí medza klzu materiálu a dochádza k trvalej deformácii v požadovanom smere a veľkosti. Nesmú však byť prekročené napätia, ktoré by narušili súdržnosť kovu. Plastické vlastnosti môžu byť ovplyvnené zahrievaním a napätím, preto je potrebné hovoriť o fyzikálnom stave kovu, v ktorom dochádza k trvalej deformácii.
+
+Posun kovových častíc v ich pevnom stave pod vplyvom vonkajších síl vyvíjaných nástrojom má niektoré charakteristiky viskózneho toku tekutiny. Ovplyvňuje ho však kryštalická štruktúra kovu. Preto ho označujeme ako plastický tok kovov. Teoreticky (a vo všeobecnosti aj v praxi) dochádza iba k priestorovému posunu častíc materiálu, takže celkový objem deformovaného materiálu sa nemení. Zákon zachovania objemu je jedným zo základných zákonov pri štúdiu veľkých plastických deformácií.
+
+Na rozdiel od fyzikálno-chemických metalurgických procesov nie je tvárnenie kovov teoreticky spojené so stratami materiálu. Avšak povaha samotných procesov tvárnenia znamená, že nie všetok materiál vsádzky sa použije v hotovom výrobku. Časť materiálu sa stráca ako technologický odpad. Pri tvárnení za tepla dochádza k určitým stratám materiálu vsádzky v okuji, ktorá je produktom oxidácie kovu.
+
+Množstvo technologického odpadu má vážne ekonomické dôsledky, pretože vsádzkový materiál je najvýznamnejšou súčasťou nákladov technologických tvárniacich procesov. Úlohou nielen aplikovanej technológie, ale aj teórie tvárniacich procesov je preto nájsť spôsoby a prostriedky na maximalizáciu využitia vsádzkového materiálu pre daný výrobok. Dôkladné pochopenie teoretických otázok tvárniacich procesov je predpokladom ich ďalšieho technického a ekonomického rozvoja.
+
+Technologický proces tvárnenia je kontinuálny proces. Keďže celkový tvarovaný objem sa počas tohto procesu nemení, na skúmanie technologických procesov tvárnenia možno použiť rovnice kontinuity. Tieto rovnice vyjadrujú konštantnosť objemu materiálu pretekajúceho cez určitý prierez za jednotku času. V praktických aplikáciách sa rovnice kontinuity používajú napríklad pri valcovaní alebo ťahaní.
+
+Priebeh deformácie pri plastickom tvárnení kovov závisí od stavu napätia. Veľkosť deformácie závisí od veľkosti napätia, ale táto závislosť nie je lineárna. Pri skúmaní vzájomných závislostí napätia a deformácie predpokladáme, že smery deformácie sa zhodujú so smermi napätia. Cieľom tvárniacich procesov je spôsobiť deformácie požadovanej veľkosti v požadovanom smere. Preto je potrebné poznať zákony, ktoré riadia zmeny napätia a deformácie, a vedieť tieto stavy a ich zmeny vyjadriť číselne.
+
+Technologické tvárniace procesy v spracovaní kovov sú spojené so zmenami ich fyzikálnych a mechanických vlastností a v mnohých prípadoch aj so zmenami ich chemickej povahy. Poznanie týchto zmien je veľmi dôležité. Ide hlavne o spevnenie niektorých kovov pri tvárnení za studena alebo o zmeny štruktúry, ktoré sa prejavujú v anizotropii mechanických vlastností, difúznych procesoch atď.
+
+Nie všetky kovy a ich zliatiny sú rovnako vhodné na tvárnenie. Stupeň dosiahnutej plastickej deformácie sa tiež líši v závislosti od rôznych podmienok tvárnenia. Kovy, ktoré majú podstúpiť technologické tvárniace procesy, musia mať potrebnú technologickú tvárniteľnosť. To znamená, že za daných podmienok tvárnenia musia mať primeranú plasticitu a musia byť schopné odolávať požadovanému stupňu deformácie bez narušenia svojej súdržnosti. Tvárnosť závisí od chemických a fyzikálnych vlastností kovov, ich štruktúry a podmienok tvárnenia, najmä od teploty a rýchlosti deformácie. Rozhodujúci je v tomto ohľade stav napätia. Preto môže mať ten istý kov rôznu technologickú tvárniteľnosť za rôznych podmienok deformácie a v rôznych procesoch tvárnenia. Úlohou teórie tvárnenia kovov je tiež skúmať otázky technologickej tvárniteľnosti a hľadať prostriedky a metódy na ich vyjadrenie a objektívne hodnotenie, bez špecifických vplyvov jednotlivých metód tvárnenia.
+
+## Klasifikácia technologických tvárniacich procesov {#sec-1-2}
+
+Technologické tvárniace procesy v spracovaní kovov možno klasifikovať a hodnotiť z rôznych hľadísk. Jedna bežná klasifikácia je založená na teplote, pri ktorej prebiehajú tvárniace procesy. Ďalším kritériom je tepelný účinok tvárniaceho procesu. Z teoretického hľadiska je tiež dôležité klasifikovať tvárniace procesy podľa možného stupňa deformácie, ktorý možno dosiahnuť.
+
+V technickej praxi je bežné klasifikovať tieto procesy podľa toho, ako vonkajšie sily pôsobia na formovaný materiál. Rozlišujeme medzi kovaním (voľným a uzavretým), valcovaním (pozdĺžnym a priečnym), ťahaním, hlbokým ťahaním, extrudovaním, lisovaním, ohýbaním atď. Patrí sem aj tvárnenie vysokými energiami a tvárnenie výbušninami.
+
+### Klasifikácia tvárniacich procesov podľa teploty a tepelného efektu {#sec-1-2-1}
+
+Plastické vlastnosti čistých kovov a ich zliatin a miera ich odolnosti voči plastickému deformovaniu sa menia s teplotou. Pri vysokých teplotách sú plastické vlastnosti vo všeobecnosti lepšie a odolnosť voči deformácii je nižšia ako pri normálnych teplotách. To však predpokladá, že štruktúra kovov pri týchto teplotách pozostáva z jednej fázy, napr. gama fázy v oceliach. Ak sú v štruktúre dve fázy, najmä fázy s rôznymi vlastnosťami, tvarovateľnosť takéhoto kovu sa zhoršuje. Napríklad prítomnosť delta feritu v gama fáze železa zhoršuje tvarniteľnosť ocele.
+
+Veľké plastické deformácie, ktoré vznikajú pri procesoch tvárnenia za studena, vedú k narušeniu kryštálovej mriežky jednotlivých atómov kovu a k ich trvalej deformácii. To sprevádza zvýšenie odporu voči ďalšiemu tvárneniu a nakoniec vyčerpanie schopnosti ďalšej plastickej deformácie. Je to dôsledok defektov v kryštálovej mriežke, ktoré môžu viesť k vzniku mikrotrhlín a makrotrhlín. Zahrievanie však kryštálovú mriežku kovu opraví, zníži odolnosť voči ďalšej deformácii, zlepší plastické vlastnosti a obnoví schopnosť kovu podstúpiť ďalšie plastické tvárnenie. Ak sa proces tvárnenia uskutočňuje pri dostatočne vysokých teplotách, táto oprava kryštálovej mriežky nastáva okamžite počas plastického deformovania.
+
+Z týchto dôvodov je teplota dôležitým faktorom v technologických procesoch tvárnenia. Oprava narušenej kryštálovej mriežky a opätovný rast kryštálových zŕn, ktoré boli deformované tvárnením, sa nazýva rekryštalizácia. Novo vytvorená štruktúra je štruktúrou pôvodnej fázy pred tvárnením. Preto počas rekryštalizácie nedochádza k žiadnym fázovým premenám.
+
+Rekryštalizácia prebieha postupne v určitom teplotnom rozsahu, pričom úplná rekryštalizácia nastáva pri určitej teplote, ktorú označujeme ako teplotu rekryštalizácie. Teplota rekryštalizácie $T_r$ sa líši pre rôzne kovy a zliatiny. Zistilo sa, že závisí od teploty topenia $T_t$. Pre väčšinu kovov sa rovná štyrom desatinám teploty topenia v $K$.
+
+$$
+T_r=0{,}4 \cdot T_t
+$$
+
+V závislosti od toho, či sa proces tvárnenia uskutočňuje pod alebo nad teplotou rekryštalizácie, možno procesy tvárnenia rozdeliť na tvárnenie za studena a tvárnenie za tepla. Tvárnenie v medziľahlom rozsahu približne $0{,}3 \cdot T_t$ až $0{,}7 \cdot T_t$ sa označuje ako tvárnenie za poloohrevu; prebieha pri ňom len čiastočná rekryštalizácia.
+
+#### Tvárnenie za studena {#sec-1-2-1-1}
+
+Tvárnenie za studena prebieha pri teplotách nižších ako je teplota rekryštalizácie. Keďže rekryštalizácia prebieha v určitom teplotnom rozsahu, za tvárnenie za studena považujeme procesy, ktoré prebiehajú pri teplotách nižších ako $0{,}3 \cdot T_t$. Štruktúra tvárneného kovu sa deformuje, čo má za následok zmenu mechanických vlastností. Dôležitou vlastnosťou tejto metódy tvárnenia je spevnenie kovu. Pri zmene mechanických vlastností sa pozoruje zvýšenie pevnosti a tvrdosti a zníženie ťažnosti a kontrakcie, ako aj zmeny rôznych fyzikálnych vlastností, ako sú magnetické a elektrické vlastnosti. Narušená štruktúra je vyrovnaná v smere tvárnenia a označuje sa ako textúra.
+
+Zmena mechanických vlastností kovu, spolu s jeho spevňovaním, je tiež spojená so zmenou jeho plastických vlastností. Plastické vlastnosti kovu tvárneného za studena sa zhoršujú. Pri vysokom stupni tvárnenia sa zhoršujú do takej miery, že kov už nie je možné tvárniť za studena. Potom musí byť žíhaný, čím sa kryštálová mriežka zotaví. Tým sa obnoví jeho schopnosť ďalšieho tvárnenia. Pevnosť kovu sa znižuje, čím sa znižuje jeho odolnosť voči plastickej deformácii.
+
+#### Tvárnenie za tepla {#sec-1-2-1-2}
+
+Tvárnenie za tepla prebieha pri teplotách vyšších ako je teplota rekryštalizácie. Za tvárnenie za tepla považujeme procesy prebiehajúce pri teplotách vyšších ako $0{,}7 \cdot T_t$. Pri týchto teplotách je schopnosť kryštálov regenerovať kryštálovú mriežku taká veľká, že súčasne s narušením kryštálových zŕn počas procesu deformácie dochádza k regenerácii kryštálovej mriežky. Rekryštalizácia sa preto vyskytuje počas procesu tvárnenia a kov má preto normálnu kryštalickú štruktúru. Z týchto dôvodov sa jeho mechanické a fyzikálne vlastnosti nemenia. Iba pri tvárnení kovu s odlievanou štruktúrou, ako je napríklad oceľový ingot, sa mení jeho odlievaná štruktúra. Po tvárnení je štruktúra kovu homogénna a jeho mechanické vlastnosti sa zlepšujú.
+
+Kov si tiež zachováva dobré plastické vlastnosti a schopnosť ďalšieho tvárnenia. Preto je možné kovy s vysokým stupňom plastického deformovania tvárniť.
+
+Väčšina technických kovov a ich zliatin má teplotu rekryštalizácie podstatne vyššiu ako bežná izbová teplota. Preto je tvárnenie týchto kovov pri bežnej teplote, aj keď sa tvárnený kov v dôsledku deformácie zahrieva, tvárnením za studena a je spojené so známymi javmi spevňovania. Niektoré kovy, ako napríklad olovo, však majú teplotu rekryštalizácie blízku bežnej teplote alebo dokonca nižšiu. V prípade olova je teda tvárnenie pri bežnej teplote tvárnením v teplotnom rozsahu nad teplotou rekryštalizácie, t. j. tvárnením za tepla. Mechanické a plastické vlastnosti olova sa tvárnením nemenia. Z týchto dôvodov sa vzorky olova tvárnené pri normálnej teplote výhodne používajú na štúdium javov, ktoré sa vyskytujú pri tvárnení za tepla.
+
+#### Tepelný efekt tvárniaceho procesu {#sec-1-2-1-3}
+
+Časť energie vynaloženej v procese deformácie sa premieňa na teplo. Množstvo tepla vyprodukovaného týmto spôsobom závisí od rýchlosti deformácie a prirodzenej odolnosti kovu voči deformácii. Toto teplo sa môže úplne rozptýliť do okolia alebo sa akumulovať v tvárnenom kove, čo spôsobuje zvýšenie teploty kovu. Tento tepelný účinok procesu tvárnenia môže byť v závislosti od okolností veľmi významný. Napríklad pri pechovaní duralového valca pri redukcii 89,2 % sa jeho teplota zvýšila z normálnej teploty na 317 °C. Pri valcovaní zinku pri teplote $180^\circ C$ sa teplota tvarovaného kovu zvýšila na $285^\circ C$ až $295^\circ C$ s redukciou hrúbky o 50 %.
+
+V závislosti od toho, koľko z vyprodukovaného tepla sa používa na zvýšenie teploty tvarovaného kovu, možno rozlíšiť nasledujúce typy tvarovacích procesov:
+
+a) Tvárniace procesy izotermické
+
+   Vyznačujú sa tým, že všetko vyvinuté teplo sa odvádza do okolia, takže teplota tvárneného kovu sa nemení, zostáva stálou.
+
+b) Tvárniace procesy adiabatické
+
+   U týchto procesov všetko vyvinuté teplo ostáva v tvárnenom kove a spotrebuje sa na zvýšenie jeho teploty.
+
+c) Tvárniace procesy polytropické
+
+   Vyvinuté teplo sa z časti odvedie do okolia a z časti ostáva v tvárnenom kove. Preto sú aj tieto procesy sprevádzané zvýšením teploty, ale nie tak výrazným ako u adiabatického tvárnenia.
+
+Pri tvárnení s vysokými energiami generovanými vysokou rýchlosťou nárazu nástroja, keď proces tvárnenia trvá len veľmi krátku dobu, sa veľké množstvo spotrebovanej energie premieňa na teplo, zatiaľ čo množstvo tepla odvádzaného do okolia je zanedbateľné. V takýchto adiabatických procesoch je zvýšenie teploty kovu tak výrazné, že aj pri tvárnení za studena sa kov môže zahrievať nielen do plastického stavu, ale aj do polotekutého stavu. Počas tvárnenia však nemôže dôjsť k rekryštalizácii, pretože rýchlosť procesu deformácie presahuje rýchlosť rekryštalizácie. V takomto prípade zmizne rozdiel medzi tvárnením za studena a za tepla.
+
+### Klasifikácia tvárniacich procesov za tepla podľa možného stupňa deformácie {#sec-1-2-2}
+
+V technickej praxi zatiaľ nebola vyvinutá žiadna presná metóda klasifikácie rôznych technologických tvárniacich procesov, ktorá by správne posúdila racionalitu týchto procesov z technického a ekonomického hľadiska podľa jednoduchých všeobecných kritérií. Takéto kvalitatívne hodnotenie technologických procesov tvárnenia musí zohľadňovať maximálny dosiahnuteľný stupeň deformácie, ktorý určuje rozsah zmeny tvaru a rozmerov tvárneného polotovaru a samotného výrobku. Musí tiež zohľadňovať špecifické hodnoty tlaku a odolnosti proti deformácii, ktoré sú rozhodujúce pre dimenzovanie a tým aj pre celkovú veľkosť tvárniaceho zariadenia. Je potrebné zohľadniť aj energetickú účinnosť procesu tvárnenia, ktorá vyjadruje, koľko spotrebovanej energie spotrebuje samotný proces tvárnenia a koľko sa stratí pri prekonávaní vonkajšieho trenia medzi tvárneným kovom, nástrojom a trenia v mechanizmoch tvárniaceho zariadenia. Ďalším faktorom môže byť napríklad rýchlosť procesu tvárnenia, ktorá je obzvlášť dôležitá pri tvárnení za tepla.
+
+Z teoretického hľadiska a z hľadiska použiteľnosti v technickej praxi je takéto všeobecné kvalitatívne hodnotenie tvárniacich procesov obzvlášť dôležité pri tvárnení za tepla. Technologické procesy tvárnenia za tepla sú veľmi rôznorodé. Konkrétny výrobok možno vyrobiť napríklad valcovaním, kovaním alebo ťahaním. Preto je potrebné tieto procesy posudzovať podľa niektorého všeobecného kritéria.
+
+Vhodným spoločným ukazovateľom racionality rôznych metód tvárnenia zohriateho kovu je pomer veľkosti voľnej plochy tvárneného telesa k ploche, ktorá je v kontakte s pracovnou plochou nástroja. Tento pomer sa vzťahuje na objem materiálu, ktorý sa nachádza v deformačnej zóne. Takýto ukazovateľ môže primerane vyjadriť maximálny možný stupeň deformácie, obmedzený tvorbou trhlín na povrchu tvárneného telesa. Tieto trhliny sa vyskytujú hlavne na jeho voľnom povrchu. Maximálny možný stupeň deformácie je potom spojený so stavom napätia, špecifickým tlakom a spotrebou energie na tvárnenie.
+
+Vznik trhlín na povrchu tvárneného materiálu je spojený s čo najväčšou deformáciou, závisí od veľkosti samotnej deformácie, teploty, rýchlosti deformácie a stavu napätia. Pri určitej teplote a rýchlosti tvárnenia je pre vznik trhlín rozhodujúci stav napätia spôsobený pôsobením vonkajších síl. Trhliny sa vyskytujú obzvlášť ľahko na voľnom povrchu tvárneného kovu, kde prevládajú normálne ťahové napätia. Ak sú vonkajšími silami vyvolané tlakové napätia, trhliny sa nevyskytujú ani pri veľmi veľkých deformáciách. Celková odolnosť voči tvárneniu sa však výrazne zvyšuje a tvárniace zariadenie musí byť robustnejšie.
+
+Stav napätia, vyjadrený ako všestranné tlakové napätie, môže nastať, keď je kov zo všetkých strán obklopený nástrojom. Celý jeho povrch je vystavený tlaku nástroja. To má za následok zvýšenie celkového vonkajšieho odporu a trenia. Okrem toho je potrebné prekonať elastické deformácie materiálu počas celého obdobia pôsobenia nástroja. Tieto účinky znižujú mieru využitia práce vynaloženej na samotný proces tvárnenia a znižujú energetickú účinnosť týchto procesov.
+Rozhodujúcim kritériom pre všeobecné klasifikovanie technologických procesov tvárnenia je stupeň deformácie, ktorý je možné dosiahnuť pri určitej teplote a rýchlosti deformácie bez rizika vzniku trhlín na povrchu tvárneného telesa. Ak na takúto klasifikáciu použijeme pomer voľného povrchu tvárneného materiálu k povrchu, ktorý je v kontakte s nástrojom, môžeme rôzne metódy procesov tvárnenia za tepla rozdeliť do troch skupín:
+
+a) Prvá skupina pozostáva z tvárniacich metód, pri ktorých je voľný povrch tvárneného kovového objemu väčší ako povrch v kontakte s nástrojom. Tieto tvárniace metódy sa vyznačujú tým, že priemerný špecifický tlak medzi nástrojom a materiálom je malý v porovnaní s veľkosťou vyvolaných napätí. Na voľnom povrchu vznikajú výsledné normálové ťahové napätia, ktorých veľkosť závisí od veľkosti deformácie. Na vyvolanie určitého stupňa deformácie sú preto potrebné malé vonkajšie sily, ale maximálny možný stupeň deformácie je obmedzený rizikom vzniku trhlín. Pri veľkých deformáciách môžu normálové ťahové napätia na voľnom povrchu dosiahnuť také vysoké hodnoty, že dôjde k narušeniu súdržnosti materiálu. Príkladom týchto tvárniacich procesov je voľné kovanie vysokých výkovkov na plochých kovadlinách.
+
+b) Druhá skupina pozostáva z tvárniacich metód, pri ktorých je voľný povrch tvárneného objemu približne rovnako veľký ako povrch, ktorý je v kontakte s nástrojom. Pri tejto tvárniacej metóde je priemerný špecifický tlak medzi nástrojom a tvárneným materiálom vysoký v porovnaní s veľkosťou indukovaných napätí. Na voľnom povrchu tvárneného objemu vznikajú normálové ťahové napätia, ale nedosahujú vysoké hodnoty. V tomto prípade sú na vyvolanie určitého stupňa deformácie potrebné veľké vonkajšie sily, ale maximálny možný stupeň deformácie je veľký, väčší ako v prvej skupine tvárniacich procesov. Tvárniace zariadenie však musí byť výkonnejšie. Príkladmi týchto tvárniacich procesov sú otvorené kovanie v tvarových (zápustkových) kovadlinách alebo kovanie v otvorených formách.
+
+c) Tretia skupina pozostáva z tvárniacich metód, pri ktorých je voľný povrch tvárneného objemu menší ako povrch, ktorý je v kontakte s nástrojom (v extrémnych prípadoch je celý povrch tvárneného objemu v kontakte s pracovnými povrchmi nástroja). Pri týchto tvárniacich metódach je priemerný špecifický tlak na kontaktnej ploche medzi materiálom a nástrojom v porovnaní s veľkosťou indukovaných napätí značne vysoký. Normálové ťahové napätia vznikajú aj na voľnom povrchu tvárneného materiálu, ale nedosahujú vysoké hodnoty a nemôžu byť zdrojom trhlín. V tomto prípade sú na vyvolanie určitého stupňa deformácie potrebné značné vonkajšie sily, ale maximálny možný stupeň deformácie, obmedzený tvorbou trhlín, je veľký, väčší ako v predchádzajúcej skupine tvárniacich metód. Tvárniace zariadenie však musí byť masívne, aby mohlo generovať potrebné tvárniace tlaky. Príklady týchto tvárniacich procesov zahŕňajú kovanie v uzavretých formách, lisovanie extrudovaním, ale aj valcovanie v uzavretých kalibroch, ťahanie v prievlaku atď.

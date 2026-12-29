@@ -1,0 +1,525 @@
+# Základy teórie ťahania {#sec-10}
+
+## Podstata a všeobecné znaky ťahania v prievlaku {#sec-10-1}
+
+Dostatočne veľké deformácie materiálu sú umožnené tým, že v pevnom prievlaku je vyvolaný trojosový stav napätosti s tlakovými napätiami v priečnom smere. U výrobku kruhového prierezu je to všestranný radiálny tlak. Dostatočne veľký radiálny tlak je podmienkou pre vyvolanie požadovaných veľkých plastických deformácií a rozmerových zmien drôtu, tyče, alebo trubky. Avšak najväčšie hlavné napätie je ťahové napätie v pozdĺžnom smere, vyvolané účinkom ťahovej sily. Tým v schéme trojosej napätosti prevláda napätie v ťahu, čo obmedzuje veľkosť plastickej deformácie pri jednom prechode prievlakom. Ďalšie obmedzenie je spôsobené spevnením kovu pri ťahaní za studena. Preto sú väčšinou deformácie na jeden prechod, to znamená na jednu technologickú operáciu, menšie ako pri iných operáciách tvárnenia kde prevládajú tlakové napätia. Koeficient predĺženia nepresahuje pri oceliach hodnotu 1,75, čo zodpovedá zmenšeniu prierezu asi o 43 %. Pri ťahaní sa spravidla pri každom prechode kov spevní  a jeho deformačná schopnosť sa tak vyčerpá, že pre ďalšie ťahanie je nutné predošlé vyžíhanie polotovaru. Ak sa však obmedzí nepriaznivý vplyv vonkajšieho trenia vhodnou úpravou povrchu polotovaru, napríklad fosfátovaním, je možné ťahať bez medzižíhania i niekoľkokrát po sebe.
+
+::: {#obr-256}
+![Obr. 256. Podstata ťahania v prievlaku](../obrazky/podstata_tahania.png)
+:::
+
+Prievlaky majú základný kužeľový tvar, [obr. 256](#obr-256), kde je schéma ťahania plnej tyče. Kužeľová časť prievlaku prechádza v krátku valcovitú pracovnú časť, ktorá má funkciu kalibračnú a upravuje presné rozmery ťahaného výrobku. Prievlaky takéhoto základného tvaru sa používajú pre ťahanie tyčí a trubiek. Pre ťahanie drôtu sa používajú tiež prievlaky, ktorých pracovná plocha má krivkový obrys ([obr. 257](#obr-257)).
+
+::: {#obr-257}
+![Obr. 257. Prievlak s krivkovou pracovnou plochou](../obrazky/kriv_prievlak.png)
+:::
+
+Prievlaky sa vyrábajú oceľové kalené, alebo sú tvrdo chrómované, s dokonale vyleštenou pracovnou plochou. Používajú sa tiež prievlaky zo spekaných karbidov, a pre ťahanie drôtu prievlaky diamantové. Takéto prevedenie prievlakov značne zmenšuje koeficient vonkajšieho trenia, ktorý neprevyšuje hodnotu $\mu = 0{,}15$. Pri prievlakoch s vyleštenou pracovnou plochou býva $\mu< 0{,}15$.
+Aby sa koeficient trenia zmenšil, musia sa pracovné plochy prievlaku mazať. Akosť maziva má podstatný vplyv na veľkosť koeficientu trenia. V niektorých prípadoch, napríklad pri ťahaní trubiek z legovaných ocelí, opatruje sa povrch trubiek povlakom z medi, alebo z olova. Na veľkosť koeficientu trenia má tiež veľký vplyv akosť pracovných plôch prievlaku. Ďalej koeficient trenia závisí od rýchlosti ťahania a na zahriatí materiálu teplom, ktoré vzniká pri tvárnení za studena.
+Východisková tyč o priemere $d_0$ sa účinkom ťahovej sily $P$ preťahuje prievlakom, ktorého priemer $d_1$ určuje rozmer tyče po ťahaní. Na kužeľovom povrchu ťahanej tyče v pásme deformácie pôsobia elementárne normálové tlaky $dN$ a elementárne trecie sily $dT = \mu .dN$. Tieto sily sú rozhodujúce pre celkový stav napätosti v pásme deformácie. Normálne tlaky a trecie sily vo valcovej časti prievlaku sú podstatne menšie a nemajú vplyv na priebeh deformácie vo vlastnom kužeľovom pásme. Na ľubovoľný priečny element materiálu v pásmu deformácie, ktorý má nekonečne malú hrúbku $dx$, pôsobí na kužeľovom obryse normálové napätie $\sigma_n$  a dotyčnicové napätie $\tau = \mu . \sigma_n$. V priečnych rezoch pôsobí pozdĺžne ťahové napätie $\sigma_1$ a $(\sigma_1 + d\sigma_1)$, ktoré nie je v priečnom priereze rozdelené rovnomerne. Ďalšie napätie pôsobí v obvodovom smere. Je to tlakové napätie $\sigma_0$.
+V ľubovoľnom bode kužeľovej časti pásma deformácie je trojosý stav napätosti vyznačený týmito hlavnými napätiami:
+
+1. Absolútne najväčším napätím $\sigma_1$, ktoré je napätím ťahovým; je to pozdĺžne ťahové napätie,
+2. Stredným napätím $\sigma_2$, ktoré pôsobí v radiálnom smere a je napätím tlakovým
+3. Absolútne najmenším napätím $\sigma_3$, ktoré je taktiež tlakovým napätím a pôsobí v obvodovom smere
+
+Tomuto trojosovému stavu napätostí zodpovedá trojosý stav hlavných deformácií $+\epsilon_1$, $-\epsilon_2$, $-\epsilon_3$. Schéma napätí a deformácie sú znázornené na [obr. 256](#obr-256).
+Priebeh deformácie je určený geometrickými podmienkami ťahania, to znamená priemerom východiskovej tyče $d_0$, priemerom prievlaku $d_1$ a jeho kužeľovitosťou $2\alpha$. Pri riešení úlohy sa uplatní iba zákon stálosti objemu. Zákon najmenšieho odporu sa tu neuplatní, lebo tvar a rozmery výrobku sú vopred určené tvarom a rozmermi prievlaku.
+
+## Napätia a deformácie pri ťahaní v prievlaku {#sec-10-2}
+
+### Priebeh deformácie v prievlaku {#sec-10-2-1}
+
+Z prevádzkovej praxe je známe, že pôvodne rovné čelné plochy ťahanej tyče majú po ťahaní tvar znázornený na [obr. 258](#obr-258).
+
+::: {#obr-258}
+![Obr. 258. Tvar konca ťahovej tyče](../obrazky/koniec_tyce.png)
+:::
+
+Na tomto obrázku je nakreslený pozdĺžny rez, z ktorého je jasné, že povrchové vrstvy materiálu sa oneskorujú za vnútornými vrstvami. To je dôkazom nerovnomerného priebehu pozdĺžnej deformácie po výške prierezu ťahanej tyče. Veľkosť nerovnomernosti deformácie, stanovenej podľa hĺbky krátera na čelnej ploche, závisí od stupňa deformácie a od veľkosti súčiniteľa trenia. Oneskorovanie povrchových vrstiev za vrstvami stredovými možno vysvetliť účinkom vonkajšieho trenia. Toto oneskorenie bude tým väčšie, čím väčší bude koeficient trenia. Vnútorné vrstvy materiálu sa v pásme deformácie pohybujú rýchlejšie ako povrchové vrstvy.
+Priebeh toku materiálu v pásme deformácie je možné sledovať na [obr. 259](#obr-259), ktorý znázorňuje deformáciu pôvodnej štvorcovej siete v pozdĺžnom reze tyče pri ťahaní. Obrázok je kreslený podľa pokusne získaných výsledkov.
+
+::: {#obr-259}
+![Obr. 259. Tok materiálu v pásme deformácie](../obrazky/tok_mat.png)
+:::
+
+Štvorcové obrazce siete sa v pásme deformácie predlžujú a zakrivujú. Zvlášť výrazné je zakrivenie obrysov obrazcov v povrchových vrstvách. Pre názornosť sú do nedeformovaných obrazcov nakreslené kružnice, ktoré sa preťahujú do elíps, orientovaných po ťahaní svojimi dlhšími osami v smere ťahania.
+Skosenie pôvodne štvorcových obrazcov a zakrivenie ich strán je príznakom nehomogénnej deformácie. Tieto zmeny budú tým výraznejšie, čím bude koeficient vonkajšieho trenia väčší. Pozdĺžne rysky siete sa nelámu, ale plynule sledujú obrys nástroja. Pozdĺžne rysky prebiehajú v smere vlákien tvárneného kovu. Zakrivujú sa rysky kolmo na smer ťahania, čo je dôkazom, že uprostred ťahanej tyče vzniká trvalá deformácia skôr ako v okrajových vrstvách. Hranice skutočného pásma deformácie nesúhlasia s geometrickým začiatkom tohto pásma, ktorým je rez A-A, ale tvorí ho plocha, ktorej priemet v pozdĺžnom reze tvorí na obrázku čiarkovaná krivka vychádzajúca z bodu A a je vypuklá proti zmyslu ťahania.
+Vo výstupnom priereze je koniec skutočného pásma deformácie ohraničený obdobnou vypuklou plochou, ktorej obrys je na obrázku vyznačený čiarkovanou krivkou z bodov výstupného prierezu B-B.
+Podľa toho sa pásmo deformácie rozpadá na tri úseky:
+
+1. Na zadný vonkajší úsek o dĺžke $l_1$, ktorý zaujíma časť objemu tyče, ktorá ešte nevstúpila do geometrického pásma deformácie. Veľkosť a tvar tohto úseku závisí od vstupného priemeru $d_0$, od kužeľovitosti prievlaku $2\alpha$, od vonkajšieho trenia a od veľkosti úberu prierezu, teda od priemeru $d_1$. Zadný vonkajší úsek je nutný preto, že tvorí plynulý prechod deformačnej rýchlosti medzi prierezom, kde ešte deformácia nenastáva, a prierezom A-A, kde je deformácii vystavený celý prierez tyče.
+2. Na stredný úsek o dĺžke $l_2$, ktorý zaujíma väčšiu časť dĺžky $l_d$ geometrického pásma deformácie. Tu nastáva vlastná redukcia prierezu ťahanej tyče. Vnútorné vlákna sa pritom preťahujú rýchlejšie ako okrajové vlákna.
+3. Na predný úsek o dĺžke $l_3$, zaujímajúci časť objemu materiálu, ktorý je v geometrickom pásme deformácie. Tu končí redukcia prierezu ťahanej tyče a nastáva vyrovnávanie rýchlostí deformácie v jednotlivých vláknach. Ak si odmyslíme vplyv pružných deformácií, vyrovnajú sa hneď za výstupným prierezom B-B rýchlosti toku vnútorných a vonkajších vlákien.
+
+Vzťah medzi obvodovými a radiálnymi deformáciami môžeme stanoviť nasledovne ([obr. 260](#obr-260)):
+
+::: {#obr-260}
+![Obr. 260. Vzťah medzi obvodovými a radiálnymi deformáciami](../obrazky/or_deformacie.png)
+:::
+
+Element materiálu v reze I-I pásma deformácie o stredovom uhle $\varphi$ má plochu obmedzenú kruhovým oblúkom $b_1$ o polomere $r_1$ a oblúkom $a_1$ o polomere $(r_1+dr_1)$. V inom priereze II-II má ten istý element opäť stredový uhol $\varphi$ a plochu obmedzenú oblúkom $b_2$ o polomere $r_2$ a oblúkom $a_2$ o polomere $(r_2+dr_2)$. Deformácia v radiálnom smere je určená zmenou $dr_1$ na $dr_2$ a v obvodovom smere zmenou $a_1$ na $a_2$ a $b_1$ na $b_2$. Pretože uhol $\varphi$ je pre obidve vyšrafované plôšky rovnaký, platí nasledovný vzťah:
+
+$$
+\begin{aligned}
+	&\frac{r_1}{r_2}=\frac{r_1+dr_1}{r_2+dr_2}=\text{konšt}=C  \\
+	&\frac{dr_1}{dr_2}=C \\
+    &\frac{a_1}{a_2}=\frac{(r_1+dr_1) \cdot \varphi}{(r_2+dr_2) \cdot \varphi}=C
+\end{aligned}
+$$
+
+Z týchto vzťahov vychádza medzi pomernými obvodovými a pomernými radiálnymi deformáciami takáto závislosť:
+
+$$
+\frac{a_1}{a_2}=\frac{dr_1}{dr_2}
+$$
+
+Zo vzťahu je zrejmé, že pri ťahaní plného kruhového profilu (kruhovej tyče) sa v každom mieste tvárneného objemu stupeň deformácie v obvodovom smere (vyjadrený pomernou deformáciou) rovná stupni deformácie v radiálnom smere. Platí teda vzájomná úmernosť obvodových a radiálnych pomerných deformácií.
+Na podklade tohto zistenia je možné pre schému deformácie na [obr. 256](#obr-256) písať vzťah $\epsilon_2 = \epsilon_3$ a pre schému napätia $\sigma_2 = \sigma_3$. Tieto vzťahy sú typické pre ťahanie plných tyčí kruhového prierezu. Pri ťahaní plných profilov iného ako kruhového prierezu alebo ťahaní trubiek tieto vzťahy neplatia.
+
+#### Pružné a plastické deformácie pri ťahaní {#sec-10-2-1-1}
+
+Pri ťahaní za studena je nutné tiež prihliadať na pružné deformácie. Majú vplyv na priebeh deformácie na počiatku pásma deformácie a prejavujú sa tiež pri výbehu tyče z prievlaku. Na počiatku pásma deformácie sa tyč deformuje najprv pružne, čím sa jej východiskový priemer $d_0$ zmenší na priemer $d_0'$ ([obr. 261](#obr-261)). Až potom vznikajú, ale na kratšej dĺžke pásma $l_d'$, plastické deformácie. Pružné deformácie sú rozdelené po dĺžke $l'$, ktorá má o niečo menšiu kužeľovitosť, ako je kužeľovitosť prievlaku. Ide o akýsi nábeh ťahanej tyče do úseku pásma s plastickými deformáciami.
+
+::: {#obr-261}
+![Obr. 261. Pružné deformácie pri ťahaní v prievlaku](../obrazky/priem01.png)
+:::
+
+Tento priebeh deformácie je možné predpokladať u malých uhlov $\alpha$ prievlaku a dostatočne pevného a pružného tvárneného materiálu.
+U prievlakov s veľkou kužeľovitosťou $2\alpha$ sa nevytvorí vplyvom pružných deformácií nábeh do úseku pásma plastických deformácií, ale materiál sa napechuje, vstupný priemer tyče sa zväčší ([obr. 262](#obr-262)). Pri väčšom napechovaní vznikne plastická deformácia, pri ktorej sa vyvolá vo vytvorenom výstupku tak veľké napätie, že sa materiál potrhá.
+
+::: {#obr-262}
+![Obr. 262. Napechovanie materiálu pri ťahaní](../obrazky/priem02.png)
+:::
+
+Pri výstupe z prievlaku, keď už nepôsobí jeho radiálny tlak, zmiznú pružné deformácie, ktoré sú v pásme deformácie spolu s plastickými deformáciami, čím sa priemer $d_1$ o niečo zväčší na priemer $d_1'$. Toto zväčšenie priemeru je malé a leží spravidla v prípustnom rozmedzí rozmerových odchýlok ťahanej tyče, drôtu alebo trubky. Výbehová časť valcovitej časti prievlaku sa okrem toho vyrába kužeľová, alebo s vybraním, poprípade s veľkým zaokrúhlením.
+
+### Napätia v pásme deformácie pri ťahaní kruhovej tyče {#sec-10-2-2}
+
+Proces ťahania tyče kruhového prierezu je osovo symetrická deformácia, u ktorej je možné stav napätostí skúmať v pozdĺžnej osovej rovine ako prípad rovinnej deformácie a dvojosého stavu napätosti. K riešeniu takejto úlohy sa hodí metóda sklzových čiar.
+
+V pozdĺžnom osovom reze budú dva zväzky ortogonálnych trajektórií normálových napätí, a to trajektórie $\xi$ pozdĺžnych napätí $\sigma_1$ a trajektórie radiálnych napätí $\sigma_r$ ([obr. 263](#obr-263)). Trajektórie $\xi$ pozdĺžnych napätí budú sledovať dráhy pozdĺžnej deformácie, tj. deformácie v smere ťahania a budú nimi preto podľa [obr. 259](#obr-259) smery vlákien v pásme deformácie, ktoré sú v smere vektorov hlavných napätí $\sigma_1$. V oboch voľných koncoch budú tieto trajektórie rovnobežné s osou tyče.
+
+::: {#obr-263}
+![Obr. 263. Ortogonálne trajektórie napätia v pásme deformácie](../obrazky/napatia_poz.png)
+:::
+
+Keby neexistovalo vonkajšie trenie, pretínali by trajektórie radiálnych napätí, ktoré sú taktiež hlavnými napätiami, obrys prievlaku pod uhlom 90°. Následkom vonkajšieho trenia sa ich smer odchyľuje od kolmice o určitý uhol. Približne sa dá predpokladať, že sa budú odkláňať od kolmice o uhol, ktorý je rovný uhlu trenia $\beta\ (\mu=\tan{\beta})$. Podľa teórie sklzových čiar môže mať uhol, ktorý zvierajú s obrysom dotykovej plochy, najväčšiu veľkosť 45°. V skutočnosti bude pri ťahaní za studena tento uhol značne menší ako 45° vzhľadom k malému súčiniteľu trenia. Trajektórie radiálnych napätí pretínajú zväzok trajektórií pozdĺžnych napätí pod uhlom 90° a budú sa preto skladať z kruhových oblúkov so stredmi v priesečníkoch predĺžených trajektórií $\xi$ s osou ťahania.
+
+Trajektórie obvodových napätí $\sigma_0$ v rovinných rezoch kolmých na os ťahania sú nutne sústredené kružnice.
+
+V mieste prechodu kužeľovej časti prievlaku do valcovej časti, zaokrúhlenom polomerom $r$, budú trajektórie $\xi$ sledovať tento obrys prievlaku. Budú prechádzať vo vodorovnej vetve kruhovými oblúkmi, ktorých polomer sa bude smerom k osi prievlaku zväčšovať. Preto budú trajektórie druhého zväzku menej zakrivené než trajektórie vychádzajúce z kužeľového obrysu. V mieste, kde zaokrúhlenie obrysu prievlaku končí a prechádza do valcovitého tvaru, bude už trajektória kolmá na smer osi ťahanej tyče.
+
+Sklzové čiary, ako trajektórie hlavných tangenciálnych napätí, je možné do tohto systému ortogonálnych trajektórií normálových napätí zakresliť ako krivky prechádzajúce ich priesečníkmi a zvierajúce s nimi uhol 45°. Časť týchto kriviek je zakreslená v bodoch $M, N$.
+Uvažujme ľubovoľný priesečník $A$ ortogonálnych trajektórií. V tomto bode budú hlavné normálové napätia
+$\sigma_1,\sigma_r,\sigma_0$. Medzi napätiami $\sigma_r$ a $\sigma_0$ a príslušnými deformáciami $\varepsilon_r$ a $\varepsilon_0$ platí podľa kapitoly [Priebeh deformácie v prievlaku](#sec-10-2-1) vzťah: $\varepsilon_r=\varepsilon_0$; $\sigma_r=\sigma_0$.
+Ak teraz uvažujeme rovinnú napätosť s napätiami $\sigma_1$ a $\sigma_r$, je možné podľa zásad objasnených v siedmom oddiele knihy písať túto podmienku plasticity:
+
+::: {#rov-10-2}
+$$
+\begin{aligned}
+&\sigma_1 -(-\sigma_r)=\sigma_K \\
+&\sigma_1+\sigma_r=\sigma_K
+\end{aligned}
+\tag{10.2}
+$$
+:::
+
+kde $\sigma_K$ je medza klzu a $\sigma_r$ je absolútna hodnota tlakového radiálneho napätia. Je však nutné pamätať na to, že medza klzu sa vplyvom spevňovania materiálu tvárnením za studena v pásme deformácie mení.
+
+#### Rozdelenie napätí v pásme deformácie {#sec-10-2-2-1}
+
+Veľkosť pozdĺžnych i radiálnych napätí sa mení po dĺžke i po výške prierezu pásma deformácie. Tlakové radiálne napätia sú najväčšie v dotykovej vrstve materiálu a zmenšujú sa smerom k osi tyče. V osi tyče majú najmenšiu veľkosť.
+
+Pokiaľ skúmame ich priebeh po dĺžke pásma deformácie, musíme uvažovať skutočné pásmo, s ohraničujúcimi úsekmi $l_1$ a $l_3$ podľa [obr. 259](#obr-259). Priebeh radiálnych napätí v pásme deformácie je zakreslený na [obrázku 264](#obr-264). Krivka $1$ znázorňuje priebeh napätí $\sigma_r$ v osovej vrstve, krivka $3$ v povrchovej vrstve, ktorá je v priamom dotyku s prievlakom, krivka $2$ znázorňuje priebeh radiálnych napätí vo vrstve medzi povrchom a osou ťahanej tyče. Najväčšie hodnoty majú radiálne napätia v jednotlivých vrstvách na počiatku pásma deformácie. Smerom ku koncu sa ich veľkosti zmenšujú.
+
+::: {#obr-264}
+![Obr. 264. Priebeh radiálnych a pozdĺžnych napätí v pásme deformácie](../obrazky/pasm_def.png)
+:::
+
+Na [obr. 264](#obr-264) je tiež zakreslený priebeh pozdĺžnych napätí $\sigma_1$. Krivka $1$ znázorňuje tieto napätia v osi, krivka $2$ v medziľahlom vlákne, a krivka $3$ vo vlákne na povrchu ťahanej tyče. Vzhľadom k brzdiacim účinkom vonkajšieho trenia sú povrchové vlákna na počiatku pásma deformácie vystavené tlakovému napätiu a až ďalej od vstupného prierezu sa začína i v týchto vláknach prejavovať ťah, a tým aj predlžovanie okrajových vlákien.
+
+Podľa diagramu ťahových napätí na [obr. 264](#obr-264) je možné zostrojiť schému rozloženia pozdĺžnych napätí $\sigma_1$ v jednotlivých priečnych prierezoch pásma deformácie. Schéma pozdĺžnych napätí v priečnych prierezoch je znázornená na [obr. 265](#obr-265).
+
+::: {#obr-265}
+![Obr. 265. Priebeh pozdĺžnych napätí v priečnych rezoch pásma deformácie](../obrazky/schema_rozlozenia_pozdlznych_napati.png)
+:::
+
+Nakreslený priebeh pozdĺžnych napätí má za následok, že sa tu môže porušiť súdržnosť materiálu. Vznikajú vnútorné trhliny, ktoré sú známkou tzv. „pretiahnutej tyče, alebo drôtu“. Popísané priebehy pozdĺžnych napätí sú tiež v súlade s priebehom rýchlosti deformácie v smere ťahania. Vnútorné vlákna sa v pásme deformácie predlžujú rýchlejšie ako okrajové vlákna. Z rozboru napätia v pásme deformácie je zrejmé, že ich rozloženie a veľkosť závisí od veľkosti trenia, od kužeľovitosti prievlaku a od polomeru zaokrúhlenia prechodu kužeľovej časti do časti valcovitej. Tieto geometrické podmienky majú vplyv na priebeh trajektórií pozdĺžnych a radiálnych napätí. V teórii sklzových čiar bolo odvodené, že veľkosť napätí závisí od uhla pootočenia trajektórie. Pri pozvoľnej a malej zmene smeru trajektórie pozdĺžnych napätí budú tieto napätia malé. Preto je žiaduce, aby kužeľovitosť prievlaku bola malá. Sklon povrchovej priamky k osi ťahania býva obvykle $\alpha = 5^\circ$ až $10^\circ$.
+
+#### Vplyv protiťahu pri ťahaní {#sec-10-2-2-2}
+
+Pri ťahaní sa niekedy používa protiťah, ktorý pôsobí na zadný koniec ťahanej tyče v opačnom zmysle, ako účinok ťahovej sily. Týmto protiťahom sa v tyči vyvolávajú doplnkové pozdĺžne napätia $\sigma_d$.
+
+Podľa rovnice [(10.2)](#rov-10-2) $\sigma_1+\sigma_r=\sigma_K$ sa súčet pozdĺžneho napätia $\sigma_1$ vyvolaného ťahovou silou $P$, a radiálneho napätia $\sigma_r$ rovná v každom mieste pásma deformácie medzi klzu $\sigma_K$. Tento súčet napätia predstavuje deformačný odpor pri ťahaní $k_d$. Na počiatku pásma deformácie sa musí najskôr prekonať odpor proti pružným deformáciám. V tomto úseku $l'$ platí Hookeov zákon. Deformačný odpor $k_d$ tu má lineárny priebeh ([obr. 266](#obr-266)).
+
+::: {#obr-266}
+![Obr. 266. Deformačný odpor a pozdĺžne napätie v pásme deformácie: $k_d$ – deformačný odpor, $\sigma_1$ – pozdĺžne napätie](../obrazky/deformacny_odpor)
+:::
+
+V ďalšom úseku $l_d'$ sú už plastické deformácie. Tu sa prejavuje vplyv spevňovania materiálu. Spravidla sa pre jednoduchosť tiež predpokladá lineárna zmena deformačného odporu. Súhlasí to s predstavou o závislosti intenzity napätia, ktorá je mierou deformačného odporu. Ak neuvažujeme okolnosť, že vnútorné vlákna sa začínajú predlžovať už pred vstupným prierezom A-A pásma deformácie a že sú preto v nich už určité napätia $\sigma_1$, platí schéma na [obr. 266](#obr-266) pre ktorýkoľvek bod v pásme deformácie. Na počiatku úseku $l_d'$ plastických deformácií má deformačný odpor veľkosť $k_{d0}$, na konci pásma veľkosť $k_{d1}$. V ľubovoľnom reze $X$ je deformačný odpor
+
+$$
+k_d\equiv\sigma_K=\sigma_1+\sigma_r
+$$
+
+Z diagramu je zrejmé, že podiel pozdĺžneho napätia sa po dĺžke pásma deformácie zväčšuje a podiel radiálneho napätia zmenšuje. Ich súčet sa však vždy rovná okamžitej medzi klzu. Ak pôsobí na zadný koniec tyče spätný ťah $P_d$, vyvolá sa v priečnom  priereze doplnkové ťahové napätie $\sigma_d$ . Pretože súčet pozdĺžnych a radiálnych napätí sa rovná medzi klzu, zmenší sa tým podiel radiálneho napätia $\sigma_{rd}=\sigma_K-(\sigma_1+\sigma_d)$
+Ak pôsobí na tyč spätný ťah, priebeh napätia v pásme deformácie je schematicky znázornený na [obr. 267](#obr-267). Z diagramu je zrejmé, že radiálne napätie $\sigma_{rd}$ v ľubovoľnom priečnom reze $X - X$ je podstatne menšie ako radiálne napätie $\sigma_r$ bez protiťahu.
+
+::: {#obr-267}
+![Obr. 267. Zmena napätia v pásme deformácie pri ťahaní s protiťahom](../obrazky/napatie_s_protitahom.png)
+:::
+
+Od veľkosti radiálneho napätia na povrchu ťahanej tyče závisí veľkosť povrchových tangenciálnych napätí $\tau_K$, ktoré predstavujú trecie sily, $\tau_K = \mu\cdot\sigma_r$. Ak sa účinkom doplnkových ťahových napätí $\sigma_d$ zmenší radiálne napätie, zmenšia sa trecie sily na dotykovej ploche prievlaku, a tým i jeho opotrebenie. V tomto je praktický význam ťahania s protiťahom. Ďalší význam protiťahu je v tom, že v ťahanej tyči sú hneď od počiatku pásma deformácie $A - A$ len ťahové napätia a odstráni sa počiatočný úsek pásma deformácie s tlakovým pozdĺžnym napätím.
+
+### Veľkosť úberu prierezu na jeden prechod {#sec-10-2-3}
+
+Pri návrhoch technologických postupov ťahania za studena je nutné určiť maximálny možný úber prierezu pre jeden prechod. Veľkosť úberu závisí od spevnenia ťahaného kovu, od veľkosti trenia a od rýchlosti ťahania. Stupeň spevnenia sa určuje podľa medze klzu.
+
+Prierez tyče pred ťahaním je $U_0$, po ťahaní $U_1$, medza klzu pred ťahaním $\sigma_{K0}$, po ťahaní $\sigma_{K1}$. Podmienkou je, aby sa tyč po výstupe z prievlaku ďalej nepredlžovala. Označme $p$ veľkosť pomernej ťahovej sily pripadajúcej na jednotku prierezu $U_1$, t. j. $p=\frac{P}{U_1}$. Je to priemerná veľkosť ťahového napätia vo vystupujúcej tyči a platí pre ňu podmienka $p\leq\sigma_{K1}$. Pri ťahaní v prievlakoch s malou kužeľovitosťou (pre $\alpha\leq10^\circ$) môžeme predpokladať lineárnu závislosť medze klzu v rôznych priečnych prierezoch pásma deformácie od okamžitého stupňa deformácie. Pretože ide o veľké deformácie, musia sa na ich vyjadrenie použiť logaritmické deformácie. Potom je možné pre pomernú ťahovú silu písať rovnicu
+
+$$
+p=\sigma_{KS}\ln\frac{U_0}{U_1}
+$$
+
+kde $\sigma_{KS}=\frac{1}{2}(\sigma_{K0}+\sigma_{K1})$ je priemerná medza klzu v pásme deformácie.
+
+So zreteľom na podmienku pre pomernú ťahovú silu platí vzťah
+
+$$
+p=\sigma_{KS}\ln\frac{U_0}{U_1}\leq\sigma_{K1}
+$$
+
+Pre najväčšiu možnú pomernú zmenu prierezu z predošlých vzťahov vychádza rovnica
+
+$$
+q_{max}=\left(\ln\frac{U_0}{U_1}\right)_{max}=\frac{\sigma_{K1}}{\sigma_{KS}}=\frac{2\frac{\sigma_{K1}}{\sigma_{K0}}}{1+\frac{\sigma_{K1}}{\sigma_{K0}}}
+$$
+
+Pomer $\frac{\sigma_{K1}}{\sigma_{K0}}$ je stupňom spevnenia $Z_K$ podľa medze klzu, takže uvedenú rovnicu je možné písať aj v tvare:
+
+$$
+q_{max}=\frac{2Z_K}{1+Z_K}
+$$
+
+Odvodené rovnice sa vzťahujú na ustálený proces ťahania s konštantnou hodnotou pomernej ťahovej sily $p$. Na začiatku ťahania, pri zábere, je však pomerná sila väčšia ako pri ustálenom procese. Ide o dynamický účinok pri zábere, ktorý bude tým väčší, čím väčšia je rýchlosť ťahania. Časový  priebeh pomernej ťahovej sily $p$ je znázornený graficky na [obr. 268](#obr-268). Krivka 1 platí pre malé a krivka 2 pre veľké rýchlosti ťahania. Pri veľkých rýchlostiach je pomerná ťahová sila pri zábere až dvakrát tak veľká ako pri ustálenom ťahaní. Preto majú moderné ťahové stolice regulovateľnú rýchlosť ťahania. Pri zábere sa ťahá s malou rýchlosťou, ktorá sa potom zväčšuje až na normálnu hodnotu ustáleného procesu.
+
+::: {#obr-268}
+![Obr. 268. Zmena pomernej ťahovej sily na začiatku ťahania](../obrazky/t_s_zac_tah.png)
+:::
+
+## Výpočet ťahovej sily {#sec-10-3}
+
+Pri výpočte ťahovej sily sa vychádza z niektorých zjednodušujúcich predpokladov. Predovšetkým sa uvažujú priemerné veľkosti pozdĺžnych a radiálnych napätí, a tým ich rovnomerné rozloženie v pásme deformácie. Ďalej sa počíta so strednou medzou klzu $\sigma_K=\frac{1}{2}(\sigma_{K0}+\sigma_{K1})$, ktorá je aritmetickým priemerom medze klzu nespevneného materiálu pred ťahaním a spevneného materiálu po ťahaní. Stredná medza klzu platí pre celé pásmo deformácie. Uvažuje sa stála hodnota koeficientu trenia. Je to vlastne priemerná hodnota tohto koeficientu po celej dotykovej ploche. Ďalej sa mnohokrát stredná hodnota medze klzu nahradzuje strednou hodnotou medze pevnosti, pretože medzi obomi veličinami nie je následkom spevnenia veľký rozdiel.
+
+Ťahovú silu je možné počítať za použitia diferenciálnych rovníc rovnováhy napätia, tak ako to bolo prevedené v siedmom oddiele knihy, alebo za použitia metódy charakteristík (sklzových čiar). V ďalšom bude naznačený postup výpočtu ťahovej sily pri ťahaní kruhovej tyče za použitia tejto metódy.
+
+### Napätia a sily v kužeľovej časti prievlaku {#sec-10-3-1}
+
+::: {#obr-269}
+![Obr. 269. Trajektórie normálových napätí v kužeľovej časti prievlaku](../obrazky/traj_norm_nap.jpg)
+:::
+
+Na elementárnej dotykovej ploche pôsobí elementárny normálový tlak $dN$, ktorý je súčinom normálového napätia $\sigma_n$ a plochy $dU$:
+
+::: {#rov-10-3}
+$$
+dN=\sigma_n \cdot dU
+\tag{10.3}
+$$
+:::
+
+Tento tlak vyvolá elementárnu treciu silu $dT$:
+
+::: {#rov-10-4}
+$$
+dT=\mu \cdot dN = \mu \cdot \sigma_n \cdot dU
+\tag{10.4}
+$$
+:::
+
+Výslednica týchto síl $dR$ zviera s normálou k ploche $dU$ uhol trenia $\beta$ a má veľkosť danú rovnicou ([obr. 269](#obr-269)):
+
+::: {#rov-10-5}
+$$
+dR=\sqrt{dN^2+dT^2}=dN \cdot \sqrt{1+\mu^2}=\sigma_n \cdot dU \cdot \sqrt{1+\mu^2}
+\tag{10.5}
+$$
+:::
+
+Výslednica spadá do smeru $III-III$ radiálneho napätia $\sigma_r$. Je to dotyčnica k ortogonálnej trajektórii hlavného radiálneho napätia v bode $M$. Priamka $II-II$, ktorá je k nej kolmá, je dotyčnicou k trajektórii pozdĺžnych napätí vychádzajúcej z bodu $M$.
+Hlavné normálové napätie $\sigma_r$ sa stanoví ako podiel elementárnej sily $dR$ a priemetu elementárnej plôšky $dU$ do smeru kolmého na $dR$:
+
+::: {#rov-10-6}
+$$
+\sigma_r=\frac{dR}{dU \cdot \cos{\beta}}=\sigma_n \cdot \frac{dU \cdot \sqrt{1+\mu^2}}{dU \cdot \cos{\beta}}=\sigma_n \cdot \frac{\sqrt{1+\tan^2{\beta}}}{\cos{\beta}}
+\tag{10.6}
+$$
+:::
+
+Po úprave vychádza tento vzťah:
+
+::: {#rov-10-7}
+$$
+\sigma_r=\frac{\sigma_n}{\cos^2{\beta}}
+\tag{10.7}
+$$
+:::
+
+S prihliadnutím k rovnici [(10.2)](#rov-10-2) vychádza táto závislosť:
+
+::: {#rov-10-8}
+$$
+\sigma_1+\frac{\sigma_n}{\cos^2{\beta}}=\sigma_K
+\tag{10.8}
+$$
+:::
+
+Pri výpočte výslednice pozdĺžnych napätí v ľubovoľnom priečnom reze $MN$ pásma deformácie vychádzame z elementárnej sily $dP$, ktorá pôsobí na element plochy guľového vrchlíku, ktorého obrysom v pozdĺžnom reze je trajektória  $MN$ radiálnych napätí $\sigma_r$ ([obr. 270](#obr-270)). Na ploche $dU$ v bode $A$ pôsobí pozdĺžne napätie $\sigma_1$:
+
+::: {#obr-270}
+![Obr. 270. Pozdĺžne napätia v priečnom priereze pásma deformácie](../obrazky/napatia_priec_prierez.png)
+:::
+
+::: {#rov-10-9}
+$$
+dP=\sigma_1 \cdot dU
+\tag{10.9}
+$$
+:::
+
+Priemet tejto sily do vodorovného smeru
+
+::: {#rov-10-10}
+$$
+dX=dP \cdot \cos\beta_A=\sigma_1 \cdot dU \cdot \cos\beta_A
+\tag{10.10}
+$$
+:::
+
+Výsledná vodorovná sila, vyvolaná pozdĺžnymi napätiami:
+
+::: {#rov-10-11}
+$$
+X=\sum{dX}=\sum{\sigma_1} \cdot dU \cdot \cos{\beta_A}
+\tag{10.11}
+$$
+:::
+
+Pozdĺžne napätie $\sigma_1$ má po celej trajektórii $MN$ rovnakú veľkosť. Potom je možné písať túto rovnicu:
+
+::: {#rov-10-12}
+$$
+X=\sigma_1 \cdot \sum{dU} \cdot \cos{\beta_A}
+\tag{10.12}
+$$
+:::
+
+Výraz $\sum{dU} \cdot \cos\beta_A$ je priemet plochy vrchlíku do smeru kolmého k smeru ťahania. Je to plocha kruhu o priemere $D_{MN}$ rovného úsečke $MN$:
+
+::: {#rov-10-13}
+$$
+X=\sigma_1 \cdot \frac{\pi \cdot D^2_{MN}}{4}
+\tag{10.13}
+$$
+:::
+
+Pre veľkosť ťahovej sily je rozhodujúca vodorovná sila vo výstupnom priereze z pásma deformácie. Toto pásmo je podľa [obr. 271](#obr-271) ohraničené dvomi guľovými vrchlíkmi, ktorých obrys tvoria trajektórie $A-A$ a $B-B$. Uvažujme zložitejší prípad ťahania s protiťahom $P_d$. Tento protiťah vyvolá na trajektórii $A-A$ pozdĺžne ťahové napätia $\sigma_d$. Vlastná ťahová sila sa vo výstupnom priečnom priereze $B-B$ rovná súčinu plochy tyče po ťahaní $U_1$ a stredného pozdĺžneho napätia $\sigma_1$: $P=U_1 \cdot \sigma_1$. Táto sila sa potom ešte zväčší o odpor trenia vo valcovitej kalibračnej časti prievlaku.
+
+::: {#obr-271}
+![Obr. 271. Napätie na element objemu materiálu v pásme deformácie](../obrazky/napatia_v_elemente_objemu.png)
+:::
+
+Pre riešenie úlohy vytkneme v pásme deformácie elementárny objem o hrúbke $dl=\frac{dx}{\cos{\alpha}}$. Tento elementárny objem je obmedzený dvoma nekonečne blízkymi guľovými plochami, ktorých obrysy zvierajú s kužeľovým obrysom prievlaku uhol $(90^\circ-\beta)$, uhol $\beta$ je uhol vonkajšieho trenia. Predĺžená trajektória pozdĺžnych napätí vychádzajúce z priesečníkov oboch obrysov elementárneho objemu pásma deformácie s kužeľovým obrysom prievlaku pretínajú os ťahania v bodoch $O_1$ a $O_2$. Na elementárnej ploche o dĺžke $dl$ pôsobia normálové napätia $\sigma_n$ a dotyčnicové napätia $\tau=\mu \cdot \sigma_n$. Výsledný vektor zložiek $\sigma_n$ a $\tau$ tvoria vektor napätí $\sigma_\tau$ ktorého smer sa s prijateľnou približnosťou zhoduje so smerom dotyčníc k trajektóriám $M_1N_1$ a $M_2N_2$ z okrajových bodov šírky $dl$.
+
+Pokiaľ vytkneme tento elementárny objem pásma deformácie, musíme účinok susediacich vrstiev materiálu nahradiť napätiami $\sigma_1$ a $(\sigma_1+d\sigma_1)$. Označme tetivu $M_2N_2$ ako priemer $D_x$. Je to priemer priečneho prierezu $U_x=\frac{\pi \cdot D^2_x}{4}$. S prihliadnutím k rovnici [(10.8)](#rov-10-8) až [(10.13)](#rov-10-13) môžeme písať takúto diferenciálnu rovnicu rovnováhy napätí pôsobiacich vo vodorovnom smere na elementárny objem pásma deformácie:
+
+::: {#rov-10-14}
+$$
+U_x \cdot \sigma_1+d(U_x \cdot \sigma_1)-U_x \cdot \sigma_1+\pi \cdot D_x \cdot \frac{dx}{\cos{\alpha}} \cdot \sigma_n \cdot (\sin{\alpha}+\mu \cdot \cos{\alpha})=0
+\tag{10.14}
+$$
+:::
+
+pričom:
+
+$$
+\begin{aligned}
+x=\frac{D_x-d_1}{2\tan{\alpha}};\quad dx=\frac{dD_x}{2\tan{\alpha}}\\
+d(U_x \cdot \sigma_1)=d\left(\frac{\pi \cdot D^2_x}{4} \cdot \sigma_1\right)=\frac{\pi}{4}(D^2_x \cdot d\sigma_1+2\sigma_1 \cdot D_x \cdot dD_x)
+\end{aligned}
+$$
+
+Pokiaľ túto rovnicu vydelíme výrazom $\frac{\pi \cdot D^2_x}{4}$, dostávame po úprave vzťah:
+
+::: {#rov-10-15}
+$$
+d\sigma_1+2\sigma_1 \cdot \frac{dD_x}{D_x}+\frac{2 \cdot dD_x}{D_x} \cdot \sigma_n \cdot (1+\mu \cdot \cot\alpha)=0
+\tag{10.15}
+$$
+:::
+
+Podmienku plasticity podľa rovnice [(10.2)](#rov-10-2) je možné tiež písať v tvare:
+
+$$
+\sigma_n=(\sigma_K-\sigma_1) \cdot \cos^2\beta
+$$
+
+Z tejto rovnice a z rovnice [(10.15)](#rov-10-15) vychádza pre pozdĺžne napätie diferenciálna rovnica:
+
+::: {#rov-10-16}
+$$
+\frac{d\sigma_1}{(\sigma_1-\sigma_K) \cdot \cos^2{\beta} \cdot (1+\mu \cdot \cot\alpha)-\sigma_1}=\frac{2 \cdot dD_x}{D_x}
+\tag{10.16}
+$$
+:::
+
+Pre zjednodušenie označme konštantný výraz $[\cos^2{\beta} \cdot (1+\mu \cdot \cot\alpha)-1]$ ako veličinu $a$.
+Potom je možné rovnicu [(10.16)](#rov-10-16) prepísať do tvaru:
+
+::: {#rov-10-17}
+$$
+\frac{d\sigma_1}{\sigma_1-\sigma_K \cdot \frac{a+1}{a}}=2a \cdot \frac{dD_x}{D_x}
+\tag{10.17}
+$$
+:::
+
+Integrovaním dostávame rovnicu:
+
+::: {#rov-10-18}
+$$
+\ln\left(\sigma_1-\sigma_K \cdot \frac{a+1}{a}\right)=2a \cdot \ln{D_x}+\ln{C}
+\tag{10.18}
+$$
+:::
+
+Integračná konštanta $C$ je stanovená z medznej podmienky, že pri $D_x=d_0$, to jest v reze $A-A$, je $\sigma_1=\sigma_d$:
+
+::: {#rov-10-19}
+$$
+\begin{aligned}
+\ln\left(\sigma_d-\sigma_K \cdot \frac{a+1}{a}\right)=2a \cdot \ln{d_0}+\ln{C}\\
+C=\frac{\sigma_d-\sigma_K \cdot \frac{a+1}{a}}{d_0^{2a}}
+\end{aligned}
+\tag{10.19}
+$$
+:::
+
+Po dosadení do výrazu [(10.18)](#rov-10-18) vychádza rovnica tohoto tvaru:
+
+$$
+\ln\left(\sigma_1-\sigma_K \cdot \frac{a+1}{a}\right)=2a \cdot \ln{D_x}+\ln{\frac{\sigma_d-\sigma_K \cdot \frac{a+1}{a}}{d_0^{2a}}}
+$$
+
+Vo výstupnom priereze $B-B$ je podľa tejto rovnice možné písať výraz pre pozdĺžne napätie $\sigma_{1B}$:
+
+::: {#rov-10-20}
+$$
+\sigma_{1B}-\sigma_K \cdot \frac{a+1}{a}=\left(\sigma_d-\sigma_K \cdot \frac{a+1}{a}\right) \cdot \left(\frac{d_1}{d_0} \right)^{2a}
+\tag{10.20}
+$$
+:::
+
+Z tohto výrazu vychádza konečný tvar rovnice pre pozdĺžne napätia vo výstupnom priereze $B-B$ pásma deformácie:
+
+::: {#rov-10-21}
+$$
+\sigma_{1B}=\sigma_K \cdot \frac{a+1}{a}\left[1-\left(\frac{d_1}{d_0}\right)^{2a}\right]+\sigma_d \cdot \left(\frac{d_1}{d_0}\right)^{2a}
+\tag{10.21}
+$$
+:::
+
+Výsledná ťahová sila v tomto priereze pásma deformácie sa musí počítať ako súčet elementárnych síl $dP$, pôsobiacich na elementárnej ploche $dU_1$ výstupného prierezu, pretože vodorovné zložky napätia $\sigma_{1B}$ nie sú v tomto priereze rozdelené rovnomerne. Napätia $\sigma_{1B}$ sú kolmé na trajektóriu $B-B$. Podľa [obr. 272](#obr-272) sú skutočné pozdĺžne napätia rozdelené v priečnom priereze podľa nejakej krivky.
+
+::: {#obr-272}
+![Obr. 272. Napätie vo výstupnom priereze pásma deformácie](../obrazky/napatie_vo_vystupnom_priereze.png)
+:::
+
+V ľubovoľnom bode trajektórie $B-B$ zviera  napätie $\sigma_{1B}$ s vodorovnou osou ťahania uhol $\delta$, ktorý sa mení od hodnoty $\delta=0$ do $\delta=(\alpha+\beta)$. Výsledná ťahová sila
+
+$$
+P=\sum{dP}=\sum\sigma_{1B} \cdot dU_{B}=\sigma_{1B} \cdot U_B
+$$
+
+pričom $U_B$ je plocha guľového vrchlíku $B-B$. Podľa [obrázku 272](#obr-272) platí medzi plochou vrchlíku a priečnou plochou kruhového prierezu $B-B$ tento vzťah:
+
+$$
+\frac{U_B}{U_1}=\frac{\pi(r_1^2+h^2)}{\pi \cdot r_1^2}=1+\tan^2\frac{\alpha+\beta}{2}=\frac{1}{\cos^2{\frac{\alpha+\beta}{2}}}
+$$
+
+Za použitia týchto vzťahov je možné vypočítať priemernú hodnotu pozdĺžneho napätia vo výstupnom priereze $B-B$:
+
+::: {#rov-10-22}
+$$
+\begin{aligned}
+\sigma_1=\frac{1}{\cos^2{\frac{\alpha+\beta}{2}}} \cdot \sigma_{1B}\\
+\sigma_1=\frac{1}{\cos^2{\frac{\alpha+\beta}{2}}} \cdot \left(\sigma_K \cdot \frac{a+1}{a}\left[1-\left(\frac{d_1}{d_0}\right)^{2a}\right]+\sigma_d \cdot \left(\frac{d_1}{d_0}\right)^{2a}\right)
+\end{aligned}
+\tag{10.22}
+$$
+:::
+
+Výsledná ťahová sila potrebná na deformáciu v kužeľovej časti prievlaku je potom rovná
+
+$$
+P=\frac{\pi \cdot d_1^2}{4} \cdot \sigma_1
+$$
+
+Celková ťahová sila sa ešte zväčší o odpor trenia vo valcovej časti prievlaku.
+
+### Napätia a sily vo valcovej časti prievlaku {#sec-10-3-2}
+
+Vytkneme vo valcovej časti prievlaku element objemu o hrúbke $dx$ ([obr. 273](#obr-273)). Na tento elementárny objem pôsobí normálové napätie $\sigma_n$ a pozdĺžne napätie $\sigma_1$ a $(\sigma_1+d\sigma_1)$. Rovnica rovnováhy napätia má potom nasledovný tvar:
+
+::: {#obr-273}
+![Obr. 273. Napätie vo valcovej časti prievlaku](../obrazky/nap_vo_valcovej_casti.png)
+:::
+
+::: {#rov-10-23}
+$$
+\begin{aligned}
+    &d\sigma_1 \cdot \frac{\pi \cdot d_1^2}{4}+\mu \cdot \sigma_n \cdot \pi \cdot d_1 \cdot dx=0\\
+    &d_1 \cdot d\sigma_1+4\mu \cdot \sigma_n \cdot dx=0
+\end{aligned}
+\tag{10.23}
+$$
+:::
+
+Pre normálové napätie $\sigma_n$ vo valcovej časti prievlaku je možné písať pri dodržaní podmienky plasticity tento výraz: $\sigma_n=\sigma_K-\sigma_1$. Ak tento výraz dosadíme do rovnice [(10.23)](#rov-10-23), dostaneme vzťah tvaru: $d_1 \cdot d\sigma_1+4\mu \cdot (\sigma_K-\sigma_1) \cdot dx=0$. Po úprave a integrovaní vychádza:
+
+::: {#rov-10-24}
+$$
+\begin{aligned}
+    &4\mu \cdot x=d_1 \cdot \ln\left[C(\sigma_K-\sigma_1)\right]\\
+    &x=\ln\left[C(\sigma_K-\sigma_1)\right]^{\frac{d_1}{4\mu}}\\
+    &e^x=\left[C \cdot (\sigma_K-\sigma_1)\right]^{\frac{d_1}{4\mu}}
+\end{aligned}
+\tag{10.24}
+$$
+:::
+
+Veľkosť integračnej konštanty $C$ je možné určiť z okrajovej podmienky: pri $x=l_K$, t. j. na začiatku kalibračnej časti, je pozdĺžne napätie rovné napätiu $\sigma_1$ na konci kužeľovej časti:
+
+$$
+C=\frac{e^{\frac{4\mu \cdot l_K}{d_1}}}{\sigma_K-\sigma_1}
+$$
+
+Pri $x=0$ je pozdĺžne napätie $\sigma_1^{\prime}$. Je to pozdĺžne napätie na konci kalibračnej valcovitej časti prievlaku, zväčšené oproti napätiu na začiatku tejto časti o odpor vonkajšieho trenia:
+
+$$
+\sigma_1^{\prime}=\sigma_K-e^{-\frac{4\mu \cdot l_K}{d_1}} \cdot (\sigma_K-\sigma_1)
+$$
+
+Z tohoto vychádza pre pozdĺžne napätie v kalibračnej časti pripadajúce len na prekonanie trenia takáto rovnica:
+
+::: {#rov-10-25}
+$$
+\begin{aligned}
+    \sigma_{1K}&=\sigma_1^{\prime}-\sigma_1=\\
+    &=\sigma_K-(\sigma_K-\sigma_1) \cdot e^{-\frac{4\mu \cdot l_K}{d_1}}-\sigma_1=(\sigma_K-\sigma_1)\left(1-e^{-\frac{4\mu \cdot l_K}{d_1}}\right)
+\end{aligned}
+\tag{10.25}
+$$
+:::
+
+Z tejto rovnice je zrejmé, že pozdĺžne napätie $\sigma_{1K}$ v kalibračnej časti prievlaku vzrastá s jeho dĺžkou $l_K$ a s klesajúcou hodnotou napätia $\sigma_1$ na konci kužeľovej časti prievlaku.

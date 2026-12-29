@@ -1,0 +1,117 @@
+# Fyzikálna podstata plastickej deformácie kovov {#sec-4}
+
+## Pružné a plastické deformácie {#sec-4-1}
+
+### Napätie a deformácia v homogénnom tuhom telese {#sec-4-1-1}
+
+### Vznik plastickej deformácie v anizotropnej látke {#sec-4-1-2}
+
+### Plastické deformácie izotropnej látky {#sec-4-1-3}
+
+#### Mechanizmus plastickej deformácie izotropnej kryštalickej látky {#sec-4-1-3-1}
+
+#### Vplyv štruktúry na plastické vlastnosti kovov {#sec-4-1-3-2}
+
+#### Vplyv medzikryštalickej hmoty na plastické vlastnosti kovu {#sec-4-1-3-3}
+
+## Plastické tečenie kovov {#sec-4-2}
+
+### Energetická podstata plastického tečenia kovov {#sec-4-2-1}
+
+### Viskózna podstata plastickej deformácie {#sec-4-2-2}
+
+### Plasticita a krehkosť kovov {#sec-4-2-3}
+
+## Kryštalografická stavba kovov {#sec-4-3}
+
+### Štruktúra a vlastnosti jednotlivých kryštálov {#sec-4-3-1}
+
+### Hranice zŕn {#sec-4-3-2}
+
+## Vznik plastických deformácií {#sec-4-4}
+
+### Amorfný spôsob posuvu atómov (difúzna plasticita) {#sec-4-4-1}
+
+### Translačný sklz {#sec-4-4-2}
+
+#### Priebeh translácie pri kovoch s rôznou atómovou mriežkou {#sec-4-4-2-1}
+
+#### Priebeh sklzu v monokryštáli {#sec-4-4-2-2}
+
+### Zložitý sklz {#sec-4-4-3}
+
+### Medziblokový priebeh plastickej deformácie {#sec-4-4-4}
+
+### Vznik kryštálových dvojčiat {#sec-4-4-5}
+
+#### Tvorba kryštálových dvojčiat v monokryštáli {#sec-4-4-5-1}
+
+#### Tvorba kryštálových dvojčiat v polykryštáloch {#sec-4-4-5-2}
+
+#### Odpor proti tvorbe kryštálových dvojčiat {#sec-4-4-5-3}
+
+### Medzikryštalický priebeh trvalých deformácií {#sec-4-4-6}
+
+### Súhrn poznatkov o priebehu plastických deformácií {#sec-4-4-7}
+
+## Deformačný odpor pri plastickom tvárnení kovov {#sec-4-5}
+
+### Všeobecné znaky deformačného odporu {#sec-4-5-1}
+
+#### Spôsoby vyjadrenia deformačného odporu {#sec-4-5-1-1}
+
+#### Závislosť deformačného odporu od stavu napätosti {#sec-4-5-1-2}
+
+### Závislosť deformačného odporu od teploty {#sec-4-5-2}
+
+#### Zmena medze klzu s teplotou {#sec-4-5-2-1}
+
+#### Exponenciálna závislosť deformačného odporu od teploty {#sec-4-5-2-2}
+
+### Závislosť deformačného odporu od rýchlosti deformácie {#sec-4-5-3}
+
+#### Kritérium rýchlosti deformačných procesov {#sec-4-5-3-1}
+
+#### Termodynamické podmienky zmien deformačného odporu {#sec-4-5-3-2}
+
+#### Vplyv rýchlosti deformácie na deformačný odpor pri rôznych podmienkach tvárnenia {#sec-4-5-3-3}
+
+#### Súhrn poznatkov o vplyve rýchlosti deformácie na veľkosť deformačného odporu {#sec-4-5-3-4}
+
+### Súčasný vplyv teploty, rýchlosti a stupňa deformácie na veľkosť deformačného odporu {#sec-4-5-4}
+
+## Energetické a štruktúrne zmeny pri plastickom tvárnení kovov {#sec-4-6}
+
+### Energetický stav plasticky tvárnených kovov {#sec-4-6-1}
+
+#### Tepelný efekt plastickej deformácie {#sec-4-6-1-1}
+
+#### Energetická účinnosť tvárniacich procesov {#sec-4-6-1-2}
+
+### Vplyv plastickej deformácie na štruktúru kovov {#sec-4-6-2}
+
+#### Zmena štruktúry pri tvárnení za studena {#sec-4-6-2-1}
+
+#### Zmena štruktúry pri tvárnení za tepla {#sec-4-6-2-2}
+
+#### Zotavenie a rekryštalizácia {#sec-4-6-2-3}
+
+## Spevnenie kovov pri tvárnení za studena {#sec-4-7}
+
+### Všeobecné znaky spevnenia kovov pri tvárnení za studena {#sec-4-7-1}
+
+### Krivky spevnenia {#sec-4-7-2}
+
+#### Diagramy skutočných napätí {#sec-4-7-2-1}
+
+#### Intenzita spevnenia kovov tvárnených za studena {#sec-4-7-2-2}
+
+#### Rozbor kriviek spevnenia {#sec-4-7-2-3}
+
+### Intenzita spevnenia a stupeň spevnenia {#sec-4-7-3}
+
+#### Celková intenzita spevnenia {#sec-4-7-3-1}
+
+#### Stupeň spevnenia {#sec-4-7-3-2}
+
+#### Lúčové diagramy spevnenia {#sec-4-7-3-3}

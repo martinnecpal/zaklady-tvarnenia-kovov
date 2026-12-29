@@ -1,0 +1,53 @@
+# Vonkajšie trenie pri plastických deformáciách {#sec-6}
+
+## Uplatnenie vonkajšieho trenia pri technologických tvárniacich procesoch {#sec-6-1}
+
+### Osobitosti vonkajšieho trenia pri plastickom tvárnení kovov {#sec-6-1-1}
+
+### Druhy vonkajšieho trenia pri tvárniacich procesoch {#sec-6-1-2}
+
+#### Suché trenie {#sec-6-1-2-1}
+
+#### Kvapalinové trenie {#sec-6-1-2-2}
+
+#### Polosuché trenie {#sec-6-1-2-3}
+
+### Pásma deformácie na dotykovej ploche nástroja a materiálu {#sec-6-1-3}
+
+### Výpočet sily trenia {#sec-6-1-4}
+
+## Závislosť vonkajšieho trenia od akosti povrchu dotykových plôch {#sec-6-2}
+
+### Vplyv stupňa drsnosti dotykovej plochy nástrojov na koeficient trenia {#sec-6-2-1}
+
+### Anizotropnosť šmykového trenia {#sec-6-2-2}
+
+## Vplyv tvárneného kovu na koeficient trenia {#sec-6-3}
+
+### Vplyv akosti povrchu tvárneného kovu na koeficient trenia {#sec-6-3-1}
+
+### Vplyv okují na koeficient trenia {#sec-6-3-2}
+
+### Vplyv chemického zloženia tvárneného kovu a nástroja na koeficient trenia {#sec-6-3-3}
+
+#### Vplyv chemického zloženia nástroja {#sec-6-3-3-1}
+
+#### Vplyv chemického zloženia tvárneného kovu {#sec-6-3-3-2}
+
+## Vplyv podmienok tvárnenia na vonkajšie trenie {#sec-6-4}
+
+### Vplyv merného tlaku na koeficient trenia {#sec-6-4-1}
+
+### Vplyv rýchlosti deformácie na koeficient trenia {#sec-6-4-2}
+
+#### Vplyv rýchlosti valcovania za tepla na koeficient trenia {#sec-6-4-2-1}
+
+#### Vplyv rýchlosti valcovania za studena na koeficient trenia {#sec-6-4-2-2}
+
+### Vplyv teploty na koeficient trenia {#sec-6-4-3}
+
+## Úloha mazív pri technologických tvárniacich procesoch {#sec-6-5}
+
+### Fyzikálna podstata mazacieho účinku mazív {#sec-6-5-1}
+
+### Mazanie pri valcovaní za studena {#sec-6-5-2}

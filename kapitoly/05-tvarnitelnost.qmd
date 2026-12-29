@@ -1,0 +1,71 @@
+# Tvárniteľnosť kovov a zliatin {#sec-5}
+
+## Objasnenie základných pojmov {#sec-5-1}
+
+### Deformačná schopnosť, plasticita, tvárniteľnosť {#sec-5-1-1}
+
+### Vzhľad lomových plôch {#sec-5-1-2}
+
+## Teória priemernej plasticity {#sec-5-2}
+
+### Diagram pomerných hlavných napätí {#sec-5-2-1}
+
+### Jednoduchá a priemerná plasticita {#sec-5-2-2}
+
+### Priemerná približná plasticita {#sec-5-2-3}
+
+#### Vplyv oktaedrického napätia {#sec-5-2-3-1}
+
+#### Priemerná približná plasticita {#sec-5-2-3-2}
+
+#### Vplyv rýchlosti deformácie {#sec-5-2-3-3}
+
+## Hodnotenie technologickej tvárniteľnosti {#sec-5-3}
+
+### Zásady metodiky skúmania technologickej tvárniteľnosti {#sec-5-3-1}
+
+### Ukazovatele technologickej tvárniteľnosti {#sec-5-3-2}
+
+#### Porovnávacie ukazovatele plasticity {#sec-5-3-2-1}
+
+#### Jednoduché ukazovatele plasticity {#sec-5-3-2-2}
+
+#### Zložité ukazovatele plasticity {#sec-5-3-2-3}
+
+### Skúšky plasticity {#sec-5-3-3}
+
+#### Skúška ťahom {#sec-5-3-3-1}
+
+#### Skúška krútením {#sec-5-3-3-2}
+
+#### Skúška tlakom {#sec-5-3-3-3}
+
+#### Skúška ohybom {#sec-5-3-3-4}
+
+### Vyhodnocovanie plasticity podľa skúšok ťahom alebo tlakom {#sec-5-3-4}
+
+#### Jednoduchý ukazovateľ tvárniteľnosti podľa skúšky ťahom alebo tlakom {#sec-5-3-4-1}
+
+#### Priemerný ukazovateľ technologickej tvárniteľnosti {#sec-5-3-4-2}
+
+## Diagramy plasticity a deformačného odporu {#sec-5-4}
+
+### Diagramy jednoduchých ukazovateľov plasticity {#sec-5-4-1}
+
+### Diagramy technologickej tvárniteľnosti {#sec-5-4-2}
+
+## Vplyv hydrostatického tlaku na mechanické a plastické vlastnosti kovov {#sec-5-5}
+
+### Zmena deformačného odporu s hydrostatickým tlakom {#sec-5-5-1}
+
+### Závislosť plastických vlastností od hydrostatického tlaku {#sec-5-5-2}
+
+## Činitele ovplyvňujúce technologickú tvárniteľnosť kovov {#sec-5-6}
+
+### Chemické zloženie a štruktúra {#sec-5-6-1}
+
+### Teplotné a rýchlostné podmienky tvárniacich procesov {#sec-5-6-2}
+
+### Rovnomernosť deformácie, vplyv vonkajšieho trenia a vplyv stavu napätosti {#sec-5-6-3}
+
+### Rekryštalizačné diagramy ako kritérium plasticity {#sec-5-6-4}

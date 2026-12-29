@@ -1,0 +1,91 @@
+# Zmena tvaru tvárneného telesa {#sec-8}
+
+## Všeobecné znaky zmeny tvaru telesa pri technologických tvárniacich procesoch {#sec-8-1}
+
+### Zákon stálosti objemu {#sec-8-1-1}
+
+### Metóda premiestneného objemu {#sec-8-1-2}
+
+### Zákon najmenšieho odporu {#sec-8-1-3}
+
+### Rovnomerné a nerovnomerné deformácie {#sec-8-1-4}
+
+## Trajektórie častíc materiálu pri rovnomernom pechovaní {#sec-8-2}
+
+### Schéma radiálneho toku materiálu {#sec-8-2-1}
+
+### Rýchlosti pri radiálnom toku materiálu {#sec-8-2-2}
+
+#### Priebeh rýchlostí pri rovnomernom pechovaní valca {#sec-8-2-2-1}
+
+#### Priebeh rýchlostí pri rovnomernom pechovaní hranola {#sec-8-2-2-2}
+
+## Nerovnomerné pechovanie plochými kovadlami {#sec-8-3}
+
+### Podmienky rovnomerného a nerovnomerného pechovania valca a hranola {#sec-8-3-1}
+
+### Trajektórie častíc materiálu pri nerovnomernom pechovaní {#sec-8-3-2}
+
+### Priebeh rýchlostí pri nerovnomernom pechovaní valca {#sec-8-3-3}
+
+#### Rozbor nerovnomernosti deformácie {#sec-8-3-3-1}
+
+#### Priebeh rýchlostí {#sec-8-3-3-2}
+
+### Rozbor stavu deformácie pri nerovnomernom pechovaní valca {#sec-8-3-4}
+
+#### Priebeh deformácie vo vrstve materiálu na dotykovej ploche {#sec-8-3-4-1}
+
+#### Priebeh deformácie v tvárnenom objeme {#sec-8-3-4-2}
+
+#### Hodnotenie pechovacích skúšok {#sec-8-3-4-3}
+
+### Zmena tvaru hranola pri nerovnomernom pechovaní {#sec-8-3-5}
+
+#### Stav napätosti na povrchu hranola {#sec-8-3-5-1}
+
+#### Priebeh rýchlostí pri nerovnomernom pechovaní {#sec-8-3-5-2}
+
+#### Zmena tvaru hranola {#sec-8-3-5-3}
+
+#### Normálna schéma toku materiálu pri voľnom pechovaní {#sec-8-3-5-4}
+
+## Výpočet zmeny tvaru telesa pri nerovnomernom pechovaní {#sec-8-4}
+
+### Pechovanie valca eliptického prierezu {#sec-8-4-1}
+
+### Pechovanie hranola obdĺžnikového prierezu {#sec-8-4-2}
+
+### Poznatky z analytického riešenia úlohy pechovania valca a hranola {#sec-8-4-3}
+
+## Šírenie pri nerovnomernom voľnom pechovaní {#sec-8-5}
+
+### Vzťah medzi pozdĺžnou a priečnou deformáciou {#sec-8-5-1}
+
+### Ukazovateľ šírenia {#sec-8-5-2}
+
+### Závislosť šírenia od rozmerov pechovaného hranola {#sec-8-5-3}
+
+## Vplyv voľných koncov na nerovnomernosť priebehu deformácie {#sec-8-6}
+
+### Vplyv voľných koncov na pozdĺžne a priečne deformácie {#sec-8-6-1}
+
+#### Vplyv voľných koncov na priebeh deformácie pri rôzne veľkom vonkajšom trení {#sec-8-6-1-1}
+
+#### Rozbor vplyvu voľných koncov pri kovaní plochými kovadlami {#sec-8-6-1-2}
+
+#### Vplyv voľných koncov na priebeh deformácie pri rôznom stupni pechovania {#sec-8-6-1-3}
+
+### Kinematická schéma deformácie pri pechovaní s voľnými koncami {#sec-8-6-2}
+
+### Vplyv anizotropnosti vonkajšieho trenia na kinematickú schému deformácie {#sec-8-6-3}
+
+## Deformácia v tvarových kovadlách a kalibroch {#sec-8-7}
+
+### Vplyv tvaru nástrojov na priebeh deformácie {#sec-8-7-1}
+
+### Koeficient tvaru nástrojov {#sec-8-7-2}
+
+### Predĺženie a šírenie pri tvárnení v tvarových kovadlách a v kalibroch {#sec-8-7-3}
+
+### Teória premiestneného objemu pri tvárnení v tvarových kovadlách a kalibroch {#sec-8-7-4}
