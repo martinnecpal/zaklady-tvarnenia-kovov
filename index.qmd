@@ -2,4 +2,4 @@
 
 Kniha vysvetľuje teoretické základy tvárnenia kovov: napätia a deformácie pri plastickom tvárnení, podmienky plasticity, fyzikálnu podstatu plastickej deformácie, tvárniteľnosť kovov, vonkajšie trenie, výpočet napätí a síl a základy teórie valcovania a ťahania.
 
-Kniha sa priebežne dopĺňa. Napísaná je [kapitola 1](#sec-1), časti 2.1 až 2.3 [kapitoly 2](#sec-2) a [kapitola 10](#sec-10). Ostatné časti majú zatiaľ iba nadpisy.
+Kniha sa priebežne dopĺňa. Napísané sú [kapitola 1](#sec-1), [kapitola 2](#sec-2) a [kapitola 10](#sec-10). Ostatné časti majú zatiaľ iba nadpisy.
