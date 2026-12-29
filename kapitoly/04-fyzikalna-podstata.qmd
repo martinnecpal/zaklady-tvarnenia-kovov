@@ -4,114 +4,2368 @@
 
 ### Napätie a deformácia v homogénnom tuhom telese {#sec-4-1-1}
 
+Pri štúdiu mechanických a fyzikálnych javov deformácie telesa predpokladáme homogénnu látku, v ktorej je určitý stav napätosti vyvolaný mechanickým pôsobením vonkajších síl. Okrem mechanických napätí môžu v telese existovať aj rôzne vnútorné napätia. Zdrojom veľkých plastických deformácií počas tvárniacich procesov však môžu byť len napätia mechanického pôvodu. Vnútorné napätia môžu svojou povahou ovplyvňovať celkový stav napätosti v tvárnenom objeme, ale pri skúmaní mechanických podmienok plastických deformácií sa nezohľadňujú. Podľa ich pôvodu môžu byť vnútorné napätia troch typov:
+
+1. Napätia medzi dvoma časťami tvárneného objemu, t. j. napätie v rôznych bodoch pásma deformácie. Majú makroskopický charakter a môžu preto v extrémnych prípadoch narušiť súdržnosť materiálu. Sčítavajú sa s napätiami mechanického pôvodu spôsobenými pôsobením vonkajších síl. Pôsobia teda na stav napätosti, a tým aj na stav deformácie.
+
+2. Napätia v jednotlivých kryštálových zrnách sú mikroskopického charakteru. Môžu spôsobiť mikroskopické defekty v kryštáloch, ale samy o sebe nenarušujú súdržnosť materiálu. Ak sa však mikroskopické defekty hromadia, môžu sa vyvinúť makroskopické defekty. Takéto defekty potom spôsobujú koncentráciu vnútorných napätí, ktoré za týchto okolností ovplyvňujú stav napätosti vyvolaný vonkajšími silami.
+
+3. Napätia v elementárnej kryštálovej mriežke majú submikroskopickú povahu. Počas plastického tvárnenia pôsobia na difúzne procesy, ale neovplyvňujú stav napätosti a teda ani stav deformácie.
+
+Pri štúdiu fyzikálno-chemických procesov sprevádzajúcich plastické deformácie sa zameriavame najmä na vnútorné napätia.
+
+Deformácie spôsobené vonkajšími silami sú reverzibilné aj nezvratné. Reverzibilné, teda elastické deformácie, zostávajú v tvárnenom telese len dovtedy, kým pôsobia vonkajšie sily. Ak tieto sily prestanú pôsobiť, elastické deformácie zmiznú a v telese zostávajú len nezvratné, plastické deformácie. Teleso trvalo mení svoj tvar a rozmery, ale zachováva súdržnosť celého telesa.
+
+V oblasti elastických deformácií, kde platí Hookeov zákon, je pomer medzi napätiami a deformáciami konštantný a nazýva sa modul elasticity E. Je to materiálová konštanta závislá od fyzikálneho stavu materiálu. V monokryštáloch sa moduly elasticity menia v rôznych kryštalografických rovinách a smeroch, napríklad monokryštál je anizotropná látka. Avšak v kove ako celku, teda polykryštalickej látke, kde tiež zohľadňujeme homogenitu materiálu, sú moduly elasticity rovnaké vo všetkých smeroch. Modul elasticity, ktorý používame na určenie mechanických podmienok plasticity kvázizotropného homogénneho kovu, je teda priemernou štatistickou hodnotou modulu elasticity jednotlivých kryštálových zŕn.
+
 ### Vznik plastickej deformácie v anizotropnej látke {#sec-4-1-2}
+
+Fyzikálny základ tvorby plastickej deformácie kovov je potrebné študovať pri plastickej deformácii monokryštálov. Pravidelné rozloženie atómov v kryštáli vedie k anizotropii, teda vektorovej povahe ich vlastností. To platí aj pre mechanické vlastnosti. Napríklad sa zistilo, že medené kryštály majú ťažnosť od 10 do 55 % a pevnosť od 14 do 35 kp/mm² v rôznych kryštalografických smeroch. Ďalšou charakteristickou vlastnosťou kryštálov je existencia sklzových rovín. Počas deformácie jednotlivých kryštálov dochádza k vzájomnému posunu atómových vrstiev, alebo podľa teórie dislokácií k pohybu dislokácií na týchto kryštalografických sklzových rovinách. Sklz na týchto rovinách, alebo translácia, je najčastejší a základný mechanizmus plastických deformácií kryštalických zŕn.
+
+::: {#obr-63}
+![Obr. 63. Kryštalografické sklzové roviny (100), (110) a (111)](../obrazky/obr63.png)
+:::
+
+Translácia prebieha na určitých kryštalografických rovinách. V geometrickej kryštalografii sú tieto roviny označené Millerovými indexmi, ktoré predstavujú recipročné hodnoty segmentov definujúcich roviny na kryštalografických osiach. Podľa príkladu jednoduchej kubickej kryštálovej mriežky na [obr. 63](#obr-63) s ôsmimi atómami v rohoch kocky je rovina rovnobežná s YZ rovinou označovaná indexom (1 0 0). Rovina prechádzajúca kockou v diagonálnom smere je označená (1 1 0) a rovina, ktorá odrezáva segmenty rovnakej veľkosti na súradnicových osiach (1 1 1).
+
+Aby došlo k opísanej deformácii kryštálov, teda k translácii, musí byť na sklzových rovinách vyvolané určité medzné šmykové napätie. Toto kritické šmykové napätie sa nazýva kryštalografická medza klzu. Je pravdepodobné, že každý typ kryštalografickej roviny má svoje vlastné kritické šmykové napätie. Preto translácia nastáva najskôr na tých rovinách, kde účinok vonkajšej sily spôsobí kritické šmykové napätie skôr. To bude najmenšie kritické šmykové napätie potrebné na vyvolanie translácie.
+
+Experimenty ukázali, že v kubických a šesťuholníkových atómových mriežkach kryštálov je translácia najľahšia na kryštalografických rovinách s najhustejšími atómami alebo na rovinách s rovnomerným obsadením atómov. Kritické šmykové napätie potrebné na transláciu pri pomalom zaťažení je veľmi malé. Zvyčajne je len niekoľko stotín alebo desatín, nie viac ako niekoľko kilopondov na 1 mm². Avšak s ďalším zvyšujúcim sa deformovaním sa zvyšuje odpor voči translácii. Kritické šmykové napätie nie je konštantná hodnota, ale mení sa s rýchlosťou a stupňom deformácie a závisí od teploty. [Obrázok 64](#obr-64) ukazuje závislosť tohto napätia od teploty meranej v K pre monokryštály zinku a kadmia.
+
+Veľkosť kritického šmykového napätia závisí významne od rýchlosti deformácie. Malé hodnoty má len pri veľmi nízkych rýchlostiach, ktoré sú dosiahnuteľné len na najjemnejších laboratórnych prístrojoch. So zvyšujúcou sa rýchlosťou deformácie najprv prudko stúpa približne lineárne a potom sa stabilizuje na určitej, takmer konštantnej hodnote ([obr. 65](#obr-65), krivka 1).
+
+::: {#obr-64}
+![Obr. 64. Kritické šmykové napätie monokryštálov zinku a kadmia v závislosti od teploty](../obrazky/obr64.png)
+:::
+
+::: {#obr-65}
+![Obr. 65. Závislosť kritického šmykového napätia od rýchlosti deformácie](../obrazky/obr65.png)
+:::
+
+Na základe experimentálnych výsledkov však možno predpokladať, že deformácia nastáva aj pri veľmi nízkej rýchlosti deformácie až po dosiahnutí určitej kritickej hodnoty šmykového napätia. Závislosť kritického šmykového napätia od rýchlosti deformácie je potom určená krivkou 2 na [obr. 65](#obr-65).
+
+Počiatočný odpor monokryštálov voči posunu na sklzových rovinách je veľmi nízky. Toto však platí len pre kryštály, ktoré ešte neprešli plastickou deformáciou. Kritické šmykové napätie $\tau_{kr}$ v takýchto kryštáloch, aspoň na niektorých kryštalografických rovinách, sa blíži takmer nule. Avšak so zvyšujúcou sa deformáciou sa zvyšuje odpor voči translácii a šmykové napätie potrebné na prekonanie tohto odporu rastie. Monokryštál sa spevňuje.
+
+Keď sa monokryštál deformuje, sklz nastáva najskôr na tých jeho rovinách, kde dotyčné napätie spôsobené vonkajšou silou prvýkrát dosiahne kritickú hodnotu $\tau_{kr}$. Keďže veľkosť šmykového napätia závisí od vzájomnej priestorovej orientácie sklzovej roviny a smeru vonkajšej sily, bude vznik posunu závisieť od sklonu sklzovej roviny vzhľadom na vonkajšiu silu. Preto posuny na jednotlivých sklzových rovinách budú postupovať postupne a selektívne, ako sa na týchto rovinách zvyšuje dotyčné napätie v dôsledku rastúceho pôsobenia vonkajšej sily a postupne dosahuje požadovanú kritickú veľkosť.
+
+Elastické a plastické vlastnosti monokryštálov ako anizotropných látok a polykryštálov ako izotropných (t. j. kvázizotropných) sa líšia z nasledujúcich dôvodov:
+
+a) Monokryštál ako anizotropná látka má rôzne fyzikálne a mechanické vlastnosti v rôznych smeroch. Polykryštál má naopak rovnaké fyzikálne a mechanické vlastnosti v rôznych smeroch. Toto sú výsledné priemerné štatistické vlastnosti.
+
+Preto pre kovy môžeme uvažovať iba dve elastické konštanty: modul pružnosti v ťahu (tlaku) E a modul pružnosti pri šmyku G. Ide o materiálové konštanty nezávislé od smeru, t. j. konštanty, ktoré nie sú vektorovými veličinami (pozri [tabuľku 1](#tab-1)).
+
+Pri pomerne veľkých plastických deformáciách, kde majú kovy štruktúru nasmerovanú v smere tvárnenia, dochádza k určitej anizotropii mechanických a fyzikálnych vlastností, ktorá je po normalizačnom žíhaní čiastočne alebo úplne eliminovaná. Naopak, kovy so zrnitou liacou štruktúrou sú izotropné.
+
+b) V monokryštáloch sa neuplatňuje vplyv obalov zŕn, ako je to v prípade polykryštálov. Navyše sa neprejavuje vplyv vzájomnej interakcie zŕn. Preto môže deformácia monokryštálov nastať homogénne v celom objeme kryštálu v určitom kryštalografickom smere.
+
+V polykryštalických látkach je deformácia v každom jednotlivom kryštále ovplyvnená vzájomným vplyvom jednotlivých zŕn, ich súdržnosťou a vplyvom medzizrnných obalov. Tieto vplyvy sú veľmi výrazné. Preto sa mechanické a plastické vlastnosti polykryštálov výrazne líšia od vlastností samotných monokryštálov.
 
 ### Plastické deformácie izotropnej látky {#sec-4-1-3}
 
 #### Mechanizmus plastickej deformácie izotropnej kryštalickej látky {#sec-4-1-3-1}
 
+V konglomeráte kryštalických zŕn dochádza v každom zrne postupne k sklzu na sklzových rovinách v dôsledku rastúcej vonkajšej sily, ktorá na týchto rovinách vyvolá také vysoké šmykové napätie, že dosiahne kritickú medznú veľkosť $\tau_{kr}$. Jednotlivé zrná sa deformujú postupne.
+
+Vznik plastickej deformácie je primárne ovplyvnený atómovou štruktúrou kryštálovej mriežky. Rôzne typy mriežok majú rôzny počet možných sklzových rovín, t. j. kryštalografické roviny najhustejšie osídlené atómami. Preto vykazujú rôzne schopnosti translácie.
+
+Kovy s kubickými, priestorovo centrovanými mriežkami majú najväčší počet sklzových rovín. Takéto kovy majú šesť priestorovo orientovaných kryštalografických rovín. Sú to tri diagonálne roviny a tri roviny rovnobežné so súradnicovými rovinami. Preto bez ohľadu na polohu zŕn voči vektoru vonkajšej sily vždy existujú roviny vhodne orientované na túto silu, na ktorých dochádza k posunu. Preto sú kovy s priestorovo centrovanou kubickou mriežkou veľmi plastické, a plastická deformácia zasiahne všetky zrná veľmi rýchlo, takmer okamžite. Kovy s atómovými mriežkami plošne centrovanými majú tiež dobré plastické vlastnosti, pretože táto mriežka má šesť kryštalografických sklzových plôch, ktoré sú priestorovo orientované v rôznom rozsahu. Preto je vysoká pravdepodobnosť translácie vo všetkých zrnách bez ohľadu na ich orientáciu vzhľadom na vektor vonkajšej sily.
+
+V technickej praxi je táto skutočnosť potvrdená dobrou tvárniteľnosťou kovov ako meď, hliník, železo $\alpha$ (ferit), železo $\gamma$ (austenit).
+
+Naopak, kovy so šesťuholníkovými mriežkami majú len dve kryštalografické sklzové plochy. Preto niektoré zrná týchto kovov môžu byť umiestnené tak, že translácia nemôže nastať ani pri veľmi vysokých zaťaženiach, pretože nie sú vhodne orientované v smere vektora vonkajšej sily. V týchto zrnách plastická deformácia nemôže nastať. Takéto kovy, napríklad zinok, majú preto zlé plastické vlastnosti. Plastická deformácia prebieha v jednotlivých zrnách počas dlhšieho obdobia a nemusí nakoniec zasiahnuť všetky zrná. Tieto kovy majú sklon ku krehkému lomu.
+
 #### Vplyv štruktúry na plastické vlastnosti kovov {#sec-4-1-3-2}
 
+Veľkosť zŕn a rovnomernosť štruktúry majú významný vplyv na plastické vlastnosti kovov.
+
+Polyédrická štruktúra sa vyznačuje rovnakými mechanickými a fyzikálnymi vlastnosťami v rôznych smeroch. Toto sa však týka priemerných hodnôt týchto vlastností. Vlastnosti jednotlivých zŕn sa k týmto priemerným hodnotám približujú, čím jemnejšia je kovová štruktúra. Lineárne veľkosti zŕn kovov sa líšia veľkosťou, od 1,0 do 0,01 mm, ale často je veľkosť zŕn menšia. Napríklad veľkosť zŕn 18 Å bola nájdená v zlate a 10 až 20 Å v martenzite. S klesajúcou veľkosťou zŕn sa zvyšuje deformačný odpor a často sa zhoršujú aj plastické vlastnosti. Podľa niektorých autorov to súvisí s tým, že povrchové vrstvy zŕn tvoria pásma so zhoršenými plastickými vlastnosťami. Celkový rozsah týchto pásiem zníženej plasticity je väčší v jemnozrnných štruktúrach než v hrubozrnných štruktúrach.
+
+V poslednej dobe názory založené na teórii dislokácií popierajú existenciu pásiem so zníženou plasticitou v povrchovej vrstve zŕn. Naopak, dokazujú, že zdroje dislokácií majú najväčšiu dĺžku práve na povrchu zŕn a sú väčšie, čím väčšie sú zrná. Preto sa prvé známky plastickej deformácie objavujú práve v povrchových vrstvách zŕn, ktoré z tohto pohľadu nie sú tvrdšie, ale mäkšie ako jadro zrna.
+
+Podľa týchto názorov prechádza pravidelná atómová mriežka jedného zrna do nepravidelne usporiadaných atómov na hranici zŕn a toto pásmo potom opäť prechádza do pravidelného usporiadania atómov s inou priestorovou orientáciou v druhom zrne. Vlastné zrná majú teda pravidelne usporiadané atómy, nepravidelne usporiadané atómy tvoria medzikryštálovú vrstvu.
+
+Heterogenita ich štruktúry má významný vplyv na plastické vlastnosti kovov. Týka sa to štrukturálnej, mechanickej a chemickej nehomogenity.
+
+Štruktúry s rôznou veľkosťou zŕn zvyčajne vykazujú zhoršené plastické vlastnosti. To je obzvlášť zrejmé v hrubozrnných, heterogénnych štruktúrach. Súvisí to s tým, že v malých zrnách prenikajú pásma nepravidelne rozložených atómov do pomerne väčšej hĺbky ako vo veľkých zrnách. Deformačný odpor v zrnách rôznych veľkostí sa líši veľkosťou, čo sa prejavuje nerovnomerným rozložením napätia. Nehomogenita napätia vedie k miestne zvýšenému deformačnému odporu. Zrná s miestne zvýšeným deformačným odporom zabraňujú rovnomernému postupu plastickej deformácie v jednotlivých zrnách a v celom telese.
+
+Nerovnomernosť mechanických a chemických vlastností má rovnako nepriaznivý vplyv na priebeh plastickej deformácie. Okrem mechanických defektov, ako sú dutiny a trhliny, je heterogenita mechanických vlastností zŕn spojená s ich chemickým zložením. Tento vplyv je obzvlášť výrazný v štruktúrach tvorených viacerými fázami. Prítomnosť zŕn vo fáze so zníženou plasticitou vždy zhoršuje tvárniteľnosť kovov. Ak majú fázy so zníženou plasticitou súčasne nízku pevnosť, ľahko sa tvoria povrchové a vnútorné trhliny, čo čoskoro vyčerpá celkovú plasticitu kovu.
+
 #### Vplyv medzikryštalickej hmoty na plastické vlastnosti kovu {#sec-4-1-3-3}
+
+Na hraniciach zŕn je pásmo atómov, ktoré nemajú pravidelné usporiadanie. Preto sa mechanické vlastnosti tejto zóny líšia od vlastností základnej hmoty jednotlivých kryštálových zŕn. V tejto zóne sa vytvára tenká vrstva zložená z rôznych, ľahšie taviteľných zložiek. Obsahuje tiež koncentrované inklúzie, ktoré zvyčajne tuhnú až po stuhnutí základnej hmoty kryštálov. Ak je pevnosť intergranulárnej hmoty nízka a energetická väzba medzi jednotlivými zrnami a touto hmotou je nedostatočná, celková pevnosť a nakoniec plasticita polykryštálu sú nedostatočné. Hlavné príčiny zníženej pevnosti a plasticity intergranulárnej hmoty sú:
+
+a) Prítomnosť ľahko taviteľných prísad v intergranulárnom materiáli alebo ich lokálna koncentrácia;
+
+b) oslabenie mechanickej väzby zŕn v dôsledku nerovnomerného rozloženia medzikryštálovej hmoty;
+
+c) narušenie súdržnosti intergranulárneho materiálu v dôsledku plastickej deformácie.
+
+Prítomnosť ľahko taviteľných nečistôt v intergranulárnom materiáli alebo ich lokálna koncentrácia nepriaznivo ovplyvňuje plastické vlastnosti a tým aj tvárniteľnosť kovov za tepla. Tieto nečistoty mäknú alebo sa tavia aj pri pomerne nízkych teplotách. Kov potom postráda potrebnú súdržnosť. Napríklad prímes medi ovplyvňuje tvárniteľnosť ocele so zvýšeným obsahom síry. Na hraniciach zŕn sa tvorí eutektikum síry a medi s nízkou teplotou tavenia, ktorá je nižšia ako teploty kovania a valcovania ocele.
+
+Krehké nečistoty majú nepriaznivý vplyv na plasticitu kovu, ak vytvoria súvislú vrstvu na hraniciach zŕn alebo vytvoria väčší počet zhlukov v interkryštalickej hmote.
+
+Oslabenie mechanickej väzby zŕn v dôsledku nerovnomerného rozloženia intergranulárnej hmoty nastáva buď počas kryštalizácie kovov z taveniny, alebo po predchádzajúcej deformácii. Ak sú jednotlivé zrná navzájom prepojené tak, že jedno zrno priamo prerastie do druhého, energetická väzba na hraniciach zŕn sa zmení, čím sa mení celková pevnosť a následne plasticita kovu.
+
+Ak sa v dôsledku atómovej štruktúry a kryštalografickej orientácie môžu niektoré zrná deformovať a iné nie, celé nedeformované zrno sa pri deformácii posunie ako celok. Vrstva intergranulárneho materiálu sa rozpadne, čím sa zhoršia pevnostné vlastnosti a následne plasticita kovu. Tento jav však nastáva len vtedy, keď sa väzba medzi zrnami neobnoví. Väzba sa obnoví počas rekryštalizácie a vzájomnou chemickou interakciou zŕn.
 
 ## Plastické tečenie kovov {#sec-4-2}
 
 ### Energetická podstata plastického tečenia kovov {#sec-4-2-1}
 
+Plastická deformácia pri tvárnení kovov sa má hodnotiť takto:
+
+a) ako mechanický proces a potom ho skúmať ako metódu zmeny tvaru a rozmerov telesa;
+
+b) ako fyzikálno-chemický proces a potom ho študovať ako spôsob zmien fyzikálnych (vrátane mechanických) a chemických vlastností telesa.
+
+Oba typy procesov vznikajú tečením kovov. Tok akejkoľvek látky, či už pevnej, kvapalnej alebo plynnej, je len jedným typom pohybu hmoty. Je potrebné vychádzať z myšlienky, že takáto látka je súborom kinematických častíc, ktorých pohyb spôsobuje kvalitatívne zmeny. Kinematické častice v rôznych látkach sú molekuly, makromolekuly a atómy. V kovoch sú to atómy, ktoré zaujímajú veľmi špecifické body stabilnej rovnováhy v rovnováhe. Tieto body stabilnej rovnováhy zodpovedajú minimálnej potenciálnej energii atómu. Je to stav, v ktorom v kovoch nie sú mechanické napätia, teda stav mechanicky nezaťažených telies. Neberieme do úvahy pohyb kinematických častíc spôsobený tepelnou energiou. Ak tieto kinematické častice dostanú určitú aktivačnú energiu – pri tvárniacich procesoch ide o mechanický účinok vonkajších síl – vystúpia zo svojich pozícií stabilnej rovnováhy a tým vstúpia do potenciálne aktívneho stavu. Takýto stav kinematických častíc je charakteristický pre mechanicky zaťažené telesá.
+
+Pre mechanicky zaťažené teleso je potrebné rozlíšiť:
+
+1. Stav napätia spôsobený vonkajšími silami, ktoré spôsobujú, že sa kinematické častice vychýlia zo svojej rovnovážnej polohy;
+
+2. stav napätia spôsobený vnútornými silami, ktoré sú normálne v rovnováhe, ale ktorých rovnováha bola narušená, napríklad tepelnými efektmi alebo štrukturálnymi zmenami.
+
+V technologických tvárniacich procesoch je potrebné riešiť stav napätia spôsobený vonkajšími silami. Tento stav napätia privádza kinematické častice do rôznych stupňov aktivity:
+
+a) V prvom prípade atómy stúpajú zo svojej stabilnej rovnovážnej polohy len s minimálnou potenciálnou energiou a neprekračujú svoje potenciálne bariéry. Vďaka kryštalickej štruktúre kryštálov sa atómy môžu pohybovať iba v kryštalografických rovinách a v určitých kryštalografických smeroch.
+
+Vonkajším prejavom takejto aktivácie kinematických častíc je elastická deformácia telesa. Keďže atómy v novej polohe nie sú v stabilnej rovnovážnej polohe s minimálnou potenciálnou energiou, vracajú sa do pôvodných pozícií hneď, ako prestanú pôsobiť vonkajšie sily. Preto sú elastické deformácie reverzibilné.
+
+b) V druhom prípade atómy prijímajú také množstvo aktívnej energie, že nielenže stúpajú zo svojej stabilnej rovnovážnej polohy, ale aj prekonávajú potenciálne bariéry. Pohybujú sa tak z jedného stabilného rovnovážneho bodu s minimálnou potenciálnou energiou do iného stabilného rovnovážneho bodu s inou minimálnou potenciálnou energiou. Aj v tomto prípade je atómový pohyb určený kryštalografickými rovinami a kryštalografickými smermi.
+
+Vonkajším prejavom takejto aktivácie kinematických častíc je tečenie materiálu. Teleso, v ktorom je takýto stav indukovaný, možno nazvať tečúcim tuhým telesom. Opísaný pohyb kinematických častíc je nezvratný proces a môže mať rôzne formy a vlastnosti. Je zdrojom trvalých deformácií.
+
+Ak si tuhé teleso po skončení tečenia zachová svoj nový tvar a rozmery, nazýva sa to tuhé tečenie. Jeho prejavom v technickej praxi sú plastické deformácie.
+
+Z vyššie uvedeného je zrejmé, že pojmy „tuhé tečenie“ a „plastická deformácia“ vyjadrujú ten istý proces a preto majú rovnaký fyzikálny význam
+
+Opísané javy tečenia vznikajú v kovoch vo vnútri kryštálov a tvoria základ rôznych mechanizmov plastických deformácií. V kryštáloch deformácia spôsobuje rozdrobenie atómovej mriežky, čím sa zväčšuje rozmanitosť a nejednoznačnosť smerov pohybu atómov ako základných kinematických častíc. Deformácia kovového telesa ako celku sa tak veľmi približuje javu tečenia s priestorovo neusporiadaným pohybom kinematických častíc (napr. molekúl amorfných látok).
+
+Pre kovy, teda polykryštalické izotropné látky, je tečenie tuhých látok nepretržitý, kontinuálny jav. Avšak v monokryštáloch v dôsledku postupného posunu dislokácií dochádza k nespojitému, prerušovanému procesu. Pri plastických deformáciách kovových teles sa vždy predpokladá kontinuálny priebeh plastických deformácií.
+
+Okrem opísaných javov tečenia vo vnútri kryštálov sa kov stretáva aj s tečením v intergranulárnej hmote. V dôsledku nepravidelného usporiadania atómov v tejto hmote má pohyb kinematických častíc charakter neusporiadaného pohybu. Ide o viskózne medzikryštálové tečenie spôsobené dlhodobými kontinuálnymi vonkajšími silami. Toto tečenie je dôležité pre použitie kovov v rôznych zariadeniach. Napríklad v oceli sa s ním počíta pri zvýšených teplotách nad $350\,^{\circ}\mathrm{C}$, pri kontinuálnom zaťažení v rúrkach parných generátorov, parných potrubiach, rotorových lopatkách parných a plynových turbín atď. Neuplatňuje sa však v technologických tvárniacich procesoch.
+
+Pri plastických deformáciách kovov, ktoré sú základom technologických tvárniacich procesov, ktorých podstatou je tečenie pevnej látky, môžeme rozlíšiť dva prípady tohto tečenia:
+
+1. Plastické tečenie charakterizované priestorovo usporiadaným posunom kinematických častíc. Poradie pohybu kinematických častíc je také, že tieto častice sa pohybujú vo vopred určených smeroch. V kovoch sú tieto smery určené pravidelným usporiadaním atómov v kryštalickej mriežke.
+
+2. Viskózne tečenie charakterizované priestorovo neusporiadaným posunom kinematických častíc. Takéto tečenie je charakteristické pre amorfné látky s molekulovým zložením a neusporiadaným molekulárnym pohybom pri deformácii telesa.
+
 ### Viskózna podstata plastickej deformácie {#sec-4-2-2}
 
+Ak považujeme kov za polykryštalickú izotropnú a homogénnu látku, môžeme skúmať plastické deformácie ako javy nepretržitého viskózneho tečenia látky. Na objasnenie tohto javu je potrebné vysvetliť pojem viskozity, najmä viskozity pevných látok.
+
+Pri kvapalinách rozumieme viskozitou vnútorné trenie a jej veľkosť je určená koeficientom dynamickej viskozity. Podľa Newtonovho zákona vyjadruje koeficient dynamickej viskozity vzťah medzi dotyčnicovým (šmykovým) napätím a gradientom rýchlosti ([obr. 66](#obr-66)):
+
+$$
+\tau = \eta \cdot \frac{d v}{d y}
+$$
+
+kde $\tau$ je dotyčnicové napätie,
+
+$\frac{\mathrm{d}v}{\mathrm{d}y}$ – gradient rýchlosti vyjadrujúci nárast rýchlosti v závislosti od prírastku súradnice,
+
+$\eta$ – koeficient viskozity (viskozita, vnútorné trenie), skrátene dynamická viskozita.
+
+Podobný matematický vzťah bol použitý na vyjadrenie závislosti šmykových napätí od rýchlosti deformácie za viskóznych podmienok plastického tečenia kovov.
+
+Pri pevných látkach rozumieme viskozitou schopnosť odolávať šmykovému pohybu častíc pri rôznych rýchlostiach. Je to analógia vnútorného trenia v kvapalinách. Fyzikálny stav, v ktorom sa táto schopnosť prejavuje, možno nazvať viskózny stav pevnej látky. Viskózny stav pevnej látky trvá tak dlho, ako látka dokáže odolávať šmykovému pohybu častíc bez narušenia ich súdržnosti, teda pokiaľ viskózne tečenie pokračuje ako kontinuálny proces. Keď sa súdržnosť častíc naruší, kontinuálne viskózne tečenie prestáva existovať. Látka už nie je vo fyzikálnom viskóznom stave, ale prešla do krehkého stavu. Jej plasticita, ktorá bola predpokladom na zachovanie tohto viskózneho toku častíc, sa vyčerpala. Viskózne tečenie je nezvratný proces. Preto, ak je v telese len vratná deformácia, látka nie je vo viskóznom stave, ale v elastickom stave.
+
+::: {#obr-66}
+![Obr. 66. Vplyv vnútorného trenia na rozloženie rýchlosti vo vrstve kvapaliny](../obrazky/obr66.png)
+:::
+
+Deformačná schopnosť látok vykazujúcich viskózne tečenie, teda trvalé deformácie, sa tiež nazýva deformačná viskozita.
+
+Pri skúšaní kovov rozumieme viskozitou (húževnatosťou) vlastnosť materiálu, ktorú možno charakterizovať ako schopnosť pohlcovať mechanickú energiu pri postupnom zväčšovaní plastickej deformácie, až kým sa nenaruší súdržnosť materiálu. Táto energia je súčinom vonkajšej sily a dráhy premiestnených častíc. Jej veľkosť teda závisí od veľkosti sily aj od veľkosti deformácie. Podľa tejto definície sa za viskózne považujú látky, ktoré dokážu pohltiť veľké množstvo mechanickej energie. Látky, ktoré pohltia malé množstvo energie, sú málo viskózne. Tento výklad viskozity je v súlade s definovaným viskóznym stavom látky, ale zároveň umožňuje viskozitu kvantitatívne určiť.
+
+Na základe tejto definície napríklad íl nie je viskózny. Hoci sa vyznačuje schopnosťou veľkých trvalých deformácií až do straty súdržnosti, vyžaduje len veľmi malé sily. Medzi kovmi nemožno olovo z rovnakých dôvodov považovať za viskózne. Kovy, ktoré vyžadujú veľké sily na vyvolanie plastickej deformácie, ale dosiahnutá deformácia je pri nich malá a súdržnosť sa čoskoro naruší, tiež nie sú viskózne. Naopak, kovy ako meď alebo mäkká oceľ sú viskózne, pretože umožňujú veľké trvalé deformácie, na ktoré sú potrebné veľké sily. Energia nahromadená v kove až do momentu narušenia súdržnosti je veľká.
+
+::: {#obr-67}
+![Obr. 67. Vzhľad lomovej plochy tvárneho lomu s veľkou plastickou deformáciou (500×)](../obrazky/obr67.png)
+:::
+
+::: {#obr-68}
+![Obr. 68. Vzhľad lomovej plochy krehkého lomu prechádzajúceho vnútri zŕn (500×)](../obrazky/obr68.png)
+:::
+
 ### Plasticita a krehkosť kovov {#sec-4-2-3}
+
+Pri porušení súdržnosti kovu vonkajšími mechanickými silami môžeme podľa vzhľadu lomových plôch rozlíšiť dva základné typy lomov: tvárne (plastické) lomy a krehké lomy.
+
+**1. Tvárne (plastické) lomy**
+
+Tieto lomy vznikajú, keď porušeniu súdržnosti predchádzala dostatočne veľká plastická deformácia. Keďže rôzne mechanizmy plastických deformácií pôsobia vždy vo vnútri kryštálov, je charakteristickým znakom plastických lomov to, že prebiehajú vnútrom jednotlivých kryštálových zŕn po sklzových kryštalografických rovinách ([obr. 67](#obr-67)). Takéto lomy sú spôsobené šmykovými napätiami. Na obrázku zrejme prevažujú plochy, na ktorých došlo k šmykovým deformáciám, nad plochami na hraniciach zŕn, kde deformácia nenastala alebo bola zanedbateľná.
+
+**2. Krehké lomy**
+
+Vznikajú, keď pred prerušením súdržnosti nedošlo k žiadnej plastickej deformácii alebo úplne zanedbateľnej deformácii. Môžu vzniknúť na hraniciach zŕn aj vo vnútri zŕn.
+
+Krehké lomy prebiehajúce po hraniciach kryštálov majú charakteristický zrnitý vzhľad. Nie sú sprevádzané deformáciami kryštálov.
+
+Krehké lomy vznikajúce vo vnútri kryštálov sa vyznačujú známkami trvalej deformácie spôsobenej šmykom. Táto deformácia sa však nemôže vyvinúť, pretože sa kov predčasne poruší v stykových rovinách atómových blokov alebo v sklzových rovinách. Príklad lomovej plochy, kde po malej plastickej deformácii dochádza k krehkému narušeniu súdržnosti vo vnútri zrna, je zobrazený na [obr. 68](#obr-68). Takéto lomy sú však menej časté a môžu byť vyvolané len za určitých podmienok.
+
+Vo väčšine prípadov predchádza porušeniu súdržnosti kovu čiastočná plastická deformácia. Lomová plocha má znaky plastického aj krehkého lomu. Takýto lom sa nazýva zmiešaný lom. Príkladom je lomová plocha zobrazená na [obr. 69](#obr-69). Podiel plochy s plastickým lomom a plochy s krehkým lomom býva rôzny. Ak je lomová plocha prevažne plastická, bol kov húževnatý; ak je prevažne krehká, bol kov krehký.
+
+Materiály, ktorých súdržnosť je narušená až po zjavnej, dostatočne veľkej plastickej deformácii, sa nazývajú húževnaté. Materiály, ktorých lomové povrchy neprejavujú plastickú deformáciu alebo len miernu plastickú deformáciu, sa nazývajú krehké.
+
+V technickej praxi sa bežne označujú húževnaté, t. j. tvárne, a krehké materiály, akoby to boli fyzikálne vlastnosti kovov. V skutočnosti je plasticita alebo krehkosť len určitým stavom látky. Plasticitu možno ovplyvniť napríklad ohrevom alebo napätosťou. Je známe, že látky, ktoré sa za normálnych podmienok správajú krehko, sa správajú ako plastické, keď sú vystavené vysokému všestrannému tlaku niekoľko tisíc kp/cm². Napríklad mramor vykazuje pri všestrannom (ale v rôznych smeroch rôzne veľkom) tlaku niekoľko stoviek kp/cm² stlačenie až 80 %. Podobne sa správajú pieskovec a vápenec.
+
+::: {#obr-69}
+![Obr. 69. Vzhľad lomovej plochy zmiešaného lomu (500×)](../obrazky/obr69.png)
+:::
+
+Ocele, ktoré majú pri ťahových skúškach za atmosférického tlaku normálny zmiešaný lom, vykazovali pri hydrostatickom tlaku 211 až 316 kp/mm² veľmi zvýšenú húževnatosť. Lom nenastal ani pri tristonásobnom predĺžení. Podobne bronz s 8 % fosforu, ktorý za bežných podmienok nie je tvárny, mal veľmi dobré plastické vlastnosti pri ťahových skúškach za všestranného hydrostatického tlaku 246 kp/mm². Na skúšobnej tyči sa namerala kontrakcia 84 %.
 
 ## Kryštalografická stavba kovov {#sec-4-3}
 
 ### Štruktúra a vlastnosti jednotlivých kryštálov {#sec-4-3-1}
 
+Osobitosťou kryštalickej štruktúry kovov je, že v dôsledku podmienok počas tuhnutia kovu z kvapalného stavu môžu jednotlivé kryštály rásť len dovtedy, kým sa nestretnú so susednými kryštálmi. To je rozdiel oproti monokryštálom, ktoré nie sú obmedzené v raste a preto majú pravidelný tvar. Naopak, kryštály tuhnutého kovu majú nerovnaké veľkosti a nepravidelný tvar. Takéto nepravidelné kryštály sa nazývajú zrná. Štruktúra, ktorú zrná tvoria na rovinnom reze, sa nazýva polyedrická. Dá sa veľmi dobre pozorovať na leptaných výbrusoch. Polyedrická štruktúra sa vyznačuje rôznou orientáciou jednotlivých zŕn.
+
+::: {#obr-70}
+![Obr. 70. Zmena potenciálnej energie so vzdialenosťou medzi atómami: a – potenciálna energia príťažlivej sily, b – potenciálna energia odpudivej sily, c – výsledná potenciálna energia](../obrazky/obr70.png)
+:::
+
+Dôležitou vlastnosťou kovových zŕn je pravidelné priestorové usporiadanie atómov. Základný vzor alebo motív tohto pravidelného usporiadania atómov vytvára priestorovú mriežku kryštálu. Priestorová mriežka kryštálu pozostáva zo základných stavebných prvkov charakteristických pre čisté kovy a ich zliatiny. Tieto stavebné prvky tvoria kryštalickú štruktúru. Väčšina kovov kryštalizuje v kubickej plošne centrovanej štruktúre alebo v šesťuholníkovej štruktúre. Mnohé kovy majú aj kubickú priestorovo centrovanú štruktúru. Tieto základné štruktúry jednotlivých kryštalických zŕn ovplyvňujú mechanické, a najmä plastické vlastnosti kovov a zliatin.
+
+V priestorovej mriežke na seba jednotlivé atómy vyvíjajú príťažlivú silu. Avšak na krátke vzdialenosti pôsobí medzi atómami aj odpudivá sila, ktorá im bráni priblížiť sa veľmi blízko. Táto odpudivá sila je väčšia ako príťažlivá sila atómov na krátku vzdialenosť, ale na väčšej vzdialenosti klesá a prevláda príťažlivá sila. Výsledkom je, že pri pôsobení oboch typov síl existuje určitá vzdialenosť medzi atómami, kde sú obe sily v rovnováhe. Výsledná sila pôsobiaca na atóm v ľubovoľnej polohe charakterizuje gradient potenciálnej energie. Ide teda o gradient energetického potenciálového poľa atómov. V rovnovážnom bode oboch síl je potenciálna energia atómov minimálna a zodpovedajúca poloha je rovnovážnou polohou atómov.
+
+Potenciálna energia páru atómov je výsledná energia príťažlivých a odpudivých síl. Závislosť veľkosti týchto dvoch zložiek potenciálnej energie od vzájomných vzdialeností oboch atómov je znázornená na [obr. 70](#obr-70). Krivka a predstavuje energiu príťažlivosti a krivka b ukazuje energiu odpudivých síl. Z priebehu kriviek je zrejmé, že energia odpudivých síl rýchlo klesá so zvyšujúcou sa vzdialenosťou a výsledná potenciálna energia potom nasleduje dráhu zobrazenú krivkou c. Vo vzdialenosti r má táto krivka svoje minimum. Táto vzdialenosť zodpovedá vzájomnej rovnovážnej polohe atómov.
+
+Táto predstava o rozložení potenciálnej energie v závislosti od vzdialenosti medzi atómami je dôležitá pre pochopenie deformačných procesov v kryštáloch. Vyplýva z nej, že akékoľvek posunutie atómu z jeho rovnovážnej polohy je spojené so zvýšením potenciálnej energie a vyžaduje určité napätie spôsobené vonkajšou silou. Aby sa dva atómy mohli vzdialiť v smere svojej spojnice, bola by potrebná veľká sila na prekonanie veľmi významných príťažlivých síl. Vzájomné posunutie atómov šmykovou deformáciou je však ľahko možné.
+
+::: {#obr-71}
+![Obr. 71. Zmena energie a sily pri posune atómov](../obrazky/obr71.png)
+:::
+
+Ak sa dve susedné vrstvy atómov navzájom posúvajú šmykovou deformáciou, je potrebné vynaložiť určité množstvo energie, aby sa táto deformácia stala nevratnou, teda trvalou. Atómy zaujmú novú vzájomnú rovnovážnu polohu. Táto energia, závislá od vzdialenosti medzi atómami v oboch susedných vrstvách, sa podľa [obr. 71](#obr-71) s touto vzdialenosťou periodicky mení. Smernice dotyčníc k tejto krivke určujú veľkosť potrebnej sily, ktorá má preto tiež periodický priebeh s kladnými a zápornými maximami v inflexných bodoch krivky potenciálnej energie a nulovými hodnotami v bodoch maxima a minima tejto krivky.
+
+Na posun celých vrstiev atómov by bola potrebná značne veľká sila. Experimentálne výsledky však dokazujú, že šmykové napätia spôsobujúce trvalú deformáciu kryštálov sú malé. To je zrejmé z údajov v [tabuľke 2](#tab-2), kde sú uvedené namerané a teoretické hodnoty kritických šmykových napätí pre rôzne kovy. Tento rozdiel možno vysvetliť tým, že v skutočných kryštáloch dochádza k poruchám v ich atómovej mriežke a počas šmykovej deformácie sa pohybujú iba jednotlivé atómy, nie celé vrstvy atómov.
+
+Ideálny kryštál má pravidelnú a homogénnu atómovú mriežku v celom svojom objeme. Skutočné kryštály však nemajú homogénnu štruktúru. Nemajú pravidelnú a atómami rovnomerne obsadenú mriežku. Skladajú sa z jednotlivých blokov, ktoré samy majú štruktúru ideálneho kryštálu, ale sú navzájom naklonené, t. j. majú odlišnú priestorovú orientáciu. Ich mriežky sú naklonené o určité, ale malé uhly a medzi jednotlivými blokmi tvoria hranice s malými uhlami. Takáto kryštalická štruktúra sa nazýva kryštalická mozaika. Jednotlivé prvky tejto mozaiky, t. j. bloky, sa nazývajú kryštality. Schematické znázornenie mozaikovej štruktúry kryštálov je na [obr. 72](#obr-72).
+
+::: {#tab-2}
+| Kov | Namerané kritické šmykové napätie $[\mathrm{kp}/\mathrm{mm}^{2}]$ | Modul pružnosti v šmyku G $[\mathrm{kp}/\mathrm{mm}^{2}]$ | Teoretická hodnota šmykového napätia $\tau_{\mathrm{kr}} \doteq \frac{G}{2}$ $[\mathrm{kp}/\mathrm{mm}^{2}]$ | Teoretická hodnota šmykového napätia $\tau_{\mathrm{kr}} \doteq \frac{G}{30}$ $[\mathrm{kp}/\mathrm{mm}^{2}]$ |
+|:---|:---:|:---:|:---:|:---:|
+| Hliník | 0,12–0,24 | 2 700 | 430 | 90 |
+| Meď | 0,10 | 4 620 | 735 | 154 |
+| Striebro | 0,06 | 2 910 | 455 | 97 |
+| Zlato | 0,09 | 2 820 | 450 | 94 |
+| Nikel | 0,58 | 7 800 | 1 240 | 260 |
+| Železo | 2,90 | 6 900 $^{*}$ | 1 100 | 230 |
+| Horčík | 0,08 | 1 770 | 280 | 59 |
+| Zinok | 0,09 | 3 780 | 600 | 126 |
+| Kadmium | 0,06 | 2 640 | 420 | 88 |
+| Cín | 0,13 | 1 710 | 270 | 57 |
+| Bizmut | 0,22 | 1 290 | 205 | 43 |
+
+: Tabuľka 2. Kritické šmykové napätie
+:::
+
+\*) Vzťahuje sa na kryštalografickú rovinu (110).
+
+V reálnych kryštáloch existujú aj rôzne defekty kryštalickej mriežky, ktoré môžu byť bodové, lineárne alebo rovinné. Z pohľadu plastických deformácií sú významné najmä bodové a čiarové defekty.
+
+Bodové defekty sú neobsadené miesta, krátko nazývané vakancie. Sú to poruchy, pri ktorých jednotlivé miesta kryštalickej mriežky, bežne obsadené atómami, nie sú obsadené. Čiarové defekty sú dislokácie, poruchy usporiadania atómov, ktoré sa tiahnu pozdĺž rovinnej alebo priestorovej čiary. V najjednoduchšom prípade ide o priamkové dislokácie. Za defekty vnútornej štruktúry kryštálov možno považovať aj hranice s malými uhlami medzi kryštalitmi v kryštálovej mozaike.
+
+::: {#obr-72}
+![Obr. 72. Mozaiková štruktúra kryštálu](../obrazky/obr72.png)
+:::
+
+Šmykové deformácie medzi susednými atómovými vrstvami, ktoré sú zdrojom trvalých deformácií, možno teóriou dislokácií vysvetliť ako pohyb dislokácií. Keďže v tomto prípade je dislokácia posunutá len o vzdialenosť medzi dvoma susednými atómami, čo umožňuje voľné miesto v kryštálovej mriežke, je kritické šmykové napätie potrebné na posunutie dislokácie malé. Trvalé deformácie môžu byť spôsobené hranovými aj skrutkovými dislokáciami, pričom plastické deformácie sú obzvlášť ovplyvnené tzv. Frankovým-Readovým zdrojom.
+
+Priebeh plastickej deformácie v kryštáli závisí od rýchlosti pohybu dislokácií. Najvyššia rýchlosť, akú môže dislokácia dosiahnuť, je rýchlosť šírenia zvukových vĺn v danom kove. Keď sa dislokácie pohybujú hmotou kryštálu, tento pohyb je tlmený.
+
+Samodifúzia, charakterizovaná neusporiadaným pohybom atómov, je typická pre amorfné látky, zatiaľ čo pohyb dislokácií charakterizuje pohyb atómov v kryštalickej hmote. Keď pri vyšších teplotách pohyb dislokácií ustupuje a difúzne procesy sa čoraz častejšie uplatňujú, plastická deformácia čoraz viac nadobúda charakter viskózneho tečenia. Z toho je zrejmé, že plastické tečenie kovov sa postupne mení na viskózne tečenie, keď sa vytvoria podmienky určené teplotou tvárenia. Plastické tečenie kryštalických látok prevažuje pri nižších teplotách, zatiaľ čo viskózne tečenie nastáva pri výrazne vysokých teplotách. Pri vysokých rýchlostiach deformácie už pohyb dislokácií nie je možný.
+
 ### Hranice zŕn {#sec-4-3-2}
+
+Podľa novších názorov, ktoré odmietajú existenciu intergranulárnej amorfnej hmoty, tzv. „cementu“, je štruktúra hmoty na hraniciach zŕn vysvetlená na základe teórie prechodovej mriežky. Princíp tejto mriežky možno vysvetliť nasledovne ([obr. 73](#obr-73)):
+
+Počas tuhnutia kovu atómy na okrajoch jednotlivých kryštálov vytvárajú mriežky navzájom sklonené pod veľkými uhlami. Preto sa tieto miesta nazývajú aj hranice s veľkými uhlami. Posledný atóm, ktorý má dokončiť mriežkovú štruktúru dvoch susedných zŕn, možno priradiť mriežke kryštálu A alebo mriežke kryštálu B, keďže je spoločným atómom oboch kryštálov. Ak je umiestnený tak, že je v rovnovážnej polohe v zrne A, nebude v rovnováhe v zrne B. Naopak, ak je umiestnený tak, že je v rovnováhe v zrne B, nebude v rovnováhe v zrne A. Preto zaujme určitú medzipolohu, ktorá nie je rovnovážnou polohou kryštálu A ani kryštálu B. Tento posledný atóm teda nebude v rovnováhe a nebude mať minimálnu potenciálnu energiu.
+
+Týmto spôsobom sa na hraniciach zŕn vytvára vrstva atómov, ktoré nemajú pravidelné priestorové usporiadanie ako atómy v skutočnej kryštalickej mriežke. Tiež nie sú v energeticky rovnovážnom stave. Je to prechodová vrstva hrubá približne dva priemery atómu. Schematické znázornenie prechodovej vrstvy na hraniciach zŕn je znázornené na [obr. 74](#obr-74).
+
+::: {#obr-73}
+![Obr. 73. Poloha atómov v mriežke na hraniciach dvoch zŕn](../obrazky/obr73.png)
+:::
+
+::: {#obr-74}
+![Obr. 74. Usporiadanie atómov na hraniciach zŕn](../obrazky/obr74.png)
+:::
+
+Atómy v prechodovej vrstve medzi zrnami majú väčšiu potenciálnu energiu ako atómy vo vnútri zrna. Keďže nie sú v energeticky rovnovážnom stave, táto vrstva má odlišné vlastnosti ako zvyšok hmoty kryštálov s pravidelnou mriežkou.
+
+Existencia hraníc kryštálových zŕn má významný vplyv na vlastnosti kovov. Z pohľadu atómovej štruktúry ide o nepravidelnú deformovanú štruktúru, ktorá tvorí prechod zo štruktúry jednej orientácie na štruktúru inej orientácie. Keďže vlastnosti jednotlivých zŕn závisia od ich priestorovej orientácie, tvorí prechodová vrstva aj prechod medzi vlastnosťami jednotlivých zŕn.
 
 ## Vznik plastických deformácií {#sec-4-4}
 
+Počas prechodu jednotlivých kryštálov do plastického stavu a ďalšieho vývoja plastickej deformácie sa uplatňujú rôzne spôsoby pohybu atómov. Vo všeobecnosti môže byť trvalá deformácia vyvolaná difúznym pohybom atómov, ako aj pohybom dislokácií, kde sa poloha atómov môže meniť vo vnútri zŕn aj na ich hraniciach.
+
+Pre technologické tvárniace procesy spojené s veľkými plastickými deformáciami sú významné len určité spôsoby pohybu atómov. Ide výlučne o atómové pohyby vo vnútri kryštálov, t. j. intrakryštalické pohyby. Difúzne pohyby atómov sú len sprevádzajúcimi javmi tvárniacich procesov; interkryštalické pohyby zvyčajne nemôžu byť zdrojom veľkých plastických deformácií. Difúzne atómové pohyby môžu vytvárať veľké plastické deformácie, ale to vyžaduje veľmi dlhý čas.
+
+Základom plastickej deformácie je usmernený asynchrónny posun jednej skupiny atómov voči inej skupine, ako sa rozoberá v teórii dislokácií. Takýto smerovaný asynchrónny pohyb sa opakuje niekoľkokrát a ovplyvňuje čoraz viac skupín atómov. Uvedený proces, závislý od povahy napäťového poľa, je sprevádzaný ďalšími javmi, ako je tepelný účinok deformácie, zmeny mechanických alebo fyzikálnych vlastností a pod.
+
+Rôzne spôsoby vzniku plastických deformácií a ich uplatnenie závisia od toho, ako sa uskutočňuje posun skupiny atómov. Podľa toho rozlišujeme:
+
+1. amorfný spôsob posuvu atómov, známy aj ako difúzna plasticita;
+
+2. translačný sklz na kryštalografických rovinách;
+
+3. zložitý sklz;
+
+4. medziblokový priebeh plastickej deformácie a tvorbu blokov atómovej mriežky, tzv. blokovej mozaiky;
+
+5. dvojčatenie;
+
+6. interkryštalický priebeh trvalých deformácií, známy aj ako interkryštalická deformácia.
+
 ### Amorfný spôsob posuvu atómov (difúzna plasticita) {#sec-4-4-1}
+
+Amorfný spôsob posuvu atómov, nazývaný aj difúzna plasticita, je charakteristický pre plastický stav veľmi viskóznych kvapalín a amorfných látok zložených z jednoduchých molekúl. Pri dostatočne vysokých teplotách, blízkych teplotám tavenia, uplatňuje sa aj pri kovoch. Zahŕňa posunutie nie skupín, ale jednotlivých atómov. Toto posunutie však nesleduje kryštalografické smery. Atómy sa pohybujú v smere gradientu napätia.
+
+Významnou črtou tohto posunu je, že ide o priestorovo neusporiadaný pohyb, ktorý nezávisí od kryštalografickej stavby zŕn, a že nie je určená ani časová postupnosť pohybu atómov. Deformačný odpor výrazne závisí od rýchlosti deformácie. Okrem toho závisí deformačný odpor aj od oktaedrického napätia (hydrostatického tlaku).
 
 ### Translačný sklz {#sec-4-4-2}
 
+Translačný sklz je základné počiatočné posunutie atómov pri plastických deformáciách monokryštálov aj polykryštálov. Vyskytuje sa na určitých kryštalografických rovinách a v určitých kryštalografických smeroch. Podľa teórie dislokácií ide o priestorové usporiadanie pohybu skupín atómov, definované dislokáciami. Translačný sklz sa v čistej podobe uplatňuje iba v začiatočnej fáze malých plastických deformácií. S rastúcimi deformáciami sa deformujú aj rovinné sklzové plochy a translačný sklz prechádza do iného spôsobu plastickej deformácie.
+
+Priestorové usporiadanie atómového pohybu je jednou z charakteristických vlastností translácie. Ďalšou charakteristikou vyplývajúcou z myšlienok o pohybe dislokácií je, že skupiny atómov sa pohybujú sekvenčne, nie súčasne. Ide teda o periodický pohyb, ktorý si pre zjednodušenie matematického riešenia predstavujeme ako sínusový pohyb.
+
+Usmernený pohyb dislokácií vyvoláva v kryštáli ďalšie dislokácie. To vedie k rozvoju plastickej deformácie, takže nakoniec je v plastickom stave nielen jednotlivý kryštál, ale kov ako celok. Toto je obzvlášť výrazné pri niektorých mriežkach, napríklad kubických. Naopak, v šesťuholníkových mriežkach sa ďalšie dislokácie tvoria ťažšie a často nie sú plasticky deformované všetky zrná.
+
+Podľa novších výskumov je translačný sklz sprevádzaný difúznymi javmi, najmä pri vyšších teplotách, keď sú atómy pohyblivejšie. V dôsledku napätia môžu vzniknúť aj nové fázy, ktoré následne ovplyvňujú plasticitu tvárneného kovu.
+
 #### Priebeh translácie pri kovoch s rôznou atómovou mriežkou {#sec-4-4-2-1}
+
+Kryštály vykazujú významné anizotropné vlastnosti v rôznych kryštalografických smeroch. Keďže jednotlivé zrná v kove majú rôzne priestorové orientácie, nemožno vopred určiť, že plastická deformácia bude okamžite vyvolaná vo všetkých zrnách na základe vypočítaného maximálneho šmykového napätia. Ako prvé sa trvalo deformujú tie zrná, v ktorých dotyčnicová zložka napätia v smere sklzu dosiahne medzu klzu. Sklzové roviny jednotlivých kryštálov sú roviny najhustejšie osídlené atómami. V týchto rovinách existujú určité smery, kde sú vzdialenosti medzi atómami minimálne. V týchto smeroch budú najväčšie príťažlivé sily medzi atómami. Uvedené kryštalografické roviny a smery sú preto charakterizované najväčšou súdržnosťou atómov, teda najväčšou pevnosťou kryštálov. Ak v kryštáli nastane translácia, spôsobí najmenšie narušenie pravidelnosti usporiadania atómovej mriežky v týchto rovinách a smeroch. Preto možno tieto kryštalografické roviny a smery považovať za potenciálne sklzové roviny a smery.
+
+Maximálne šmykové napätie pôsobí v rovinách zvierajúcich uhol 45° so smerom vonkajšieho ťahu alebo tlaku. Sklzové roviny však môžu zvierať so smerom vonkajšej sily rôzne uhly od 0 do 90°. Najvhodnejšie roviny z hľadiska tvorby trvalého atómového posunu budú tie, ktoré zvierajú s týmto smerom uhol približne 45°.
+
+Možnosť vzniku sklzu v jednotlivých kryštáloch závisí:
+
+1. od typu vzájomných väzieb medzi atómami tvoriacimi kryštalickú štruktúru;
+
+2. od veľkosti šmykového napätia spôsobeného vonkajšími silami;
+
+3. od geometrického usporiadania atómov v kryštalickej mriežke;
+
+4. od orientácie každého jednotlivého kryštálu vzhľadom na smer vonkajšej sily.
+
+Okrem toho vlastnosti hraníc zŕn, prítomnosť iných atómov, dislokácie a ďalšie ovplyvňujú tvorbu sklzu.
+
+**a) Kovy s hexagonálnou mriežkou**
+
+Kryštály s hexagonálnou mriežkou majú obmedzený počet sklzových rovín. Sklz môže nastať iba v rovinách paralelných so základňou (v bazálnych rovinách) a iba v troch smeroch stredových uhlopriečok. Existujú teda len tri kombinácie sklzových rovín a smerov. To výrazne znižuje pravdepodobnosť priaznivej orientácie jednotlivých zŕn vzhľadom na vonkajšiu silu, a tým aj výskyt plastickej deformácie. Mnohé zrná môžu byť uložené tak, že plastická deformácia vôbec nenastane.
+
+Kovy s hexagonálnou kryštalickou mriežkou je preto možné len ťažko uviesť do stavu veľkých plastických deformácií. Existuje riziko narušenia súdržnosti zŕn orientovaných tak, že vertikálna os kryštálu je približne rovnobežná alebo približne kolmá na smer vonkajšej sily. Iba kryštály, ktorých os zviera s týmto smerom uhol od 10 do 80°, sú vhodne orientované na vyvolanie sklzu. Najvhodnejšie sú tie kryštály, ktorých bazálne roviny zvierajú uhol približne 45° so smerom vonkajšej sily.
+
+Ku kovom s hexagonálnou atómovou mriežkou patria zinok, horčík, kadmium, nikel $\alpha$, chróm $\beta$, kobalt $\alpha$, titán a pod., ako aj množstvo intermetalických zlúčenín.
+
+**b) Kovy s kubickou plošne centrovanou mriežkou**
+
+Takáto mriežka má šesť sústav rovín, ktoré spĺňajú podmienky sklzových rovín, pričom každá obsahuje šesť atómov. V každej z týchto rovín sú dva diagonálne smery vhodné pre sklz. Preto pri takejto mriežke existuje 6 × 2 = 12 možných kombinácií sklzu. Takáto mriežka vytvára veľmi priaznivé podmienky pre vznik a ďalší rozvoj plastickej deformácie. Nezáleží na tom, ako je kryštál s takouto mriežkou priestorovo orientovaný, šmykové napätie musí byť vždy v niekoľkých sklzových rovinách rôzne od nuly. V každom zrne kovu je vždy aspoň jedna kryštálová rovina a jeden kryštalografický smer, v ktorom sa vytvárajú podmienky pre transláciu. Zvyčajne však existuje niekoľko takýchto rovín a smerov.
+
+Z týchto dôvodov sa kovy s kubickou plošne centrovanou mriežkou vyznačujú vysokou plasticitou.
+
+Medzi takéto kovy patria napríklad meď, hliník, olovo, zlato, striebro, platina a tiež železo $\gamma$, nikel $\beta$ atď. Kubickú plošne centrovanú mriežku majú aj niektoré intermetalické zlúčeniny. Tieto zlúčeniny majú dobrú plasticitu.
+
+**c) Kovy s kubickou priestorovo centrovanou mriežkou**
+
+Pri kubickej priestorovo centrovanej mriežke neexistujú roviny, ktoré by boli výrazne najhustejšie obsadené atómami a mali by teda výlučnú vlastnosť sklzových rovín. Napríklad diagonálne roviny s 5 atómami sa počtom atómov málo líšia od rovín rovnobežných so stenami, ktoré obsahujú 4 atómy. Oboje môžu byť sklzovými rovinami. Pri tejto mriežke sa však uplatňujú predovšetkým kryštalografické smery s najvyšším počtom atómov. Sú to smery priestorových uhlopriečok. Sklz prebieha hlavne v smere týchto uhlopriečok.
+
+Kryštály takýchto kovov sa vyznačujú vysokou plasticitou. Je to preto, že sklz môže nastať súčasne v dvoch až troch sklzových rovinách. Preto majú monokryštály s kubickou priestorovo centrovanou mriežkou podstatne vyššiu plasticitu ako šesťuholníkové kryštály.
+
+Ku kovom s kubickou priestorovo centrovanou mriežkou patria napríklad železo $\alpha$ a $\delta$, volfrám $\alpha$, molybdén, vanád, mosadz $\beta$ a ďalšie. Túto mriežku majú aj niektoré intermetalické zlúčeniny.
 
 #### Priebeh sklzu v monokryštáli {#sec-4-4-2-2}
 
+Translačný sklz možno na rovinnom výbruse kryštálu rozpoznať ako sklzové čiary, v ktorých sa tento výbrus pretína so sklzovou rovinou. Sklzové čiary je však možné pozorovať aj voľným okom na ťahovej skúšobnej tyči alebo na popraskaných okujených pásoch po rovnaní.
+
+Tieto fakty dokazujú, že translácia prebieha iba na určitých kryštalografických rovinách a v kryštáli sa tvoria vrstvy atómov, ktoré sú v porovnaní s parametrom kryštálovej mriežky značne hrubé. So zvyšujúcou sa deformáciou sa zvyšuje počet rovín, kde dochádza k translácii, a hrúbka vzájomne posunutých kryštálových vrstiev klesá.
+
+Na dĺžke stredne veľkého kovového kryštálu, rádovo 1 cm, sa zvyčajne nachádza približne $10^{8}$ atómových rovín. Ak by na všetkých týchto rovinách došlo k sklzu, dosiahla by deformácia veľmi rýchlo značné rozmery. Keďže sa však ako sklzové roviny uplatňuje len malý počet týchto atómových rovín, je veľkosť plastickej deformácie obmedzená. Sklz, a teda trvalá deformácia, nastáva v rovinách, kde sa v atómovej mriežke hromadia prázdne miesta, ktoré sa stávajú zárodkami translácie.
+
+**Pásmo sklzu**
+
+Podrobnejšie skúmanie sklzových čiar pri veľkom zväčšení elektrónovým mikroskopom ukázalo, že stopy sklzových rovín nie sú len čiary, ale pásma atómov určitej hrúbky. Sklz teda nenastáva medzi dvoma susednými vrstvami atómov, ale zasahuje veľký počet takýchto vrstiev. Medzi dvoma časťami kryštálu sa o pomerne krátku vzdialenosť, napríklad 2 000 Å, posunú voči sebe najprv vrstvy atómov s priemernou hrúbkou 200 až 250 Å, obsahujúce približne 100 atómových rovín. Pri ďalšom rozvoji deformácie tento posun pokračuje v ďalších vrstvách atómov vzdialených od predchádzajúcej, už deformovanej vrstvy približne o 100 parametrov atómovej mriežky. Týmto spôsobom sa na vzájomnom posune dvoch častí kryštálu podieľa niekoľko takýchto vrstiev, každá s hrúbkou 200 až 250 Å. Aj pri pomerne malom vzájomnom posune jednotlivých vrstiev sa tak dosiahne značne veľká výsledná šmyková deformácia. Týchto niekoľko atómových vrstiev, v ktorých prebieha deformácia, tvorí pásmo sklzu. Celková hrúbka tohto pásma, ktoré možno pozorovať ako sklzovú čiaru, sa rovná hrúbke niekoľkých vrstiev s hrúbkou 200 až 250 Å.
+
+V kryštáli sa vytvorí niekoľko sklzových pásiem. To rozbije kryštál na časti, ktoré je možné detegovať aj obyčajným mikroskopom ako nedeformované vrstvy medzi sklzovými čiarami.
+
+Prvé viditeľné sklzové pásma sa objavujú aj pri veľmi malých deformáciách (asi 1 %). S rastúcou deformáciou sa každé pásmo rozširuje, pretože trvalá deformácia ovplyvňuje čoraz viac vrstiev atómov. Počet sklzových pásiem vytvorených v kryštáli rastie s mierou deformácie. Pri veľmi vysokej miere deformácie vzniká taký veľký počet sklzových pásiem, že jednotlivé pásma sú veľmi blízko pri sebe. Potom už nemôžeme jednotlivé pásma rozlíšiť obyčajným mikroskopom.
+
+Z opísaného priebehu sklzu vo vnútri kryštálu je zrejmé, že sklz sa vyskytuje na pomerne malom počte kryštalografických atómových rovín. Aj pri veľkých deformáciách, s veľkým počtom pomerne širokých pásiem, ktoré sa veľmi priblížili, dochádza k sklzu na rovinách vzdialených v priemere o stonásobok parametra atómovej mriežky, teda približne na každej sté atómovej rovine.
+
 ### Zložitý sklz {#sec-4-4-3}
+
+S ďalším rozvojom plastickej deformácie prechádza pôvodný translačný sklz do zložitého sklzu. Ten má niektoré charakteristické znaky, ktoré ho odlišujú od translačného sklzu:
+
+a) Vo vnútri deformovaného kryštálu sa mení kryštalografická orientácia niektorých jeho častí medzi jednotlivými sklzovými pásmi. To mení fyzikálne a mechanické vlastnosti kryštálov, považované za vektorové vlastnosti. V mechanických a fyzikálnych vlastnostiach kryštálov vzniká určitá nehomogenita.
+
+b) Sklzové pásma strácajú pri väčšej deformácii svoj rovinný tvar, ohýbajú sa a skrúcajú.
+
+c) V kryštáloch s kubickou mriežkou dochádza k tzv. dvojitému sklzu. Ide o sklz v dvoch navzájom sa pretínajúcich kryštalografických pásmach. Od určitého stupňa deformácie dochádza k sklzu v navzájom sa pretínajúcich sklzových pásmach, kde jedno pásmo narušuje sklz v druhom. Prejavuje sa to zvýšeným deformačným odporom.
+
+d) Poruchy sa vyskytujú v sklzových pásmach a narúšajú súdržnosť atómovej mriežky.
+
+Dvojitým sklzom vznikajú aj trhliny vo vnútri kryštálov. Tieto trhliny v atómovej mriežke sú mikroskopické, a preto výrazne znižujú plasticitu jednotlivých zŕn. Dvojitý sklz teda vedie k predčasnému vyčerpaniu plasticity. Z týchto dôvodov sú monokryštály s kubickou mriežkou menej plastické ako hexagonálne, ak majú šesťuholníkové kryštály vhodnú orientáciu vzhľadom na smer vonkajšej sily. Pri šesťuholníkových kryštáloch nemôže dvojitý sklz nastať, a preto neovplyvňuje plasticitu monokryštálu.
+
+V dôsledku defektov a narušenia súdržnosti v sklzových pásmach vznikajú samostatné, odlišne orientované mikrobloky kryštálov. Dochádza k rozdrobeniu kryštálov, pri ktorom defekty v sklzových pásmach vyčerpávajú schopnosť ďalšej plastickej deformácie. Preto dvojitý sklz nie je výhodný pre rozvoj plastických deformácií.
 
 ### Medziblokový priebeh plastickej deformácie {#sec-4-4-4}
 
+Pri plastickej deformácii sa kryštály rozpadajú na jednotlivé bloky, ktoré vytvárajú kryštálovú mozaiku. Tieto bloky, ktorých hranice zvierajú malé uhly, sa navzájom natáčajú a stávajú sa zdrojom nevratných deformácií. Tým sa mení celkový tvar kryštálu. Pretože tieto zmeny tvaru prebiehajú medzi jednotlivými blokmi, označujú sa ako medziblokový priebeh plastickej deformácie. Monokryštál sa tak stáva polykryštálom, v ktorom sa každý blok správa ako samostatný monokryštál.
+
+Pri vzájomnom natáčaní blokov vznikajú na ich hraniciach mikroskopické trhliny, z ktorých sa v dôsledku deformácií môžu vyvinúť väčšie trhliny. Tie narušujú súdržnosť kryštálov. Na hraniciach blokov však prebiehajú difúzne javy, ktoré mikrotrhliny uzatvárajú, a tým zaceľujú mozaikovú štruktúru kryštálu.
+
+Rozbitím kryštálu na bloky sa vytvárajú veľmi priaznivé podmienky pre veľké plastické deformácie, ale za podmienky zacelenia hraníc blokov. Každý jednotlivý blok sa deformuje ako samostatný kryštál a aj pri malej deformácii jednotlivých blokov je celková výsledná deformácia celého kryštálu veľká. Za týchto okolností môže byť medzibloková deformácia zdrojom najväčších plastických deformácií kryštálov, a teda aj kovu ako celku.
+
+Rozdrobovanie kryštálov na bloky môže pokračovať ďalej, takže jednotlivé bloky kryštálovej mozaiky sa ďalej rozpadajú na mikrobloky. To vytvára ďalšie priaznivé podmienky pre veľké plastické deformácie. V uhlíkových oceľoch bolo rozdrobenie kryštálov na bloky zistené už pri deformácii 12 %. Najmenšie lineárne rozmery blokov boli $1{,}3 \cdot 10^{-5}$ cm.
+
 ### Vznik kryštálových dvojčiat {#sec-4-4-5}
+
+Okrem sklzu je pre plastickú deformáciu kryštálov dôležité aj vytváranie kryštálových dvojčiat, známe aj ako dvojčatenie. Líši sa povahou od sklzu a je charakteristické pre niektoré kovy. Dvojčatenie je bežné v kryštáloch minerálov a solí, kde kryštálové dvojčatá vznikajú už pri tuhnutí z roztoku alebo taveniny. Kryštálové dvojčatá vznikajú aj mechanickými vplyvmi vonkajších síl pri určitej koncentrácii napätia. Toto sa nazýva mechanické dvojčatenie kryštálov.
+
+Na mechanické dvojčatenie má vplyv teplota a rýchlosť vonkajšej sily. Pravdepodobnosť vzniku kryštálových dvojčiat rastie s klesajúcou teplotou a zvyšujúcou sa rýchlosťou pôsobenia sily. Dvojčatá sa tvoria obzvlášť ľahko pri rázovom pôsobení vonkajšej sily. Napríklad v železe $\alpha$, ktoré je jediným kovom s kubickou priestorovo centrovanou mriežkou tvoriacim kryštálové dvojčatá, vzniká dvojčatenie pri normálnej teplote len vplyvom rázu. Pri veľmi nízkych teplotách sa v železe $\alpha$ tvoria kryštálové dvojčatá aj pri pomalom pôsobení sily, teda pri pomaly prebiehajúcich deformáciách, napr. pri valcovaní, ťahaní, lisovaní.
 
 #### Tvorba kryštálových dvojčiat v monokryštáli {#sec-4-4-5-1}
 
+Vznik kryštálových dvojčiat v monokryštáloch kovov pri plastickej deformácii sa vysvetľuje sklopením, alebo skôr natočením jednej časti kryštálu vzhľadom na druhú okolo symetrickej roviny dvojčatenia. Tým vzniká zrkadlový obraz oboch častí kryštálu ([obr. 75](#obr-75)). Sklopenie nastáva v dôsledku šmykových napätí spôsobených vonkajšou silou. Predstava sklopenia oboch častí kryštálu však vysvetľuje skôr konečný výsledok než skutočný časový priebeh dvojčatenia.
+
+Jedna teória vzniku mechanických kryštálových dvojčiat predpokladá existenciu celého súboru vrstiev atómov, v ktorom dochádza k sklopeniu kryštálu, teda pásma dvojčatenia. V tomto pásme sa jednotlivé atómové vrstvy postupne posúvajú, začínajúc vrstvou najbližšou k rovine dvojčatenia. Podstatu tohto procesu možno vysvetliť podľa [obr. 76](#obr-76). Na obrázku je rovina $\xi - \xi$ prechádzajúca určitou atómovou vrstvou rovinou dvojčatenia. Ide teda o kryštalografickú rovinu. Atómová vrstva $1 - 1'$ najbližšia k tejto rovine sa posunie z počiatočnej polohy označenej krížikmi o vzdialenosť menšiu, ako je vzdialenosť medzi atómami v tejto rovine. Tým sa atómy prvej vrstvy dostanú do polohy $a - a'$. Potom sa druhá vrstva atómov $2 - 2'$ posunie do polohy $b - b'$, opäť vzhľadom na prvú vrstvu o vzdialenosť menšiu, ako je vzdialenosť medzi dvoma susednými atómami. Po skončení tohto posunu nasleduje posun tretej vrstvy atómov z polohy $3 - 3'$ do polohy $c - c'$. Pri týchto malých čiastkových posunoch sa posuny jednotlivých atómových vrstiev sčítavajú a konečná deformácia časti II kryštálu v porovnaní s nedeformovanou časťou I je pomerne veľká.
+
+::: {#obr-75}
+![Obr. 75. Tvorba kryštálových dvojčiat](../obrazky/obr75.png)
+:::
+
+Na vyvolanie popísaných procesov je potrebná určitá veľkosť šmykového napätia. Keďže ide o posuny na vzdialenosti menšie ako medziatomové vzdialenosti, zodpovedajúce kritické šmykové napätie je malé. Aby došlo k posunu, musia v príslušných atómových vrstvách existovať dislokácie, rovnako ako je to pri translačnom sklze.
+
+Podľa predchádzajúceho vysvetlenia posuny v jednotlivých vrstvách nenastávajú súčasne, ale postupne. Celý dej však prebehne veľmi rýchlo, bez prerušenia. Je to akýsi lavínovitý sklz, takže sa zdá, akoby mechanické dvojča vzniklo okamžite. Pri niektorých kovoch, napr. olove, je vznik mechanických dvojčiat sprevádzaný jasne počuteľným praskotom. Inokedy sú na diagrame „napätie – predĺženie“ z ťahovej skúšky jasne viditeľné zuby. Niektoré teórie tento výklad vyvracajú a vznik kryštálových dvojčiat si predstavujú ako skoré, okamžité sklopenie jednej časti kryštálu.
+
+::: {#obr-76}
+![Obr. 76. Deformácia atómovej mriežky pri vzniku dvojčiat](../obrazky/obr76.png)
+:::
+
 #### Tvorba kryštálových dvojčiat v polykryštáloch {#sec-4-4-5-2}
+
+Mechanické dvojčatá sa tvoria vo vnútri kryštálov a vonkajší obrys kryštálových zŕn sa nemení. Dvojčatenie nastáva najskôr v tých kryštáloch, ktoré sú najpriaznivejšie orientované vzhľadom na vonkajšiu silu. Len niektoré typy kryštálov majú sklon k dvojčateniu, zatiaľ čo u iných typov kryštálov dochádza k plastickej deformácii iba transláciou. V polykryštáloch je dvojčatenie často sprevádzané sklzom a plastická deformácia vzniká aj kombináciou oboch posunov.
+
+Kryštálové dvojčatá vznikajú iba v rámci určitého systému kryštalografických rovín a smerov. Pohyb atómov je malý a úplne usporiadaný. Vrstvy atómov, v ktorých sa takýto pohyb vyskytuje, sú veľmi husté. Vzdialenosť, o ktorú sa posúvajú, je menšia ako pri translácii.
+
+Sklon k tvorbe kryštálových dvojčiat majú kovy s plošne centrovanou mriežkou, ako sú meď, mosadz $\alpha$, austenit, striebro a olovo. Dvojčatenie sa pri nich však kombinuje s transláciou. Preto sa tieto kovy vyznačujú vysokou plasticitou. Treba však poznamenať, že dvojčatenie nemôže spôsobiť také veľké trvalé deformácie ako translácia. Veľké plastické deformácie sú možné len vďaka rozvoju translačného sklzu.
+
+V kryštáloch s kovalentnou štruktúrou, ako sú antimón a bizmut, je možné plastickú deformáciu vyvolať iba dvojčatením. Preto sa tieto kovy správajú krehko a je možné dosiahnuť len veľmi malú trvalú deformáciu.
+
+Dvojčatenie má významnú úlohu v kovoch s kryštálmi s hexagonálnou mriežkou. Tu dvojčatenie nie je zdrojom veľkých trvalých deformácií, ale uľahčuje vznik dostatočne veľkej translácie. To je obzvlášť zrejmé u zinku počas valcovania pri normálnej teplote. Vytvára sa veľká oblasť, kde dochádza k dvojčateniu. Tým sa mení poloha sklopených častí kryštálov vzhľadom na smer vonkajšej sily a tieto časti majú potom priaznivú orientáciu voči tomuto smeru, čo uľahčuje ich transláciu. V dôsledku toho môžu byť v zinku vyvolané oveľa väčšie plastické deformácie, než by sa dosiahli samotným sklzom.
 
 #### Odpor proti tvorbe kryštálových dvojčiat {#sec-4-4-5-3}
 
+Tvorba kryštálových dvojčiat je sprevádzaná výrazným spevnením tvárneného kovu. Napríklad zinkové kryštály preukázali až 100 % spevnenie a kadmiové kryštály dokonca 200 % spevnenie. To súvisí s výrazným zvýšením deformačného odporu. Zvýšenie deformačného odporu vedie ku koncentrácii napätia, najmä pri rázovom účinku vonkajšej sily. Keďže dvojčatenie nastáva pri koncentrácii napätia, prejavuje sa hlavne pri rázovom pôsobení vonkajšej sily.
+
+Zaujímavým javom je priebeh šmykových napätí v závislosti od veľkosti posunu na kryštalografických rovinách, ktorý vyjadruje závislosť deformačného odporu od veľkosti tohto posunu ([obr. 77](#obr-77)). Pri počiatočnom sklze sa deformačný odpor zvyšuje s veľkosťou kryštalografického posunu pozdĺž priamky $\overline{AB}$. Keď v bode B vznikne kryštálové dvojča, zmení sa šmykové napätie vyjadrujúce deformačný odpor skokom na hodnotu určenú bodom C. Pri ďalšom sklze sa už šmykové napätie, teda deformačný odpor, nemení. (Porovnajte s diagramom na [obr. 65](#obr-65).)
+
+::: {#obr-77}
+![Obr. 77. Závislosť deformačného odporu od kryštalografického posunu](../obrazky/obr77.png)
+:::
+
 ### Medzikryštalický priebeh trvalých deformácií {#sec-4-4-6}
 
+Pri tomto priebehu trvalých deformácií dochádza k vzájomným posunom zŕn na ich hraniciach. Preto sa vyskytuje iba pri deformácii polykryštálov. Tieto deformácie môžu byť zvyčajne len veľmi malé, schopnosť ďalšej deformácie sa čoskoro vyčerpá a nastáva tzv. medzikryštalické porušenie kovu. Ak neprebieha intrakryštalický posun atómov, súdržnosť kovu sa naruší.
+
+Veľké plastické deformácie sú možné pri medzikryštalickom priebehu deformácie za týchto okolností:
+
+a) Ak sú posuny na hraniciach kryštálov malé, silná väzba medzi zrnami umožňuje určitý vnútrokryštalický posun. V tomto prípade sa vo vnútri kryštálových zŕn vyvíjajú plastické deformácie.
+
+b) Ak sa na hraniciach zŕn objavia defekty v súdržnosti zŕn, ale tieto defekty sa počas deformácie stále zaceľujú. To platí pri tvárnení za tepla, kde k zaceleniu defektov dochádza v dôsledku rekryštalizácie.
+
+Celkovo možno povedať, že medzikryštalický priebeh trvalých deformácií nevytvára podmienky pre také veľké plastické deformácie, ktoré by tvorili základ technologických tvárniacich procesov.
+
 ### Súhrn poznatkov o priebehu plastických deformácií {#sec-4-4-7}
+
+Z opísaných zistení o rôznych typoch plastických deformácií možno vyvodiť nasledujúce závery:
+
+1. Pri trvalých deformáciách kovov sa ako prvý uplatní ten spôsob deformácie, pre ktorý sú podľa vlastností kryštálových zŕn najvhodnejšie podmienky.
+
+Každý spôsob plastickej deformácie sa vyznačuje určitým minimálnym, tzv. kritickým šmykovým napätím, ktoré spôsobuje trvalú deformáciu telesa.
+
+Plastická deformácia môže vzniknúť súčasným pôsobením viacerých spôsobov. Preto je vo všeobecnom prípade vzťah medzi napätím a plastickou deformáciou zložitý. Kryštalická látka bude mať tým väčšiu plasticitu, čím väčší je počet uplatnených spôsobov deformácie.
+
+2. Plastická deformácia nie je len mechanický proces závislý od stavu napätosti. Zvyčajne je sprevádzaná difúznymi alebo dokonca chemickými javmi. Preto by sa plastická deformácia mala považovať za zložitý fyzikálno-chemický proces, pri ktorom sa menia štrukturálne, mechanické, fyzikálne a chemické vlastnosti kovu.
 
 ## Deformačný odpor pri plastickom tvárnení kovov {#sec-4-5}
 
 ### Všeobecné znaky deformačného odporu {#sec-4-5-1}
 
+Odolnosť kovov voči plastickej deformácii je dôležitou mechanickou vlastnosťou. Zohľadňuje sa pri použití kovov na strojných dieloch a rôznych konštrukciách, kde ich napätie nesmie prekročiť odolnosť voči plastickej deformácii, aby tieto komponenty splnili svoju funkciu. Je dôležité uplatniť túto vlastnosť pri spracovaní kovov technologickými tvárniacimi procesmi, kde sa naopak odpor proti plastickej deformácii musí prekonať, aby sa dosiahla požadovaná zmena tvaru tvárneného telesa. Tento odpor, nazývaný deformačný odpor, je v určitom vzťahu k napätiam spôsobeným vonkajšími silami. Tieto napätia musia byť dostatočne silné, aby spôsobili nezvratné deformácie v telese.
+
+Pri tvárnení za tepla zostáva deformačný odpor rovnako vysoký, aký bol pri prechode materiálu do plastického stavu. Ak sa zmení, súvisí so zmenou teploty tvárneného kovu. Pri tvárnení za studena sa však deformačný odpor počas procesu deformácie zvyšuje, pretože s rastúcim stupňom deformácie sa kov spevňuje. Preto pri tvárnení za tepla predpokladáme, že hodnota deformačného odporu v celom rozsahu deformácie sa nemení (pre jednoduchosť ignorujeme vplyv meniacich sa stavov napätosti v rozsahu deformácie). Pri tvárnení za studena uvažujeme priemernú hodnotu deformačného odporu na začiatku a na konci deformácie.
+
+V monokryštáloch je veľkosť deformačného odporu určená kritickým šmykovým napätím, ktoré vyvolá transláciu alebo dvojčatenie. Deformačný odpor zodpovedá kryštalografickej medzi klzu. V polykryštalických materiáloch je mierou deformačného odporu predovšetkým napätie na rozhraní elastického a plastického stavu telesa, ktoré je zvyčajne funkciou modulu pružnosti, Poissonovej konštanty a intenzity elastických deformácií:
+
+::: {#rov-4-1}
+$$
+k_{\mathrm{e}}=\varphi(E,\ m,\ S_{\varepsilon})
+\tag{4.1}
+$$
+:::
+
+Ak má byť teleso uvedené do plastického stavu, napätie spôsobené vonkajšími silami nemôže byť menšie ako merný deformačný odpor. Veľkosť napätia sa mení s veľkosťou vonkajšej sily, ale deformačný odpor za daných deformačných podmienok má určitú veľkosť v závislosti od fyzikálnych vlastností materiálu.
+
+Deformačný odpor kovov závisí od rôznych faktorov. Zodpovedajúce závislosti sú znázornené krivkami deformačného odporu. Hlavné faktory, od ktorých závisí deformačný odpor, sú:
+
+1. teplota, pri ktorej prebieha proces deformácie;
+
+2. rýchlosť deformácie;
+
+3. stav napätosti spôsobený vonkajšími silami;
+
+4. chemické zloženie a fyzikálny stav kovu;
+
+5. stupeň deformácie pri tvárniacich procesoch sprevádzaný spevnením kovu;
+
+6. vonkajšie trenie na dotykovej ploche nástroja a tvárneného materiálu.
+
+Vplyvy, ako je tvar pásma deformácie, vyplnenie kalibru alebo zápustky, vplyv netvárnených častí materiálu, ťah v páse pri valcovaní a podobne, ovplyvňujú veľkosť deformačného odporu, pretože ovplyvňujú stav napätosti. Preto je štúdium deformačného odporu pomerne zložité.
+
+Chemicky čisté kovy majú vo všeobecnosti nižší deformačný odpor ako ich zliatiny. Rázový účinok vonkajšej sily vedie k výrazne vyššiemu deformačnému odporu než statický účinok týchto síl. Čo sa týka stavu napätosti, ktorý je jedným z rozhodujúcich faktorov ovplyvňujúcich deformačný odpor, deformačný odpor sa zvyšuje v stavoch napätosti, kde prevládajú tlakové napätia. Významný vplyv má aj vonkajšie trenie, ktoré prispieva k tomuto odporu svojím pasívnym účinkom a vplyvom na stav napätosti v tvárnenom materiáli.
+
+Z pohľadu časového priebehu plastickej deformácie musíme rozlíšiť dve hodnoty deformačného odporu:
+
+a) Deformačný odpor, ktorý za určitých podmienok tvárnenia spôsobuje vznik plastickej deformácie. Je to odpor pri počiatočných malých plastických deformáciách pri určitej teplote a rýchlosti deformácie.
+
+V tomto prípade je na posúdenie deformačného odporu rozhodujúca medza klzu (medza prieťažnosti) určená ťahovou skúškou. Táto medza zodpovedá homogénnemu stavu napätosti, pri ktorom bol v celom objeme skúšobnej tyče vyvolaný plastický stav. Preto je vhodná ako miera deformačného odporu pri určovaní napätia, pri ktorom tvárnené teleso (tvárnený objem materiálu) prejde z elastického do plastického stavu. Je to deformačný odpor pri jednoosovej napätosti.
+
+b) Deformačný odpor, ktorý za určitých podmienok zodpovedá plastickému tečeniu kovov, t. j. veľkým plastickým deformáciám. Tieto deformácie zodpovedajú všeobecnému priestorovému stavu napätosti.
+
+Tento stav deformácie a napätia vzniká počas ťahovej skúšky v momente lokálneho zúženia skúšobnej vzorky. V tomto prípade je mierou deformačného odporu medza pevnosti. Určuje veľkosť deformačného odporu pri trojosovom stave napätosti.
+
+Mierou deformačného odporu môžu byť teda mechanické hodnoty určené ťahovou skúškou. Technologickým podmienkam tvárniacich procesov však lepšie zodpovedajú výsledky ubíjacích skúšok alebo iných technologických skúšok prispôsobených podmienkam tvárniaceho procesu. Výsledky týchto skúšok zahŕňajú aj vplyv vonkajšieho trenia na veľkosť deformačného odporu.
+
 #### Spôsoby vyjadrenia deformačného odporu {#sec-4-5-1-1}
+
+V technickej praxi sa na vyjadrenie deformačného odporu používajú v zásade tri spôsoby, a to veľkosťou tvrdosti, veľkosťou merného deformačného odporu a veľkosťou pomernej deformácie.
+
+Merný deformačný odpor je daný číselnými hodnotami, ktoré sú priamo použiteľné vo výpočtoch, ako sú hodnoty určujúce napätie pri určitom stave plastickej deformácie. Tvrdosť alebo pomerná deformácia ako ukazovatele deformačného odporu slúžia na posúdenie správania materiálu pri rôznych deformačných podmienkach.
+
+**a) Merný deformačný odpor**
+
+Na vystihnutie konkrétnych podmienok určitých tvárniacich procesov sa deformačný odpor určuje meraním síl priamo na výrobných tvárniacich zariadeniach alebo na vhodne upravených pokusných zariadeniach. Tým sa zistí celkový valcovací tlak alebo ťahová sila na ťahacích stoliciach. Z takto nameraných síl a z priemetu dotykovej plochy nástroja kolmého na výslednú silu sa vypočíta stredný merný tlak medzi nástrojom a materiálom:
+
+$$
+p=\frac{P}{U}
+$$
+
+kde P je nameraná vonkajšia sila (celkový tlak, kp);
+
+U – kolmý priemet dotykovej plochy (mm²);
+
+p – stredný merný tlak (kp/mm²).
+
+Takto určený stredný merný tlak sa rovná mernému deformačnému odporu, ktorý sa používa pri výpočte síl a energie tvárniacich procesov.
+
+Nevýhodou tejto metódy na určenie merného deformačného odporu je, že jeho veľkosť je ovplyvnená faktormi, ktoré nemožno z merania vylúčiť. Patria sem napríklad vplyv vonkajšieho trenia, tvar pásma deformácie, veľkosť deformácie, rýchlosť a teplota deformácie a chemické zloženie tvárneného materiálu. Preto sa experimentálne stanovené hodnoty merného deformačného tlaku vždy vzťahujú na veľmi špecifické deformačné podmienky. Pre iné deformačné podmienky platia hodnoty len približne alebo len ako približné číselné údaje.
+
+Merný deformačný odpor sa zisťuje aj ubíjacími skúškami. Avšak je ťažké určiť medzu klzu počas týchto skúšok. Okrem toho nemožno vylúčiť účinky zmien stavu napätosti. Preto majú aj výsledky ubíjacích skúšok podobne obmedzenú platnosť ako výsledky meraní na prevádzkových alebo pokusných zariadeniach a platia s vyhovujúcou presnosťou len pre podmienky týchto skúšok.
+
+Objektívnejšie výsledky o deformačnom odpore samotného materiálu poskytujú ťahové skúšky. Vždy je možné určiť medzu pevnosti a pri skúškach za studena aj medzu klzu. Tieto hodnoty vyjadrujú prirodzený odpor materiálu proti plastickej deformácii, ale nezachytávajú účinky rôznych stavov napätosti a vplyv vonkajšieho trenia.
+
+**b) Deformačný odpor vyjadrený pomernou deformáciou**
+
+Tento spôsob vyjadrenia deformačného odporu sa niekedy používa na zistenie správania kovu pri kovaní na buchare. Zisťuje sa veľkosť ubitia pri jednom údere pri rôznych teplotách kovaného materiálu. Deformačná práca je pritom konštantná. Zo získaných výsledkov sa zostavuje diagram závislosti pomerného ubitia od teploty. Pomerné ubitie sa určuje ako pomer absolútnej hodnoty ubitia k počiatočnej výške skúšobného valčeka.
 
 #### Závislosť deformačného odporu od stavu napätosti {#sec-4-5-1-2}
 
+Deformačný odpor závisí od stavu napätosti a vzájomného pomeru hlavných napätí. Zvyčajne predpokladáme, že medzi týmito zložkami napätia platí vzťah
+
+$$
+|\sigma_{1}|>|\sigma_{2}|>|\sigma_{3}|
+$$
+
+Ak je $\sigma_1$ absolútne najväčšie a $\sigma_3$ absolútne najmenšie hlavné normálové napätie, bude najväčšie hlavné šmykové napätie
+
+$$
+\tau_{\mathrm{max}}=\tau_{3}=\frac{\sigma_{1}-\sigma_{3}}{2}
+$$
+
+Vznik plastického stavu je teda určená zložkami hlavných normálových napätí $\sigma_1$ a $\sigma_3$. Plastická deformácia je spôsobená hlavným šmykovým napätím $\tau_3$. Podľa hypotézy stálosti maximálneho šmykového napätia platí podmienka plasticity:
+
+$$
+\sigma_{1}-\sigma_{3}=\sigma_{\mathrm{K}}
+$$
+
+alebo podľa energetickej hypotézy (pozri tretiu kapitolu)
+
+$$
+\sigma_{1}-\sigma_{3}=\frac{2}{\sqrt{3}}\cdot\sigma_{\mathrm{K}}=1{,}155\cdot\sigma_{\mathrm{K}}
+$$
+
+Podľa týchto vzťahov je možné vyjadriť veľkosť absolútneho maximálneho normálového napätia ako funkciu medze klzu a tretieho, teda absolútne najmenšieho hlavného normálového napätia touto všeobecnou rovnicou:
+
+$$
+\sigma_{1}=\nu_{\sigma}\cdot\sigma_{\mathrm{K}}+\sigma_{3}
+$$
+
+V tejto rovnici je $\nu_{\sigma}$ ukazovateľ stavu napätosti, pre ktorý bol odvodený výraz, ktorý možno zapísať pre napätia $\sigma_{1}$, $\sigma_{2}$ a $\sigma_{3}$ v tomto tvare:
+
+$$
+\nu_{\sigma}=2\cdot\frac{\sigma_{2}-\sigma_{3}}{\sigma_{1}-\sigma_{3}}-1
+$$
+
+Jeho veľkosť sa líši, ako už bolo dokázané, v závislosti od druhu napätosti od $\nu_{\sigma} = \pm 1$ do 1,155.
+
+Maximálne normálové napätie $\sigma_{1}$ je tlakové napätie na dotykovej ploche nástroja a materiálu. Tlakové napätie sa síce v rôznych bodoch tejto plochy mení, je však možné počítať s jeho strednou hodnotou a za hodnotu $\sigma_{1}$ považovať túto strednú hodnotu, čo je teda stredný merný tlak. Veľkosť tohto stredného merného tlaku sa rovná mernému deformačnému odporu $k_{\mathrm{d}}$. Preto môžeme napísať tento vzťah:
+
+::: {#rov-4-2}
+$$
+k_{\mathrm{d}}=\nu_{\sigma}\cdot\sigma_{\mathrm{K}}+\sigma_{3}
+\tag{4.2}
+$$
+:::
+
+Táto rovnica vyjadruje závislosť merného deformačného odporu materiálu od medze klzu, od tretieho hlavného napätia a od ukazovateľa stavu napätosti.
+
+Maximálna hodnota merného deformačného odporu zodpovedá ukazovateľu stavu napätosti $\nu_{\sigma} = 1{,}155$ a odvodená rovnica sa dá prepísať na tento tvar:
+
+::: {#rov-4-2a}
+$$
+k_{\mathrm{d}}=1{,}155\cdot \sigma_{\mathrm{K}}+\sigma_{3}
+\tag{4.2a}
+$$
+:::
+
+Tento vzťah vyplýva z hypotézy konštantnej intenzity napätia (z energetickej podmienky plasticity). Ak vezmeme za základ výpočtov hypotézu stálosti najväčšieho šmykového napätia, je $|\nu_{\sigma}| = 1$ a uvedená rovnica má potom tento tvar:
+
+::: {#rov-4-2b}
+$$
+k_{\mathrm{d}}=\sigma_{\mathrm{K}}+\sigma_{3}
+\tag{4.2b}
+$$
+:::
+
+Z rovníc [(4.2)](#rov-4-2) až [(4.2b)](#rov-4-2b) vyplýva, že pri všeobecnom stave napätosti tretie hlavné napätie zvyšuje veľkosť merného deformačného odporu. Pri jednoosových stavoch napätosti sa merný deformačný odpor rovná medzi klzu $\sigma_{K}$ zistenej skúškou ťahom. Pre takýto stav napätosti obe hypotézy plasticity dávajú rovnaké hodnoty napätia, pri ktorých vznikajú trvalé deformácie.
+
+V technologických tvárniacich procesoch, kde sa uplatňuje vplyv vonkajšieho trenia, si môžeme celkový deformačný odpor predstaviť ako súčet vlastného odporu materiálu voči plastickej deformácii a odporu vonkajšieho trenia. Uvažujme odpor na jednotku dotykovej plochy. Potom možno jednotkový deformačný odpor vypočítať z rovnice:
+
+::: {#rov-4-3}
+$$
+k_{d}=k+q
+\tag{4.3}
+$$
+:::
+
+kde $k_{\mathrm{d}}$ je merný deformačný odpor;
+
+k – odpor vyjadrujúci iba vplyv vlastností kovu;
+
+q – odpor vyjadrujúci účinok vonkajšieho trenia.
+
+Veličina k v rovnici [(4.3)](#rov-4-3), ktorá vyjadruje iba vplyv fyzikálnych vlastností materiálu pri určitej teplote a rýchlosti deformácie, v závislosti od chemického zloženia kovu, sa nazýva prirodzený odpor materiálu. Prirodzený odpor materiálu zahŕňa medzu klzu (medzu prieťažnosti) stanovenú ťahovou skúškou a vplyv stavu napätosti. Pri jednoosovej napätosti je prirodzeným odporom priamo medza klzu. Porovnaním rovníc [(4.3)](#rov-4-3) a [(4.2)](#rov-4-2) vidíme, že
+
+a) veličina $k = \nu_{\sigma} \cdot \sigma_{K}$, ale pri jednoosovej napätosti pri $|\nu_{\sigma}| = 1$ je $k = \sigma_{K}$;
+
+b) veličina q, ktorá tu vyjadruje vplyv vonkajšieho trenia, má rovnaký význam ako tretie hlavné napätie $\sigma_{3}$.
+
+Deformačný odpor $k_{\mathrm{d}}$ podľa rovnice [(4.3)](#rov-4-3) sa pri určitom prirodzenom odpore materiálu k mení v závislosti od vonkajšieho trenia. Preto môžeme závislosť veličiny $k_{\mathrm{d}}$ od koeficientu trenia znázorniť krivkou, ktorá má parabolický priebeh, pretože s rastúcim koeficientom trenia $\mu$ sa vplyv odporu trenia na veľkosť deformačného odporu postupne ustaľuje ([obr. 78](#obr-78)). Pri $\mu = 0$ je priebeh deformácie homogénny, ako bude vysvetlené v ôsmej kapitole knihy. V takom prípade vyvoláva účinok tlaku iba jednoosový stav napätosti $\sigma_{1}$, takže deformačný odpor $k_{\mathrm{d}} = k$ sa rovná medzi klzu $\sigma_{K}$.
+
+::: {#obr-78}
+![Obr. 78. Deformačný odpor v závislosti od koeficientu vonkajšieho trenia $\mu$](../obrazky/obr78.png)
+:::
+
 ### Závislosť deformačného odporu od teploty {#sec-4-5-2}
+
+Teplota, pri ktorej dochádza k tvárneniu kovu, je najvýznamnejším faktorom ovplyvňujúcim veľkosť deformačného odporu. Deformačný odpor zvyčajne veľmi výrazne klesá so zvyšujúcou sa teplotou. To možno vysvetliť tým, že pohyblivosť atómov sa zvyšuje so zvýšenou teplotou a atómy sa ľahšie vychýlia zo svojej rovnovážnej polohy.
+
+Ak pozorujeme závislosť deformačného odporu od teploty počas celého tepelného intervalu od absolútnej nuly až po teplotu tavenia, zistíme, že táto závislosť nemá monotónny priebeh. Krivka tohto vzťahu má miestne odchýlky v oblasti teplôt fázových premien. Fázové premeny sú sprevádzané náhlymi zmenami veľkosti deformačného odporu v dôsledku zmien v priestorovom usporiadaní atómov. Napríklad pri fázovej premene železa $\alpha$ na železo $\gamma$ dochádza k náhlemu zvýšeniu deformačného odporu, a to pri pokojnom aj pri rázovom pôsobení vonkajšej sily. Ale aj v teplotnom rozsahu jednej fázy nemusí byť priebeh deformačného odporu monotónny. Napríklad pri železe $\alpha$ sa v oblasti teplôt modrého žiaru objavuje výrazné zvýšenie deformačného odporu.
 
 #### Zmena medze klzu s teplotou {#sec-4-5-2-1}
 
+Keďže medza klzu je základnou mechanickou veličinou rozhodujúcou pre vznik plastického stavu, je potrebné podrobnejšie preskúmať jej závislosť od teploty. Pri čistých kovoch bola táto závislosť skúmaná na monokryštáloch aj polykryštáloch v celom teplotnom rozsahu prakticky od absolútnej nuly až po teplotu tavenia. Výsledky experimentálneho skúmania ukazujú:
+
+::: {#obr-79}
+![Obr. 79. Závislosť medze klzu v šmyku $\tau_K$ od teploty v °K pre kovy s hexagonálnou mriežkou](../obrazky/obr79.png)
+:::
+
+a) že pri stúpajúcej teplote v tomto teplotnom rozsahu dochádza k významným zmenám veľkosti medze klzu. Pri nízkych teplotách pod bodom mrazu je medza klzu výrazne vyššia ako pri teplotách blížiacich sa k teplote tavenia;
+
+b) pre väčšinu kovov však existuje pomerne široké teplotné rozmedzie, v ktorom sa medza klzu mení len málo alebo vôbec.
+
+Napríklad v kovoch so šesťuholníkovými mriežkami, ako sú horčík, zinok a kadmium, sa pri teplotách pod bodom mrazu medza klzu v šmyku výrazne zvyšuje so znižujúcou sa teplotou. Iba pri teplotách približne nad 400 K sa stabilizuje na konštantnej hodnote ([obr. 79](#obr-79)).
+
+Keďže medza klzu predstavuje medzné napätie medzi elastickým a plastickým stavom, je výhodné sledovať pomer medze klzu $\sigma_{K}$ k modulu E v závislosti od teploty. Pri kovoch s kubickou plošne centrovanou mriežkou sa tento pomer v pomerne širokom rozsahu vyšších teplôt takmer nemení. Výraznejšie zmeny možno pozorovať iba pri veľmi nízkych teplotách blízko absolútnej nuly. Ale aj pri veľmi vysokých teplotách blížiacich sa k teplote tavenia sa pomer medze klzu a modulu pružnosti s teplotou výrazne mení.
+
+Pokles medze klzu pri vyšších teplotách sa pozoruje najmä pri polykryštáloch. V monokryštáloch sa medza klzu príliš nemení.
+
 #### Exponenciálna závislosť deformačného odporu od teploty {#sec-4-5-2-2}
+
+[Obrázok 80](#obr-80) zobrazuje priebeh medze pevnosti rôznych druhov ocelí v závislosti od teploty ako ukazovateľ deformačného odporu v teplotnom rozsahu od normálnych 20 °C do 1 200 °C.
+
+Oceľ 1 je martinská neupokojená oceľ s počiatočnou pevnosťou 35 kp/mm², oceľ 2 je upokojená s pevnosťou 45 kp/mm², oceľ 3 je tvrdá uhlíková oceľ s pevnosťou 60 kp/mm² a oceľ 4 je ušľachtilá uhlíková oceľ s počiatočnou pevnosťou 80 kp/mm².
+
+Krivky všetkých štyroch ocelí majú rovnaký priebeh. Vykazujú určitý pokles pevnosti okolo 100 °C a výrazné zvýšenie v oblasti modrého žiaru. Nasleduje veľmi prudký pokles a pomerný nárast pevnosti pri prekryštalizačnej teplote. V oblasti austenitu majú tieto krivky monotónny priebeh. Z diagramu je zrejmé, že pri vysokých teplotách približne nad 1 000 °C sa hodnoty pevnosti všetkých štyroch ocelí veľmi nelíšia, hoci pri normálnej teplote vykazujú veľké rozdiely v pevnosti. Napríklad oceľ s pevnosťou 35 kp/mm² pri normálnej teplote má pevnosť približne 2 kp/mm² pri 1 100 °C. Oceľ 4 s počiatočnou pevnosťou 80 kp/mm² má pevnosť približne 4 kp/mm² pri 1 100 °C a pri 1 200 °C je jej pevnosť takmer rovnaká ako pri mäkkej, neupokojenej oceli. Pri ešte vyšších teplotách blízkych teplotám tavenia klesá pevnosť všetkých ocelí na niekoľko desatín kp/mm². Zistilo sa, že ocele s vyššou pevnosťou pri normálnej teplote majú pri teplotách blízkych taveniu nižšiu pevnosť ako ocele s nízkym obsahom uhlíka.
+
+::: {#obr-80}
+![Obr. 80. Závislosť pevnosti rôznych ocelí od teploty: 1 – neupokojená oceľ s pevnosťou 35 kp/mm², 2 – upokojená oceľ s pevnosťou 45 kp/mm², 3 – uhlíková oceľ s pevnosťou 60 kp/mm², 4 – uhlíková oceľ s pevnosťou 80 kp/mm²](../obrazky/obr80.png)
+:::
+
+Skúšky vykonané s rôznymi čistými kovmi ukázali, že pri teplotách tavenia sa ich pevnosť veľmi nelíši. Napríklad železo malo pevnosť 0,525 kp/mm², volfrám 0,232 kp/mm², meď 0,454 kp/mm², zinok 0,406 kp/mm² a nikel 0,513 kp/mm². Najvyššia hodnota pevnosti bola zistená pri uráne, ale aj v tomto prípade dosiahla len 0,862 kp/mm².
+
+V rámci teplotného rozsahu jednej fázy možno očakávať monotónny priebeh kriviek pevnosti ako funkciu teploty. To platí najmä pre tie teplotné intervaly, ktoré končia teplotou tavenia. Príslušné krivky sú buď exponenciálne, alebo parabolické. Pri teplotách tavenia sa hodnoty pevnosti rôznych kovov a ich zliatin veľmi málo líšia.
+
+Nedávny výskum ukazuje, že závislosti pevnosti od teploty vyjadrené parabolickými krivkami majú obmedzenú platnosť v úzkom teplotnom rozsahu. Pre široký rozsah teplôt až po teploty tavenia sú exponenciálne funkčné závislosti veľmi vhodné, čo potvrdzujú početné experimenty.
+
+S. I. GUBKIN poukázal na to, že všeobecný Kurnakovov teplotný zákon mechanických vlastností kovov sa vzťahuje aj na deformačný odpor. Tento zákon možno vyjadriť týmto matematickým vzťahom:
+
+::: {#rov-4-4}
+$$
+M=M_{0}\cdot e^{-\alpha(t-t_{0})}
+\tag{4.4}
+$$
+:::
+
+kde $M$, alebo $M_0$ je mechanická vlastnosť pri teplote t, alebo $t_0$;
+
+$\alpha$ – teplotný koeficient.
+
+Teplotný koeficient $\alpha$ závisí od chemického zloženia kovov, fyzikálnych vlastností a podmienok deformácie, ako je stupeň a rýchlosť deformácie a stav napätosti počas procesu deformácie. Týmto spôsobom daný výraz zahŕňa všetky podstatné vplyvy, od ktorých závisia mechanické vlastnosti kovov.
+
+P. LUDWIK experimentmi zistil, že deformačný odpor rôznych kovov sa pri ich teplotách tavenia líši len veľmi málo. Preto na štúdium závislosti deformačného odporu od teploty použil tzv. pomerné alebo homologické teploty. Ide o pomer teploty T v absolútnych stupňoch k teplote tavenia $T_t$, tiež v absolútnych stupňoch. Pomerná (homologická) teplota $\Gamma$ sa teda vyjadruje vzťahom
+
+::: {#rov-4-5}
+$$
+\Gamma=\frac{T}{T_{\mathrm{t}}}
+\tag{4.5}
+$$
+:::
+
+V diagramoch zobrazujúcich závislosť deformačného odporu od teploty sa tento odpor približuje k nule pri homologickej teplote $\Gamma$ = 1.
+
+M. A. ZAJKOV rozvinul Ludwikove experimenty, zaviedol pomerné mechanické hodnoty a skúmal ich závislosť od homologických teplôt. Ak proces tvárnenia za tepla začína pri počiatočnej absolútnej teplote $T_{p}$ a končí pri teplote $T_{k}$, pomerný stupeň ohrevu $\delta_{T}$, zodpovedajúci teplote $T$, možno vyjadriť nasledujúcim vzťahom:
+
+::: {#rov-4-6}
+$$
+\delta_{\mathrm{T}}=\frac{T-T_{\mathrm{p}}}{T_{\mathrm{k}}-T_{\mathrm{p}}}
+\tag{4.6}
+$$
+:::
+
+pričom $T_{k} < T < T_{p}$.
+
+Podobne možno vyjadriť aj pomernú mechanickú hodnotu:
+
+::: {#rov-4-7}
+$$
+\varkappa=\frac{M-M_{\mathrm{k}}}{M_{\mathrm{p}}-M_{\mathrm{k}}}
+\tag{4.7}
+$$
+:::
+
+kde M je mechanická hodnota pri teplote T;
+
+M~p~ – mechanická hodnota na začiatku tvárnenia pri teplote T~p~
+
+$M_{k}$ – mechanická hodnota na konci tvárnenia pri teplote $T_{K}$.
+
+Za mechanickú hodnotu možno považovať medzu klzu $\sigma_{K}$ alebo medzu pevnosti $\sigma_{P}$, alebo deformačný odpor, alebo akúkoľvek inú mechanickú hodnotu.
+
+Ďalej budeme sledovať závislosť deformačného odporu ako pomernej mechanickej hodnoty $\varkappa$ od pomerného stupňa ohrevu $\delta_{T}$. Výsledky experimentov s rôznymi kovmi, napríklad s cínom, olovom, zinkom, hliníkom, horčíkom, niklom a rôznymi oceľami, ukázali zaujímavý výsledok, že funkčná závislosť $\varkappa = f(\delta_T)$ dáva spoločnú krivku tvaru podľa [obr. 81](#obr-81). Je to krivka s monotónnym priebehom a krajnými hodnotami $\varkappa = 1$ pri $\delta_T = 0$ a $\varkappa = 0$ pri $\delta_T = 1$.
+
+::: {#obr-81}
+![Obr. 81. Závislosť veličín $x$ a $\delta_T$](../obrazky/obr81.png)
+:::
+
+::: {#obr-82}
+![Obr. 82. Závislosť veličín $\psi$ a $\delta_T$](../obrazky/obr82.png)
+:::
+
+Pomerný deformačný odpor možno vyjadriť aj logaritmicky týmto výrazom:
+
+::: {#rov-4-8}
+$$
+\psi=\frac{\ln\left(\frac{M}{M_{\mathrm{p}}}\right)}{\ln\left(\frac{M_{\mathrm{k}}}{M_{\mathrm{p}}}\right)}=\frac{\ln M-\ln M_{\mathrm{p}}}{\ln M_{\mathrm{k}}-\ln M_{\mathrm{p}}}
+\tag{4.8}
+$$
+:::
+
+Funkčný vzťah $\psi = f(\delta_T)$ v tomto prípade dáva priamku odvodenú z experimentálne určených výsledkov ([obr. 82](#obr-82)).
+
+Obe funkčné závislosti, krivka na [obr. 81](#obr-81) aj priamka na [obr. 82](#obr-82), predstavujú priemerné hodnoty veľkého počtu experimentálne určených výsledkov. Môžu sa použiť na odvodenie všeobecnej exponenciálnej závislosti mechanických hodnôt od teploty.
+
+Z [obrázka 82](#obr-82) je zrejmé, že pri rovnakej mierke pre $\psi$ a $\delta_{T}$ je priamka sklonená pod uhlom $45^{\circ}$. Preto platí
+
+$$
+\frac{\psi}{\delta_{\mathrm{T}}}=\operatorname{tg}45^{\circ}=1
+$$
+
+Ak do tohto vzťahu dosadíme výrazy [(4.6)](#rov-4-6) a [(4.8)](#rov-4-8), dostaneme túto rovnicu:
+
+$$
+\ln\left(\frac{M}{M_{\mathrm{p}}}\right)=\ln\left(\frac{M_{\mathrm{k}}}{M_{\mathrm{p}}}\right)\cdot\frac{T-T_{\mathrm{p}}}{T_{\mathrm{k}}-T_{\mathrm{p}}}
+$$
+
+$$
+\ln M=\ln M_{\mathrm{p}}+\ln\left(\frac{M_{\mathrm{k}}}{M_{\mathrm{p}}}\right)\cdot\frac{T_{\mathrm{p}}\left(\frac{T}{T_{\mathrm{p}}}-1\right)}{T_{\mathrm{k}}-T_{\mathrm{p}}}
+$$
+
+V tejto rovnici je výraz
+
+$$
+\frac{1}{T_{\mathrm{k}}-T_{\mathrm{p}}}\cdot\ln\left(\frac{M_{\mathrm{k}}}{M_{\mathrm{p}}}\right)=b
+$$
+
+konštantou. Ak ďalej použijeme výraz pre homologickú teplotu
+
+$$
+\Gamma=\frac{T}{T_{\mathrm{p}}}
+$$
+
+Vyššie uvedenú rovnicu môžeme zapísať v tomto tvare:
+
+$$
+\ln M=\ln M_{\mathrm{p}}+b\cdot T_{\mathrm{p}}(\Gamma-1)
+$$
+
+Po úprave dostaneme rovnicu pre hľadanú mechanickú veličinu $M$ (napr. pre deformačný odpor):
+
+::: {#rov-4-9}
+$$
+M=M_{\mathrm{p}}\cdot\mathrm{e}^{b\cdot T_{\mathrm{p}}(\Gamma-1)}
+\tag{4.9}
+$$
+:::
+
+Toto je rovnaký tvar rovnice ako matematické vyjadrenie Kurnakovovho teplotného zákona podľa rovnice [(4.4)](#rov-4-4), keďže rovnicu [(4.9)](#rov-4-9) možno napísať aj v tomto tvare:
+
+::: {#rov-4-9a}
+$$
+M=M_{\mathrm{p}}\cdot\mathrm{e}^{-b\cdot T_{\mathrm{p}}(1-\Gamma)}
+\tag{4.9a}
+$$
+:::
+
+Tým sa dokázalo, že závislosť mechanických vlastností od teploty má exponenciálny priebeh. Preto sa aj deformačný odpor kovov mení s teplotou podľa exponenciálnej závislosti (ale len v intervale monotónneho priebehu v oblasti jednej fázy).
+
+Teplotný koeficient $\alpha$ v rovnici [(4.4)](#rov-4-4) zodpovedá koeficientu b v rovnici [(4.9a)](#rov-4-9a). Ak v exponente rovnice [(4.4)](#rov-4-4) vyberieme veličinu $t_0$ pred zátvorku, dostaneme v zátvorke homologickú teplotu. Tým sa rovnica zhoduje aj s rovnicami [(4.9)](#rov-4-9) a [(4.9a)](#rov-4-9a).
+
+Rovnice [(4.9)](#rov-4-9) a [(4.9a)](#rov-4-9a) majú všeobecný význam. Pre veľkosť deformačného odporu pri tvárnení za tepla možno podľa rovnice [(4.9a)](#rov-4-9a) napísať tento vzťah:
+
+::: {#rov-4-10}
+$$
+k_{\mathrm{d}}=k_{\mathrm{dt}}\cdot\mathrm{e}^{\beta(1-\Gamma)}
+\tag{4.10}
+$$
+:::
+
+kde $k_{\mathrm{d}}$ je deformačný odpor pri homologickej teplote $\Gamma$;
+
+$k_{\mathrm{dt}}$ – deformačný odpor pri teplote tavenia $T_{t}$ (K);
+
+$\beta$ – koeficient, ktorý je súčinom $-b \cdot T_{t}$ a je v skutočnosti teplotným koeficientom.
+
+Za deformačný odpor kovov pri teplote tavenia možno dosadiť medzu pevnosti pri tejto teplote. Pri statických skúškach a pri rýchlosti deformácie $1{,}4 \cdot 10^{-4}$ s$^{-1}$ má zvyčajne hodnotu menšiu ako 1 kp/mm². Teplotný koeficient závisí od rýchlosti deformácie, ale pri oceliach nezávisí od ich chemického zloženia. Jeho veľkosť možno vypočítať z rovnice:
+
+$$
+\beta=4{,}94+0{,}31\cdot\ln c
+$$
+
+::: {#tab-3}
+| Kov | Rozsah teplôt skúšok [°C] | Teplota tavenia °C | Teplota tavenia °K | Pevnosť pri teplote tavenia [kp/mm²] | Teplotný koeficient b | Teplotný koeficient $\beta.10^{4}$ |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|
+| Volfrám | 1 600–3 200 | 3 371 | 3 644 | 0,232 | 20,7 | 7,56 |
+| Rénium | 1 000–2 000 | 3 180 | 3 453 |  | 13,8 | 4,81 |
+| Molybdén | 800–1 500 | 2 622 | 2 895 | 0,398 | 27,6 | 7,99 |
+| Platina | 800–1 500 | 1 773 | 2 046 | 0,220 | 36,7 | 7,52 |
+| Paládium | 600–1 100 | 1 555 | 1 828 | 0,280 | 40,8 | 7,45 |
+| Železo | 950–1 100 | 1 530 | 1 803 | 0,525 | 41,1 | 7,40 |
+| Nikel | 600–1 200 | 1 455 | 1 728 | 0,513 | 44,7 | 7,72 |
+| Urán | 20–750 | 1 150 | 1 423 | 0,862 | 60,6 | 8,62 |
+| Meď | 500–1 000 | 1 083 | 1 356 | 0,454 | 50,2 | 6,82 |
+| Striebro | 400–600 | 960,5 | 1 233,5 | 0,379 | 60,5 | 7,46 |
+| Hliník | 200–600 | 660,2 | 933,2 | 0,130 | 78,3 | 7,32 |
+| Horčík | 85–550 | 651 | 924 | 0,120 | 85,1 | 7,86 |
+| Olovo | 20–250 | 327,4 | 600,4 | 0,055 | 108,3 | 6,51 |
+| Zinok | 100–400 | 419,5 | 692,5 | 0,406 | 99,0 | 6,85 |
+| Kadmium | 100–310 | 320,9 | 593,9 |  | 118,0 | 7,01 |
+| Cín | 20–210 | 231,9 | 504,9 | 0,221 | 126,5 | 6,39 |
+| Ortuť | –58 až –130 | –38,9 | 234,1 | 0,200 | 176,9 | 4,15 |
+
+: Tabuľka 3. Medze pevnosti a teplotné koeficienty rôznych kovov
+:::
+
+kde c je rýchlosť deformácie. [Tabuľka 3](#tab-3) ukazuje teplotné koeficienty b a $\beta$ pre rôzne kovy a ich medze pevnosti pri teplotách tavenia a pri rýchlosti deformácie $1{,}4 \cdot 10^{-4}$ s$^{-1}$.
+
+Pre technické výpočty možno exponenciálnu rovnicu [(4.10)](#rov-4-10) previesť do tvaru vyjadrujúceho pomer deformačného odporu pri danej teplote a pri teplote tavenia:
+
+$$
+\varepsilon=\frac{k_{\mathrm{d}}}{k_{\mathrm{dt}}}=\mathrm{e}^{\beta(1-\Gamma)}
+$$
+
+Ak rozvinieme pravú stranu tejto rovnice do radu, dostaneme približný výraz pre pomer deformačného odporu pre empiricky určenú hodnotu $\beta$:
+
+$$
+\varepsilon=\frac{k_{\mathrm{d}}}{k_{\mathrm{dt}}}=\mathrm{e}^{\beta(1-\Gamma)}\doteq1+100\cdot(1-\Gamma)^{2}
+$$
+
+Tento výraz možno použiť s presnosťou ±2 % pre rozsah pomerných teplôt $\Gamma$ = 0,6 až 1,0.
+
+Všeobecnú formu exponenciálnej rovnice [(4.4)](#rov-4-4), alebo jej upravenú formu pre deformačný odpor [(4.10)](#rov-4-10), možno rozvinúť do približného neexponenciálneho tvaru:
+
+$$
+\begin{array}{l}k_{\mathrm{d}}=k_{\mathrm{dt}}\cdot\mathrm{e}^{\alpha(T_{2}-T_{1})}=k_{\mathrm{dt}}\cdot\mathrm{e}^{a}\\ \displaystyle k_{\mathrm{d}}\doteq k_{\mathrm{dt}}\cdot\left(1+a+\frac{a^{2}}{2}\right)\\ a=\alpha(T_{2}-T_{1})\end{array}
+$$
+
+Za teplotu $T_{2}$ volíme teplotu veľmi blízku teplote tavenia, $T_{2} = 0{,}95 \cdot T_{t}$. Obe teploty sú v K. Teplota $0{,}95 \cdot T_{t}$ je zvolená tak vysoko, že takmer všetky kovy a zliatiny majú pri nej pevnosť menšiu ako 1 kp/mm². Pri ťahových skúškach pri tejto vysokej teplote a pri zaťažovacej rýchlosti 40 až 50 mm/min boli určené tieto medze pevnosti:
+
+pre rôzne chemicky čisté kovy 0,4 až 0,5 kp/mm²,
+
+pre dvojfázové a viacfázové zliatiny 0,45 až 0,55 kp/mm²,
+
+pre rôzne tuhé roztoky 0,4 až 0,5 kp/mm².
+
+Pre bežný rozsah tvárniacich teplôt (0,7 až 0,95) · $T_{t}$ v K, čo je pre ocele 920 až 1 340 °C, možno na určenie deformačného odporu použiť túto rovnicu:
+
+$$
+k_{\mathrm{d}}=k_{\mathrm{dt}}\cdot\left[1+\alpha(0{,}95\cdot T_{\mathrm{t}}-T)+\frac{\alpha^{2}(0{,}95\cdot T_{\mathrm{t}}-T)^{2}}{2}\right]
+$$
+
+Za $k_{\mathrm{dt}}$ dosadíme do tejto rovnice hodnoty pevnosti pri teplote $0{,}95 \cdot T_{t}$. T je teplota v K, pri ktorej sa počíta deformačný odpor. Konštanta $\alpha$, čo je teplotný koeficient, má tieto číselné hodnoty:
+
+pre čisté kovy $\alpha$ = 0,008,
+
+pre dvojfázové a viacfázové zliatiny $\alpha$ = 0,0085,
+
+pre tuhé roztoky $\alpha$ = 0,008 až 0,012.
 
 ### Závislosť deformačného odporu od rýchlosti deformácie {#sec-4-5-3}
 
 #### Kritérium rýchlosti deformačných procesov {#sec-4-5-3-1}
 
+Štúdium vplyvu rýchlosti deformácie na deformačný odpor nemožno oddeliť od súčasného vplyvu teploty a stavu napätosti. Je potrebné zohľadniť ako vnútornú rýchlosť deformácie, tak rýchlosť vonkajších síl, a teda trvanie ich pôsobenia. Každý materiál má určitú kritickú rýchlosť deformácie pri danej teplote tvárenia, pri ktorej sa začína prejavovať vplyv rýchlosti deformácie na veľkosť deformačného odporu. Ak rýchlosť deformácie nedosiahne túto kritickú hodnotu, deformačný odpor sa nemení s rýchlosťou deformácie. Iba pri hodnotách vyšších ako kritické sa objavuje efekt rýchlosti deformácie, takže deformačný odpor rastie so zvyšujúcou sa rýchlosťou. Počas plastickej deformácie prebiehajú aj iné procesy, ako relaxácia, zmeny teploty, zmeny mechanických vlastností a difúzne procesy. Výsledný vplyv rýchlosti deformácie na veľkosť deformačného odporu bude preto závisieť od toho, do akej miery sa môžu tieto procesy uplatniť.
+
+Z toho je zrejmé, že čas plastickej deformácie, od ktorého závisí rýchlosť deformácie, má významný vplyv na veľkosť deformačného odporu. Záleží však na tom, či deformácia prebieha v oblasti teplôt s úplným alebo čiastočným spevnením, alebo či ide o oblasť teplôt, v ktorej sa spevnenie vôbec neuplatňuje. Najväčší vplyv má rýchlosť deformácie na veľkosť deformačného odporu pri teplotách, pri ktorých dochádza k úplnej rekryštalizácii tvárneného kovu, teda v oblasti teplôt, v ktorej sa spevnenie vôbec neprejavuje. Ide o tvárniace procesy zaradené medzi tvárnenie za tepla. Napríklad experimenty s mäkkými uhlíkovými oceľami pri teplotách 700 až 1 000 °C ukázali, že zvýšenie rýchlosti deformácie na $2 \cdot 10^{3}$-násobok zvyšuje deformačný odpor dvakrát až trikrát. Pri 700 °C sa zistilo dvojnásobné zvýšenie deformačného odporu, pri 1 000 °C trojnásobné.
+
+Z hľadiska rýchlosti tvárniaceho procesu, teda trvania jeho priebehu, je preto potrebné rozlíšiť dve kritériá pre rýchlosť deformácie:
+
+1. Kritérium rýchlosti deformácie vo vzťahu k rýchlosti rekryštalizácie
+
+Na základe tohto kritéria skúmame, či procesy tvárnenia prebiehajú takou rýchlosťou, že rekryštalizačné procesy sa nemôžu úplne rozvinúť, alebo či prebiehajú pomalšie a potom je dostatok času na rekryštalizáciu tvárneného kovu.
+
+2. Kritérium rýchlosti deformácie vo vzťahu k rýchlostiam základných spôsobov plastickej deformácie
+
+Podľa tohto kritéria hodnotíme tvárniace procesy z hľadiska toho, či sa namiesto základných vnútrokryštalických spôsobov plastickej deformácie neuplatňujú difúzne spôsoby, t. j. či sa nevytvárajú časové podmienky pre tieto difúzne zmeny.
+
+Pri tvárnení za studena sa kov dostáva do plastického stavu transláciou a ďalšími základnými vnútrokryštalickými zmenami. Tieto procesy sú sprevádzané zotavením kryštálovej atómovej mriežky. Procesy zotavenia vyžadujú určitý čas v závislosti od teploty. Pri nižších teplotách tvárnenia prebieha zotavenie veľmi pomaly a kov sa pri plastickom tvárnení spevňuje. Pri tvárnení za studena má však významnú úlohu teplo vzniknuté deformáciou. Týmto teplom sa materiál zahrieva. Zahriatie rastie s množstvom vzniknutého tepla, ktoré závisí od veľkosti deformačného odporu. Tým sa vytvárajú priaznivejšie podmienky pre zotavenie, a teda aj pre zníženie deformačného odporu, ktorý sa zvýšil v dôsledku spevnenia. Výsledkom oboch protichodných činiteľov, spevnenia a zotavenia, je, že pri tvárnení za studena zostáva deformačný odpor v širokom rozsahu rýchlostí deformácie konštantný alebo sa mení len veľmi málo.
+
+Pri veľmi vysokých rýchlostiach procesu deformácie je odvod tepla do okolia malý a významná časť tepla sa spotrebuje na ohrev tvárneného kovu. To vedie k zníženiu deformačného odporu. Tento jav možno pozorovať pri ťahaní drôtu za studena pri vysokých rýchlostiach ťahania. Zníženie deformačného odporu pri takýchto rýchlostiach ťahania sa experimentálne zistilo, keď rýchlosť deformácie dosahovala hodnoty rádovo $10^{4}$ až $10^{5}$ s$^{-1}$.
+
+Druhé kritérium rýchlosti deformácie je potrebné zvážiť pri vysokých tvárniacich teplotách, keď majú difúzne procesy vyššiu rýchlosť, ale skutočná rýchlosť deformácie je malá. Potom sa proces tvárnenia svojou povahou podobá tvárneniu amorfných látok. V tomto prípade má rýchlosť deformácie významný vplyv na veľkosť deformačného odporu. Procesy tohto druhu však nie sú základom bežných technologických procesov.
+
+::: {#obr-83}
+![Obr. 83. Zmena tvrdosti s rýchlosťou rázu: 1 – duralumínium, 2 – železo Armco, 3 – meď, 4 – hliník, 5 – olovo](../obrazky/obr83.png)
+:::
+
+Významné zvýšenie veľkosti deformačného odporu možno pozorovať pri dynamickom pôsobení vonkajšej sily. To platí pre rázový účinok, pri ktorom rýchlosť rázu dosahuje $10^{2}$ m/s. Prudký nárast deformačného odporu bol pozorovaný pri rôznych kovoch, ako je zrejmé z priebehu kriviek na [obr. 83](#obr-83). Mierou deformačného odporu bola v tomto prípade tvrdosť pri vtláčaní kužeľového hrotu $H_{k}$. Skúšky sa vykonávali pri rýchlostiach deformačného procesu od $v \doteq 10^{-6}$ m/s do $v \doteq 10^{3}$ m/s. Diagram zobrazuje logaritmus tvrdosti $H_{k}$ ako funkciu logaritmu rýchlosti deformácie c.
+
+Pri obzvlášť vysokých rýchlostiach deformácie je potrebné zohľadniť aj vplyv zotrvačnosti tvárnenej hmoty. Zotrvačné sily, ktoré sa pri bežných rýchlostiach zanedbávajú, v týchto prípadoch dosahujú značné veľkosti a rastú s druhou mocninou rýchlosti pohybujúceho sa materiálu. Deformačný odpor rastie lineárne s veľkosťou zotrvačnej sily, t. j. s druhou mocninou absolútnej rýchlosti.
+
 #### Termodynamické podmienky zmien deformačného odporu {#sec-4-5-3-2}
+
+Vplyv rôznych faktorov na veľkosť deformačného odporu možno študovať na základe zmien energetického stavu tvárneného materiálu. Plastický stav látky sa musí hodnotiť ako energetický stav. Tento stav možno vyjadriť určitým termodynamickým potenciálom. Plastická deformácia ako termodynamický proces je nezvratný proces. Takéto nezvratné procesy sú funkciami premenných veličín, času a rýchlosti procesu. Sila, ktorá tieto procesy spôsobuje, sa dá vyjadriť ako potenciálny gradient. Pri tvárniacich procesoch sú to gradient teploty a gradient stupňa deformácie. Podľa druhej vety termodynamiky možno pre ireverzibilné procesy zapísať nasledujúci matematický vzťah:
+
+$$
+T\cdot\frac{\mathrm{d}S}{\mathrm{d}t}=L\cdot\sum I_{\mathrm{i}}\cdot\mathrm{grad}\,X_{\mathrm{i}}
+$$
+
+kde T je absolútna teplota, pri ktorej prebieha tvárnenie;
+
+S – entropia systému, resp. dS je zmena entropie;
+
+t – čas procesu, resp. dt prírastok tohto času;
+
+$I_{\mathrm{i}}$ – rýchlosť procesu;
+
+$X_{\mathrm{i}}$ – termodynamická sila zodpovedajúca rýchlosti $I_{\mathrm{i}}$;
+
+L – fyzikálna konštanta.
+
+Pri tvárniacich procesoch môžeme za rýchlosť procesu považovať rýchlosť deformácie. Je to rýchlosť, akou sa systém vzďaľuje od svojho rovnovážneho stavu, v ktorom bola rýchlosť procesu nulová. Termodynamická sila charakterizujúca energeticky rovnovážny stav systému je v plastickom stave mernou vnútornou silou vyvolanou vonkajším mechanickým pôsobením. Je to teda odpor látky proti plastickej deformácii, ktorý sa snaží zabrániť prechodu materiálu z termodynamicky rovnovážneho stavu do nerovnovážneho stavu.
+
+Uvedenú rovnicu časového priebehu entropie tvárnenej látky možno potom napísať v tomto zjednodušenom tvare:
+
+$$
+T\cdot\frac{\mathrm{d}S}{\mathrm{d}t}=L\cdot c\cdot\sigma
+$$
+
+V tejto rovnici je c rýchlosť deformácie a $\sigma$ napätie, ktoré vyjadruje deformačný odpor ako mernú termodynamickú silu.
+
+Práca vonkajších síl vynaložená na deformáciu sa čiastočne spotrebúva na pokrytie vonkajších strát a čiastočne sa hromadí vo forme nahromadenej energie. Entropia telesa sa v tomto procese zvyšuje. Zvýšenie entropie telesa v porovnaní s počiatočným stavom pred deformáciou možno vyjadriť známym vzťahom
+
+$$
+S-S_{0}=\frac{Q}{T}
+$$
+
+kde Q je energia uložená v telese.
+
+Rýchlosť rastu entropie telesa, určená jej časovým prírastkom, sa vypočíta z uvedenej rovnice ako jej prvá derivácia podľa času:
+
+$$
+\frac{\mathrm{d}S}{\mathrm{d}t}=\frac{1}{T}\cdot\frac{\mathrm{d}Q}{\mathrm{d}t}
+$$
+
+V súlade s energetickou podmienkou plasticity je nárast nahromadenej energie
+
+::: {#rov-4-15}
+$$
+\mathrm{d}Q=-m_{0}\cdot\sigma\cdot\mathrm{d}\varepsilon
+\tag{4.15}
+$$
+:::
+
+Je to merná energia absorbovaná jednotkou objemu tvárneného materiálu. Zodpovedá zmene tvaru určenej pomernou lineárnou deformáciou $\mathrm{d}\varepsilon$, pričom $\sigma$ vyjadruje deformačný odpor a veličina $m_0$ fyzikálne vlastnosti látky. Rovnicu [(4.15)](#rov-4-15) možno prepísať do tohto tvaru:
+
+::: {#rov-4-16}
+$$
+T\cdot\frac{\mathrm{d}S}{\mathrm{d}t}=-m_{0} \cdot \sigma\cdot\frac{\mathrm{d}\varepsilon}{\mathrm{d}t}
+\tag{4.16}
+$$
+:::
+
+Bol tiež odvodený výraz pre rýchlosť rastu entropie
+
+$$
+T\cdot\frac{dS}{dt}=m_{0}\cdot c^{2}\cdot g\cdot\frac{d\sigma}{dc}
+$$
+
+kde c je rýchlosť deformácie a g je veličina vyjadrujúca závislosť prírastku napätia od prírastku deformácie $\varepsilon$ pri plastických deformáciách so spevnením:
+
+$$
+g=\frac{\mathrm{d}\sigma}{\sigma}:\frac{\mathrm{d}\varepsilon}{\varepsilon}
+$$
+
+Vyššie uvedený výraz možno porovnať s rovnicou [(4.16)](#rov-4-16):
+
+$$
+L \cdot c \cdot \sigma=m_{0} \cdot c^{2} \cdot g\cdot\frac{d\sigma}{d c}
+$$
+
+Úpravou vzniká táto diferenciálna rovnica pre $\sigma$ a c:
+
+$$
+\frac{\mathrm{d}\sigma}{\sigma}=\beta\cdot\frac{\mathrm{d}c}{c}
+$$
+
+Integráciou v medziach počiatočného energetického stavu ($\sigma_{0}$, $c_{0}$) a konečného stavu ($\sigma$, c) získame túto rovnicu:
+
+::: {#rov-4-17}
+$$
+\frac{\sigma}{\sigma_{0}}=\left(\frac{c}{c_{0}}\right)^{\beta}
+\tag{4.17}
+$$
+:::
+
+Koeficient $\beta$ v tejto rovnici sa nazýva ukazovateľ závislosti deformačného odporu od rýchlosti deformácie, alebo jednoducho koeficient rýchlosti:
+
+$$
+\beta=\frac{L}{m_{0}\cdot g}\neq\varphi(c)
+$$
+
+Je to bezrozmerná konštanta nezávislá od rýchlosti deformácie počas tvárnenia za studena. Závisí od fyzikálnych vlastností materiálu a stupňa jeho spevnenia.
+
+Exponenciálnu rovnicu [(4.17)](#rov-4-17) môžeme rozvinúť do radu
+
+$$
+\frac{\sigma}{\sigma_{0}}=\left(\frac{c}{c_{0}}\right)^{\beta}=1+\beta\cdot\ln\frac{c}{c_{0}}+\frac{\beta^{2}}{2}\cdot\left(\ln\frac{c}{c_{0}}\right)^{2}+\ldots
+$$
+
+Keďže koeficient $\beta$ je výrazne menší ako jedna, môžeme počas technických výpočtov zanedbať vyššie členy tohto radu. Potom možno závislosť deformačného odporu materiálu od rýchlosti deformácie zapísať v tomto zjednodušenom tvare:
+
+$$
+\sigma\doteq\sigma_{0}\cdot\left(1+\beta\cdot\ln\frac{c}{c_{0}}\right)
+$$
+
+V tejto rovnici je $\sigma_0 \equiv k_{\mathrm{d}0}$ a $\sigma \equiv k_{\mathrm{d}}$, takže platí
+
+::: {#rov-4-18}
+$$
+k_{\mathrm{d}}\doteq k_{\mathrm{d}0}\cdot\left(1+\beta\cdot\ln\frac{c}{c_{0}}\right)
+\tag{4.18}
+$$
+:::
+
+kde $k_{\mathrm{d}0}$ je deformačný odpor pri rýchlosti deformácie $c_{0}$;
+
+$k_{\mathrm{d}}$ – deformačný odpor pri rýchlosti deformácie c.
+
+Rovnica [(4.17)](#rov-4-17) ukazuje exponenciálnu závislosť deformačného odporu od rýchlosti deformácie. Ide o podobný vzťah ako závislosť deformačného odporu od teploty. Pre technické výpočty je vhodný približný vzťah podľa rovnice [(4.18)](#rov-4-18) alebo dokonca rovnice [(4.19a)](#rov-4-19a).
+
+Výraz [(4.17)](#rov-4-17) sa dá rozvinúť aj ako mnohočlen:
+
+::: {#rov-4-19}
+$$
+\begin{array}{c}\displaystyle\frac{\sigma}{\sigma_{0}}=\left(\frac{c}{c_{0}}\right)^{\beta}=\left(1+\frac{c-c_{0}}{c_{0}}\right)^{\beta}=\\ \displaystyle=1+\beta\cdot\frac{c-c_{0}}{c_{0}}+\frac{\beta(\beta-1)}{2}\cdot\left(\frac{c-c_{0}}{c_{0}}\right)^{2}+\ldots\end{array}
+\tag{4.19}
+$$
+:::
+
+Aj tu je možné v technických výpočtoch zanedbať vyššie členy radu, čo vedie k tomuto lineárnemu vzťahu závislosti deformačného odporu od rýchlosti deformácie:
+
+::: {#rov-4-19a}
+$$
+k_{d}=k_{d0}\cdot\left[1+\beta\cdot\frac{c-c_{0}}{c_{0}}\right]
+\tag{4.19a}
+$$
+:::
+
+Z odvodených vzťahov závislosti deformačného odporu od rýchlosti deformácie možno vyvodiť tieto súhrnné závery:
+
+Z termodynamických podmienok plastickej deformácie vyplýva, že pri konštantnej teplote deformácie sa deformačný odpor materiálu mení s rýchlosťou deformácie podľa exponenciálnej závislosti. Príslušný exponent, označovaný ako koeficient rýchlosti, je konštanta závislá od fyzikálnych vlastností a spevnenia materiálu. Keďže stupeň spevnenia závisí od stupňa deformácie, koeficient rýchlosti závisí od stupňa deformácie, ak to ovplyvňuje mechanické vlastnosti. Tento koeficient však nezávisí od rýchlosti deformácie.
+
+Exponenciálna závislosť deformačného odporu od rýchlosti deformácie môže byť v technických výpočtoch s výhodou nahradená približnými logaritmickými, prípadne lineárnymi vzťahmi.
 
 #### Vplyv rýchlosti deformácie na deformačný odpor pri rôznych podmienkach tvárnenia {#sec-4-5-3-3}
 
+Podľa objasnených termodynamických vzťahov je potrebné skúmať vplyv rýchlosti deformácie na veľkosť deformačného odporu s ohľadom na súčasný vplyv teploty a stupňa deformácie. Tieto vplyvy sú obsiahnuté v koeficiente rýchlosti $\beta$, v ktorom je účinok stupňa deformácie priamo vyjadrený veličinou g. Vplyv teploty je obsiahnutý v tomto koeficiente nepriamo prostredníctvom veličiny $m_0$, ktorá závisí od mechanických vlastností kovov, a tieto vlastnosti potom závisia od teploty.
+
+Veľkosť deformačného odporu závisí, ako už bolo vysvetlené, od množstva nahromadeného tepla a ohrievania tvárneného materiálu. Ohrievanie závisí od toho, koľko tepla sa vytvorí počas tvárnenia a koľko sa odvedie do okolia. Množstvo odstráneného tepla závisí od trvania tvárniaceho procesu, zatiaľ čo množstvo vytvoreného tepla závisí od deformačného odporu. Obzvlášť vysoké bude počas tvárnenia za studena, keď je deformačný odpor vysoký.
+
+**a) Tvárnenie za studena**
+
+Pri tvárnení za studena sa uplatňuje účinok zahriatia tvárneného materiálu akumulovaným teplom. Deformačný odpor sa síce v dôsledku spevnenia materiálu zvyšuje, ale zahriatím akumulovaným teplom sa znižuje. Preto sa deformačný odpor pri tvárnení za studena mení s rýchlosťou tvárniaceho procesu len mierne. Pri zvýšených rýchlostiach tvárnenia ďalej klesá odpor vonkajšieho trenia, čím sa znižuje merný deformačný odpor. Zo všetkých týchto dôvodov môžeme pri valcovaní alebo ťahaní za studena v rozsahu bežne používaných rýchlostí považovať deformačný odpor za konštantný a prakticky nezávislý od rýchlosti tvárnenia.
+
+Merania merných tlakov počas valcovania za studena oceľových pásov, vykonávané pri rýchlostiach valcovania 1,5 m/s a 2,5 m/s, priniesli prakticky rovnaké výsledky. Pri ďalšom zvýšení rýchlosti valcovania bol nameraný merný tlak o niečo nižší. Pri valcovaní pásov z neželezných kovov bol však pri vyšších rýchlostiach valcovania nameraný výrazne nižší merný tlak.
+
+Čo sa týka týchto experimentálne určených výsledkov, treba poznamenať, že metodika merania merného tlaku ako miery deformačného odporu nebola úplne presná. Bola meraná závislosť od rýchlosti valcovania. Exponenciálna závislosť deformačného odporu sa však vzťahuje na rýchlosť deformácie. Rýchlosť valcovania nemusí byť úmerná rýchlosti deformácie počas valcovania. Rýchlosť deformácie sa vypočítava z úberu hrúbky, takže zvýšená rýchlosť valcovania nemusí nevyhnutne znamenať zvýšenú rýchlosť deformácie.
+
+::: {#obr-84}
+![Obr. 84. Závislosť kritického šmykového napätia od rýchlosti deformácie monokryštálu medi](../obrazky/obr84.png)
+:::
+
+Podobné výsledky boli zistené pri ťahaní drôtu, tyčí a rúrok za studena. Napríklad pri ťahaní oceľových rúrok pri bežných rýchlostiach ťahania 0,35 až 0,7 m/s nebola zistená žiadna závislosť veľkosti ťahovej sily a z nej vypočítaného deformačného odporu od rýchlosti ťahania. Pri ťahaní drôtu sa zaznamenal určitý nárast deformačného odporu s rýchlosťou ťahania. Tu sa však používajú výrazne vyššie rýchlosti ťahania.
+
+Pri monokryštáloch však bola experimentálne pozorovaná významná zmena deformačného odporu s rýchlosťou deformácie. Mierou deformačného odporu bolo kritické šmykové napätie, ktoré vyvolá transláciu. Pre monokryštály medi bolo pri rýchlosti deformácie $10^{-6}$ s$^{-1}$ namerané $\tau_{kr}$ = 1,4 kp/mm² a pri rýchlosti deformácie $10^{-1}$ s$^{-1}$ $\tau_{kr}$ = 3,2 kp/mm². Závislosť kritického šmykového napätia od logaritmu rýchlosti deformácie je lineárna, ako je znázornené na [obr. 84](#obr-84).
+
+**b) Tvárnenie za tepla**
+
+Pri tvárnení za tepla je vplyv rýchlosti deformácie na veľkosť deformačného odporu oveľa výraznejší ako pri tvárnení za studena. Experimentálne sa zistilo, že pri valcovaní za tepla intenzita vplyvu rýchlosti deformácie klesá so zvyšujúcou sa rýchlosťou valcovania. To znamená, že vplyv rýchlosti deformácie je najvýraznejší pri nízkych rýchlostiach valcovania. Pre túto závislosť boli odvodené mnohé teoretické a empirické rovnice, ktoré vystihujú skutočné účinky s rôznou presnosťou. Veľmi rozšírené sú rovnice vyjadrujúce lineárnu závislosť deformačného odporu od rýchlosti deformácie alebo od rýchlosti tvárniaceho procesu.
+
+::: {#obr-85}
+![Obr. 85. Závislosť deformačného odporu od rýchlosti deformácie mäkkej uhlíkovej ocele pri rôznych stupňoch ubíjania pri 1 050 °C](../obrazky/obr85.png)
+:::
+
+Vplyv rýchlosti deformácie na veľkosť deformačného odporu nie je pri nižších a vyšších teplotách rovnako výrazný. Tento vplyv sa zvyčajne zväčšuje s teplotou tvárnenia. Zvýšený účinok rýchlosti deformácie pri vyšších teplotách sa pripisuje vplyvu viskóznej intergranulárnej hmoty. Súvisí to s veľmi významným vplyvom rýchlosti deformácie na veľkosť deformačného odporu pri amorfných látkach. Intergranulárny materiál sa pri vysokých teplotách svojimi vlastnosťami podobá amorfným látkam.
+
+[Obrázok 85](#obr-85) ukazuje závislosť deformačného odporu $k_{\mathrm{d}}$ od rýchlosti deformácie pri mäkkej uhlíkovej oceli (0,09 až 0,15 % C, 0,35 až 0,50 % Mn) pri teplote 1 050 °C a pri rôznych stupňoch ubitia. Krivka 1 platí pre stupeň ubitia 50 %, krivka 2 pre 30 %, krivka 3 pre 20 %, krivka 4 pre 15 %, krivka 5 pre 10 % a krivka 6 pre stupeň ubitia 5 %. Z priebehu kriviek je zrejmé, že pri vyššom stupni ubitia sa deformačný odpor zvyšuje s rýchlosťou deformácie rýchlejšie než pri malých deformáciách.
+
+::: {#obr-86}
+![Obr. 86. Závislosť deformačného odporu od rýchlosti deformácie pri valcovaní mäkkej uhlíkovej ocele pri 900 °C](../obrazky/obr86.png)
+:::
+
+Podobný obraz sa získa pri nižších teplotách v oblasti austenitu. Pri nižších teplotách je deformačný odpor prirodzene vyšší, ale jeho závislosť od rýchlosti deformácie má podobný priebeh ako v predchádzajúcom prípade aj pri ešte vyšších teplotách.
+
+::: {#obr-87}
+![Obr. 87. Závislosť logaritmu deformačného odporu od rýchlosti deformácie a stupňa ubitia polotvrdej uhlíkovej ocele](../obrazky/obr87.png)
+:::
+
+Názorný je diagram na [obr. 86](#obr-86), zostavený na základe výsledkov experimentov, pri ktorých sa určoval deformačný odpor pri valcovaní mäkkej uhlíkovej ocele (0,18 až 0,27 % C, 0,40 až 0,70 % Mn) pri 900 °C.
+
+Krivka 1 znázorňuje priamo závislosť deformačného odporu $k_{\mathrm{d}}$ v kp/mm² od rýchlosti valcovania, krivka 2 ukazuje rovnakú závislosť, ale od logaritmu rýchlosti deformácie, krivka 3 závislosť logaritmu deformačného odporu od logaritmu rýchlosti deformácie. Z parabolického priebehu krivky 1 je zrejmé, že intenzita zvýšenia deformačného odporu, určená sklonom dotyčnice k tejto krivke, má najvyššie hodnoty pri nízkych rýchlostiach valcovania a potom so zvyšujúcou sa rýchlosťou valcovania klesá. Podobný vplyv ukazuje aj krivka 2, podľa ktorej intenzita vplyvu rýchlosti deformácie so zvyšujúcou sa rýchlosťou deformácie klesá.
+
+Zmena deformačného odporu s rýchlosťou deformácie a so stupňom deformácie je znázornená na diagrame na [obr. 87](#obr-87). V diagrame je vynesený logaritmus deformačného odporu $k_{\mathrm{d}}$. Diagram sa vzťahuje na uhlíkové ocele s obsahom uhlíka 0,25 až 0,35 % a obsahom mangánu 0,50 až 0,80 %. Výsledky boli získané ubíjacími skúškami pri rôznych stupňoch ubitia $\varepsilon$ = 7,5 % až 40 %. Diagram názorne ukazuje nielen vplyv rýchlosti deformácie, ale aj vplyv stupňa deformácie. Ide o lineárnu závislosť, rovnako ako na [obr. 86](#obr-86) (krivka 3).
+
 #### Súhrn poznatkov o vplyve rýchlosti deformácie na veľkosť deformačného odporu {#sec-4-5-3-4}
 
+Pre trvalé deformácie, pri ktorých sa uplatňujú intrakryštalické zmeny, je závislosť deformačného odporu od rýchlosti deformácie veľmi presne zachytená rovnicou [(4.17)](#rov-4-17):
+
+$$
+\frac{k_{\mathrm{d}}}{k_{\mathrm{d}0}}=\left(\frac{c}{c_{0}}\right)^{\beta}
+$$
+
+Experimentálnym overením tohto vzťahu sa zistilo, že vyhovuje pre veľmi široký rozsah rýchlostí deformácie od $10^{-6}$ s$^{-1}$ do $10^{2}$ s$^{-1}$. To znamená, že táto rovnica je prakticky použiteľná pre všetky prípady bežných technologických tvárniacich procesov.
+
+Číselné hodnoty koeficientu rýchlosti $\beta$, experimentálne určené pri valcovaní a ubíjaní uhlíkových ocelí, sú uvedené v [tabuľkách 4](#tab-4) a 5. Z tabuliek je zrejmé, že ubíjacie skúšky dávajú pri rovnakých stupňoch deformácie a prakticky rovnakých teplotách inú veľkosť koeficientu rýchlosti ako valcovanie. Vysvetľuje sa to tým, že pri valcovaní sa uplatňujú ďalšie vplyvy, od ktorých závisí aj veľkosť koeficientu rýchlosti. Patria sem nerovnomernosť deformácie a rýchlosti deformácie v oblúku záberu, vplyv voľných koncov vývalku a výraznejší vplyv vonkajšieho trenia.
+
+Z týchto dôvodov nie sú výsledky ubíjacích skúšok vhodné na výpočet deformačného odporu pri valcovaní. Môžu slúžiť len na hrubú orientáciu. Ale ani experimentálne výsledky z rôznych podmienok valcovania nie je možné zamieňať. Špecifické podmienky konkrétnych prípadov valcovania majú významný vplyv na veľkosť deformačného odporu. Preto majú rôzne empirické výpočtové rovnice len obmedzenú platnosť pre podobné podmienky valcovania, za ktorých boli zostavené. To platí aj pre rovnice odvodené z teoretických vzťahov, ale s empiricky určenými konštantami a koeficientmi.
+
+::: {#tab-4}
+| Stupeň deformácie [%] | 800 °C | 900 °C | 1 000 °C | 1 100 °C | 1 200 °C |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| 5 | 0,07 | 0,115 | 0,120 | 0,151 | 0,175 |
+| 10 | 0,07 | 0,101 | 0,120 | 0,151 | 0,175 |
+| 15 | 0,07 | 0,090 | 0,120 | 0,151 | 0,175 |
+| 20 | 0,07 | 0,103 | 0,119 | 0,145 | 0,175 |
+| 30 | 0,07 | 0,118 | 0,142 | 0,147 | 0,175 |
+| 40 | 0,07 | 0,124 | 0,145 | 0,159 | 0,175 |
+
+: Tabuľka 4. Koeficient rýchlosti $\beta$ pri valcovaní (uhlíková oceľ, C = 0,14 až 0,22 %, Mn = 0,40 až 0,65 %)
+:::
+
+::: {#tab-5}
+| Stupeň deformácie [%] | 850 °C | 950 °C | 1 050 °C | 1 150 °C |
+|:---|:---:|:---:|:---:|:---:|
+| 5 | 0,042 | 0,042 | 0,057 | 0,060 |
+| 10 | 0,072 | 0,072 | 0,085 | 0,098 |
+| 15 | 0,087 | 0,087 | 0,117 | 0,120 |
+| 20 |  | 0,095 | 0,112 | 0,128 |
+| 30 |  | 0,100 | 0,117 | 0,135 |
+| 40 |  | 0,105 | 0,117 | 0,145 |
+
+: Tabuľka 5. Koeficient rýchlosti $\beta$ pri ubíjaní (uhlíková oceľ, C = 0,14 až 0,22 %, Mn = 0,40 až 0,65 %)
+:::
+
+Číselné údaje v [tabuľkách 4](#tab-4) a 5 ukazujú, že koeficient rýchlosti rastie so stupňom deformácie. Čo sa týka závislosti koeficientu rýchlosti od teploty, závisí od homologickej teploty $\Gamma=\frac{T}{T_{\mathrm{t}}}$ približne lineárne. Pre uhlíkové a legované ocele je koeficient $\beta$ 0,050 pri $\Gamma=0{,}50$ a 0,20 pri $\Gamma=1{,}0$.
+
+Namiesto exponenciálnej závislosti deformačného odporu od rýchlosti deformácie s koeficientom rýchlosti $\beta$ bývajú tieto vzťahy vyjadrené podobnými rovnicami, ale s koeficientom vyjadrujúcim vplyv teploty tvárnenia:
+
+::: {#rov-4-22}
+$$
+\frac{k_{\mathrm{d}}}{k_{\mathrm{d}0}}=\left(\frac{c}{c_{0}}\right)^{a(T-T_{0})}
+\tag{4.22}
+$$
+:::
+
+V tejto rovnici je a konštanta a T je teplota tvárnenia (K). Za teplotu $T_0$ možno zvoliť teplotu, pri ktorej zaniká spevnenie kovu. Tejto teplote zodpovedá deformačný odpor $k_{\mathrm{d}0}$. Rovnica [(4.22)](#rov-4-22) je dobre použiteľná pre tvárnenie sprevádzané úplnou rekryštalizáciou, teda pre tvárnenie za tepla.
+
+Pre deformačné procesy sprevádzané spevnením, t. j. pre tvárnenie za studena, sa používa rovnica vyjadrujúca vplyv spevnenia na veľkosť deformačného odporu:
+
+::: {#rov-4-23}
+$$
+k_{\mathrm{d}}=k_{\mathrm{d}0} + z \cdot \ln \frac{c}{c_{0}}
+\tag{4.23}
+$$
+:::
+
+V tejto rovnici je z konštanta vyjadrujúca stupeň spevnenia. Toto je takzvaný koeficient spevnenia, ktorý je potrebné určiť experimentálne.
+
+Praktická použiteľnosť rovníc [(4.22)](#rov-4-22) a [(4.23)](#rov-4-23) je obmedzená tým, že konštanty a a z sú známe len v malom počte prípadov.
+
+Pri technických výpočtoch je často potrebné uvažovať prirodzený deformačný odpor materiálu pri vyšších rýchlostiach deformácie. Pri bežnej (statickej) ťahovej skúške je pomerne jednoduché určiť medzu pevnosti pri uvažovanej teplote $\sigma_{Pt}$. Na základe praktických zistení je potom možné z takto určenej medze pevnosti odvodiť hodnotu prirodzeného deformačného odporu pri vyšších rýchlostiach pomocou tejto rovnice:
+
+$$
+k_{\mathrm{d}}=n\cdot\sigma_{\mathrm{Pt}}
+$$
+
+V tejto rovnici je n koeficient, ktorý závisí od rýchlosti a teploty tvárniaceho procesu. Jeho číselné hodnoty sú uvedené v [tabuľke 6](#tab-6). Deformačný odpor $k_{\mathrm{d}}$ nezahŕňa vplyv vonkajšieho trenia. V podstate ide o pevnosť materiálu pri vyšších rýchlostiach pôsobenia vonkajšej sily.
+
+::: {#tab-6}
+| Rýchlosť deformačného procesu [cm/s] | pod $0{,}5\,T_t$ | nad $0{,}5\,T_t$, neúplná deformácia za tepla | nad $0{,}7\,T_t$, úplná deformácia za tepla |
+|:---|:---:|:---:|:---:|
+| 10–25 | 1,1 | 1,4–2,4 | 1,2–1,6 |
+| 25–75 | 1,15 | 2,4–3,0 | 1,6–2,0 |
+| > 100 | 1,25 | 3,5 | 2,5 |
+| úder | 1,5–2,0 | 5 | 4 |
+
+: Tabuľka 6. Hodnoty koeficientu $n$
+:::
+
+Uvedené rovnice na výpočet deformačného odporu, platné pre tvárnenie za tepla aj za studena, platia pre izotermické alebo polytropné tvárniace procesy, ale nie pre adiabatické procesy.
+
+Adiabatické tvárniace procesy prebiehajú pri stredných rýchlostiach deformácie $10^{3}$ s$^{-1}$, ale s vysokým deformačným odporom. Zvyčajne to nastáva pri tvárnení za studena. Adiabatický priebeh deformácie podporuje úplná izolácia proti odvodu tepla do okolia. Adiabatický tvárniaci proces sa vyznačuje tým, že po dosiahnutí určitej rýchlosti deformácie sa veľkosť deformačného odporu s ďalším zvyšovaním rýchlosti nezväčšuje. Na výpočet deformačného odporu možno použiť túto rovnicu:
+
+$$
+k_{\mathrm{d}}=k_{\mathrm{d}0}+(b-a\cdot c)\cdot\ln\frac{c}{c_{0}}
+$$
+
+V tejto rovnici sú a a b konštanty.
+
+Z rovnice je zrejmé, že v závislosti od veľkosti veličín v zátvorke sa deformačný odpor môže vplyvom spevnenia zväčšiť alebo sa nemusí meniť, alebo môže vplyvom tepelného účinku dokonca klesnúť. Závisí to od veľkosti a znamienka výrazu $(b - a \cdot c)$.
+
 ### Súčasný vplyv teploty, rýchlosti a stupňa deformácie na veľkosť deformačného odporu {#sec-4-5-4}
+
+Uvedené vplyvy, od ktorých závisí veľkosť deformačného odporu, pôsobia súčasne. Ich pôsobenie je pomerne zložité. Pri predpoklade rovnakého chemického zloženia kovu a jeho fázy závisí jeho prirodzený deformačný odpor od súčasného vplyvu teploty, rýchlosti deformácie a stupňa deformácie. Podľa povahy tvárniaceho procesu sa skutočný odpor ešte mení so stavom napätosti a vplyvom vonkajšieho trenia. Zásadne musíme rozlíšiť, či pri tvárnení dochádza k čiastočnému alebo úplnému spevneniu, alebo či sa kov pri tvárnení vôbec nespevňuje.
+
+Súčasný vplyv teploty a rýchlosti deformácie na veľkosť deformačného odporu musí byť študovaný v celom absolútnom teplotnom rozsahu, od absolútnej nuly až po teplotu tavenia. Účinok rýchlosti deformácie v tomto teplotnom rozsahu sa prejavuje odlišne v rozsahu pod teplotou rekryštalizácie a nad teplotou rekryštalizácie. Rozsah teplôt rekryštalizácie sa vyznačuje výrazným zvýšením vplyvu rýchlosti deformácie na veľkosť deformačného odporu, ako je znázornené na [obr. 88](#obr-88). Tento obrázok ilustruje závislosť pomerného zvýšenia deformačného odporu od pomernej teploty určenej pomerom absolútnych teplôt.
+
+::: {#obr-88}
+![Obr. 88. Závislosť pomerného zvýšenia deformačného odporu od pomernej teploty](../obrazky/obr88.png)
+:::
+
+Rôzny vplyv rýchlosti deformácie možno vysvetliť difúznymi procesmi pri plastickej deformácii. Preto je tento vplyv obzvlášť výrazný pri vyšších teplotách, pri ktorých je viac rozšírený amorfný spôsob plastickej deformácie. Tento spôsob sa môže uplatniť, ak je čas deformácie dostatočne dlhý, aby mohli prebehnúť difúzne procesy. Ak je proces deformácie krátky, t. j. ak je rýchlosť deformácie vysoká, amorfný spôsob sa nemôže uplatniť. Plastická deformácia môže vzniknúť iba transláciou alebo inými vnútrokryštalickými pohybmi.
+
+::: {#obr-89}
+![Obr. 89. Závislosť tvrdosti zinku od rýchlosti deformácie pri rôznych teplotách](../obrazky/obr89.png)
+:::
+
+Rôzny vplyv rýchlosti deformácie na veľkosť deformačného odporu možno pozorovať na krivkách zobrazených na [obr. 89](#obr-89). Obrázok znázorňuje výsledky experimentov so zinkom. Deformačný odpor bol určený ako tvrdosť pri vtláčaní kužeľového hrotu. Diagram je nakreslený v logaritmických súradniciach. Na vykreslených krivkách možno rozlíšiť tri oblasti s rôznym účinkom rýchlosti deformácie. Najvýraznejšie zvýšenie tvrdosti, teda odporu proti trvalej deformácii, nastáva pri krivkách pre teploty 60, 100, 150 a 200 °C pri nízkych rýchlostiach deformácie (od c = 1 do 10 s$^{-1}$). Zmena deformačného odporu je v tomto prípade výsledkom súčasného vplyvu rýchlosti deformácie a rýchlosti rekryštalizácie.
+
+::: {#obr-90}
+![Obr. 90. Deformačný odpor mäkkej uhlíkovej ocele v závislosti od stupňa deformácie pri rôznych rýchlostiach deformácie](../obrazky/obr90.png)
+:::
+
+Menší vplyv nastáva pri rovnakých krivkách, ale pri vyšších rýchlostiach deformácie a pri krivkách pre teploty 20, −60 a −120 °C pri nízkych rýchlostiach deformácie. Toto vyplýva zo súčasného vplyvu rýchlosti deformácie a rýchlosti zotavenia.
+
+Pri vysokých rýchlostiach deformácie majú krivky pre teploty −60 a −120 °C prakticky konštantný deformačný odpor. V tomto prípade je deformačný odpor ovplyvnený súčasne rýchlosťou deformácie a tepelným účinkom procesu deformácie.
+
+Súčasný vplyv stupňa deformácie, teploty a rýchlosti deformácie je možné dobre študovať na prirodzenom odpore materiálu proti plastickej deformácii pri ťahových skúškach. Mierou deformačného odporu je tu medza pevnosti. Príkladom môžu byť výsledky experimentov s mäkkými uhlíkovými oceľami (0,09 až 0,15 % C, 0,35 až 0,50 % Mn). Výsledky experimentov vykonaných pri rôznych rýchlostiach deformácie sú zobrazené na diagrame na [obr. 90](#obr-90). Krivky sa vzťahujú na rôzne rýchlosti deformácie: krivka 1 na rýchlosť $3 \cdot 10^{-4}$ s$^{-1}$, krivka 2 na rýchlosť $3 \cdot 10^{-3}$ s$^{-1}$, krivka 3 na rýchlosť $3 \cdot 10^{-2}$ s$^{-1}$, krivka 4 na rýchlosť $3 \cdot 10^{-1}$ s$^{-1}$ a krivka 5 na rýchlosť $1 \cdot 10^{2}$ s$^{-1}$.
+
+Z priebehu kriviek je zrejmé, že deformačný odpor sa so stupňom deformácie zvyšuje obzvlášť výrazne pri veľkých rýchlostiach deformácie. Pri vyšších stupňoch deformácie a pri malých rýchlostiach sa po dosiahnutí určitej maximálnej hodnoty už nemení. Pri veľkých rýchlostiach možno pri veľkých deformáciách pozorovať určitý pokles deformačného odporu.
+
+::: {#obr-91}
+![Obr. 91. Deformačný odpor mäkkej uhlíkovej ocele v závislosti od stupňa deformácie pri rôznych teplotách tvárnenia](../obrazky/obr91.png)
+:::
+
+[Obrázok 91](#obr-91) je opäť diagramom závislosti deformačného odporu od stupňa deformácie, v tomto prípade pri rôznych teplotách od 850 do 1 150 °C, ale pri konštantnej rýchlosti deformácie $3 \cdot 10^{-4}$ s$^{-1}$. Diagram je nakreslený na základe výsledkov skúšok tej istej ocele ako v predchádzajúcom prípade. Charakteristickým znakom kriviek pre všetky teploty je, že veľkosť deformačného odporu sa zvyšuje najmä pri malých deformáciách, približne do 20 %. Potom sa ustáli na svojej najvyššej hodnote. Pri najväčších deformáciách možno pozorovať mierne zníženie deformačného odporu.
+
+Nasledujúci diagram ([obr. 92](#obr-92)) ukazuje výsledky experimentov s uhlíkovou oceľou rovnakého chemického zloženia pri teplotách od 850 do 1 150 °C, ale pri vysokej rýchlosti deformácie $1 \cdot 10^{2}$ s$^{-1}$. V tomto prípade sa deformačný odpor prudko zvyšuje približne do stupňa deformácie 30 %. Potom sa zvýšenie deformačného odporu stáva miernejším a pri veľkých deformáciách možno pozorovať určitý pokles deformačného odporu.
+
+Z diagramov na [obr. 90](#obr-90) až 92, ako aj z výsledkov iných experimentov, možno vyvodiť nasledujúce zovšeobecnujúce závery:
+
+1. Spevnenie kovov, ktoré sa prejavuje zvýšeným deformačným odporom, prebieha nielen počas tvárnenia za studena, ale aj počas tvárnenia za tepla, pri všetkých teplotách tvárnenia a pri nízkych aj vysokých rýchlostiach deformácie.
+
+2. Intenzita spevnenia, vyjadrená sklonom dotyčnice ku krivkám deformačného odporu v príslušných diagramoch, je najväčšia pri malých stupňoch deformácie. Pri veľkých deformáciách klesá. Po dosiahnutí určitého stupňa deformácie klesá intenzita spevnenia na nulu pri akejkoľvek teplote a rýchlosti deformácie. Deformačný odpor dosahuje svoju maximálnu konštantnú hodnotu. Pri veľmi veľkých deformáciách možno pozorovať mierny pokles deformačného odporu.
+
+::: {#obr-92}
+![Obr. 92. Deformačný odpor mäkkej uhlíkovej ocele v závislosti od stupňa deformácie pri rôznych teplotách tvárnenia](../obrazky/obr92.png)
+:::
+
+3. Stupeň deformácie, do ktorého možno pozorovať zvýšenie deformačného odporu a ktorý je medzou spevnenia, sa pohybuje od 20 do 30 %.
+
+Tieto zistenia boli potvrdené rôznymi metódami tvárnenia, napr. ubíjaním a valcovaním. Z toho možno vyvodiť, že rozhodujúcim faktorom je stupeň deformácie, nie spôsob, akým bola dosiahnutá.
+
+Na základe výsledkov experimentov a teoretického skúmania boli odvodené matematické výrazy pre veľkosť prirodzeného deformačného odporu v závislosti od teploty, rýchlosti deformácie a stupňa deformácie. Základnou mierou prirodzeného deformačného odporu je medza pevnosti určená skúškou v ťahu. Deformačný odpor možno vypočítať z tejto rovnice:
+
+$$
+k_{\mathrm{d}}=\sigma_{\mathrm{Pt}}\cdot n_{\mathrm{T}}\cdot n_{\mathrm{c}}\cdot n_{\mathrm{d}}
+$$
+
+kde $k_{\mathrm{d}}$ je hľadaný deformačný odpor pri jednoosovom stave napätosti, teda medza klzu $\sigma_{Kt}$;
+
+$\sigma_{Pt}$ – medza pevnosti materiálu určená statickou ťahovou skúškou pri rýchlosti deformácie približne $c_0 = 3 \cdot 10^{-4}$ s$^{-1}$, ale extrapolovaná na teplotu tavenia $T_t$ (K);
+
+$n_{T}$, $n_{c}$, $n_{d}$ – koeficienty vyjadrujúce vplyv teploty, rýchlosti a stupňa deformácie.
+
+Za medzu pevnosti možno dosadiť tieto hodnoty:
+
+$\sigma_{Pt} = 0{,}3$ [kp/mm²] pre chemicky čisté kovy;
+
+$\sigma_{Pt} = 0{,}3 \cdot (1 + 2C)$ [kp/mm²] pre uhlíkové ocele; C je obsah uhlíka v [%];
+
+$\sigma_{Pt} = 0{,}3 \cdot (1 + 2C) \cdot M$ [kp/mm²] pre legované ocele; M je koeficient vyjadrujúci celkový účinok legujúcich prísad. Pre väčšinu legovaných ocelí možno použiť M = 1.
+
+Koeficienty $n_T$, $n_c$, $n_d$ nie sú konštanty. Závisia od faktorov, ktorých vplyv vyjadrujú.
+
+Pre koeficient $n_{T}$, ktorý vyjadruje vplyv teploty, platí nasledujúca rovnica podľa vzťahu [(4.10)](#rov-4-10):
+
+$$
+n_{\mathrm{T}}=\mathrm{e}^{\beta(1-\Gamma)}\doteq1+100\cdot(1-\Gamma)^{2}
+$$
+
+kde $\Gamma$ je homologická teplota podľa výrazu [(4.5)](#rov-4-5).
+
+Pre koeficient $n_{c}$, ktorý vyjadruje vplyv rýchlosti deformácie, platí nasledujúca rovnica podľa vzťahu [(4.17)](#rov-4-17):
+
+$$
+n_{\mathrm{c}}=\left(\frac{c}{c_{0}}\right)^{\beta}
+$$
+
+V tejto rovnici je c rýchlosť deformácie skúmaného tvárniaceho procesu a $\beta$ je koeficient rýchlosti, ktorého veľkosť možno vypočítať z rovnice:
+
+$$
+\beta=(0{,}3\cdot\Gamma-0{,}1)\cdot M_{\mathrm{c}}
+$$
+
+Koeficient $M_{c}$ vyjadruje vplyv rýchlosti deformácie na správanie legovaných ocelí. Pre väčšinu legovaných ocelí, ako aj uhlíkové ocele, možno uvažovať $M_{c} = 1$.
+
+Na výpočet $n_d$ koeficientu vyjadrujúceho vplyv stupňa deformácie možno použiť exponenciálne rovnice podobného tvaru ako rovnica na výpočet koeficientu vyjadrujúceho vplyv teploty. Rovnica pre $n_d$ musí obsahovať veľkosť deformácie a súvisiaci efekt spevnenia:
+
+$$
+n_{\mathrm{d}}=\mathrm{e}^{-z(1-\delta)^{x}}
+$$
+
+Veličina $\delta$ v tejto rovnici je pomerná deformácia. Veličiny $z$ a $x$ nie sú konštanty, ale závisia od rýchlosti deformácie.
+
+Veličina z, ktorá tiež závisí od teploty (t. j. homologickej teploty), vyjadruje stupeň spevnenia. Vypočíta sa z rovnice
+
+$$
+z=2{,}51\cdot\Gamma\cdot(1+0{,}143\cdot\log c)
+$$
+
+Pre exponent x platí tento vzťah:
+
+$$
+x=21{,}2\cdot c^{-0{,}03}
+$$
+
+Pri deformáciách presahujúcich 30 až 50 %, keď tvárnený materiál už dosiahol svoju najvyššiu hodnotu pevnosti a ďalej sa nespevňuje, možno použiť hodnotu $n_d$ = 1.
 
 ## Energetické a štruktúrne zmeny pri plastickom tvárnení kovov {#sec-4-6}
 
 ### Energetický stav plasticky tvárnených kovov {#sec-4-6-1}
 
+Mechanické, fyzikálne a štrukturálne zmeny, ktoré nastávajú počas tvárnenia kovu, súvisia so zmenami energetického stavu. Táto zmena energie je ovplyvnená kryštalickou štruktúrou kovov. Mechanická práca vonkajších síl vynaložená na trvalú zmenu tvaru telesa sa plne nevyužije na zmenu tvaru telesa. Čiastočne sa premieňa na teplo, čiastočne zostáva v telese ako nahromadená energia.
+
+Prvá časť mechanickej energie nevyužitá na zmeny tvaru a premenená na teplo môže byť významná. Množstvo generovaného tepla môže byť také veľké, že teplota tvárneného kovu sa výrazne zvýši. Presnejšie merania však ukázali, že podiel mechanickej energie premenenej na teplo je vždy menší ako energia vynaložená na zmenu tvaru telesa. Toto je dôležité zistenie pre energetickú efektívnosť technologických tvárniacich procesov.
+
+Druhá časť energie vynaloženej na tvárniaci proces, ktorá sa nespotrebuje na zmenu tvaru ani na teplo, zostáva uložená v kove ako absorbovaná energia. Je to nahromadená energia, ktorou sa zvyšuje termodynamický potenciál tvárneného kovu. Množstvo absorbovanej, nahromadenej energie na začiatku deformácie rastie so zvyšujúcim sa stupňom deformácie. Pri určitom stupni deformácie dosahuje hodnotu 0,5 až 2 cal/g, nad ktorú už nerastie a zostáva konštantná.
+
+Závislosť množstva energie nahromadenej v tvárnenom objeme od stupňa deformácie schematicky znázorňuje diagram na [obr. 93](#obr-93). V porovnaní s energiou spotrebovanou na zmenu tvaru je množstvo nahromadenej energie malé. Zvyčajne je to asi desatina energie na zmenu tvaru. Podľa experimentov s duralumíniom sa pri jeho tvárnení pri normálnej teplote premenilo približne 77 % energie, ktorá sa nespotrebovala na zmenu tvaru telesa, na teplo a približne 23 % energie sa nahromadilo. Pri hliníku sa 93 % premenilo na teplo a 7 % energie sa nahromadilo. Pri oceli sa 84 až 88 % premenilo na teplo a 12 až 16 % energie sa nahromadilo.
+
+::: {#obr-93}
+![Obr. 93. Závislosť nahromadenej energie od stupňa deformácie](../obrazky/obr93.png)
+:::
+
+Preto sa odporúča počítať tepelný účinok pri tvárnení za studena s týmito hodnotami podielu energie vynaloženej na zmenu tvaru telesa:
+
+Pre čisté kovy horčík, hliník, meď a železo s podielom 10 až 15 % nahromadenej energie a s podielom 85 až 90 % energie premenenej na teplo.
+
+Pre zliatiny týchto kovov je podiel nahromadenej energie 15 až 25 % a podiel energie premenenej na teplo je 75 až 85 %.
+
+Nahromadená energia zvyšuje termodynamický potenciál tvárneného telesa a tým predstavuje potenciálnu energiu atómov odklonených od ich rovnovážnych polôh, alebo potenciálnu energiu elasticky deformovanej atómovej mriežky. Táto energia sa prejavuje ako vnútorné napätia, ktoré môžu ovplyvniť makroskopický objem telesa a potom majú charakter makroskopických vnútorných napätí. Podiel energie pripísaný makroskopickým vnútorným napätiam však zvyčajne nepresahuje 0,1 % z celkového množstva nahromadenej energie. Najväčší podiel tejto energie je spôsobený elastickými zmenami v rámci atómovej mriežky. Ide o oblasti s lineárnymi rozmermi niekoľkých atómových vzdialeností. Táto časť nahromadenej energie spôsobuje mikroskopické vnútorné napätia v tvárnenom telese.
+
+Podľa skôr uvedenej klasifikácie vnútorných napätí sú makroskopické napätia vnútornými napätiami prvého druhu, mikroskopické napätia sú vnútornými napätiami druhého a tretieho druhu. Na mikroskopické napätia druhého druhu pripadá pritom len asi 1 až 2 % nahromadenej energie, zatiaľ čo zvyšok tejto energie spôsobuje vnútorné napätia tretieho druhu.
+
+Opísané zmeny termodynamického potenciálu sa plne prejavujú počas tvárnenia za studena. Vedú k významným zmenám vlastností tvárneného kovu. Predovšetkým to zvyšuje hodnoty pevnosti a znižuje plasticitu. Okrem toho dochádza k zhoršeniu elektrickej vodivosti a zmenám magnetických vlastností. Menia sa aj chemické vlastnosti. Studeno tvárnený kov nie je v termodynamicky rovnovážnom stave, a preto má zníženú odolnosť voči korozívnym vplyvom. Okrem toho sa difúzne procesy v za studena tvárnenom kove zrýchľujú.
+
+Množstvo nahromadenej energie závisí od stupňa deformácie, ako je znázornené na [obr. 93](#obr-93), a dosahuje určitú konštantnú hodnotu pri určitom stupni tvárnenia. Avšak so zvyšujúcou sa rýchlosťou deformácie sa množstvo nahromadenej energie zvyšuje. Pod dynamickým pôsobením vonkajších síl je nahromadená energia väčšia ako pri pôsobení pokojnej sily. Pomerné množstvo nahromadenej energie pod dynamickými a statickými silami sa líši medzi rôznymi kovmi a závisí od stupňa deformácie. Pri statických vonkajších silách počas tvárnenia za studena je podiel nahromadenej energie v už spomenutých čistých kovoch 10 až 15 %, zatiaľ čo pri dynamickom pôsobení sily sa zvyšuje na 20 až 25 %.
+
+Významný vplyv na množstvo nahromadenej energie má aj teplota. Napríklad pri olove bola pri 77 K zistená nahromadená energia 2,22 kp·mm/mm³, ale pri 300 K klesla na 0,06 kp·mm/mm³. Podobne veľké rozdiely boli zistené aj pri iných kovoch.
+
+Z vyššie uvedených zistení možno vyvodiť nasledujúce závery:
+
+1. Nahromadená energia, ktorá zvyšuje termodynamický potenciál, rastie so stupňom deformácie. Pri určitom stupni deformácie dosahuje určitú medznú hodnotu, nad ktorú s ďalším zväčšovaním deformácie nerastie.
+
+2. Určitá časť mechanickej energie vynaloženej na deformáciu zostáva absorbovaná v telese ako nahromadená energia nielen počas tvárnenia za studena, ale aj počas tvárnenia za tepla. Podiel tejto energie rastie s rýchlosťou deformácie, ale pri vyšších teplotách sa zmenšuje.
+
+3. Vplyv rýchlosti deformácie na množstvo uloženej energie rastie pri vyššej homologickej teplote.
+
+Zmeny energie tvárneného kovu súvisia s týmito zmenami deformačného odporu:
+
+1. Prirodzený deformačný odpor rastie so stupňom deformácie. Intenzita rastu deformačného odporu však postupne klesá a pri veľkých deformáciách sa blíži k nule. Deformačný odpor dosahuje určitú medznú hodnotu a už sa nezvyšuje.
+
+2. Kov sa spevňuje nielen počas tvárnenia za studena, ale aj počas tvárnenia za tepla. Pomerné spevnenie sa zvyšuje s rýchlosťou deformácie, ale klesá pri vyšších teplotách.
+
 #### Tepelný efekt plastickej deformácie {#sec-4-6-1-1}
+
+Množstvo tepla vznikajúce počas plastickej deformácie závisí od prirodzeného odporu kovu a rýchlosti deformácie. Podľa množstva tepla spotrebovaného na zvýšenie teploty tvárneného kovu možno tvárniace procesy rozdeliť na izotermné, polytropné a adiabatické. Pomerné zvýšenie teploty tvárneného kovu sa nazýva tepelný efekt deformačného procesu:
+
+::: {#rov-4-27}
+$$
+\varepsilon_{\mathrm{t}}=\frac{t-t_{0}}{t_{0}}
+\tag{4.27}
+$$
+:::
+
+kde t je priemerná teplota po deformácii [°C];
+
+$t_0$ – východisková teplota tvárneného kovu [°C].
+
+Tepelný efekt bude väčší, čím väčší podiel vynaloženej energie sa premení na teplo a čím menšie sú tepelné straty.
+
+Tepelný efekt ovplyvňuje aj teplo vznikajúce vonkajším trením medzi tvárneným kovom a nástrojom. Pri veľkom odpore trenia vzniká značne veľké množstvo tepla.
+
+Tepelný efekt je obzvlášť výrazný, keď deformácia nastane v krátkom čase, ako je to pri dynamickom tvárnení. V takom prípade je množstvo tepla odvedeného do okolia malé a väčšia časť sa používa na zvýšenie teploty materiálu.
+
+Za inak rovnakých deformačných podmienok závisí tepelný efekt podľa rovnice [(4.27)](#rov-4-27) aj od počiatočnej teploty tvárneného kovu. Čím vyššia je táto teplota, tým menší je tepelný efekt. Navyše, pri vyšších teplotách je deformačný odpor nižší, a preto sa znižuje aj mechanická energia a jej podiel premenený na teplo.
+
+Teplo vznikajúce počas plastickej deformácie zvyšuje teplotu kovu, čo vedie k zníženému deformačnému odporu, pokiaľ sa neuplatnia iné činitele zvyšujúce deformačný odpor, ako napríklad precipitácia disperzných častíc pri zvýšených teplotách. Ak je zvýšenie teploty významné, môžu nastať aj fázové zmeny. V mnohých prípadoch tvárnenia za studena tepelný efekt zlepšuje plasticitu kovu. Toto je známe napríklad z praxe pri ťahaní drôtu, tyčí a rúrok, kde sa materiál zahrieva na 120 až 200 °C. Toto zahrievanie je dostatočné na zníženie vnútorného napätia a celkové zlepšenie plastických vlastností. Ak sa však pri vyšších teplotách začnú vylučovať disperzné častice, plastické vlastnosti tvárneného kovu sa zhoršujú. Tepelný efekt je rovnako nepriaznivý, keď teplota stúpne tak, že sa začne taviť eutektikum uložené na hraniciach kryštálov. To narušuje súdržnosť medzi jednotlivými zrnami kovu a spôsobuje krehkosť kovu.
+
+Tepelný efekt sa využíva na zlepšenie podmienok tvárnenia v ťažko tvárniteľných zliatinách. Na tento účel sa využívajú vysoké rýchlosti deformácie, ktoré generujú viac tepla a znižujú tepelné straty. Napríklad drôty je možné úspešne ťahať aj z veľmi tvrdých ocelí pri vysokých rýchlostiach. Pri valcovaní pásov za studena je možné dosiahnuť rovnaký priaznivý výsledok pri rýchlostiach valcovania nad 500 m/min. To umožňuje valcovanie s väčšími úbermi hrúbky. Podobné skúsenosti sú známe z ťahania medených rúr pri zvýšení rýchlosti ťahania. Tepelne odolné ocele Cr – Ni, ktoré sa za normálnych podmienok ťažko tvárnia, majú pri vyšších rýchlostiach tvárenia dobré plastické vlastnosti.
 
 #### Energetická účinnosť tvárniacich procesov {#sec-4-6-1-2}
 
+Len časť vynaloženej mechanickej energie sa použije na zmenu tvaru tvárneného telesa, teda na vykonanie samotného tvárniaceho procesu. Teoretickú deformačnú prácu možno určiť na prípade ubíjania valca, keď sa vonkajšie trenie na dotykovej ploche materiálu a nástroja nezohľadňuje.
+
+Problém riešime výpočtom elementárnej deformačnej práce potrebnej na ubitie výšky o nekonečne malú hodnotu –dh ([obr. 94](#obr-94)). Keďže predpokladáme ubíjanie bez vonkajšieho trenia, deformácia bude homogénna a valec bude mať presný valcový tvar aj po ubíjaní.
+
+::: {#obr-94}
+![Obr. 94. Určenie deformačnej práce pri ubíjaní valca](../obrazky/obr94.png)
+:::
+
+Čelná plocha valca pri počiatočnej výške $h_{0}$ je $U_{0}$, konečná výška je $h_{1}$ a čelná plocha je $U_{1}$. V každom okamihu ubíjania má valec výšku h a plochu U. Vychádzajúc zo zákona stálosti objemu, t. j. pri
+
+$$
+V=V_{0}=V_{1}=\mathrm{konst}
+$$
+
+je možné vypočítať výšku h a čelnú plochu U zo vzťahov
+
+$$
+h=\frac{V_{0}}{U} ;\quad U=\frac{V_{0}}{h}
+$$
+
+Elementárna deformačná práca je
+
+$$
+\mathrm{d}A=P\cdot(-\mathrm{d}h)
+$$
+
+kde tlak nástroja P na valec sa rovná súčinu
+
+$$
+P=p\cdot U
+$$
+
+kde p je stredný merný tlak rovný deformačnému odporu, $p = k_{\mathrm{d}}$.
+
+Dosadením týchto vzťahov dostaneme túto rovnicu pre elementárnu deformačnú prácu:
+
+::: {#rov-4-28}
+$$
+\mathrm{d}A=-p\cdot\frac{V_{0}}{h}\cdot\mathrm{d}h
+\tag{4.28}
+$$
+:::
+
+Celková deformačná práca pre medzné rozmery valca je:
+
+::: {#rov-4-29}
+$$
+A=-\operatorname{V}_{0}\cdot\int\limits_{h_{0}}^{h_{1}}p\cdot\frac{\mathrm{d}h}{h}
+\tag{4.29}
+$$
+:::
+
+Na integráciu tejto rovnice potrebujeme vedieť, ako sa veľkosť stredného merného tlaku mení s veľkosťou ubíjania, $p = f(h)$.
+
+Pri tvárnení za tepla možno predpokladať, že stredný merný tlak p je konštantná veličina. Potom získame rovnicu pre deformačnú prácu:
+
+::: {#rov-4-30}
+$$
+A=p\cdot V_{0}\cdot\ln\frac{h_{0}}{h_{1}}
+\tag{4.30}
+$$
+:::
+
+Pri tvárnení za studena je potrebné vyriešiť integrál
+
+::: {#rov-4-31}
+$$
+A=-V_{0}\cdot\int\limits_{h_{0}}^{h_{1}}f(h)\cdot\frac{\mathrm{d}h}{h}
+\tag{4.31}
+$$
+:::
+
+Hodnota integrálov v rovniciach [(4.29)](#rov-4-29) a [(4.31)](#rov-4-31) vyjadruje jednotkovú deformačnú prácu na jednotku objemu:
+
+::: {#rov-4-32}
+$$
+a=-\int\limits_{h_{0}}^{h_{1}}f(h)\cdot\frac{\mathrm{d}h}{h}
+\tag{4.32}
+$$
+:::
+
+Ak poznáme veličinu a, celková deformačná práca je
+
+$$
+A=a\cdot V_{0}
+$$
+
+Jednotkovú deformačnú prácu možno určiť experimentálne alebo výpočtom, ak poznáme funkciu $p = f(h)$. Závisí od stupňa deformácie. Na [obr. 95](#obr-95) sú pre rôzne kovy a rôzne stupne deformácie zobrazené krivky merného tlaku p (plné čiary) a jednotkovej deformačnej práce a (prerušované čiary) v závislosti od logaritmickej deformácie
+
+::: {#obr-95}
+![Obr. 95. Závislosť merného tlaku a jednotkovej pretvárnej práce od stupňa deformácie](../obrazky/obr95.png)
+:::
+
+$$
+\ln \varphi = \ln \frac{h_{0}}{h}
+$$
+
+Pomocou tohto výrazu možno napísať túto rovnicu pre celkovú deformačnú prácu:
+
+::: {#rov-4-31a}
+$$
+A=V_{0}\cdot\int\limits_{\ln\varphi_{0}}^{\ln\varphi_{1}}p\,\mathrm{d}(\ln\varphi)
+\tag{4.31a}
+$$
+:::
+
+a pre jednotkovú deformačnú prácu:
+
+::: {#rov-4-32a}
+$$
+a=\int\limits_{\ln\varphi_{0}}^{\ln\varphi_{1}}p\,\mathrm{d}(\ln\varphi)
+\tag{4.32a}
+$$
+:::
+
+V rovnici [(4.31a)](#rov-4-31a) sa vyskytuje súčin objemu telesa a integrálu elementárnej deformácie. Tento súčin možno nazvať premiestnený objem $V_{d}$. V prípade konštantného merného tlaku možno výraz pre celkovú deformačnú prácu napísať v tomto tvare:
+
+$$
+A=\mathrm{p} \cdot V_{\mathrm{d}}
+$$
+
+V tomto prípade je teoretická deformačná práca súčinom stredného merného tlaku a premiestneného objemu.
+
+V technických výpočtoch môžeme logaritmický výraz pre veľkosť deformácie nahradiť týmto približným výrazom:
+
+$$
+\ln\varphi\doteq2\cdot\frac{U_{1}-U_{0}}{U_{1}+U_{0}}=2\cdot\frac{h_{0}-h_{1}}{h_{0}+h_{1}}
+$$
+
+Jednotkovú deformačnú prácu možno určiť aj grafickou integráciou krivky p ako funkcie stupňa deformácie:
+
+$$
+a=\sum_{1}^{n}p\cdot\Delta\ln\varphi
+$$
+
+Ak poznáme teoretickú deformačnú prácu a skutočne vynaloženú deformačnú prácu $A_{sk}$, môžeme vypočítať koeficient účinnosti tvárnenia (deformácie):
+
+$$
+\eta_{d}=\frac{A}{A_{\mathrm{sk}}}
+$$
+
+Koeficient účinnosti tvárnenia je pri rôznych tvárniacich procesoch rôzny. Rôzne hodnoty má aj pri tvárnení za tepla a za studena. Je dôležitým ukazovateľom energetickej dokonalosti tvárniaceho procesu. Pri valcovaní oceľových pásov za studena a pri ťahaní oceľových rúr, tyčí a drôtov za studena sa pohybuje v rozsahu $\eta_d$ = 40 až 70 %, pri ťahaní za tepla je $\eta_d$ = 20 až 50 % a pri lisovaní tyčí $\eta_d$ = 30 až 60 %.
+
 ### Vplyv plastickej deformácie na štruktúru kovov {#sec-4-6-2}
+
+Zmeny mechanických a fyzikálnych vlastností, ako aj štrukturálne zmeny závisia od teploty tvárnenia. Preto najprv klasifikujeme tvárniace procesy podľa teploty. Teplotu tvárnenia vyjadrujeme pomerne k teplote tavenia kovu $T_t$, určenej v absolútnych stupňoch. Kritériom pre túto klasifikáciu sú predovšetkým mechanické vlastnosti tvárnených kovov. Rozlišujeme:
+
+**a) Tvárniace procesy s úplným spevnením**
+
+Ide o tvárniace procesy od najnižších teplôt až do $0{,}3 \cdot T_{t}$. Až do týchto teplôt si štruktúra zachováva svoj deformovaný vzhľad. Mechanické vlastnosti kovu majú všetky charakteristiky kovu spevneného tvárnením. Je to tvárnenie za studena.
+
+**b) Tvárniace procesy s čiastočným spevnením**
+
+Tieto procesy prebiehajú pri teplotách (0,3 až 0,5) · $T_{t}$. Hornou hranicou zasahujú už do oblasti teplôt rekryštalizácie. Štruktúra má všetky charakteristiky štruktúry deformovanej tvárnením za studena, ale v mechanických vlastnostiach možno už pozorovať určité známky odstránenia následkov spevnenia a celkového výrazného zotavenia tvárneného kovu.
+
+**c) Tvárniace procesy s čiastočným zotavením štruktúry**
+
+Takéto procesy prebiehajú pri teplotách (0,5 až 0,7) · $T_{t}$, teda v teplotnom rozsahu, v ktorom dochádza k rekryštalizácii deformovanej štruktúry a k odstraňovaniu defektov kryštalickej mriežky. Zotavenie prebieha tým rýchlejšie, čím vyššia je teplota tvárnenia. Štruktúra mení svoj vzhľad, vytvára sa rekryštalizovaná štruktúra a mechanické vlastnosti kovu sa výrazne menia. Do značnej miery sa eliminujú príznaky spevnenia a uplatňuje sa veľmi výrazné zotavenie.
+
+**d) Tvárniace procesy s úplným zotavením štruktúry**
+
+Tieto procesy prebiehajú pri teplotách (0,7 až 1,0) · $T_{t}$. Úplne odstraňujú dôsledky tvárnenia. Ide o tvárnenie za tepla. Rekryštalizácia prebieha súčasne s plastickou deformáciou a odstraňuje spevnenie spôsobené plastickou deformáciou.
+
+Kovová štruktúra sa najvýraznejšie mení počas tvárniacich procesov pri tvárnení za studena pri teplotách do $0{,}3 \cdot T_{t}$. Zároveň sú všetky znaky spevnenia veľmi výrazné, či už súvisiace s mechanickými alebo fyzikálnymi vlastnosťami.
+
+Z fyzikálneho hľadiska je plastická deformácia zložitý termodynamický proces, pri ktorom sa uplatňuje aj difúzia. Rýchlosť difúznych procesov závisí od teploty a aj pomerne malý nárast teploty ich výrazne zrýchľuje. Preto má tepelný vplyv tvárniaceho procesu významný vplyv na rýchlosť difúznych procesov. Poruchy v atómovej mriežke kryštálu, ktoré spôsobujú akumuláciu potenciálnej energie, vytvárajú priaznivé podmienky pre postup difúzie.
 
 #### Zmena štruktúry pri tvárnení za studena {#sec-4-6-2-1}
 
+Plastická deformácia kovov ako konglomerátu kryštálových zŕn sa vyznačuje rôznymi stupňami deformácie jednotlivých zŕn, no všetky známky plastickej deformácie monokryštálov zostávajú zachované. Javy medziblokovej deformácie sú obzvlášť významné. Bloky jednotlivých kryštálov sa otáčajú do vhodných smerov podľa smeru vonkajšej sily a deformujú sa translačným sklzom až do rozdrobenia na menšie časti. Dochádza k rozdrobeniu kryštálových zŕn. V dôsledku natáčania blokov, translácie a rozdrobenia sa zrná predlžujú a orientujú v smere výsledného pôsobenia vonkajšej sily. Táto zmena tvaru a orientácie kryštálových zŕn je dobre detekovateľná už pri deformácii 20 až 30 %.
+
+Príklady týchto štrukturálnych zmien sú na [obr. 96](#obr-96), 97 a 98 s mikrosnímkami uhlíkovej ocele pri rôznych stupňoch deformácie. [Obrázok 96](#obr-96) ukazuje mikrosnímku štruktúry po 10 % deformácii. Pri tejto malej deformácii sa zrnitá feriticko-perlitická štruktúra prakticky nelíši od štruktúry netvárneného materiálu. Ale už pri 30 % deformácii podľa [obr. 97](#obr-97) je orientácia zŕn v smere vonkajšej sily jasne viditeľná. Ešte zreteľnejšia je na [obr. 98](#obr-98), ktorý ukazuje vzorku po 70 % deformácii. Pôvodne zrnitá štruktúra tu má už vláknitý vzhľad.
+
+::: {#obr-96}
+![Obr. 96. Mikrosnímka feriticko-perlitickej štruktúry po 10 % deformácii (250×)](../obrazky/obr96.png)
+:::
+
+::: {#obr-97}
+![Obr. 97. Mikrosnímka feriticko-perlitickej štruktúry po 30 % deformácii (250×)](../obrazky/obr97.png)
+:::
+
+::: {#obr-98}
+![Obr. 98. Mikrosnímka feriticko-perlitickej štruktúry po 70 % deformácii (250×)](../obrazky/obr98.png)
+:::
+
+Pri deformácii polykryštálu je deformácia jednotlivých zŕn ovplyvnená susednými zrnami. Jedno zrno obklopené inými zrnami sa nemôže deformovať skôr, kým napätia vyvolané vonkajšou silou nespôsobia trvalú deformáciu všetkých zŕn. To znamená, že rozsah rozdrobenia zŕn, nazývaný stupeň rozdrobenia, bude závisieť od deformácie kovu ako celku, nielen od veľkosti napätia.
+
+Okrem toho majú významný vplyv obaly zŕn. Tieto obaly majú vysokú pevnosť až do značne vysokých teplôt. Pri tvárnení za studena sa porušenie celistvosti obalov zŕn zisťuje iba pri veľmi veľkých deformáciách. Pri bežných stupňoch deformácie zostávajú obaly zŕn neporušené.
+
+Opísané procesy, rozdrobenie a predĺženie zŕn, orientácia v smere vonkajšej sily, vznik plastickej deformácie vo všetkých zrnách a pôsobenie obalov zŕn, spôsobujú, že pri tvárnení za studena vzniká vláknitý vzhľad štruktúry. Príkladom je štruktúra na [obr. 98](#obr-98).
+
+Pri tvárnení sa deformujú aj inklúzie v štruktúre kovu. Ak sú dostatočne tvárne, predĺžia sa ako zrná kovu. Ak sú krehké, rozdrvia sa a ich častice sa tiež usporiadajú v smere hlavnej deformácie. Inklúzie tak v kove tvárnenom za studena nadobúdajú charakteristický vláknitý vzhľad alebo riadkovitý tvar.
+
+Všetky opísané javy a procesy vedú k tomu, že za studena tvárnený kov má veľmi výraznú textúru. Textúra sa stáva výraznejšou s väčším stupňom deformácie.
+
+Štrukturálna textúra vzniká deformáciou zŕn kovu, ako aj nekovových nečistôt. Je charakteristickým znakom štrukturálnych zmien nielen pri tvárnení za studena, ale aj pri tvárnení za tepla. Podľa vzhľadu sa označuje ako vláknitosť alebo riadkovitosť. Typický príklad vláknitej štruktúry vznikajúcej pri kovaní za tepla je na [obr. 99](#obr-99). Obrázok veľmi jasne ukazuje priebeh kovacích vlákien, z ktorého možno rozpoznať veľmi výraznú nerovnomernosť deformácie.
+
+Kryštalografická textúra sa objavuje v jednotlivých kryštáloch, a preto ju možno zistiť pri tvárnení za studena. Pri tvárnení za tepla sa ruší rekryštalizáciou. Vyznačuje sa tým, že jednotlivé úlomky kryštálov sú orientované v smere hlavnej deformácie. Príkladom takto deformovaných zŕn sú mikrosnímky na [obr. 97](#obr-97) a 98.
+
+::: {#obr-99}
+![Obr. 99. Vláknitá štruktúra výkovku](../obrazky/obr99.png)
+:::
+
+Textúra za studena tvárneného kovu vedie k anizotropii mechanických vlastností. To je obzvlášť zrejmé pri vrubovej húževnatosti. Mechanické vlastnosti naprieč vláknami sú horšie ako v smere vlákien. Podobné rozdiely možno nájsť aj vo fyzikálnych vlastnostiach.
+
 #### Zmena štruktúry pri tvárnení za tepla {#sec-4-6-2-2}
+
+Aj pri tvárnení za tepla, teda pri teplotách nad $0{,}7 \cdot T_{t}$, sa kryštály deformujú ako pri tvárnení za studena, ale súčasne dochádza k rekryštalizácii a zotaveniu štruktúry. Preto má kov po tvárnení zrnitú štruktúru. Rekryštalizujú však iba zrná kovu, zatiaľ čo nekovové inklúzie, rozdrvené tvárnením, sa už nemenia a zachovávajú si svoje riadkovité usporiadanie.
+
+Štruktúra tvárneného kovu môže byť jemnozrnná alebo hrubozrnná v závislosti od podmienok tvárnenia. Rekryštalizovaná štruktúra zhrubne za kritických podmienok tvárnenia, t. j. v oceliach pri deformácii 5 až 10, prípadne 12 %. Pri vysokých stupňoch deformácie má kov po rekryštalizácii jemnozrnnú štruktúru.
+
+Ak kov obsahuje väčší počet nekovových inklúzií, ktoré majú po tvárnení riadkovité usporiadanie, vykazuje štruktúra výkovku alebo vývalku určitú riadkovitosť. Nazýva sa to textúra za tepla tvárnených kovov. Táto textúra ovplyvňuje mechanické vlastnosti, zhoršuje hodnoty pevnosti a znižuje ťažnosť v smere kolmom na riadky inklúzií.
+
+Rekryštalizácia môže produkovať zrná rôznych veľkostí. Z hľadiska mechanických vlastností je heterogénna štruktúra so zrnami rôznych veľkostí veľmi nevýhodná. Štrukturálna nehomogenita znižuje tvárniteľnosť kovu. Pomerný podiel povrchovej energie kryštálu na jednotku objemu je menší vo veľkých kryštáloch ako v malých. Kryštály nie sú v energetickej rovnováhe. Väčší kryštál s nižšou pomernou energiou sa snaží „absorbovať“ menší kryštál, aby sa energetická nerovnováha vyrovnala. V dôsledku toho veľké kryštály naďalej rastú na úkor malých kryštálov. Tento rast kryštálov prebieha samodifúziou a závisí od teploty a času.
 
 #### Zotavenie a rekryštalizácia {#sec-4-6-2-3}
 
+Dôležitým javom, ktorý sprevádza alebo nasleduje procesy tvárnenia, je zotavenie štruktúry deformovanej tvárnením. To súvisí so zlepšením mechanických a plastických vlastností.
+
+**Zotavenie**
+
+Počas tvárnenia za studena vznikajú defekty v kryštalografickej štruktúre zŕn. Tieto defekty spôsobujú termodynamický nerovnovážny stav. Atómy sa snažia zaujať rovnovážnu polohu a deformovaný kov smeruje do stavu minimálnej potenciálnej energie. Tieto procesy prebiehajú vo vnútri kryštalickej mriežky, pričom tvar a rozmery zŕn sa nemenia. Avšak vnútorné mikroskopické a makroskopické napätia sa odstraňujú, čím sa zlepšujú fyzikálne a čiastočne aj plastické vlastnosti kovu. Pevnosť a medza klzu klesajú, ťažnosť sa zvyšuje. Plastické vlastnosti sa zlepšujú a kov je možné znova tvárniť. Účinky spevnenia sú odstránené difúznymi procesmi, ktoré sa zrýchľujú so zvýšenou teplotou.
+
+Napríklad pri 200 °C môže nízkouhlíková oceľ vykazovať nárast ťažnosti približne o 20 až 30 % v porovnaní so základnými hodnotami po tvárnení za studena.
+
+Zotavenie prebieha aj pri normálnej teplote, ale tento proces trvá veľmi dlho. Napríklad pri za studena ťahaných medených drôtoch sa vypočítalo, že úplné zotavenie pri normálnej teplote nastane za 100 000 rokov. Ohrevom na 315 °C sa dosiahne za 1 minútu rovnaké zotavenie ako pri normálnej teplote za 100 rokov.
+
+Zotavenie sa dá využiť aj inými spôsobmi. Napríklad, ak sa oceľové drôty alebo oceľové rúry ťahajú pri teplote 150 až 250 °C, zotavenie nastáva okamžite počas ťahania. Zároveň sa znižuje deformačný odpor. Táto metóda ťahania umožňuje väčší úber prierezu.
+
+Ešte účinnejším spôsobom uvoľnenia napätí v za studena tvárnených kovoch je žíhanie na odstránenie vnútorných napätí. Pre ocele je to žíhanie pri 400 až 500 °C.
+
+**Rekryštalizácia**
+
+Na rozdiel od zotavenia, kde sa odstraňujú iba poruchy v atómovej mriežke spôsobené tvárnením za studena, rekryštalizácia vytvára novú štruktúru rovnakej fázy. Táto nová štruktúra nemá vnútorné napätia ani známky spevnenia. Nové kryštály majú odlišný tvar a inú orientáciu ako pôvodné kryštály. Tieto nové kryštály rastú postupne počas určitého času zo zárodkov na miestach s najvyššou koncentráciou energie. Na začatie rastu kryštálov zo zárodku je potrebné určité množstvo energie. Potrebný energetický stav vyvolá plastická deformácia kovu.
+
+::: {#obr-100}
+![Obr. 100. Závislosť teploty začiatku rekryštalizácie od stupňa deformácie](../obrazky/obr100.png)
+:::
+
+::: {#obr-101}
+![Obr. 101. Závislosť veľkosti zŕn od stupňa deformácie](../obrazky/obr101.png)
+:::
+
+Minimálna plastická deformácia potrebná na vyvolanie rekryštalizácie sa vypočíta z prierezových plôch tvárneného telesa a závisí od typu kovu a atómovej mriežky. Pre meď a železo $\alpha$ je táto deformácia 3 %, pre hliník 4 až 5 % a pre kov so šesťuholníkovou mriežkou je menšia ako pri kovoch s kubickou mriežkou. Ak deformácia nedosiahne túto minimálnu veľkosť, rekryštalizácia nenastane.
+
+Teplota rekryštalizácie závisí od stupňa deformácie. Čím väčšia je deformácia za studena pred rekryštalizáciou, tým nižšia je teplota na začiatku rekryštalizácie. Názorne to vidno na krivkách pre Al, Cu a Sn na [obr. 100](#obr-100). Priebeh kriviek ukazuje, že teplota začiatku rekryštalizácie rýchlo klesá so zvyšujúcou sa deformáciou a stabilizuje sa na určitej konštantnej minimálnej hodnote. Táto minimálna rekryštalizačná teplota sa pre väčšinu kovov rovná štyrom desatinám teploty tavenia, meranej v absolútnych stupňoch.
+
+::: {#obr-102}
+![Obr. 102. Rekryštalizačný diagram](../obrazky/obr102.png)
+:::
+
+::: {#tab-7}
+| Kov | Minimálna rekryštalizačná teplota [°C] | Teplota tavenia [°C] | Kov | Minimálna rekryštalizačná teplota [°C] | Teplota tavenia [°C] |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| Cín | pod normálnou tepl. | 232 | Zlato | 200 | 1 063 |
+| Kadmium | nad normálnou tepl. | 321 | Železo | 400–450 | 1 530 |
+| Olovo | pod 0 | 327 | Platina | 450 | 1 771 |
+| Zinok | 20–100 | 419,5 | Nikel | 600 | 1 452 |
+| Meď | 100–200 | 1 083 | Molybdén | 900 | 2 500 |
+| Horčík | 100–150 | 650 | Tantal | 1 000 | 3 030 |
+| Hliník | 150–250 | 658 | Volfrám | 1 150 | 3 370 |
+| Striebro | 200 | 960,5 |  |  |  |
+
+: Tabuľka 7. Teploty tavenia a minimálne teploty rekryštalizácie kovov
+:::
+
+Pri určovaní tejto minimálnej teploty rekryštalizácie nemožno prehliadnuť vplyv času. Za minimálnu teplotu sa považuje teplota, pri ktorej prebehne úplná rekryštalizácia do jednej hodiny. Mnohonásobné predĺženie času rekryštalizácie, napríklad na týždeň alebo rok, vedie k zníženiu minimálnej teploty rekryštalizácie. Minimálne teploty rekryštalizácie chemicky čistých kovov sú uvedené v [tabuľke 7](#tab-7).
+
+Štruktúra pri rekryštalizácii zhrubne za kritických podmienok tvárnenia, v rozmedzí stupňa deformácie 5 až 10 %. Kov môže byť pritom najprv tvárnený a potom zohrievaný, alebo môže byť tvárnený s kritickým stupňom deformácie pri teplote rekryštalizácie. Pri malých deformáciách je rast zŕn veľmi prudký, pri väčších deformáciách je zrno oveľa menšie. Experimentálne sa zistilo, že štruktúra pri rekryštalizácii zhrubne nielen po kritickom tvárnení, ale aj pri príliš veľkých stupňoch deformácie nad 95 %. Závislosť veľkosti zrna od stupňa deformácie je znázornená na [obr. 101](#obr-101).
+
+Štúdium závislosti veľkosti zŕn od stupňa deformácie a teploty má veľký význam pre technickú prax. Je tiež súčasťou štúdia technologickej tvárniteľnosti kovov. Zistené závislosti sa zostavujú do priestorových rekryštalizačných diagramov ([obr. 102](#obr-102)).
+
+::: {#obr-103}
+![Obr. 103. Závislosť veľkosti zŕn pri rekryštalizácii od teploty](../obrazky/obr103.png)
+:::
+
+Rekryštalizačné diagramy ukazujú, že veľkosť zŕn závisí od teploty pri rovnakom stupni deformácie. Pre oceľ je táto závislosť schematicky znázornená na [obr. 103](#obr-103). Podľa tohto diagramu možno na dokončenie procesov tvárnenia za tepla odporučiť teplotu okolo 900 °C, keď sa vytvorí jemnozrnná štruktúra. Pri vyšších teplotách dovalcovania alebo dokovania vzniká hrubozrnná štruktúra.
+
 ## Spevnenie kovov pri tvárnení za studena {#sec-4-7}
+
+Počas tvárnenia za studena, t. j. pri teplotách do $0{,}3 \cdot T_{t}$, sa mechanické a fyzikálne vlastnosti kovov výrazne menia, čo súvisí so štrukturálnymi zmenami. Zvyšuje sa pevnosť a medza klzu, mení sa ťažnosť a kontrakcia, zhoršuje sa tepelná a elektrická vodivosť, menia sa magnetické vlastnosti a plasticita sa zhoršuje. Všetky tieto zmeny sa spoločne označujú ako „spevnenie pri tvárnení za studena“, keďže najvýznamnejším prejavom tejto zmeny je zvýšenie pevnostných vlastností.
 
 ### Všeobecné znaky spevnenia kovov pri tvárnení za studena {#sec-4-7-1}
 
+Pri plastických deformáciách prebiehajúcich v teplotnom rozsahu s úplným spevnením sa zvyšuje pevnosť a medza klzu (medza prieťažnosti), zatiaľ čo ťažnosť a kontrakcia klesajú. Tieto zmeny sú schematicky znázornené v závislosti od stupňa deformácie na [obr. 104](#obr-104). Medza klzu sa zvyšuje viac ako medza pevnosti a tiež sa približuje pevnosti pri vyšších úrovniach deformácie. Ťažnosť prudko klesá aj pri malých úrovniach deformácie a klesá len postupne pri veľkých deformáciách.
+
+Jasným príkladom zmien vo vlastnostiach za studena tvárnených kovov sú údaje, ktoré uvádza GOERENS pre mäkký oceľový drôt s obsahom uhlíka 0,07 %, ťahaný za studena s úberom prierezu 96,5 %. V porovnaní so základnou hodnotou boli zistené nasledujúce pomerné zmeny vlastností:
+
+| Vlastnosť | Pomerná zmena |
+|:---|:---:|
+| medza pružnosti | +125 % |
+| medza úmernosti | +246 % |
+| medza klzu | +282 % |
+| medza pevnosti | +150 % |
+| ťažnosť | –87 % |
+| zúženie | –83 % |
+| tvrdosť (Brinell) | +192 % |
+| tvrdosť (Shore) | +164 % |
+| merná hmotnosť | –1 % |
+| merný elektrický odpor | +0,92 % |
+| koercitívna sila | +323 % |
+| hysterézia | +222 % |
+| rozpustnosť v zriedenej $H_{2}SO_{4}$ | +503 % |
+
+Intenzita spevnenia, teda intenzita zmien mechanických a fyzikálnych vlastností, je najväčšia pri malých stupňoch deformácie. So zvyšujúcim sa stupňom deformácie sa intenzita spevnenia zmenšuje. Napríklad pri uhlíkových oceliach s počiatočnou pevnosťou 40 kp/mm², medzou klzu 27 kp/mm² a ťažnosťou $\delta_{10} = 28\%$, boli experimentálne stanovené nasledujúce mechanické vlastnosti:
+
+::: {#obr-104}
+![Obr. 104. Závislosť mechanických hodnôt od stupňa deformácie za studena: $\sigma_P$ – pevnosť, $\sigma_K$ – medza klzu, $\delta$ – ťažnosť](../obrazky/obr104.png)
+:::
+
+| Stupeň deformácie [%] | Pevnosť [kp/mm $^{{2}}$] | Medza klzu [kp/mm $^{{2}}$] | Ťažnosť [%] |
+|:---|:---:|:---:|:---:|
+| – | 40 | 27 | 28 |
+| 4,8 | 48 | 42 | 10 |
+| 16,7 | 52 | 50 | 4 |
+| 33,3 | 60 | 58 | 3,5 |
+| 50 | 65 | 64 | 3 |
+| 66,6 | 72 | 70 | 2 |
+| 83,4 | 76 | 75 | 1,5 |
+| 90,9 | 90 | 89 | 1 |
+
+Hodnoty pomerných zmien týchto mechanických vlastností v závislosti od stupňa deformácie sú znázornené na diagrame na [obr. 105](#obr-105). Podobné závislosti boli zistené aj v iných kovoch.
+
+Zmeny mechanických vlastností a súvisiace zmeny plasticity v závislosti od stupňa deformácie majú pri rôznych kovoch odlišný priebeh. Ale aj pri tých istých kovoch sa tieto vlastnosti menia so stupňom deformácie odlišne v závislosti od štruktúry kovu. Na základe výsledkov skúšok a skúseností z prevádzkovej praxe sa dospelo k týmto všeobecným zisteniam:
+
+a) polykryštalické kovy sa spevňujú intenzívnejšie ako monokryštály;
+
+b) jemnozrnné kovy sa spevňujú intenzívnejšie ako hrubozrnné;
+
+c) tuhé roztoky sa spevňujú viac ako chemicky čisté kovy.
+
+Spevnenie je veľmi dôležité pre technologické tvárniace procesy. Po dosiahnutí určitého stupňa deformácie je spevnenie také veľké a plasticita tak nízka, že kov stráca schopnosť ďalšieho tvárnenia a musí sa žíhať. Inokedy je spevnenie predpokladom tvárniaceho procesu. Napríklad ťahanie v prievlaku alebo hlboké ťahanie by nebolo možné, ak by sa pevnosť materiálu nezvýšila. Materiál by sa roztrhal. Spevnenie je obzvlášť výhodné pri hlbokom ťahaní. Táto metóda sa najlepšie hodí pre kovy, ktoré sa veľmi dobre spevňujú, napríklad mosadz.
+
+Okrem mechanických vlastností kovu mení tvárnenie za studena aj jeho fyzikálne a chemické vlastnosti.
+
+Elektrický odpor rastie so stupňom deformácie, ale zväčšuje sa najmä pri malých deformáciách a menej pri veľkých deformáciách. To súvisí s poruchami v atómovej mriežke a s vplyvom interkryštalickej hmoty. Veľkosť zmeny elektrickej vodivosti, teda odporu, sa líši medzi rôznymi kovmi. Napríklad v platine a hliníku je zmena elektrickej vodivosti relatívne malá. Naopak, u volfrámu elektrická vodivosť klesá veľmi výrazne, o 30 až 50 %. To sa vysvetľuje účinkom oxidovanej medzikryštalickej hmoty. V medi, ktorá je najdôležitejším elektrickým materiálom, sa elektrická vodivosť pri tvárnení za studena zhoršuje len mierne, približne 2 až 3 %.
+
+::: {#obr-105}
+![Obr. 105. Závislosť pomerných zmien mechanických hodnôt uhlíkovej ocele od stupňa deformácie](../obrazky/obr105.png)
+:::
+
+Zhoršenie elektrickej vodivosti možno vysvetliť tým, že akékoľvek poruchy v atómovej mriežke, vrátane tých spôsobených tvárnením za studena, spôsobujú rozptyl elektrónových vĺn. Elektrická vodivosť sa zlepšuje, ak sa po tvárnení za studena štruktúra kovu zotaví a zrná sú dostatočne veľké. Toto sa využíva pri tepelnom spracovaní dynamových a transformátorových plechov a pásov. Osobitný význam sa prikladá tzv. orientovanej štruktúre, teda štruktúre s veľkými kryštálmi orientovanými jedným smerom.
+
+Magnetické vlastnosti kovu závisia od toho, ako môže byť magnetické pole rozložené v kryštalografickej štruktúre kovu. Ak sa táto kryštalografická štruktúra poruší tvárnením, naruší sa aj rozloženie magnetického poľa. Magnetické vlastnosti sa zhoršujú. Permeabilita kovu klesá so stupňom deformácie. Pokles je obzvlášť výrazný pri malých deformáciách. Koercitívna sila sa zväčšuje. Zmena magnetických vlastností je väčšia pri mäkkých uhlíkových oceliach ako pri tvrdých oceliach.
+
+Magnetické vlastnosti kovov však môžu byť ovplyvnené aj veľkosťou a priestorovým usporiadaním kryštálov. Využíva sa to pri valcovaní elektrotechnických kremíkových ocelí na plechy na stavbu rotujúcich strojov a transformátorov. Správne vedený proces valcovania a žíhania spôsobuje usmernenie jednotlivých zŕn a hrany elementárnych kociek kryštálovej mriežky sú orientované v smere valcovania s orientáciou <1 0 0>. Takto orientované kryštály sú rovnobežné s magnetickým poľom a ľahko sa magnetizujú. Kryštály orientované <1 1 0> v priečnom smere valcovania majú zhoršené magnetické vlastnosti, pretože majú horšiu magnetickú priepustnosť. Ešte horšie magnetické vlastnosti majú kryštály orientované v smere priestorových uhlopriečok <1 1 1>. Orientované štruktúry majú takmer rovnako dobré vlastnosti ako monokryštály.
+
+Merná hmotnosť kovov sa mení pri tvárnení za studena v závislosti od toho, či mal kov liacu alebo tvárnenú štruktúru. Pri kovoch so základnou tvárnenou štruktúrou, ktoré boli dobre žíhané pred tvárnením za studena, sa merná hmotnosť znižuje pri dostatočne veľkých plastických deformáciách. Tento efekt sa však prejavuje iba pri veľkých stupňoch tvárnenia a zmena mernej hmotnosti je malá, približne 0,2 %. To možno vysvetliť početnými mikroskopickými defektmi jednotlivých zŕn.
+
+Okrem iných fyzikálnych vlastností tvárnenie za studena zhoršuje tepelnú vodivosť. To je plne v súlade so zhoršovaním elektrickej vodivosti. Čo sa týka odolnosti kovu voči korozívnym vplyvom prostredia, experimentálne sa zistilo, že klesá, keď je kov spevnený tvárnením za studena.
+
 ### Krivky spevnenia {#sec-4-7-2}
+
+Závislosť zmien mechanických vlastností od stupňa deformácie za studena možno dobre študovať pomocou ťahovej skúšky, ktorá je v podstate diagramom závislosti deformačného odporu od veľkosti elastickej a plastickej deformácie. Keďže deformačný odpor v tejto skúške závisí od postupného spevnenia skúšobnej tyče, tento diagram tiež ukazuje závislosť spevnenia od deformácie. Skúška v ťahu umožňuje skúmať spevnenie materiálu pri rôznych stupňoch deformácie pod stavom napätosti neovplyvneným vonkajším trením.
 
 #### Diagramy skutočných napätí {#sec-4-7-2-1}
 
+Skutočné pomery napätí počas ťahovej skúšky sú vyjadrené diagramami „skutočné napätie – pomerné predĺženie“. V týchto diagramoch sa napätie neprevádza na počiatočný, ale na okamžitý prierez skúšobnej tyče. Vo všeobecných prípadoch tvárnenia je potrebné uvažovať trojosový stav napätosti a priestorovú deformáciu. Potom diagram „intenzita napätia – intenzita deformácie“ ilustruje závislosť skutočných napätí od deformácie.
+
+Keďže diagramy skutočných napätí alebo intenzít napätia znázorňujú aj deformačný odpor materiálu spevňovaného pri ťahovej skúške, sú príslušné diagramy zároveň krivkami spevnenia. Pre úplnosť treba poznamenať, že pri krútiacich skúškach, ktoré sa často používajú na skúmanie technologickej tvárniteľnosti kovov, sú krivkami spevnenia diagramy „šmykové napätie – pomerná šmyková deformácia“. Dajú sa odvodiť z diagramu závislosti krútiaceho momentu od uhla skrútenia.
+
+Sledujme zmenu veľkosti zaťaženia skúšobnej tyče pri ťahovej skúške v závislosti od jej predĺženia v prípade, že sa zaťaženie počas skúšky preruší a potom sa v ňom znova pokračuje. Keďže skúšobná tyč bola trvalo predĺžená, je ďalšia deformácia prípadom tvárnenia kovu spevneného za studena. Takýto postup zaťaženia materiálu možno sledovať na diagrame na [obr. 106](#obr-106).
+
+Skúšobná tyč má počiatočný prierez $U_{0}$ a dĺžku $l_{0}$. Pri prvom zaťažení nad medzou klzu v bode S prerušíme zaťaženie v bode A, keď sa tyč trvalo predĺžila. Ak je zaťaženie v tomto bode prerušené, pružné deformácie zmiznú, zostanú iba trvalé deformácie a skúšobná tyč bude mať dĺžku $(l_{0} + l')$. Zároveň sa jej prierez zmenil na $U' < U_{0}$. Keďže platí zákon stálosti objemu,
+
+::: {#rov-4-33}
+$$
+U^{\prime}=U_{0}\cdot\frac{l_{0}}{l_{0}+l^{\prime}}
+\tag{4.33}
+$$
+:::
+
+::: {#obr-106}
+![Obr. 106. Schéma ťahovej skúšky pri preťažení](../obrazky/obr106.png)
+:::
+
+Okamžitý prierez tyče U' je menší ako pôvodný prierez $U_{0}$ a je to počiatočný prierez pre druhé zaťaženie od počiatočného bodu O'. Pri opätovnom zaťažení sa tyč, teraz spevnená tvárnením za studena, najprv elasticky deformuje a až keď zaťaženie dosiahne hodnotu zodpovedajúcu bodu S', bude pokračovať trvalé predlžovanie. Toto ďalšie zaťaženie bude prebiehať po čiare S'B pôvodnej neprerušovanej ťahovej skúšky. Prerušenie ťahovej skúšky a opätovné zaťaženie nezmenili priebeh zaťaženia v závislosti od predĺženia.
+
+Avšak pevnosť $\sigma_{p}$, zodpovedajúca bodu B na diagrame, bude pri prerušení ťahovej skúšky väčšia, pretože sa vypočíta z menšieho prierezu U':
+
+$$
+\sigma_{\mathrm{P}}^{\prime}=\sigma_{\mathrm{P}}\cdot\frac{l_{0}+l^{\prime}}{l_{0}}
+$$
+
+Pomerné predĺženie, vypočítané z celkového predĺženia $l_{z}$ tyče, je pri neprerušenej skúške
+
+$$
+\delta=\frac{l_{\mathrm{z}}}{l_{0}}\cdot100\ \%
+$$
+
+Ak považujeme druhé zaťaženie za samostatnú skúšku, je pomerné predĺženie
+
+$$
+\delta'=\frac{l_{\mathrm{z}}-l'}{l_{0}+l'}\cdot100\ \%
+$$
+
+menšie ako pôvodné predĺženie $\delta$.
+
+Medza klzu sa vypočíta zo zaťaženia zodpovedajúceho bodu S'. Toto zaťaženie je väčšie ako zaťaženie v bode S. Keďže aj prierez U', na ktorý sa vzťahuje zaťaženie v bode S', je menší ako východiskový prierez $U_{0}$, bude skutočná medza klzu v bode S' výrazne vyššia ako pôvodná medza klzu v bode S.
+
+Priebeh spevnenia možno sledovať na diagramoch skutočných napätí $\sigma'$, zobrazených ako funkcia pomernej deformácie. Za pomernú deformáciu možno zvoliť buď pomerné predĺženie skúšobnej tyče, alebo pomernú zmenu jej prierezu.
+
+::: {#obr-107}
+![Obr. 107. Diagram skutočných napätí viacerých ocelí a medi: 1 – uhlíková oceľ s 0,1 % C, 2 – 0,2 % C, 3 – 0,3 % C, 4 – 0,4 % C, 5 – 0,5 % C, 6 – meď](../obrazky/obr107.png)
+:::
+
+::: {#obr-108}
+![Obr. 108. Diagram skutočných napätí](../obrazky/obr108.png)
+:::
+
+[Obrázok 107](#obr-107) ukazuje diagram skutočných napätí pre niekoľko typov uhlíkových ocelí (krivky 1 až 5) a pre meď (krivka 6). Skutočné krivky napätia $\sigma'$ sú v diagrame zobrazené ako funkcia zúženia prierezu q skúšobnej tyče. Významnou črtou týchto diagramov je, že skutočné napätie vo všetkých prípadoch veľmi rýchlo rastie s mierou deformácie. Táto závislosť je znázornená časťami kriviek až po bod B, ktorý v bežnom ťahovom skúšobnom diagrame zodpovedá medzi pevnosti. Potom sa až do značne veľkého stupňa deformácie skutočné deformačné napätie lineárne mení a až na konci ťahovej skúšky, krátko pred prasknutím skúšobnej tyče, skutočné napätie rastie rýchlejšie ako sa deformácia zvyšuje. Preto sa krivky odkláňajú nahor zo svojho pôvodného smeru. Táto odchýlka kriviek od priameho smeru je spôsobená zložitými pomermi trojosového stavu napätosti vo výrazne zúženom priereze skúšobnej tyče.
+
+Ak nakreslíme diagram skutočných napätí aj pre segment elastických deformácií, diagram bude mať tvar zobrazený na [obr. 108](#obr-108). Bod S v tomto diagrame označuje moment, keď bola dosiahnutá medza klzu, bod B zodpovedá medzi pevnosti a bod Z označuje moment, keď sa skúšobná tyč zlomila. Tieto body rozdeľujú celý rozsah diagramu až do zúženia q = 1, teda 100 %, na štyri úseky.
+
+**I. úsek**
+
+V kove sa pri pomerne nízkych napätiach plasticky deformujú len niektoré zrná. Na konci úseku sa dosahujú určité malé plastické deformácie v rozsahu určenom medzou klzu. Inak však tento úsek vyjadruje hlavne závislosť medzi elastickými deformáciami a im zodpovedajúcimi skutočnými napätiami. Pre túto závislosť platí Hookov zákon, a preto má časť OS diagramu lineárny priebeh.
+
+Intenzita spevnenia sa vyjadruje tangensom uhla $\beta$:
+
+$$
+i_{\mathrm{I}}=\operatorname{tg}\beta=\frac{\sigma_{\mathrm{K}}^{\prime}}{q_{\mathrm{K}}}
+$$
+
+Strmý priebeh čiary OS ukazuje vysokú intenzitu spevnenia v tomto úseku. Z celkovej deformácie skúšobnej tyče prevažujú elastické deformácie, zatiaľ čo plastické deformácie sú len malé.
+
+**II. úsek**
+
+Táto časť je na diagrame ohraničená bodmi S a B a vyznačuje sa značným spevnením v oblasti homogénnych deformácií skúšobnej tyče po prekročení medze klzu. Je to skúšobná fáza, keď je deformácia rovnomerne rozložená pozdĺž celej dĺžky skúšobnej tyče. Úsek II končí v momente, keď dochádza k lokálnemu zúženiu tyče a začína sa tvoriť známy „krk“. Tento moment zodpovedá bodu B, ktorého napätie vzhľadom na počiatočný prierez je medzou pevnosti materiálu.
+
+Okamžitú intenzitu spevnenia v tejto časti diagramu možno vyjadriť smernicou dotyčnice v ľubovoľnom bode krivky $\overline{SB}$:
+
+$$
+i=\frac{\mathrm{d}\sigma^{\prime}}{\mathrm{d}q}
+$$
+
+Veľkosť tejto intenzity sa mení. V bode S je najvyššia hodnota rovná tg $\beta$, v bode B najnižšia hodnota rovná tg $\alpha$. Strednú intenzitu spevnenia v tejto časti krivky možno vyjadriť výrazom:
+
+$$
+i_{\mathrm{II}}=\frac{\sigma_{\mathrm{P}}^{\prime}-\sigma_{\mathrm{K}}^{\prime}}{q_{\mathrm{P}}-q_{\mathrm{K}}}
+$$
+
+V tejto rovnici je $\sigma_{P}^{\prime}$ skutočné napätie na medzi pevnosti, $\sigma_{K}^{\prime}$ skutočná medza klzu, $q_{P}$ a $q_{K}$ sú zodpovedajúce zúženia.
+
+Kovová štruktúra v tomto úseku je stále zrnitá. Ale na konci úseku sa zrná orientujú v smere najvyššieho napätia. Začína sa tvoriť textúra spôsobená tvárnením za studena.
+
+**III. úsek**
+
+Na diagrame je tento úsek charakterizovaný lineárnym vzťahom medzi skutočným napätím a deformáciou, ak zanedbáme zvýšenie napätia tesne pred momentom zlomenia tyče. Intenzita spevnenia má konštantnú veľkosť danú tangensom uhla $\alpha$:
+
+$$
+i_{\mathrm{III}}=\operatorname{tg}\alpha=\frac{\sigma_{\mathrm{z}}^{\prime}-\sigma_{\mathrm{P}}^{\prime}}{q_{\mathrm{z}}-q_{\mathrm{P}}}
+$$
+
+V tomto vzťahu je $\sigma_{z}^{\prime}$ skutočné napätie v momente prasknutia tyče a $q_{z}$ zodpovedajúce zúženie.
+
+Táto časť sa vyznačuje výraznou orientáciou zŕn natiahnutých v smere najväčšieho napätia, čo vedie k výraznej textúre. To vedie k vyrovnaniu deformácií medzi jednotlivými časťami tvárneného objemu. To tiež vyrovnáva vnútorné napätia a znižuje intenzitu spevnenia.
+
+**IV. úsek**
+
+Pri väčšine kovov a zliatin sa tento úsek nemôže vyvinúť, pretože skúšobná tyč praskne v bode Z. Lomová plocha má znaky plastického aj krehkého lomu. Kovy s vysokou plasticitou však môžu byť pri ťahovej skúške zaťažené až do dosiahnutia 100 % kontrakcie (q = 1). Potom diagram nemusí mať lineárny priebeh, ako naznačuje prerušované predĺženie priamky $\overline{BZ}$, ale zakrivený priebeh. Krivka môže stúpať aj klesať. Sklon krivky sa môže meniť tak, že jej koniec je vodorovný, rovnobežný s osou q.
+
+Štruktúra kovu je výrazne vláknitá a jej vzhľad sa ďalej nemení. Takáto stabilná textúra sa objavuje pri úrovniach deformácie $q = 0{,}5$ až 0,8.
+
+V mnohých prípadoch sa tento úsek vyznačuje ďalším zvyšovaním intenzity spevnenia, v iných prípadoch intenzita spevnenia klesá na nulu. Ďalšie spevnenie kovu už nenastáva. Preto sa hovorí aj o medzi spevnenia. Medzná deformácia, pri ktorej sa kov už nespevňuje, je zvyčajne q = 0,5 až 0,6.
+
+Pri rozbore kriviek spevnenia kreslíme zodpovedajúcu krivku v úseku IV ako predĺženie priamky v úseku III až do hodnoty $q = 1$, teda až do 100% zúženia, aj keď sa skúsená tyč predtým zlomila. To nám umožňuje posúdiť, ako sa kov správa pri značne veľkých plastických deformáciách.
+
 #### Intenzita spevnenia kovov tvárnených za studena {#sec-4-7-2-2}
 
+Ak nakreslíme krivku spevnenia toho istého materiálu v žíhanom stave a v spevnenom stave po tvárnení za studena, dostaneme diagram podľa [obr. 109](#obr-109). Plne nakreslená krivka platí pre žíhaný kov, prerušovaná krivka pre spevnený kov. Predĺžené lineárne časti týchto kriviek sa pretínajú v spoločnom bode M na súradnici zodpovedajúcej 100 % zúženiu.
+
+::: {#obr-109}
+![Obr. 109. Krivky spevnenia žíhaného a spevneného kovu](../obrazky/obr109.png)
+:::
+
+Intenzita spevnenia v oblasti deformácie, v ktorej sú skutočné napätia väčšie ako medza pevnosti, je určená tangensom uhla $\alpha$ alebo $\alpha'$. Z obrázka je zrejmé, že tangens uhla $\alpha$ na diagrame žíhaného materiálu má najväčšiu hodnotu. Z toho možno vyvodiť, že žíhané kovy majú najväčšiu intenzitu spevnenia. Kovy už spevnené tvárnením majú menšiu intenzitu spevnenia, a to tým menšiu, čím väčšie bolo predchádzajúce spevnenie.
+
+Tento jav možno tiež vysvetliť pomocou bežného ťahového skúšobného diagramu ([obr. 110](#obr-110)). Krivka OSZ je diagramom ťahovej skúšky žíhaného kovu. Skúšobná tyč bola trvalo predĺžená o hodnotu Od. Ak sa takáto tyč znovu zaťaží, zaťaženie a teda aj napätie sa spočiatku zvýšia podľa priamky OS', takmer podľa pôvodného smeru OS. Avšak keďže sa prierez tyče pri prvom zaťažení zmenší a kov je tiež spevnený predchádzajúcou deformáciou, nová hodnota medze klzu v bode S' bude výrazne vyššia ako pôvodná medza klzu v bode S. Tiež medza pevnosti v bode B' bude vyššia ako v bode B. Trvalá deformácia Oe až do prasknutia, určená bodom Z', bude menšia ako deformácia Oh žíhaného kovu určená bodom Z.
+
+Z tvaru oboch kriviek možno usudzovať, že pri väčšom predchádzajúcom spevnení sa koncový bod krivky Z' priblíži šikmej priamke elastickej deformácie. To znamená, že úsek trvalých deformácií Oe sa skráti. Podiel trvalých deformácií až po prasknutie tyče sa zmenší a bude prevládať krehký lom.
+
+::: {#obr-110}
+![Obr. 110. Schéma ťahovej skúšky žíhaného a spevneného kovu](../obrazky/obr110.png)
+:::
+
 #### Rozbor kriviek spevnenia {#sec-4-7-2-3}
+
+Pri skúmaní vplyvu trvalej deformácie za studena možno zvoliť rôzne spôsoby vyjadrenia deformácie. Podľa toho vychádzajú aj rôzne krivky spevnenia. Najbežnejšie sú krivky závislosti skutočných napätí od pomerného predĺženia alebo pomerného zúženia. V diagrame spevnenia však možno vyjadriť aj závislosť skutočných napätí od logaritmickej deformácie alebo šmykových či oktaedrických napätí od logaritmickej deformácie.
+
+**1. Krivka spevnenia ako funkcia pomerného predĺženia**
+
+Sila, ktorou je skúšobná tyč zaťažená v ktoromkoľvek bode počas skúšky, sa vypočíta z rovnice:
+
+$$
+P=\sigma^{\prime}\cdot U
+$$
+
+Keďže obe veličiny, skutočné napätie $\sigma'$ a plocha U, sú nezávisle premenné, platí nasledujúci vzťah pre elementárny prírastok sily:
+
+$$
+\mathrm{d}\boldsymbol{P}=\boldsymbol{\sigma}^{\prime}\cdot \mathrm{d}U+U\cdot \mathrm{d}\boldsymbol{\sigma}^{\prime}
+$$
+
+V momente, keď nastáva miestne zúženie, teda keď sa dosiahne medza pevnosti, je nárast skutočného napätia úmerný prírastku pomerného predĺženia. Skutočné napätie rastie v rovnakom pomere, v akom klesá prierez, a predlžovanie pokračuje bez zvýšenia zaťaženia. Prírastok zaťaženia v bode B diagramu je nulový. V tomto bode má sila najväčšiu hodnotu $P_{\text{max}}$. Podľa odvodenej diferenciálnej rovnice preto možno napísať tento vzťah:
+
+$$
+(\mathrm{d}P)_{\mathrm{max}}=\sigma_{\mathrm{B}}^{\prime}\cdot \mathrm{d}U_{\mathrm{B}}+U_{\mathrm{B}}\cdot \mathrm{d}\sigma_{\mathrm{B}}^{\prime}=0
+$$
+
+Ak má skúšobná tyč počiatočný prierez $U_{0}$ a bodu B zodpovedá pomerné predĺženie $\delta_{B}$, vypočíta sa prierez $U_{B}$ z rovnice:
+
+$$
+U_{\mathrm{B}}=\frac{U_{0}}{1+\delta_{\mathrm{B}}}
+$$
+
+Z tejto rovnice sa odvodzuje elementárne zmenšenie prierezovej plochy
+
+$$
+(-)\mathrm{d}U_{\mathrm{B}}=\frac{U_{0}\,\mathrm{d}\delta_{\mathrm{B}}}{(1+\delta_{\mathrm{B}})^{2}}
+$$
+
+Ak tento výraz dosadíme do uvedenej diferenciálnej rovnice pre $(\mathrm{d}P)_{\max}$, dostaneme túto rovnicu:
+
+::: {#rov-4-34}
+$$
+\begin{array}{l}\displaystyle-\sigma_{\mathrm{B}}^{\prime}\cdot U_{0}\cdot\frac{\mathrm{d}\delta_{\mathrm{B}}}{(1+\delta_{\mathrm{B}})^{2}}+\frac{U_{0}}{1+\delta_{\mathrm{B}}}\cdot\mathrm{d}\sigma_{\mathrm{B}}^{\prime}=0\\ \displaystyle\frac{\mathrm{d}\sigma_{\mathrm{B}}^{\prime}}{\mathrm{d}\delta_{\mathrm{B}}}=\frac{\sigma_{\mathrm{B}}^{\prime}}{1+\delta_{\mathrm{B}}}\end{array}
+\tag{4.34}
+$$
+:::
+
+::: {#obr-111}
+![Obr. 111. Krivka spevnenia ako funkcia pomerného predĺženia](../obrazky/obr111.png)
+:::
+
+Tento výraz predstavuje smernicu dotyčnice v bode B v skutočnom diagrame napätia ([obr. 111](#obr-111)):
+
+::: {#rov-4-35}
+$$
+\operatorname{tg}\alpha=\frac{\mathrm{d}\sigma_{\mathrm{B}}^{\prime}}{\mathrm{d}\delta_{\mathrm{B}}}=\frac{\sigma_{\mathrm{B}}^{\prime}}{1+\delta_{\mathrm{B}}}
+\tag{4.35}
+$$
+:::
+
+Pre $\sigma_{B}^{\prime} = 0$ sa musí rovnať nule aj výraz $(1 + \delta_{B}) \cdot \operatorname{tg}\alpha$. Keďže tg $\alpha \neq 0$, vyplýva pre tento prípad $\delta_{B} = -1$. Tento úsek určuje polohu bodu C na osi $\delta$.
+
+Na osi skutočných napätí $\sigma'$ vytína dotyčnica úsek a, ktorého veľkosť sa určí z týchto vzťahov:
+
+$$
+\begin{array}{l}\displaystyle a=\delta\cdot\operatorname{tg}\alpha=1\cdot\operatorname{tg}\alpha=\frac{\sigma_{\mathrm{B}}^{\prime}}{1+\delta_{\mathrm{B}}}\cdot\frac{U_{\mathrm{B}}}{U_{\mathrm{B}}}\\ \displaystyle a=\frac{P_{\max}}{(1+\delta_{\mathrm{B}})\cdot U_{\mathrm{B}}}\end{array}
+$$
+
+Pretože $(1 + \delta_{B}) \cdot U_{B} = U_{0}$ a $\frac{P_{\max}}{U_{0}} = \sigma_{Pt}$,
+
+vyplýva z toho pre veličinu a, že
+
+::: {#rov-4-36}
+$$
+a=\sigma_{\mathrm{Pt}}
+\tag{4.36}
+$$
+:::
+
+Z podobnosti trojuholníkov $\overline{COA}$ a $\overline{CDM}$ vyplýva:
+
+::: {#rov-4-37}
+$$
+\begin{array}{l}\displaystyle\frac{b}{a}=\frac{2\delta}{\delta}=2\\ b=2a=2\sigma_{\mathrm{Pt}}\end{array}
+\tag{4.37}
+$$
+:::
+
+Z odvodenej rovnice [(4.35)](#rov-4-35) pre $\sigma_{B}^{\prime} = 0$, ako aj z rovníc [(4.36)](#rov-4-36) a [(4.37)](#rov-4-37) vyplývajú tri charakteristické znaky krivky spevnenia ako funkcie pomerného predĺženia. Vzťahujú sa na dotyčnicu v bode, ktorý je začiatkom miestneho zúženia skúšobnej tyče. Táto dotyčnica vytína:
+
+a) na osi $\delta$ záporný úsek rovný jednej;
+
+b) na osi $\sigma'$ úsek rovný medzi pevnosti $\sigma_{Pt}$;
+
+c) na zvislej súradnici vo vzdialenosti $\delta = 1$ od počiatku úsek rovný dvojnásobku medze pevnosti $\sigma_{Pt}$.
+
+**2. Krivka spevnenia ako funkcia pomerného zúženia**
+
+Pomerné zúženie sa vyjadruje vzťahom
+
+$$
+q=\frac{U_{0}-U}{U_{0}}=1-\frac{U}{U_{0}}
+$$
+
+Pri $\frac{U}{U_0} = 0$ je q = 1. To platí vtedy, keď U = 0, čo zodpovedá nekonečne veľkému predĺženiu.
+
+Smernica dotyčnice v bode B tejto krivky spevnenia sa vyjadruje tangensom uhla $\alpha$ (obr. 112):
+
+$$
+\operatorname{tg}\alpha=\frac{\mathrm{d}\sigma_{\mathrm{B}}^{\prime}}{\mathrm{d}q_{\mathrm{B}}}=\frac{\sigma_{1}^{\prime}-\sigma_{\mathrm{B}}^{\prime}}{1-q_{\mathrm{B}}}
+$$
+
+Pre pomerné zúženie v bode B platí:
+
+$$
+q_{\mathrm{B}}=\frac{U_{0}-U_{\mathrm{B}}}{U_{0}}=1-\frac{U_{\mathrm{B}}}{U_{0}}
+$$
+
+Diferencovaním tejto rovnice vychádza výraz:
+
+$$
+\mathrm{d}q_{\mathrm{B}}=-\frac{\mathrm{d}U_{\mathrm{B}}}{U_{0}}
+$$
+
+Porovnaním daných výrazov získame nasledujúce vzťahy:
+
+$$
+\begin{array}{l}\displaystyle\frac{\mathrm{d}\sigma_{\mathrm{B}}^{\prime}}{\mathrm{d}q_{\mathrm{B}}}=-\frac{\mathrm{d}\sigma_{\mathrm{B}}^{\prime}\cdot U_{0}}{\mathrm{d}U_{\mathrm{B}}}=\frac{\sigma_{1}^{\prime}-\sigma_{\mathrm{B}}^{\prime}}{1-\frac{U_{0}-U_{\mathrm{B}}}{U_{0}}}\\ \displaystyle-\frac{\mathrm{d}\sigma_{\mathrm{B}}^{\prime}}{\mathrm{d}U_{\mathrm{B}}}=\frac{\sigma_{1}^{\prime}-\sigma_{\mathrm{B}}^{\prime}}{U_{\mathrm{B}}}\end{array}
+$$
+
+Skôr sme odvodili vzťah pre $(\mathrm{d}P)_{\max} = 0$, z ktorého vyplýva:
+
+$$
+\begin{array}{l}-\sigma_{\mathrm{B}}^{\prime}\cdot\mathrm{d}U_{\mathrm{B}}=U_{\mathrm{B}}\cdot\mathrm{d}\sigma_{\mathrm{B}}^{\prime}\\ \displaystyle-\frac{\mathrm{d}\sigma_{\mathrm{B}}^{\prime}}{\mathrm{d}U_{\mathrm{B}}}=\frac{\sigma_{\mathrm{B}}^{\prime}}{U_{\mathrm{B}}}\end{array}
+$$
+
+Ak tento výraz porovnáme s odvodenou rovnicou, dostaneme tu závislosť:
+
+::: {#rov-4-38}
+$$
+\begin{array}{l}\frac{\sigma_{B}^{\prime}}{U_{B}}=\frac{\sigma_{1}^{\prime}-\sigma_{B}^{\prime}}{U_{B}}\\\sigma_{1}^{\prime}=2\cdot\sigma_{B}^{\prime}\end{array}
+\tag{4.38}
+$$
+:::
+
+Z podobnosti trojuholníkov na obr. 112 vyplýva
+
+$$
+\begin{array}{l}\frac{a}{\sigma_{B}^{\prime}}=\frac{a-q_{B}+1}{2\sigma_{B}^{\prime}}\\a=1-q_{B}\end{array}
+$$
+
+Ďalej platí:
+
+::: {#rov-4-39}
+$$
+b=a-q_{\mathrm{B}}=1-2q_{\mathrm{B}}
+\tag{4.39}
+$$
+:::
+
+Nájdime úsek c takého bodu na dotyčnici v bode B, ktorého zvislá súradnica sa rovná medzi pevnosti $\sigma_{Pt}$. Z podobnosti trojuholníkov vyplýva:
+
+$$
+\frac{m}{\sigma_{\mathrm{Pt}}}=\frac{a}{\sigma_{\mathrm{B}}^{\prime}}
+$$
+
+Za $\sigma_{Pt}$ dosadíme podľa [obrázka 111](#obr-111)
+
+$$
+\frac{2\cdot\sigma_{\mathrm{Pt}}}{2}=\frac{\sigma_{\mathrm{B}}^{\prime}}{1+\delta_{\mathrm{B}}}
+$$
+
+a za $\delta_{B}$
+
+$$
+\delta_{\mathrm{B}}=\frac{q_{\mathrm{B}}}{1-q_{\mathrm{B}}}
+$$
+
+Z týchto vzťahov vyplýva výraz pre $\sigma_{pt}$:
+
+$$
+\sigma_{\mathrm{Pt}}=\frac{\sigma_{\mathrm{B}}^{\prime}}{1+\frac{q_{\mathrm{B}}}{1-q_{\mathrm{B}}}}=\sigma_{\mathrm{B}}^{\prime}\cdot(1-q_{\mathrm{B}})
+$$
+
+Riešením oboch rovníc a po dosadení $a = 1 - q_{B}$ dostaneme výraz pre m:
+
+$$
+\begin{array}{l}m=\sigma_{B}^{\prime}\cdot (1-q_{B})\cdot\frac{1-q_{B}}{\sigma_{B}^{\prime}}=(1-q_{B})^{2}\\ m=1-2q_{B}+q_{B}^{2}=b+c\end{array}
+$$
+
+Z toho vyplýva dĺžka hľadaného úseku c:
+
+::: {#rov-4-40}
+$$
+c=q_{\mathrm{B}}^{2}
+\tag{4.40}
+$$
+:::
+
+Z odvodených vzťahov [(4.38)](#rov-4-38), [(4.39)](#rov-4-39) a [(4.40)](#rov-4-40) vyplývajú tri charakteristické znaky krivky spevnenia ako funkcie pomerného zúženia. Opäť sa vzťahujú na dotyčnicu v bode B, ktorý je začiatkom miestneho zúženia skúšobnej tyče. Táto dotyčnica vytína:
+
+a) na zvislej súradnici vo vzdialenosti q = 1 od počiatku úsek rovný dvojnásobku skutočného napätia v dotykovom bode;
+
+b) na osi q naľavo od počiatku súradníc úsek veľkosti $(1 - 2 \cdot q_{B})$;
+
+c) na osi q úsek $c = q_{B}^{2}$, ktorého zvislá súradnica meraná po dotyčnicu sa rovná medzi pevnosti $\sigma_{Pt}$.
 
 ### Intenzita spevnenia a stupeň spevnenia {#sec-4-7-3}
 
 #### Celková intenzita spevnenia {#sec-4-7-3-1}
 
+Už sme uviedli, že intenzita spevnenia sa vyjadruje ako pomer prírastku skutočného napätia k prírastku pomernej deformácie:
+
+$$
+i=\frac{\mathrm{d}\sigma^{\prime}}{\mathrm{d}q}
+$$
+
+Intenzitu spevnenia však možno matematicky vyjadriť pomocou koeficientu úmernosti rovnicou
+
+$$
+i = n \cdot \frac{\sigma^{\prime}}{q}
+$$
+
+Diferenciálna rovnica odvodená z oboch vzťahov má tento tvar:
+
+$$
+\frac{\mathrm{d}\sigma^{\prime}}{\mathrm{d}q}=n\cdot\frac{\sigma^{\prime}}{q}
+$$
+
+Integráciou dostaneme rovnicu:
+
+$$
+\sigma^{\prime}=C \cdot q^{n}
+$$
+
+Konštantu C vypočítame z okrajových podmienok $q = q_{B}$, $\sigma' = \sigma'_{B}$:
+
+$$
+C=\frac{\sigma_{\mathrm{B}}^{\prime}}{q_{\mathrm{B}}^{n}}
+$$
+
+Po dosadení dostaneme rovnicu pre skutočné napätie:
+
+$$
+\sigma^{\prime}=\sigma_{\mathrm{B}}^{\prime}\cdot\left(\frac{q}{q_{\mathrm{B}}}\right)^{n}
+$$
+
+Z tejto rovnice vypočítame okamžitú intenzitu spevnenia ako prvú deriváciu $\sigma'$ podľa q:
+
+$$
+i = \frac{\sigma_{B}^{'}}{q_{B}^{n}} \cdot n \cdot q^{n-1}
+$$
+
+Ako bolo uvedené pri rozbore diagramu na [obr. 108](#obr-108), je potrebné rozlíšiť štyri úseky krivky spevnenia s rôznou intenzitou spevnenia.
+
+V prvom úseku až do medze klzu je medzi $\sigma'$ a q lineárny vzťah a koeficient n = 1. Intenzita spevnenia sa vypočíta z rovnice
+
+$$
+i_{\mathrm{I}}=\frac{\sigma_{\mathrm{Kt}}^{\prime}}{q_{\mathrm{k}}}
+$$
+
+kde $\sigma_{Kt}^{\prime}$ je skutočná medza klzu v ťahu a $q_{K}$ pomerné zúženie na medzi klzu.
+
+V druhom úseku sa intenzita spevnenia mení. Na jej vyjadrenie by sme potrebovali poznať koeficient n. Keďže tento koeficient je všeobecne neznámy, vypočítame intenzitu v tomto úseku ako strednú hodnotu
+
+$$
+i_{\mathrm{II}}=\frac{\sigma_{\mathrm{Pt}}^{^{\prime}}-\sigma_{\mathrm{Kt}}^{^{\prime}}}{q_{\mathrm{B}}}
+$$
+
+kde $\sigma_{Pt}^{\prime} \equiv \sigma_{B}^{\prime}$. Týmto spôsobom vyjadrenia intenzity vlastne nahrádzame krivku spevnenia do bodu B priamkou PB (obr. 112).
+
+Intenzita spevnenia v treťom úseku má konštantnú hodnotu, pretože zodpovedajúca časť krivky je priamka BZ. Koeficient n = 1. Intenzita v tomto úseku sa rovná
+
+$$
+i_{\mathrm{III}}=\frac{\sigma_{\mathrm{z}}^{\prime}-\sigma_{\mathrm{Pt}}^{\prime}}{q_{\mathrm{z}}-q_{\mathrm{B}}}
+$$
+
+kde $\sigma_{z}^{\prime}$ je skutočné napätie pri pretrhnutí,
+
+$q_{z}$ – zodpovedajúce zúženie.
+
+Štvrtý úsek krivky spevnenia je hypotetický a končí pri $q = 1$. V tomto úseku môžeme tiež predpokladať lineárny priebeh krivky a potom $n = 1$. Intenzita sa vypočíta zo vzťahu:
+
+$$
+i_{\mathrm{IV}}=\frac{2\cdot \sigma_{\mathrm{B}}^{\prime}-\sigma_{\mathrm{z}}^{\prime}}{1-q_{\mathrm{z}}}
+$$
+
+Intenzitu spevnenia v celom rozsahu plastických deformácií skúšobnej tyče možno určiť podľa obr. 112, t. j. pre celkový rozsah trvalých deformácií až do $q = 1$. Namiesto krivky spevnenia uvažujeme jej dotyčnicu v bode B. Keďže ide o lineárny vzťah, je $n = 1$ a celková intenzita spevnenia sa vypočíta z rovnice:
+
+$$
+i_{\mathrm{z}}=\frac{2\cdot\sigma_{\mathrm{B}}^{\prime}-\sigma_{0}}{q}=2\cdot\sigma_{\mathrm{B}}^{\prime}-\sigma_{0}
+$$
+
+V tejto rovnici sa vyskytuje napätie $\sigma_0$. Je to tzv. extrapolovaná medza klzu. Podľa obrázka 112 je to napätie určené priesečníkom dotyčnice v bode B so súradnicovou osou $\sigma'$. Vypočíta sa z rovnice:
+
+$$
+\sigma_{0}=\sigma_{\mathrm{B}}^{\prime}\cdot\frac{1-2q_{\mathrm{B}}}{1-q_{\mathrm{B}}}
+$$
+
+Celková intenzita spevnenia závisí od extrapolovanej medze klzu. Najvyššia bude pri $\sigma_{0} = 0$:
+
+$$
+i_{\mathrm{z}\max}=2\sigma_{\mathrm{B}}^{\prime}=2\sigma_{\mathrm{P}}^{\prime}
+$$
+
+Nastane to vtedy, keď platí
+
+$$
+\begin{array}{r}1-2q_{\mathrm{B}}=0\\ q_{\mathrm{B}}=0{,}5\end{array}
+$$
+
+Pri 50 % kontrakcii v momente miestneho zúženia skúšobnej tyče je extrapolovaná medza klzu nulová a celková intenzita spevnenia dosahuje svoju najväčšiu veľkosť.
+
 #### Stupeň spevnenia {#sec-4-7-3-2}
 
+Pri technologických tvárniacich procesoch sa veľkosť spevnenia vyjadruje pomocou stupňa spevnenia. Je analógiou stupňa deformácie a vyjadruje sa vo vzťahu k medzi pevnosti alebo medzi klzu.
+
+Stupeň spevnenia vyjadrený vzhľadom na medzu pevnosti je pomer
+
+$$
+z_{\mathrm{P}}=\frac{\sigma_{\mathrm{Pd}}}{\sigma_{\mathrm{P}0}}
+$$
+
+kde $z_{P}$ je stupeň spevnenia podľa medze pevnosti;
+
+$\sigma_{Pd}$ – medza pevnosti deformovaného a spevneného kovu;
+
+$\sigma_{P0}$ – medza pevnosti žíhaného (nespevneného) kovu.
+
+Stupeň spevnenia vyjadrený vzhľadom na medzu klzu je pomer
+
+$$
+z_{\mathrm{K}}=\frac{\sigma_{\mathrm{Kd}}}{\sigma_{\mathrm{K}0}}
+$$
+
+kde $z_{K}$ je stupeň spevnenia podľa medze klzu;
+
+$\sigma_{Kd}$ – medza klzu deformovaného a spevneného kovu;
+
+$\sigma_{K0}$ – medza klzu žíhaného (nespevneného) kovu.
+
+Podľa daných výrazov je stupeň spevnenia pomerné číslo väčšie ako jedna.
+
+Najmenšia hodnota je jedna; najväčšia závisí od najvyššej dosiahnuteľnej pevnosti alebo medze klzu. Teoreticky ide o skutočnú hodnotu pevnosti zodpovedajúcu pomernej deformácii $q = 1$:
+
+$$
+(z_{\mathrm{P}})_{\max}=\frac{2\sigma_{\mathrm{P}}^{\prime}}{\sigma_{\mathrm{P}0}}
+$$
+
+$$
+(z_{\mathrm{K}})_{\max}=\frac{2\sigma_{\mathrm{P}}^{\prime}}{\sigma_{\mathrm{K}0}}
+$$
+
+Stupeň spevnenia možno určiť aj pomocou extrapolovaného skutočného napätia $\sigma_{1}^{\prime}$ pre $q = 1$, teda napätia $\sigma_{1}^{\prime} = 2\sigma_{B}^{\prime}$. Pre tento spôsob vyjadrenia stupňa spevnenia platia tieto rovnice:
+
+$$
+z_{\mathrm{P}}=\frac{\sigma_{\mathrm{Pd}}}{\sigma_{1}^{\prime}}
+$$
+
+$$
+z_{\mathrm{K}}=\frac{\sigma_{\mathrm{Kd}}}{\sigma_{1}^{\prime}}
+$$
+
+Pri tomto spôsobe je stupeň spevnenia pomerné číslo menšie ako jedna. Najvyšší možný stupeň spevnenia je rovný jednej.
+
+Stupeň spevnenia je zvyčajne funkciou stupňa deformácie, z = f(q). Krivka, ktorá znázorňuje túto závislosť, sa nazýva všeobecný diagram spevnenia. Je to exponenciálna funkčná závislosť
+
+$$
+z=q^{n}
+$$
+
+kde n je konštantný koeficient.
+
+Všeobecný diagram spevnenia sa nevzťahuje na jeden kov, ale na skupinu kovov, ktoré sa za daných podmienok deformácie spevňujú rovnako v závislosti od stupňa deformácie určeného pomerným zúžením. Pri takýchto kovoch dochádza k miestnemu zúženiu skúšobnej tyče pri rovnakom stupni deformácie.
+
+::: {#obr-113}
+![Obr. 113. Všeobecný diagram spevnenia: 1 – konštrukčná oceľ, 2 – zliatinové ocele, mosadz](../obrazky/obr113.png)
+:::
+
+Príkladom všeobecného diagramu spevnenia sú krivky na [obr. 113](#obr-113). Tento diagram zobrazuje hodnoty pomeru skutočných napätí $\frac{\sigma'}{\sigma_1'}$ v závislosti od pomerného zúženia.
+
+Krivka 1 sa vzťahuje na konštrukčnú oceľ, krivka 2 na zliatinové ocele a mosadz.
+
 #### Lúčové diagramy spevnenia {#sec-4-7-3-3}
+
+Na klasifikáciu kovov podľa spôsobu spevnenia pri tvárnení za studena zaviedol G. P. ZAJCEV namiesto obvyklých kriviek spevnenia tzv. lúčové diagramy spevnenia. Ide v podstate o diagramy spevnenia pri plastických deformáciách medzi začiatkom miestneho zúženia skúšobnej tyče a deformáciou, pri ktorej sa tyč pretrhne. V týchto diagramoch je priebeh skutočného napätia v celom rozsahu uvažovanej deformácie znázornený priamkou. Tieto priamky pretínajú pri všetkých kovoch os deformácie v jednom bode. Sú to teda lúče vychádzajúce zo spoločného bodu. Základom týchto diagramov je diagram skutočného napätia ako funkcie pomerného zúženia.
+
+Stupeň deformácie v oblasti nehomogénnych deformácií sa vzťahuje na prierez $U_{B}$ skúšobnej tyče v momente, keď dochádza k miestnemu zúženiu. Preto namiesto označenia q pre pomerné zúženie používame označenie $\psi$. Toto pomerné zúženie pre ľubovoľný prierez U skúšobnej tyče v úseku III podľa [obr. 108](#obr-108) sa vypočíta podľa vzťahu
+
+::: {#obr-114}
+![Obr. 114. Lúčový diagram spevnenia](../obrazky/obr114.png)
+:::
+
+$$
+\psi=\frac{U_{\mathrm{B}}-U}{U_{\mathrm{B}}}
+$$
+
+Podľa zákona stálosti objemu platí aj
+
+$$
+\psi=\frac{L-L_{\mathrm{B}}}{L}
+$$
+
+ak L a $L_{B}$ sú zodpovedajúce dĺžky skúšobnej tyče.
+
+Lúčový diagram sa kreslí tak, že sa os skutočných napätí posunie na hranicu medzi oblasťou homogénnej a nehomogénnej deformácie, teda do bodu B určeného podľa [obr. 108](#obr-108). Dostaneme tak diagram zobrazený na [obr. 114](#obr-114).
+
+Bod B leží v tomto diagrame na osi $\sigma'$ a určuje veľkosť skutočného napätia $\sigma'_{B}$. Lúč pretína os $\psi$ vo vzdialenosti $\psi = -1$. Priesečník C je spoločným priesečníkom všetkých lúčov, ktoré pri rôznych kovoch menia len svoj sklon $\alpha$. Veľkosť tohto uhla sa vypočíta zo vzťahu
+
+::: {#obr-115}
+![Obr. 115. Lúčový diagram pre rôzne kovy: 1 – hliník, 2 – duralumínium, 3 – meď, 4 – mosadz, 5 – oceľ s 0,2 % C, 6 – oceľ s 12 % Cr](../obrazky/obr115.png)
+:::
+
+$$
+\operatorname{tg}\alpha=\frac{\sigma_{\mathrm{B}}^{\prime}}{|\psi|}=\frac{\sigma_{\mathrm{B}}^{\prime}}{1}=\sigma_{\mathrm{B}}^{\prime}
+$$
+
+Úsek pomerných zúžení $\psi_{0}$ je oblasťou homogénnych deformácií. Na začiatku tohto úseku je napätie $\sigma_{0}$, teda rovné extrapolovanej medzi klzu. Úsek pomerného zúženia $\psi_{z}$ je oblasťou nehomogénnych deformácií a na jeho konci je napätie $\sigma_{z}^{\prime}$ v momente pretrhnutia tyče. Na konci úseku, pre $\psi = 1$, je extrapolované skutočné napätie $\sigma_{1}^{\prime} = 2\sigma_{B}^{\prime}$ podľa rovnice [(4.38)](#rov-4-38).
+
+Na zostrojenie diagramu stačí poznať skutočné napätie v momente, keď dochádza k miestnemu zúženiu, a príslušné rozmery skúšobnej tyče na výpočet vzdialenosti $\psi = -1$ v požadovanej mierke. Keďže poznáme aj prierez skúšobnej tyče po pretrhnutí, môžeme ľahko určiť úsek $\psi_{z}$, a teda aj skutočné napätie $\sigma_{z}^{\prime}$. Napätia $\sigma_{0}$ a $\sigma_{1}^{\prime}$ sa po nakreslení lúča určia extrapoláciou.
+
+[Obrázok 115](#obr-115) zobrazuje spoločný lúčový diagram pre rôzne kovy a zliatiny (1 – hliník, 2 – duralumínium, 3 – meď, 4 – mosadz, 5 – oceľ s 0,2 % C, 6 – oceľ s 12 % Cr).

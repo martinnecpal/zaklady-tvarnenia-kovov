@@ -4,30 +4,914 @@
 
 ### Kov ako homogénna polykryštalická látka {#sec-3-1-1}
 
+Kov ako kryštalická látka pozostáva zo zŕn rôznych veľkostí a kryštalografických orientácií, ktorých základné kinematické častice, atómy, tvoria pevné roztoky. Medzi zrnami je interkrystalická hmota, ktorá má iné vlastnosti ako vlastná hmota kryštálov. Avšak polykryštalická štruktúra kovov s odlišne orientovanými zrnami má ako celok rovnaké priemerné fyzikálne vlastnosti v rôznych smeroch. Takáto látka sa nazýva kváziizotropná.
+
+V skutočnosti však pri kovových zrnách, aj v rovnovážnom, žíhanom stave, musíme priznať určitú nehomogenitu, ktorá ovplyvňuje ich fyzikálne a mechanické vlastnosti. Ide predovšetkým o heterogenitu veľkosti jednotlivých zŕn a ich chemického zloženia. K tejto nehomogenite kryštálových zŕn sa pridáva heterogenita intergranulárnej hmoty, ktorá obsahuje aj väčší počet ľahko taviteľných inklúzií. Takéto inklúzie tuhnú posledné počas kryštalizácie a preto sa usadzujú na hraniciach zŕn. Heterogenita mechanických a fyzikálnych vlastností je ďalej zdôraznená mikroskopickými a makroskopickými poruchami vo vnútri kryštálových zŕn.
+
+Všetky tieto nezrovnalosti ovplyvňujú vznik a priebeh plastickej deformácie v tvárnenom objeme telesa.
+
+Hraničné pásma jednotlivých zŕn majú inú odolnosť voči trvalej, teda plastickej deformácii ako hmota vo vnútri kryštálu.
+
+Tieto javy tiež ovplyvňujú vznik a priebeh plastickej deformácie jednotlivých zŕn a jej rovnomernosť v celom tvárnenom objeme.
+
+Pri riešení problémov plastických deformácií, najmä pri skúmaní mechanických podmienok tvorby plastických stavov, musíme zanedbávať javy a vplyvy, ktoré spôsobujú nehomogenitu deformácie. V matematických riešeniach vychádzame z myšlienky homogénnej polykryštalickej látky, ktorá je ďalej izotropná (kváziizotropná).
+
+Homogenita kovov (ale aj amorfných látok) je základným teoretickým predpokladom pre mechaniku ich plastického stavu. Je tiež základom pre posúdenie fyzikálnej povahy plastickej deformácie. Skutočné kovy však nie sú homogénne. Fyzikálno-chemická teória tvárniacich procesov zohľadňuje vplyv ich nehomogénnosti na tvorbu a priebeh plastickej deformácie. To odlišuje túto teóriu od matematicko-mechanickej teórie, ktorá je predmetom štúdia plasticity.
+
+Plastická deformácia nastáva v jednotlivých kryštáloch, keď šmykové napätie na ich vhodne orientovaných sklzových kryštalografických rovinách dosiahne určitú medznú hodnotu. Táto deformácia teda prebieha postupne v jednotlivých kryštálových zrnách podľa ich orientácie vo tvárnenom objeme. Avšak jednotlivé kryštály, najmä tie s kubickou atómovou mriežkou, majú väčší počet rôznych kryštalografických sklzových rovín. Preto možno predpokladať, že po dosiahnutí určitého stavu napätosti dochádza k šmyku veľmi skoro vo všetkých zrnách v rámci tvárneného objemu telesa. Matematické riešenie plastického stavu homogénnej polykryštalickej látky je teda založené na myšlienke, že plastický stav vzniká súčasne v celom tvárnenom objeme.
+
 ### Všeobecné otázky mechanických podmienok plasticity {#sec-3-1-2}
+
+Mechanické podmienky pre vznik plastickej deformácie možno jasne ilustrovať na jednoduchom prípade ťahovej skúšky. Až do medze pružnosti $\sigma_{E}$ platí Hookeov zákon. Deformácia je priamo úmerná napätiu:
+
+$$
+\sigma=E \cdot \varepsilon
+$$
+
+V tomto vzťahu je E proporcionálna konštanta závislá od vlastností materiálu. Je to modul pružnosti, známy aj ako Youngov modul.
+
+::: {#tab-1}
+| Kov | Modul E kp/mm² | Modul G kp/mm² |
+|:---|:---:|:---:|
+| Oceľ (žíhaná) | 20 000–21 500 | 7 590–8 230 |
+| Oceľ liata | 19 560–20 560 | 8 070 |
+| Hliník valc., ťahaný | 6 700–7 540 | 2 330–2 760 |
+| Hliník liaty | 6 570 | 2 580 |
+| Meď ťahaná | 12 140 | 4 200 |
+| Meď liata | 10 850 | 4 780 |
+| Mosadz ťahaná | 9 000–10 200 | 3 400–3 900 |
+| Olovo | 1 550–1 720 | 530–814 |
+| Bronz 88/12, liaty | 10 600 | 4 060 |
+| Zinok | 8 734 | 3 575 |
+| Cín valcovaný | 4 500 | 1 620 |
+| Liatina sivá | 4 000–7 500 | 2 200–3 200 |
+| Liatina temperovaná | 17 000 | 6 800 |
+
+: Tabuľka 1. Moduly pružnosti v ťahu a v šmyku
+:::
+
+Poznámka: Hodnoty platia pri 20 °C.
+
+Modul pružnosti E je materiálová konštanta, nezávislá od rozmerov telesa. Pri zliatinách čiastočne závisí od ich chemického zloženia. Jeho hodnoty pre rôzne kovy sú uvedené v [tabuľke 1](#tab-1).
+
+Pri jednoduchom šmyku je vzťah medzi deformáciou, ktorá je tu určená uhlom $\gamma$, a zodpovedajúcim tangenciálnym napätím $\tau$, vyjadrený matematickým vzťahom podobným jednoduchému ťahu:
+
+$$
+\tau=G\cdot\gamma
+$$
+
+V tomto vzťahu je G modul pružnosti pri šmyku. Je to druhá dôležitá materiálová konštanta. Jeho číselné hodnoty sú uvedené v [tabuľke 1](#tab-1).
+
+Existuje tento vzťah medzi dvoma modulmi elasticity G a E:
+
+$$
+\frac{G}{E}=\frac{1}{2(1+\mu)}=\frac{m}{2(m+1)}
+$$
+
+V týchto rovniciach je $\mu$ Poissonovo číslo a m, jeho prevrátená hodnota, je Poissonova konštanta.
+
+V oblasti plastických deformácií je potrebné skúmať vzťah medzi deformáciami a napätiami ako závislosť intenzity deformácie od intenzity napätia. Táto závislosť sa dá vyjadriť matematickým výrazom podobným tomu, ktorý sa používa pre elastické deformácie:
+
+::: {#obr-49}
+![Obr. 49. Diagram napätie – pomerná deformácia: A – plastický stav, B – pružný stav](../obrazky/obr49.png)
+:::
+
+$$
+S_{\sigma}=D\cdot S_{\varepsilon}
+$$
+
+V tejto rovnici D označuje modul plasticity, ktorý, na rozdiel od modulu pružnosti E, nie je len materiálovou konštantou. Závisí od stavu napätosti a preto má premennú hodnotu. Ak nakreslíme diagram $S_{\sigma} = f(S_{\varepsilon})$, môžeme z neho určiť modul plasticity ako tangens uhla $\varphi$ ([obr. 49](#obr-49)):
+
+$$
+D=\operatorname{tg}\varphi\neq\mathrm{konst}
+$$
+
+Naopak, modul pružnosti
+
+$$
+E=\operatorname{tg}\varphi=\mathrm{konst}
+$$
+
+Po prekročení medze pružnosti materiál dosiahne plastický stav a deformácia stúpa rýchlejšie ako napätie. Prechod z elastického do plastického stavu je zvyčajne postupný ([obr. 50](#obr-50) A), ale v závislosti od povahy materiálu môže byť aj náhly, niekedy sprevádzaný poklesom napätia ([obr. 50](#obr-50) B). Inokedy napätie na začiatku plastickej deformácie zostáva konštantné a stúpa, až keď deformácia dosiahne určitú veľkosť ([obr. 50](#obr-50) C). V tvárnenom objeme skúšobnej tyče je deformačný stav homogénny a jednoosové napätie homogénne. Intenzita napätia v tomto prípade podľa rovnice [(2.21)](#rov-2-21) sa rovná hlavnému normálovému napätiu $\sigma_1$.
+
+Hraničná hodnota intenzity napätia na rozhraní medzi elastickým a plastickým stavom skúšobnej vzorky sa rovná určitému hraničnému normálovému (ťahovému) napätiu $\sigma_{1}$. V technických výpočtoch sa toto hraničné ťahové napätie označuje ako medza klzu $\sigma_{K}$, alebo tiež medza prieťažnosti $\sigma_{s}$. Táto hranica je mimoriadne dôležitá pri úlohách plasticity. Je to hraničná podmienka plastického stavu materiálu. Ak má byť vyvolaný plastický stav a má prebiehať tvárniaci proces, vonkajšie sily musia v tvárnenom kove vyvolať napätia, ktoré sú v určitom pomere k medzi klzu.
+
+Ďalšou dôležitou hodnotou napätia počas ťahovej skúšky je medza pevnosti $\sigma_{P}$. V bežnom ťahovom skúšobnom diagrame ([obr. 50](#obr-50)) je to maximálne dosiahnuté napätie $\sigma_{1}$, až do ktorého sa skúšobná tyč predlžuje rovnomerne po celej svojej dĺžke a jej deformácia je homogénna. Do tejto hranice možno očakávať jednoosový stav napätosti. Ak intenzita napätia dosiahne medzu pevnosti $\sigma_{P}$, skúšobná tyč sa začne lokálne zužovať, až kým nepraskne pri napätí, ktoré je v bežnom ťahovom skúšobnom diagrame nižšie ako medza pevnosti. Je to preto, že v tomto diagrame sa napätie vzťahuje na počiatočný prierez skúšobnej tyče.
+
+::: {#obr-50}
+![Obr. 50. Schéma ťahovej skúšky](../obrazky/obr50.png)
+:::
+
+Ak prepočítame napätie na okamžitý deformáciou zmenšený prierez, dostaneme diagram skutočných napätí $\sigma'$ podľa [obr. 51](#obr-51). Až po bod E', ktorý je identický s bodom E v diagrame na [obr. 50](#obr-50), existujú iba elastické deformácie. Bod E' predstavuje začiatok trvalých deformácií a príslušné napätie je medza klzu $\sigma_{K}$. Segment OE' diagramu je diagram elastických deformácií.
+
+Úsek diagramu $\overline{E'P'}$ je diagram rovnomerných deformácií v celom objeme skúšobnej vzorky, v ktorom existuje jednoosový stav napätosti. Napätie $\sigma'_{P'}$ v bode $P'$ je skutočné napätie na medzi pevnosti v ťahu $\sigma'_{Pt}$. Skúšobná vzorka praskne v bode, ktorým sa diagram končí.
+
+::: {#obr-51}
+![Obr. 51. Diagram skutočných napätí](../obrazky/obr51.png)
+:::
+
+Časť diagramu P'S' predstavuje nerovnomernú deformáciu od momentu lokálneho zúženia skúšobnej vzorky až po jej prerušenie. V príslušnom úseku skúšobnej vzorky, na ktorej je deformácia sústredená, existuje trojuholníkový stav napätosti. Napätie v bode S' je medzná hodnota intenzity napätia, pri ktorej je vzorka zlomená.
+
+Pri skúmaní vlastností kovového telesa ako celku zvyčajne predpokladáme izotropiu jeho fyzikálnych a mechanických vlastností. Z tohto predpokladu vyplýva aj matematická teória plasticity. Plastické tečenie pevnej látky, teda vyvolanie jej plastického stavu, je možné len pôsobením vonkajších síl. Z toho vyplýva, že štúdium mechanických podmienok plastického stavu v podstate skúma stav napätosti, pri ktorom sa dosiahne medzná hodnota napätia zodpovedajúca medzi klzu celého objemu tvárneného telesa. Aby však bol problém matematicky riešiteľný, musí byť prijatý predpoklad izotropie mechanických vlastností.
+
+V izotropnom materiáli môžu byť plastické deformácie indukované, keď sú normálne napätia v určitom funkčnom vzťahu k medzi klzu zistenej ťahovou (tlakovou) skúškou, alebo keď sú šmykové napätia v podobnom funkčnom vzťahu k medzi klzu v šmyku.
 
 ### Plochy plasticity {#sec-3-1-3}
 
+Matematický výraz podmienok plasticity znamená, že matematicky vyjadrujeme všeobecné okrajové podmienky, za ktorých vznikajú plastické deformácie. Napríklad v jednoduchom ťahu ide o určenie medze klzu. Keďže vo všeobecnom prípade je stav napätosti definovaný povrchom druhého stupňa, matematický výraz určujúci plastický stav predstavovať tiež nejaký povrch druhého stupňa. Takýto povrch sa nazýva povrch plastickej deformácie alebo tiež povrch plasticity. Všeobecný funkčný výraz pre takýto povrch má nasledujúci tvar:
+
+$$
+f(\sigma_{1},\sigma_{2},\sigma_{3})=0
+$$
+
+Bez znalosti oblasti plasticity nie je možné určiť, pri ktorých kombináciách hlavných normálových napätí $\sigma_{1}$, $\sigma_{2}$, $\sigma_{3}$ dochádza k plastickému stavu materiálu. Ak poznáme rovnicu plochy plasticity, môžeme vypočítať hlavné napätia, ktoré spôsobujú plastickú deformáciu.
+
 ## Hypotézy plasticity {#sec-3-2}
+
+Pri matematickom vyjadrení podmienok plasticity sa používajú rôzne hypotézy, ktorých presnosť je väčšinou overená experimentálnymi výsledkami. Mnohé z týchto hypotéz sú prispôsobené špecifickým vlastnostiam skúmaných látok, napr. kryštalografickej štruktúre kovov alebo krehkosti hornín a podobne. Na základe týchto hypotéz je možné formulovať rovnice už spomenutého všeobecného funkčného vzťahu plochy plasticity
+
+$$
+f(\sigma_{1},\sigma_{2},\sigma_{3})=0
+$$
+
+V teórii plasticity sa podmienky plasticity najčastejšie vyjadrujú pomocou týchto hypotéz: hypotézy stálosti maximálneho šmykového napätia, hypotézy stálosti intenzity napätia, hypotézy funkčného vzťahu medzi maximálnym šmykovým napätím a normálovým napätím a hypotézy viskoplastickej deformácie.
 
 ### Hypotéza stálosti najväčšieho šmykového napätia {#sec-3-2-1}
 
+Túto hypotézu vyvinul B. SAINT-VÉNANT. Na základe experimentálnych zistení vyplýva, že plastická deformácia nastáva v jednom kryštáli, keď maximálne šmykové napätie dosiahne kritickú hodnotu, pri ktorej je odpor voči posunu na sklzových rovinách prekonaný. To vytvára trvalú deformáciu aj v jednotlivých zrnách kovu. V skutočnosti ide o maximálne šmykové napätie. Ak toto napätie spôsobí trvalé posunutie na sklzových rovinách, už sa nemení a zachováva svoju maximálnu hodnotu.
+
+Matematicky možno túto hypotézu plasticity formulovať nasledovne:
+
+$$
+\max|\tau_{8}|=\mathrm{konst}=k
+$$
+
+Matematické podmienky plasticity, vyjadrené na základe tejto hypotézy, sú jednoduché a presne reprezentujú realitu objavenú experimentmi. Preto sa táto hypotéza často používa.
+
+Rozpracovanie hypotézy konštantných tangenciálnych napätí vedie ku konceptom poloplasticity a úplnej plasticity, s ktorými pracuje teória plasticity.
+
+Poloplasticita sa chápe ako stav, v ktorom je jedno hlavné tangenciálne napätie rovné konštante plasticity.
+
+Plná plasticita sa chápe ako stav, v ktorom sa dve hlavné tangenciálne napätia rovnajú tej istej konštante. Keďže však platí predtým odvodený vzťah, že súčet hlavných tangenciálnych napätí je nula, nemôžu sa tej istej konštante odlišnej od nuly rovnať všetky tri hlavné tangenciálne napätia. Pri plnej plasticite majú dve hlavné normálové napätia rovnakú veľkosť, ako je to často v niektorých osobitných prípadoch tvárnenia kovov.
+
 ### Hypotéza stálosti intenzity tangenciálnych napätí {#sec-3-2-2}
+
+V tomto prípade sa predpokladá, že plastická deformácia nastáva, keď intenzita tangenciálnych (šmykových) napätí dosiahne určitú hodnotu a zostáva konštantná počas plastickej deformácie. Tento predpoklad možno matematicky vyjadriť nasledovne:
+
+$$
+S_{\sigma}=\mathrm{konst}=k
+$$
+
+Túto hypotézu vyvinuli HUBER a MISES. Fyzikálny význam tejto podmienky formuloval H. HENCKY. Môže byť tiež odôvodnená energetickými podmienkami plasticity. Predpokladá sa, že prechod telesa do plastického stavu nezávisí od druhu napätosti. Pomerná potenciálna energia na jednotku objemu tvárneného telesa musí dosiahnuť určitú hodnotu, aby plastický stav nastal. Toto množstvo pomernej potenciálnej energie je rovnaké pri akomkoľvek type napätia a závisí iba od vlastností tvárneného materiálu. Na základe tejto formulovanej hypotézy plasticity sa určujú tzv. energetické podmienky plasticity.
 
 ### Hypotéza funkčného vzťahu medzi šmykovým a normálovým napätím {#sec-3-2-3}
 
+Túto hypotézu rozvinul Mohr a v skutočnosti ide o zovšeobecnenie hypotézy vyvinutej B. Saint-Vénantom. Vyjadruje určitý funkčný vzťah medzi maximálnym oktaedrickým šmykovým napätím a oktaedrickým normálovým napätím. Matematicky ju možno formulovať nasledovne:
+
+$$
+\max\left|\tau_{8}\right|=f\left(\sigma_{8}\right)
+$$
+
+Podľa tohto matematického výrazu maximálne oktaedrické šmykové napätie, ktoré spôsobuje plastickú deformáciu, sa rovná nejakej funkcii, ktorá charakterizuje mechanické vlastnosti materiálu. V tomto ohľade sa táto hypotéza líši od hypotézy stability maximálneho oktaedrického šmykového napätia.
+
+Táto hypotéza je veľmi dôležitá pre horniny a sypké materiály.
+
 ### Viskózno-plastická hypotéza {#sec-3-2-4}
+
+Plastickú deformáciu si možno predstaviť ako stav pohybu viskóznej kvapaliny, kde veľkosť napätia na ekvipotenciálnych rovinách závisí od relatívnej rýchlosti pohybu. Myšlienka viskózneho plastického stavu kovov je odôvodnená experimentálnym zistením, že veľkosť tangenciálnych (šmykových) napätí spôsobujúcich plastický stav závisí od rýchlosti deformácie.
+
+Táto hypotéza dobre sedí na kovy. Umožňuje riešiť niektoré úlohy ich plastického tvárnenia, napríklad pri tvárnení pretláčaním.
 
 ## Mechanické podmienky plasticity {#sec-3-3}
 
+Na základe vyššie uvedených hypotéz je možné matematicky formulovať podmienky, za ktorých napätia spôsobujú plastickú deformáciu. Príslušné rovnice sa líšia v závislosti od toho, ktorá hypotéza sa použije ako základ ich konštrukcie. Pre kovové látky sa používajú buď hypotéza maximálneho šmykového napätia, alebo hypotéza stálosti intenzity napätia, alebo hypotéza viskoplastickej deformácie.
+
 ### Podmienka stálosti najväčšieho šmykového napätia {#sec-3-3-1}
+
+Táto podmienka plasticity vychádza z hypotézy, že plastická deformácia nastáva, keď šmykové napätie dosiahne určitú hranicu, pri ktorej sa na sklzových rovinách vyvolá trvalé posunutie. Toto hraničné šmykové napätie môže byť nielen tangenciálnou zložkou oktaedrického napätia, ale akoukoľvek zložkou hlavných šmykových napätí. Podmienkou plasticity je, že táto zložka je dostatočne veľká na prekonanie odporu na sklzových rovinách.
+
+Matematicky možno túto podmienku vyjadriť nasledovne:
+
+$$
+|\tau_{1}|\leq\frac{1}{2}\,|\sigma_{1}-\sigma_{2}|=k
+$$
+
+$$
+|\tau_{2}|\leq\frac{1}{2}|\sigma_{2}-\sigma_{3}|=k
+$$
+
+$$
+|\tau_{3}|\leq\frac{1}{2}|\sigma_{3}-\sigma_{1}|=k
+$$
+
+Ak tieto vzťahy platia všeobecne, platia aj v prípade jednoosového napätia počas ťahovej skúšky. Z toho možno vypočítať veľkosť konštanty k. V tomto prípade, keď dôjde k plastickej deformácii, je $\sigma_1 = \sigma_K$ a $\sigma_2 = \sigma_3 = 0$. Z vyššie uvedených vzťahov potom vyplýva, že:
+
+$$
+k=\frac{\sigma_{\mathrm{K}}}{2}
+$$
+
+$$
+|\tau_{1}|=|\tau_{3}|=\max|\tau|=k=\frac{\sigma_{\mathrm{K}}}{2}
+$$
+
+Teraz môžeme zapísať podmienku plasticity pre priestorový stav napätosti v tomto tvare:
+
+::: {#rov-3-1}
+$$
+\left.\begin{array}{l}|\sigma_{1}-\sigma_{2}|\leq\sigma_{\mathrm{K}}\\ |\sigma_{2}-\sigma_{3}|\leq\sigma_{\mathrm{K}}\\ |\sigma_{3}-\sigma_{1}|\leq\sigma_{\mathrm{K}}\end{array}\right\}
+\tag{3.1}
+$$
+:::
+
+Tento systém lineárnych podmienok geometricky predstavuje sústavu rovín súmerne umiestnených okolo začiatku súradníc a rovnobežných so spoločnou osou súmernosti osí $\sigma_{1}$, $\sigma_{2}$, $\sigma_{3}$. Ak vezmeme do úvahy aj rôzne znamienka hlavných napätí $\sigma_{1}$, $\sigma_{2}$, $\sigma_{3}$, sústava rovníc [(3.1)](#rov-3-1) predstavuje šesť rovín tvoriacich plášť pravidelného šesťuholníkového hranola, ktorý nie je ohraničený v smere svojej osi, ktorá je spoločnou osou symetrie. Plášť tohto pravidelného šesťuholníkového hranola je hľadaný povrch plasticity ([obr. 52](#obr-52)). Stav napätosti, pri ktorom vznikajú trvalé deformácie, je určený ľubovoľným bodom na hranolových stenách. Ide o hraničné prípady vzniku plastických deformácií. Body mimo tohto plášťa zodpovedajú plastickému stavu telesa a napätia určené bodmi vo vnútri plášťa zodpovedajú elastickému stavu telesa.
+
+::: {#obr-52}
+![Obr. 52. Plocha plasticity (hypotéza stálosti najväčšieho šmykového napätia)](../obrazky/obr52.png)
+:::
+
+Rez celou plochou plasticity, kolmý na jej os, je pravidelný šesťuholník. Na [obrázku 53](#obr-53) je priemet hranola plasticity na rovinu $\sigma_{2}$, $\sigma_{3}$ a kolmý rez hranolom. Os hranola ako priestorová os súmernosti zviera so súradnicovými osami $\sigma_{1}$, $\sigma_{2}$, $\sigma_{3}$ rovnaký uhol $\beta$ so smerovým kosínusom $\frac{1}{\sqrt{3}}$ ([obr. 52](#obr-52)).
+
+Priemet tejto osi na súradnicovú rovinu $\sigma_{2}\sigma_{3}$ ([obr. 53](#obr-53)) zviera s osou $\sigma_{3}$ uhol $45^\circ$ a samotná os hranola zviera so súradnicovými osami uhol, ktorého tangens je $\sqrt{2}$ (je to uhol o niečo menší ako 55°). Z toho vyplýva dĺžka strany pravidelného šesťuholníka:
+
+::: {#obr-53}
+![Obr. 53. Priemet plochy plasticity do súradnicovej roviny](../obrazky/obr53.png)
+:::
+
+$$
+\overline{BC}=\overline{CS}=\sqrt{\frac{2}{3}}\cdot\sigma_{\mathrm{K}}
+$$
+
+V rovinnom stave napätosti, pri $\sigma_{3} = 0$, bude mať matematická podmienka plasticity [(3.1)](#rov-3-1) tento tvar:
+
+Tieto rovnice predstavujú systém priamok v súradnicovom systéme osí $\sigma_{1}$, $\sigma_{2}$ ([obr. 54](#obr-54)), a to:
+
+::: {#rov-3-2}
+$$
+\left. \begin{array}{c}{|\sigma_{1}-\sigma_{2}|=\sigma_{\mathrm{K}}}\\ {|\sigma_{2}|=\sigma_{\mathrm{K}}}\\ {|\sigma_{1}|=\sigma_{\mathrm{K}}}\end{array}\right\}
+\tag{3.2}
+$$
+:::
+
+$|\sigma_1 - \sigma_2| = \sigma_K$ sú dve priamky pod uhlom $45^\circ$, súmerné podľa začiatku súradníc, ktoré na osiach vytínajú úseky $\pm\sigma_K$;
+
+$|\sigma_2| = \sigma_K$ sú dve priamky rovnobežné s osou $\sigma_1$ vo vzdialenosti $\pm\sigma_K$;
+
+$|\sigma_1| = \sigma_K$ sú dve priamky rovnobežné s osou $\sigma_2$ vo vzdialenosti $\pm\sigma_K$.
+
+Tieto priamky ohraničujú šesťuholník súmerný podľa osi uhla súradnicových osí $\sigma_{1}$, $\sigma_{2}$. Je to obrazec plasticity rovinnej napätosti. Platí, že body vo vnútri obrazca zodpovedajú stavom napätosti, pri ktorých existujú iba elastické deformácie. Body ležiace na stranách tohto obrazca a mimo neho zodpovedajú stavom napätosti pri plastických deformáciách. Rozhranie oboch stavov tvoria napätia určené bodmi na stranách šesťuholníka.
+
+Teraz vyjadríme podmienky plasticity podľa tejto hypotézy pri rovinnom napätí, ale vo všeobecnom prípade, keď okrem normálových napätí $\sigma_{x}$, $\sigma_{y}$ existujú aj tangenciálne napätia $\tau_{xy}$, $\tau_{yx}$.
+
+::: {#obr-54}
+![Obr. 54. Obrazec plasticity (hypotéza stálosti najväčšieho šmykového napätia)](../obrazky/obr54.png)
+:::
+
+Z determinantu všeobecného stavu napätosti podľa rovnice [(2.7)](#rov-2-7) pre rovinný stav napätosti vyplýva, že:
+
+$$
+\left|\begin{array}{l l l l}{\sigma_{\mathrm{x}}-\sigma_{\mathrm{n}}}&{\tau_{\mathrm{xy}}}&{0}&{}\\ {\tau_{\mathrm{yx}}}&{\sigma_{\mathrm{y}}-\sigma_{\mathrm{n}}}&{0}&{}\\ {0}&{0}&{\sigma_{\mathrm{z}}-\sigma_{\mathrm{n}}}\end{array}\right|=0
+$$
+
+Z tohto výrazu vyplýva:
+
+$$
+\left(\sigma_{\mathrm{z}}-\sigma_{\mathrm{n}}\right)\cdot \quad\left|\begin{array}{l l}{\sigma_{\mathrm{x}}-\sigma_{\mathrm{n}}}&{\tau_{\mathrm{xy}}}\\ {}&{}\\ {\tau_{\mathrm{yx}}}&{\sigma_{\mathrm{y}}-\sigma_{\mathrm{n}}}\end{array}\right|=0
+$$
+
+Ak má byť tento súčin nulový a člen v zátvorke je odlišný od nuly, príslušný determinant druhého stupňa sa rovná nule. Jeho výpočtom získame rovnicu druhého stupňa pre neznáme $\sigma_{n}$:
+
+$$
+\sigma_{\mathrm{n}}^{2}-\sigma_{\mathrm{n}}(\sigma_{\mathrm{x}}+\sigma_{\mathrm{y}})+\sigma_{\mathrm{x}}\sigma_{\mathrm{y}}-\tau_{\mathrm{xy}}^{2}=0
+$$
+
+Riešenie nám dáva dva reálne korene:
+
+$$
+\sigma_{1{,}2}=\frac{\sigma_{\mathrm{x}}+\sigma_{\mathrm{y}}}{2}\pm\frac{1}{2}\sqrt{(\sigma_{\mathrm{x}}-\sigma_{\mathrm{y}})^{2}+4\tau_{\mathrm{xy}}^{2}}
+$$
+
+Táto rovnica vyjadruje veľkosť hlavných napätí $\sigma_1$, $\sigma_2$. Znamienko plus na druhom člene na pravej strane platí pre $(\sigma_x + \sigma_y) > 0$, mínus znamienko pre $(\sigma_x + \sigma_y) < 0$.
+
+Podmienku plasticity možno vyjadriť z rovnice [(3.1)](#rov-3-1) alebo alternatívne [(3.2)](#rov-3-2) dosadením $\sigma_3 = \frac{1}{2}(\sigma_1 + \sigma_2)$ jediným vzťahom:
+
+$$
+|\sigma_{1}-\sigma_{2}|=\sigma_{\mathrm{K}}
+$$
+
+Podmienka stálosti maximálneho šmykového napätia dobre charakterizuje správanie materiálu pri vysokých tlakoch.
 
 ### Podmienka stálosti intenzity napätí {#sec-3-3-2}
 
-#### Energetická podstata podmienky plasticity Sσ = konšt. {#sec-3-3-2-1}
+V matematickom vyjadrení tejto podmienky predpokladáme, že intenzita tangenciálnych napätí spôsobujúcich plastickú deformáciu má konštantnú veľkosť, t.j. $S_{\sigma} = k$. Na vyjadrenie tejto podmienky používame rovnicu [(2.21)](#rov-2-21), z ktorej po úprave vyplýva, že:
+
+$$
+(\sigma_{1}-\sigma_{2})^{2}+(\sigma_{2}-\sigma_{3})^{2}+(\sigma_{3}-\sigma_{1})^{2}=2 \cdot k^{2}
+$$
+
+Z prípadu jednoduchého ťahu, kde $\sigma_1 = \sigma_K$ a $\sigma_2 = \sigma_3 = 0$, vyplýva táto matematická podmienka plasticity v tvare:
+
+::: {#rov-3-6}
+$$
+(\sigma_{1}-\sigma_{2})^{2}+(\sigma_{2}-\sigma_{3})^{2}+(\sigma_{3}-\sigma_{1})^{2}=2 \cdot \sigma_{\mathrm{K}}^{2}
+\tag{3.6}
+$$
+:::
+
+Ak v tejto rovnici nahradíme rozdiely hlavných normálových napätí dvojnásobkom hlavných dotyčných napätí, dostaneme rovnicu plochy plasticity podľa hypotézy konštantnej intenzity napätia v súradniciach $\tau_1, \tau_2, \tau_3$:
+
+::: {#rov-3-7}
+$$
+\tau_{1}^{2}+\tau_{2}^{2}+\tau_{3}^{2}=\frac{\sigma_{\kappa}^{2}}{2}=2\cdot\tau_{K}^{2}
+\tag{3.7}
+$$
+:::
+
+Je to rovnica guľovej plochy so stredom v začiatku súradníc a s polomerom $\frac{\sigma_{K}}{\sqrt{2}} = \tau_{K} \cdot \sqrt{2}$. Všetky body tejto guľovej plochy predstavujú medzné napätia medzi pružným a plastickým stavom.
+
+Vzťah [(2.13)](#rov-2-13) platí medzi hlavnými tangenciálnymi napätiami, takže ich súčet je nula:
+
+$\tau_1 + \tau_2 + \tau_3 = 0$
+
+Geometricky táto rovnica predstavuje rovinu, ktorá je rovnako naklonená k súradnicovým osiam $\tau_{1},\tau_{2},\tau_{3}$. Prienikom tejto roviny s guľovou plochou podľa rovnice [(3.7)](#rov-3-7) je kružnica s polomerom $\frac{\sigma_{K}}{\sqrt{2}}$.
+
+::: {#obr-55}
+![Obr. 55. Plocha plasticity (hypotéza stálosti intenzity napätí)](../obrazky/obr55.png)
+:::
+
+V súradniciach $\sigma_{1}$, $\sigma_{2}$, $\sigma_{3}$ je rovnicou plochy plasticity rovnica [(3.6)](#rov-3-6):
+
+$$
+(\sigma_1 - \sigma_2)^2 + (\sigma_2 - \sigma_3)^2 + (\sigma_3 - \sigma_1)^2 = 2 \cdot \sigma_{\mathrm{K}}^2
+$$
+
+Predstavuje valcovú plochu, ktorej os zviera rovnaké uhly s osami $\sigma_1$, $\sigma_2$, $\sigma_3$ a ktorá nie je v smere svojej osi ohraničená. V rovine kolmej na túto os je obrysom valca kružnica s polomerom $\sigma_{\mathrm{K}} \cdot \sqrt{\frac{2}{3}}$, pretože pre smerové uhly osi platí $\beta_1 = \beta_2 = \beta_3 = \beta$, $\cos\beta = \frac{1}{\sqrt{3}}$ ([obr. 55](#obr-55)).
+
+#### Energetická podstata podmienky plasticity $S_\sigma$ = konšt. {#sec-3-3-2-1}
+
+Tieto výsledky možno tiež dosiahnuť odlišne, ak vezmeme do úvahy energiu potrebnú na uskutočnenie deformácie. Preto sa podmienka stálosti intenzity napätia nazýva aj energetická podmienka plasticity, pretože veľmi dobre zachytáva energetický aspekt plastického stavu kovov. Podľa tejto hypotézy sa zohľadňuje potenciálna energia zmeny tvaru telesa na jednotku tvárneného objemu, teda merná potenciálna energia zmeny tvaru; predpokladá sa, že prechod telesa do plastického stavu nezávisí od povahy, teda typu napätia, ale nastáva, keď energia vyplývajúca z napätia dosiahne určitú veľkosť. Zároveň množstvo energie na jednotku tvárneného objemu, teda merná (jednotková) potenciálna energia, nezávisí od typu napätia, ale iba od vlastností materiálu. To znamená, že má konštantnú hodnotu pre určitý typ materiálu.
+
+Zmena tvaru je spôsobená lineárnymi a šmykovými deformáciami. Dá sa študovať na elementárnom hranole rozmerov dx, dy, dz, pre ktorý možno predpokladať homogénny stav napätosti. Elementárny objem tvárneného telesa sa rovná
+
+$$
+\mathrm{d}V=\mathrm{d}x\cdot\mathrm{d}y\cdot\mathrm{d}z
+$$
+
+Hrany skúmaného elementárneho hranola sa pri pomernom predĺžení alebo skrátení $\varepsilon_{x}, \varepsilon_{y}, \varepsilon_{z}$ zmenia o tieto hodnoty:
+
+$$
+\varepsilon_{x}\cdot\mathrm{d}x~;\quad\varepsilon_{y}\cdot\mathrm{d}y~;\quad\varepsilon_{z}\cdot\mathrm{d}z
+$$
+
+Energia vynaložená na zmenu dĺžky hrany sa rovná ([obr. 56](#obr-56)):
+
+v smere osi $X$: $\frac{1}{2}\cdot\sigma_{x}\cdot \mathrm{d}y\cdot \mathrm{d}z\cdot\varepsilon_{x}\cdot \mathrm{d}x$
+
+v smere osi $Y$: $\frac{1}{2}\cdot\sigma_{y}\cdot \mathrm{d}z\cdot \mathrm{d}x\cdot\varepsilon_{y}\cdot \mathrm{d}y$
+
+v smere osi $Z$: $\frac{1}{2}\cdot\sigma_{z}\cdot \mathrm{d}x\cdot \mathrm{d}y\cdot \varepsilon_{z}\cdot \mathrm{d}z$
+
+::: {#obr-56}
+![Obr. 56. Práca lineárnych deformácií](../obrazky/obr56.png)
+:::
+
+Jednotková energia, t. j. energia pripadajúca na jednotku objemu a vynaložená na lineárnu deformáciu v smere osi X, sa rovná:
+
+$$
+a_{\mathrm{nx}}=\frac{1}{2}\cdot\frac{\sigma_{\mathrm{x}}\cdot\mathrm{d}y\cdot\mathrm{d}z\cdot\varepsilon_{\mathrm{x}}\cdot\mathrm{d}x}{\mathrm{d}x\cdot\mathrm{d}y\cdot\mathrm{d}z}
+$$
+
+$$
+a_{\mathrm{nx}}=\frac{\sigma_{\mathrm{x}}\cdot\varepsilon_{\mathrm{x}}}{2}
+$$
+
+Analogicky pozdĺž osi Y-Z:
+
+$$
+a_{\mathrm{ny}}=\frac{\sigma_{\mathrm{y}}\cdot\varepsilon_{\mathrm{y}}}{2};\quad a_{\mathrm{nz}}=\frac{\sigma_{\mathrm{z}}-\varepsilon_{\mathrm{z}}}{2}
+$$
+
+Šmykové napätie v rovine XY ([obr. 57](#obr-57))
+
+::: {#obr-57}
+![Obr. 57. Šmyková deformácia](../obrazky/obr57.png)
+:::
+
+Existuje odchýlka hrán DX a D o uhly $\alpha_{yx}$ a $\alpha_{xy}$.
+
+Napätie $\tau_{xy}$ pôsobí na povrch dy . dz, napätie $\tau_{yx}$ na povrchu dx . dz. Energia potrebná na odklonenie jednej hrany sa rovná:
+
+$$
+\frac{1}{2}\cdot\tau_{xy}\cdot\mathrm{d}y\cdot\mathrm{d}z\cdot\alpha_{yx}\cdot\mathrm{d}x
+$$
+
+alebo
+
+$$
+\frac{1}{2}\cdot\tau_{yx}\cdot d x\cdot d z\cdot\alpha_{xy}\cdot d y
+$$
+
+Ako už bolo odvodené, pri rovnosti uhlov $\alpha_{x}$, y = $\alpha_{y}$, x, môžeme uvažovať, že celková stredná šmyková deformácia $\gamma_{xy}$ je dvojnásobná $\alpha_{xy}$. Energia generovaná jednou zložkou šmykového napätia, napríklad zložkou $\tau_{xy}$, na jednotku objemu, bude rovná:
+
+$$
+(a_{t})_{xy}=\frac{1}{2}\cdot\frac{\tau_{xy} \cdot d y \cdot d z}{d x \cdot d y \cdot d_{z}}\cdot\frac{\gamma_{xy} \cdot d x}{2}
+$$
+
+$$
+(a_{t})_{xy} = \frac{\tau_{xy} \cdot \gamma_{xy}}{4}
+$$
+
+Podobné výrazy možno odvodiť aj pre deformácie spôsobené inými zložkami šmykových napätí.
+
+Výsledná potenciálna energia pri deformácii elementárneho hranola je skalárnym súčtom troch zložiek normálnej energie a šiestich zložiek tangenciálnej napäťovej energie:
+
+$$
+\begin{aligned}a&=\sum_{1}^{3}a_{\mathrm{n}}+\sum_{1}^{6}a_{\mathrm{t}}&=\\&=\frac{\sigma_{\mathrm{x}}\cdot\varepsilon_{\mathrm{x}}}{2}+\frac{\sigma_{\mathrm{y}}\cdot\varepsilon_{\mathrm{y}}}{2}+\frac{\sigma_{\mathrm{z}}\cdot\varepsilon_{\mathrm{z}}}{2}+\\&+\frac{\tau_{\mathrm{xy}}\cdot\gamma_{\mathrm{xy}}}{4}+\frac{\tau_{\mathrm{yz}}\cdot\gamma_{\mathrm{yz}}}{4}+\frac{\tau_{\mathrm{zx}}\cdot\gamma_{\mathrm{zx}}}{4}+\frac{\tau_{\mathrm{yx}}\cdot\gamma_{\mathrm{yx}}}{4}+\\&+\frac{\tau_{\mathrm{zy}}\cdot\gamma_{\mathrm{zy}}}{4}+\frac{\tau_{\mathrm{xz}}\cdot\gamma_{\mathrm{xz}}}{4}\\ \end{aligned}
+$$
+
+Keďže $\tau_{xy} = \tau_{yx}, \tau_{yz} = \tau_{zy}, \tau_{zx} = \tau_{xz}$, po úprave dostaneme tento výraz pre potenciálnu energiu na jednotku objemu:
+
+$$
+\begin{array}{c}2a=\sigma_{\mathrm{x}}\,\cdot\varepsilon_{\mathrm{x}}+\sigma_{\mathrm{y}}\,\cdot\varepsilon_{\mathrm{y}}+\sigma_{\mathrm{z}}\,\cdot\varepsilon_{\mathrm{z}}+\\+\tau_{\mathrm{xy}}\cdot\gamma_{\mathrm{xy}}+\tau_{\mathrm{yz}}\cdot\gamma_{\mathrm{yz}}+\tau_{\mathrm{zx}}\cdot\gamma_{\mathrm{zx}}\end{array}
+$$
+
+Pre ďalšie matematické riešenie použijeme redukované normálové napätia a redukované pomerné lineárne deformácie. Použitím odvodených vzťahov [(2.19)](#rov-2-19) a (2.63) pre napätia $\sigma_{x}$, $\sigma_{y}$, $\sigma_{z}$ a pomerné deformácie $\varepsilon_{x}$, $\varepsilon_{y}$, $\varepsilon_{z}$, ak namiesto $\sigma_{8}$ a $\varepsilon_{8}$ zapíšeme len $\sigma$ a $\varepsilon$, dostaneme rovnicu pre jednotkovú potenciálnu energiu v tomto tvare:
+
+$$
+\begin{aligned}2a&=(s_{\mathrm{x}}+\sigma) \cdot (e_{\mathrm{x}}+\varepsilon)+(s_{\mathrm{y}}+\sigma) \cdot (e_{\mathrm{y}}+\varepsilon)+(s_{\mathrm{z}}+\sigma) \cdot (e_{\mathrm{z}}+\varepsilon)+\\&+\tau_{\mathrm{xy}}\cdot\gamma_{\mathrm{xy}}+\tau_{\mathrm{yz}}\cdot\gamma_{\mathrm{yz}}+\tau_{\mathrm{zx}}\cdot\gamma_{\mathrm{zx}}\\&=3 \cdot \sigma \cdot \varepsilon+\sigma(e_{\mathrm{x}}+e_{\mathrm{y}}+e_{\mathrm{z}})+\varepsilon(s_{\mathrm{x}}+s_{\mathrm{y}}+s_{\mathrm{z}})+\\&+s_{\mathrm{x}} \cdot e_{\mathrm{x}}+s_{\mathrm{y}} \cdot e_{\mathrm{y}}+s_{\mathrm{z}} \cdot e_{\mathrm{z}}+\\&+\tau_{\mathrm{xy}}\cdot \gamma_{\mathrm{xy}}+\tau_{\mathrm{yz}} \cdot \gamma_{\mathrm{yz}}+\tau_{\mathrm{zx}} \cdot \gamma_{\mathrm{zx}}\\ \end{aligned}
+$$
+
+Keďže podľa rovníc [(2.20)](#rov-2-20) a (2.65) sú súčty v zátvorkách nulové, vyššie uvedená rovnica po úprave má tento tvar:
+
+$$
+\begin{array}{l}2a=3\cdot \sigma\cdot \varepsilon+s_{\mathrm{x}}\cdot e_{\mathrm{x}}+s_{\mathrm{y}}\cdot e_{\mathrm{y}}+s_{\mathrm{z}}\cdot e_{\mathrm{z}}+\\+\tau_{\mathrm{xy}}\cdot \gamma_{\mathrm{xy}}+\tau_{\mathrm{yz}}\cdot \gamma_{\mathrm{yz}}+\tau_{\mathrm{zx}}\cdot \gamma_{\mathrm{zx}}\end{array}
+$$
+
+V tejto rovnici je výraz $3\cdot\sigma\cdot\varepsilon$ súčinom oktaedrického (stredného) normálneho napätia a zodpovedajúceho oktaedrického (strednej) lineárnej deformácie a predstavuje energiu potrebnú na zmenu objemu telesa:
+
+$$
+2a_{0}=3\cdot \sigma\cdot \varepsilon
+$$
+
+Ostatné členy na pravej strane rovnice vyjadrujú energiu potrebnú na zmenu tvaru telesa:
+
+::: {#rov-3-11}
+$$
+2a_{F}=s_{x}\cdot e_{x}+s_{y}\cdot e_{y}+s_{z}\cdot e_{z}+\tau_{xy}\cdot \gamma_{xy}+\tau_{yz}\cdot \gamma_{yz}+\tau_{zx}\cdot \gamma_{zx}
+\tag{3.11}
+$$
+:::
+
+Podľa predpokladu, že potenciálna energia na zmenu tvaru telesa nezávisí od povahy napätia, pre dané teleso s určitými fyzikálnymi vlastnosťami možno veličinu $2a_{F}$ podľa rovnice [(3.11)](#rov-3-11) považovať za konštantnú:
+
+$$
+2a_{F}=\mathrm{konst}
+$$
+
+Medzi lineárnymi deformáciami a normálovými napätiami v oblasti plastických deformácií existuje vzťah známy z pružnosti a pevnosti, doplnený o veličinu $\varphi$ (ktoré sa rovná jednej v oblasti elastických deformácií):
+
+$$
+\varepsilon_{\mathrm{x}}-\varepsilon=\frac{\psi}{2G}\left(\sigma_{\mathrm{x}}-\sigma\right)
+$$
+
+$$
+\varepsilon_{\mathrm{y}}-\varepsilon=\frac{\psi}{2G}(\sigma_{\mathrm{y}}-\sigma)
+$$
+
+$$
+\varepsilon_{\mathrm{z}}-\varepsilon=\frac{\psi}{2G}\left(\sigma_{\mathrm{z}}-\sigma\right)
+$$
+
+Analogicky platí vzťah medzi šmykovými deformáciami a zodpovedajúcimi tangenciálnymi napätiami:
+
+$$
+\gamma_{\mathrm{xy}}=\gamma_{\mathrm{yx}}=\frac{\psi}{G}\cdot\tau_{\mathrm{xy}}=\frac{\psi}{G}\cdot\tau_{\mathrm{yx}}\quad\mathrm{atd.}
+$$
+
+Použitím týchto vzťahov bude rovnica [(3.11)](#rov-3-11) mať nasledujúci tvar:
+
+$$
+\begin{aligned}2a_{\mathrm{F}}&=s_{\mathrm{x}}\left[\frac{\psi}{2G}(s_{\mathrm{x}}-\sigma)+\varepsilon\right]+s_{\mathrm{y}}\left[\frac{\psi}{2G}(s_{\mathrm{y}}-\sigma)+\varepsilon\right]+\\&\quad+s_{\mathrm{z}}\left[\frac{\psi}{2G}(s_{\mathrm{z}}-\sigma)+\varepsilon\right]+\frac{\psi}{G}(\tau_{\mathrm{xy}}^{2}+\tau_{\mathrm{yz}}^{2}+\tau_{\mathrm{zx}}^{2})=\\&\quad=\frac{\psi}{2G}(s_{\mathrm{x}}^{2}+s_{\mathrm{y}}^{2}+s_{\mathrm{z}}^{2})-\frac{\psi}{2G}\cdot\sigma(s_{\mathrm{x}}+s_{\mathrm{y}}+s_{\mathrm{z}})+\\&\quad+\varepsilon(s_{\mathrm{x}}+s_{\mathrm{y}}+s_{\mathrm{z}})+\frac{\psi}{G}(\tau_{\mathrm{xy}}^{2}+\tau_{\mathrm{yz}}^{2}+\tau_{\mathrm{zx}}^{2})\end{aligned}
+$$
+
+Keďže súčet redukovaných napätí je nulový, vyplýva z toho:
+
+$$
+2a_{\mathrm{F}}=\frac{\psi}{2G}\left(s_{\mathrm{x}}^{2}+s_{\mathrm{y}}^{2}+s_{\mathrm{z}}^{2}\right)+\frac{\psi}{G}\left(\tau_{\mathrm{xy}}^{2}+\tau_{\mathrm{yz}}^{2}+\tau_{\mathrm{zx}}^{2}\right)
+$$
+
+Po úprave:
+
+::: {#rov-3-12}
+$$
+\frac{4G}{\psi}\cdot a_{\mathrm{F}}=s_{\mathrm{x}}^{2}+s_{\mathrm{y}}^{2}+s_{\mathrm{z}}^{2}+2(\tau_{\mathrm{xy}}^{2}+\tau_{\mathrm{yz}}^{2}+\tau_{\mathrm{zx}}^{2})=\mathrm{konst}
+\tag{3.12}
+$$
+:::
+
+Výraz $(s_{x}^{2} + s_{y}^{2} + s_{z}^{2})$ sa rovná rozdielu
+
+$$
+(s_{\mathrm{x}}+s_{\mathrm{y}}+s_{\mathrm{z}})^{2}-2(s_{\mathrm{x}}s_{\mathrm{y}}+s_{\mathrm{y}}s_{\mathrm{z}}+s_{\mathrm{z}}s_{\mathrm{x}})
+$$
+
+pričom
+
+$$
+\begin{array}{l}2(s_{\mathrm{x}}s_{\mathrm{y}}+s_{\mathrm{y}}s_{\mathrm{z}}+s_{\mathrm{z}}s_{\mathrm{x}})=2(s_{\mathrm{x}}^{2}+s_{\mathrm{y}}^{2}+s_{\mathrm{z}}^{2})-\\ -[(s_{\mathrm{x}}-s_{\mathrm{y}})^{2}+(s_{\mathrm{y}}-s_{\mathrm{z}})^{2}+(s_{\mathrm{z}}-s_{\mathrm{x}})^{2}]\end{array}
+$$
+
+Porovnaním oboch výrazov dostaneme:
+
+$$
+\begin{array}{l}(s_{\mathrm{x}}+s_{\mathrm{y}}+s_{\mathrm{z}})^{2}-(s_{\mathrm{x}}^{2}+s_{\mathrm{y}}^{2}+s_{\mathrm{z}}^{2})=\\ =2(s_{\mathrm{x}}^{2}+s_{\mathrm{y}}^{2}+s_{\mathrm{z}}^{2})-[(s_{\mathrm{x}}-s_{\mathrm{y}})^{2}+(s_{\mathrm{y}}-s_{\mathrm{z}})^{2}+(s_{\mathrm{z}}-s_{\mathrm{x}})^{2}]\end{array}
+$$
+
+Po umocnení, úprave a dosadení $(s_x + s_y + s_z) = 0$ dostaneme túto rovnicu.
+
+$$
+3(s_{\mathrm{x}}^{2}+s_{\mathrm{y}}^{2}+s_{\mathrm{z}}^{2})=(s_{\mathrm{x}}-s_{\mathrm{y}})^{2}+(s_{\mathrm{y}}-s_{\mathrm{z}})^{2}+(s_{\mathrm{z}}-s_{\mathrm{x}})^{2}
+$$
+
+Ľavá strana tejto rovnice je trojnásobkom prvých troch členov pravej strany rovnice [(3.12)](#rov-3-12). Ak teda túto rovnicu vynásobíme tromi, dostaneme:
+
+$$
+3(s_{\mathrm{x}}^{2}+s_{\mathrm{y}}^{2}+s_{\mathrm{z}}^{2})+6(\tau_{\mathrm{xy}}^{2}+\tau_{\mathrm{yz}}^{2}+\tau_{\mathrm{zx}}^{2})=\mathrm{konst}
+$$
+
+Prvý člen tejto rovnice možno nahradiť odvodeným vzťahom:
+
+$$
+(s_{\mathrm{x}}-s_{\mathrm{y}})^{2}+(s_{\mathrm{y}}-s_{\mathrm{z}})^{2}+(s_{\mathrm{z}}-s_{\mathrm{x}})^{2}+6(\tau_{\mathrm{xy}}^{2}+\tau_{\mathrm{yz}}^{2}+\tau_{\mathrm{zx}}^{2})=\mathrm{konst}
+$$
+
+Ak za redukované napätia $s_x$, $s_y$, $s_z$ dosadíme výrazy:
+
+$$
+\begin{array}{l}\mathrm{s}_{\mathrm{x}}=\sigma_{\mathrm{x}}-\frac{\sigma_{\mathrm{x}}+\sigma_{\mathrm{y}}+\sigma_{\mathrm{z}}}{3}\\ \mathrm{s}_{\mathrm{y}}=\sigma_{\mathrm{y}}-\frac{\sigma_{\mathrm{x}}+\sigma_{\mathrm{y}}+\sigma_{\mathrm{z}}}{3}\\ \mathrm{s}_{\mathrm{z}}=\sigma_{\mathrm{z}}-\frac{\sigma_{\mathrm{x}}+\sigma_{\mathrm{y}}+\sigma_{\mathrm{z}}}{3}\end{array}
+$$
+
+dostaneme z vyššie uvedeného vzťahu túto rovnicu:
+
+$$
+\begin{array}{l}{(\sigma_{\mathrm{x}}-\sigma_{\mathrm{y}})^{2}+(\sigma_{\mathrm{y}}-\sigma_{\mathrm{z}})^{2}+(\sigma_{\mathrm{z}}-\sigma_{\mathrm{x}})^{2}+6(\tau_{\mathrm{xy}}^{2}+\tau_{\mathrm{yz}}^{2}+\tau_{\mathrm{zx}}^{2})=}\\ {=\mathrm{konst}=C}\end{array}
+$$
+
+Veľkosť konštanty C sa určuje z plasticity pri jednoosovom ťahu, kde $\sigma_{x}=\sigma_{1}=\sigma_{K}$ a ďalšie zložky normálnych a tangenciálnych napätí sú nulové, pričom $\sigma_{K}$ je medza klzu určená ťahovou skúškou:
+
+$$
+C=2\sigma_{\mathrm{K}}^{2}
+$$
+
+Konečná rovnica na výpočet potenciálnej energie potrebnej na zmenu tvaru telesa má teraz nasledujúci tvar:
+
+::: {#rov-3-14}
+$$
+\begin{array}{l}(\sigma_{\mathrm{x}}-\sigma_{\mathrm{y}})^{2}+(\sigma_{\mathrm{y}}-\sigma_{\mathrm{z}})^{2}+(\sigma_{\mathrm{z}}-\sigma_{\mathrm{x}})^{2}+6(\tau_{\mathrm{xy}}^{2}+\tau_{\mathrm{yz}}^{2}+\tau_{\mathrm{zx}}^{2})=\\=2\sigma_{\mathrm{K}}^{2}\end{array}
+\tag{3.14}
+$$
+:::
+
+Ak je stav napätosti určený hlavnými normálovými napätiami, matematická podmienka pre zmenu tvaru telesa, t. j. podmienka plasticity, vzniká v tomto tvare:
+
+::: {#rov-3-15}
+$$
+(\sigma_{1}-\sigma_{2})^{2}+(\sigma_{2}-\sigma_{3})^{2}+(\sigma_{3}-\sigma_{1})^{2}=2\sigma_{\mathrm{K}}^{2}
+\tag{3.15}
+$$
+:::
+
+Táto rovnica súhlasí s rovnicou [(3.6)](#rov-3-6), ktorá vyjadruje stálosť intenzity napätia. To dokazuje, že hypotéza konštantnej intenzity napätia vyjadruje energetické vzťahy pri vzniku plastickej deformácie.
 
 #### Rozbor podmienok plasticity podľa hypotézy stálosti intenzity napätí {#sec-3-3-2-2}
 
+Ako už bolo spomenuté v súvislosti s odvodením rovnice [(3.6)](#rov-3-6), rovnice [(3.6)](#rov-3-6) a [(3.15)](#rov-3-15) predstavujú valcovú plochu, ktorej os prechádza začiatkom súradníc a so súradnicovými osami $\sigma_1$, $\sigma_2$, $\sigma_3$ zviera rovnaký uhol so smerovým kosínusom $\frac{1}{\sqrt{3}}$. Je to kruhový valec s polomerom
+
+$$
+r=\sigma_{\mathrm{K}}.~\sqrt{\frac{2}{3}}
+$$
+
+Z rovnice [(3.15)](#rov-3-15) môžeme tiež odvodiť energetickú podmienku plasticity vo vzťahu k hlavným dotyčným napätiam:
+
+$$
+\tau_{1}=\frac{\sigma_{1}-\sigma_{2}}{2}
+$$
+
+$$
+\tau_{2}=\frac{\sigma_{2}-{\sigma}_{3}}{2}
+$$
+
+$$
+\tau_{3}=\frac{\sigma_{3}-\sigma_{1}}{2}
+$$
+
+Použitím týchto rovníc, dosadením do rovnice [(3.15)](#rov-3-15), získame výraz
+
+$$
+\tau_{1}^{2}+\tau_{2}^{2}+\tau_{3}^{2}=\frac{\sigma_{\mathrm{K}}^{2}}{2}
+$$
+
+Táto rovnica zodpovedá rovnici [(3.7)](#rov-3-7), ktorá bola odvodená z podmienky konštantnej intenzity napätia.
+
+::: {#obr-58}
+![Obr. 58. Obrazec plasticity (hypotéza stálosti intenzity napätí)](../obrazky/obr58.png)
+:::
+
+Stavy napätosti, definované body vo vnútri valcového povrchu, nespôsobujú plastické deformácie. Rozhranie medzi elastickým a plastickým stavom je tvorené stavmi napätosti definovanými bodmi ležiacimi na valcovej ploche plasticity.
+
+Pre prípad rovinného napätia, kde v bode telesa sú napätia len $\sigma_x$, $\sigma_y$, $\tau_{xy}$ a ďalšie zložky napätia nulové, sa z rovnice [(3.14)](#rov-3-14) odvodzuje nasledujúca matematická podmienka plasticity:
+
+$$
+\sigma_{\mathrm{x}}^{2}+\sigma_{\mathrm{y}}^{2}-\sigma_{\mathrm{x}}\sigma_{\mathrm{y}}+3\tau_{\mathrm{xy}}^{2}=\sigma_{\mathrm{K}}^{2}
+$$
+
+Ak je v tomto prípade stav napätosti vyjadrený hlavnými normálovými napätiami, podmienka plasticity sa dá zapísať v tomto tvare:
+
+$$
+\sigma_{1}^{2}-\sigma_{2}^{2}-\sigma_{1}\sigma_{2}=\sigma_{\mathrm{K}}^{2}
+$$
+
+Je to rovnica elipsy symetricky umiestnenej podľa osi, ktorá rozpoľuje uhol osí $\sigma_1$, $\sigma_2$ ([obr. 58](#obr-58)). Táto elipsa znázorňuje hraničné podmienky plasticity. Napätie určené bodmi vo vnútri tejto elipsy zatiaľ nespôsobuje plastický stav materiálu v danom bode telesa.
+
+Elipsa na [obr. 58](#obr-58) je rovinný rez valcovou plochou podľa [obr. 55](#obr-55), rovnobežný s súradnicovou rovinou $\sigma_1$ $\sigma_2$.
+
+V rovinnom stave deformácie, ale v priestorovom stave napätosti, podľa kapitoly „Rovinná deformácia“, vzniká nasledujúca rovnica pre napätie $\sigma_{z}$:
+
+$$
+\sigma_{\mathrm{z}}=\frac{\sigma_{\mathrm{x}}+\sigma_{\mathrm{y}}}{2}
+$$
+
+kde $\tau_{yz}$ a $\tau_{zx}$ rovnajú nule.
+
+Ak tieto hodnoty dosadíme do rovnice [(3.14)](#rov-3-14), dostaneme rovnicu plasticity pre stav rovinnej deformácie pri trojosovej napätosti:
+
+$$
+(\sigma_{\mathrm{x}}-\sigma_{\mathrm{y}})^{2}+4\tau_{\mathrm{xy}}^{2}=\frac{4}{3}\sigma_{\mathrm{K}}^{2}
+$$
+
+Ak je stav napätosti definovaný hlavnými normálovými napätiami, vyššie uvedená rovnica má nasledujúci tvar:
+
+$$
+|\sigma_{1}-\sigma_{2}|=\frac{2}{\sqrt{3}}\sigma_{\mathrm{K}}
+$$
+
+Z tejto rovnice vyplýva maximálne šmykové napätie z nasledujúceho výrazu:
+
+$$
+\tau_{\mathrm{max}}=\frac{\sigma_{1}-\sigma_{2}}{2}=\frac{\sigma_{K}}{\sqrt{3}}
+$$
+
+Rovnaké napätie sa vypočíta podľa podmienky stálosti maximálnych šmykových napätí z rovnosti $|\sigma_{1}-\sigma_{2}|=\sigma_{\mathrm{K}}$.
+
+Potom:
+
+$$
+\tau_{\mathrm{max}}=\frac{\sigma_{1}-\sigma_{2}}{2}=\frac{\sigma_{K}}{2}
+$$
+
+Ak sa $\tau_{max}$ rovná konštante k, vyplýva z týchto rovníc:
+
+a) pre podmienku stálosti maximálneho tangenciálneho napätia
+
+$$
+k=\frac{\sigma_{\mathrm{K}}}{2}
+$$
+
+b) pre energetickú podmienku plasticity
+
+$$
+k=\frac{\sigma_{\mathrm{K}}}{\sqrt{3}}
+$$
+
 ### Porovnanie oboch hypotéz plasticity {#sec-3-3-3}
 
+Matematický výraz podmienky plasticity podľa hypotézy konštantného tangenciálneho napätia je reprezentovaný plášťom pravidelného šesťuholníkového hranola s osou súmerne uloženou voči súradnicovým osiam $\sigma_{1}$, $\sigma_{2}$, $\sigma_{3}$. Podmienka plasticity, ktorá vyplýva z hypotézy konštantnej intenzity napätia, predstavuje v geometrickom zobrazení kruhový valec, ktorý má rovnakú os ako plášť šesťuholníkového hranola. Polomer valcovej plochy sa pritom rovná dĺžke strany pravidelného šesťuholníka šesťuholníkového hranola:
+
+$$
+a=r=\sigma_{\mathrm{K}} \cdot \sqrt{\frac{2}{3}}
+$$
+
+To znamená, že valcový povrch je opísaný šesťuholníkovému hranola.
+
+Z tohto zistenia vyplýva, že v bodoch, kde sa plocha hranola a valcová plocha dotýkajú, sú podmienky plasticity rovnaké podľa hypotézy stálosti maximálneho tangenciálneho napätia a podľa hypotézy konštantnej intenzity napätia. V iných bodoch, podľa hypotézy konštantnej intenzity napätia, sú zodpovedajúce napätia na hranici medzi elastickým a plastickým stavom väčšie ako podľa hypotézy stálosti maximálneho tangenciálneho napätia.
+
+Tiež pri rovinnom napätí je šesťuholník podľa [obr. 54](#obr-54) vpísaný do elipsy podľa [obr. 58](#obr-58). V bodoch kontaktu budú napätia v konečnom plastickom stave, vypočítané podľa oboch hypotéz, rovnakej veľkosti. Pre iné body sú napätia vypočítané podľa hypotézy stálosti maximálneho šmykového napätia menšie.
+
+Z týchto zistení vyplýva, že prvá hypotéza stability maximálnych šmykových napätí dáva nižšie hodnoty napätia než druhá hypotéza.
+
+Obe podmienky plasticity sú teoretické. W. LODE overil ich správnosť a presnosť rozsiahlymi experimentmi, najmä skúmaním vplyvu veľkosti stredného hlavného napätia na plasticitu kovov. Vplyv veľkosti stredného hlavného napätia $\sigma_{2}$ na stav napätosti možno vyjadriť pomocou ukazovateľa stavu napätosti $\nu_{\sigma}$, ktorý sa vypočíta z rovnice [(2.38)](#rov-2-38). Tento ukazovateľ stavu napätosti sa vo všeobecnosti vzťahuje na akékoľvek hodnoty napätí $\sigma_{1}$ a $\sigma_{3}$. Preto musí platiť aj pre $\sigma_{3} = 0$, čo je prípad rovinného napätia, pre ktorý je podmienka plasticity určená rovnicou (3.19). Pre tento špeciálny prípad napätia bude mať rovnica [(2.38)](#rov-2-38) nasledujúcu zjednodušenú formu
+
+$$
+\nu_{\sigma}=2\cdot\frac{\sigma_2}{\sigma_1}-1
+$$
+
+vyjadrujúc vzájomný vzťah dvoch hlavných napätí $\sigma_{1},\sigma_{2}$. V závislosti od ich relatívnej veľkosti sa ukazovateľ stavu napätosti mení z $\nu_{\sigma}=-1$ pre $\sigma_{2}=0$ na $\nu_{\sigma}=+1$ pre $\sigma_{2}=\sigma_{1}$. Ak potom do rovnice (3.19) dosadíme
+
+$$
+\sigma_{2}=\sigma_{1}\cdot\frac{\nu_{\sigma}+1}{2}
+$$
+
+Dostávame tento vzťah:
+
+$$
+\frac{\left|\sigma_{1}\right|}{\sigma_{K}}=\frac{2}{\sqrt{3+\nu_{\sigma}^{2}}}
+$$
+
+Podľa hypotézy stálosti maximálneho šmykového napätia je pomer $\frac{|\sigma_1|}{\sigma_K}$ jedna, pretože |$\sigma_{1}$| = $\sigma_{K}$. Preto nezávisí od druhého hlavného napätia. Na druhej strane, podľa hypotézy konštantnej intenzity napätia závisí pomer $\frac{|\sigma_1|}{\sigma_K}$ od $\nu_{\sigma}$ podľa predtým odvodených vzťahov, a teda aj od druhého hlavného napätia $\sigma_{2}$. Ak vytvoríme graf závislosti pomeru $\frac{|\sigma_1|}{\sigma_K}$ od $\nu_{\sigma}$, dostaneme diagram podľa [obr. 59](#obr-59). Podľa hypotézy trvalosti maximálneho šmykového napätia je tento pomer reprezentovaný horizontálnou čiarou a, zatiaľ čo podľa hypotézy stálosti intenzity napätia krivkou b.
+
+::: {#obr-59}
+![Obr. 59. Porovnanie hypotéz plasticity: a – hypotéza max $|\tau|$ = konšt., b – hypotéza $S_\sigma$ = konšt.](../obrazky/obr59.png)
+:::
+
+Pomer intenzity napätia je reprezentovaný krivkou B.
+
+Pre $\nu_{\sigma} = -1$ a $+1$ sa číselné hodnoty pomeru $\frac{|\sigma_{1}|}{\sigma_{K}}$ podľa oboch hypotéz rovnajú jednej.
+
+Najväčšia odchýlka je vyjadrená pomerom $\frac{|\sigma_{1}|}{\sigma_{K}}$ na krivke b pri $\nu_{\sigma} = 0$, teda pri $\frac{\sigma_{2}}{\sigma_{1}} = 0{,}5$, čo je prípad jednoduchého šmyku. V tomto prípade to vyplýva $\frac{|\sigma_{1}|}{\sigma_{K}} = \frac{2}{\sqrt{3}} = 1{,}1547 \div 1{,}155$
+
+Táto teoreticky určená najväčšia odchýlka veľmi dobre korešponduje s experimentálne získanými hodnotami.
+
+Podľa odvodeného vzťahu medzi $\sigma_{1}$ a $\sigma_{K}$ vyplýva pre energetickú hypotézu plasticity z Mohrovho diagramu najväčšie šmykové napätie na začiatku plastickej deformácie, t. j. teoretická medza klzu v šmyku $\tau_{K}$ (pri $\sigma_{3} = 0$):
+
+$$
+\tau_{\mathrm{K}}=\frac{\sigma_{1}-\sigma_{2}}{2}=\frac{\sigma_{1}}{2}=\frac{1{,}155\cdot\sigma_{\mathrm{K}}}{2}=0{,}578\cdot\sigma_{\mathrm{K}}\doteq0{,}58\cdot\sigma_{\mathrm{K}}
+$$
+
+Naopak, podľa hypotézy stálosti maximálnych šmykových napätí:
+
+$$
+\tau_{\mathrm{K}}=\frac{\sigma_{1}}{2}=\frac{\sigma_{\mathrm{K}}}{2}=0{,}5\cdot \sigma_{\mathrm{K}}
+$$
+
+Bolo experimentálne potvrdené, že v závislosti od energetických podmienok plasticity leží pomer medzí klzu v šmyku a v ťahu v rámci rozsahu
+
+$$
+0{,}52\leq\frac{\tau_{\mathrm{K}}}{\sigma_{\mathrm{K}}}\leq0{,}58
+$$
+
+Tieto údaje sa vzťahujú na ocele a meď a potvrdzujú nielen správnosť, ale aj značnú presnosť teoretického výsledku, a teda matematické podmienky stálosti intenzity napätia (energetické podmienky plasticity). W. LODE zistil, že matematicky určené hodnoty zodpovedajú experimentálne stanoveným hodnotám s presnosťou až do maximálnej odchýlky 3 %.
+
+Podmienka stálosti najväčších šmykových napätí veľmi dobre ilustruje správanie materiálu pod prevládajúcim tlakovým účinkom vonkajších síl, ktoré podporuje šmykovú deformáciu na sklzových rovinách. Základom tejto hypotézy je myšlienka výskytu trvalého posunu v sklzových rovinách. Naopak, druhá hypotéza, založená na energetických podmienkach trvalých deformácií, poskytuje presnejšie výsledky, ktoré lepšie zodpovedajú experimentálne určeným hodnotám pri akomkoľvek type napätia. Preto sa táto hypotéza čoraz častejšie uplatňuje, hoci je spočiatku zložitejšia než hypotéza stálosti najväčšieho šmykového napätia.
+
+Špecifická (jednotková) deformačná práca na zmenu tvaru telesa je v diagrame deformácie znázornená plochou medzi deformačnou krivkou a osou deformácií. V ťahovej skúške, ktorá predstavuje uniaxiálny stav napätosti, ide o oblasť ohraničenú krivkou „napätie – pomerné predĺženie“. Vo všeobecnom prípade trojosového napätia je to krivka „intenzita napätia – intenzita deformácie“.
+
 ### Podmienka viskózneho tečenia kovov {#sec-3-3-4}
+
+Podmienky pre vznik plastického stavu kovov možno tiež odvodiť na základe podobnosti so zákonmi tečenia viskóznych kvapalín a amorfných pevných látok. Avšak rešpektujú sa aj osobitosti plastického tečenia, teda smerovaný pohyb na kryštalografických sklzových rovinách. Preto je presnejšie hovoriť o viskoplastickom tečení kovov. Príslušná hypotéza vychádza z nižšie uvedených myšlienok, z ktorých niektoré sú spoločné s inými hypotézami, ale niektoré sú špecifické pre viskoplastické tečenie:
+
+a) Smery hlavných normálových napätí sa zhodujú so smermi hlavných rýchlostí lineárnych deformácií (predĺženia).
+
+Tento predpoklad je špecifický pre viskózne plastické tečenie kovov. Pre predchádzajúce dve hypotézy sa predpokladalo, že smery hlavných napätí a hlavných lineárnych deformácií sa zhodujú. Pri viskózne plastickom tečení matematické riešenie predpokladá dostatočnú zhodu medzi vektormi deformácie a vektormi rýchlosti deformácie. Z toho vyplýva, že predpoklad zhody hlavných napätí a hlavných deformácií platí aj v tomto prípade, rovnako ako pri predchádzajúcich dvoch hypotézach.
+
+b) Materiál je v plastickom stave nestlačiteľný.
+
+Tento predpoklad je spoločný pre všetky hypotézy plasticity. V hypotéze viskoplastickej deformácie je to zdôraznené len myšlienkou, že v plastickom stave sa kov správa ako viskózna kvapalina, ktorá je nestlačiteľná. Táto myšlienka je vyjadrená zákonom stálosti tvárneného objemu.
+
+c) Hlavné tangenciálne (šmykové) napätia sú úmerné hlavným rýchlostiam šmykových deformácií.
+
+Tento predpoklad je špecifický pre hypotézu viskoplastického tečenia. Matematicky ho možno vyjadriť týmto vzťahom:
+
+$$
+\frac{\tau_{1}}{u_{1}}=\frac{\tau_{2}}{u_{2}}=\frac{\tau_{3}}{u_{3}}
+$$
+
+kde $u_1$, $u_2$, $u_3$ sú hlavné rýchlosti šmykovej deformácie.
+
+d) Intenzita tangenciálnych napätí je konštantná:
+
+$$
+S_{\sigma}=\mathrm{konst}=k
+$$
+
+Tento predpoklad je totožný s predpokladom energetickej podmienky plasticity. Avšak spresnený predpoklad zohľadňuje vplyv kvality materiálu funkčnou závislosťou intenzity napätia od rýchlosti deformácie:
+
+::: {#obr-60}
+![Obr. 60. Šmyková deformácia amorfného elementu látky](../obrazky/obr60.png)
+:::
+
+$$
+S_{\sigma}=\Phi(S_{\mathfrak{c}})
+$$
+
+Základom myšlienky viskózneho plastického tečenia kovu je laminárny prúd viskóznych kvapalín alebo tok amorfných látok. Potom sa kovové častice, podobne ako kvapalné častice, pohybujú v jednej rovine; deformáciu možno tiež považovať za rovinnú deformáciu podmienenú rovinným stavom napätosti.
+
+Uvažujme šmykovú deformáciu hranola z amorfného materiálu, ktorého priemet ABCD v súradnicovej rovine XY je znázornená na [obr. 60](#obr-60). Po veľmi krátkom časovom intervale dt sa hrany AD a BC odkláňajú na pozície AD' a BC' o veľmi malý uhol $\mathrm{d}\gamma_{xy}$. V takom prípade možno predpokladať, že tangens uhla sa rovná veľkosti tohto uhla.
+
+Dráhy CC' a DD', o ktoré sa menia polohy vrcholov hranola, sa rovnajú súčinu rýchlosti posunu v a času dt. Potom veľkosť uhla sklonu je:
+
+$$
+\mathrm{d}\gamma_{\mathrm{xy}}=\frac{v}{h}\cdot\mathrm{d}t
+$$
+
+Z tejto rovnice vyplýva nasledujúci vzťah:
+
+$$
+\frac{\mathrm{d}\gamma_{\mathrm{xy}}}{\mathrm{d}t}=\frac{v}{h}
+$$
+
+Posunutie nastalo v dôsledku vplyvu šmykového napätia $\tau_{xy}$, na ktoré platí Newtonov zákon viskózneho tečenia kvapaliny:
+
+$$
+\tau_{xy} = \eta \cdot \frac{\mathrm{d}\gamma_{xy}}{\mathrm{d}t}
+$$
+
+kde $\eta$ je odpor vnútorného trenia vyjadrený koeficientom dynamickej viskozity. Tento vzťah charakterizuje viskózne tečenie kovu, zvyčajne viskózne tečenie akejkoľvek látky. Podmienkou viskózneho tečenia je dostatočne dlhé trvanie pôsobenia vonkajšej sily.
+
+Pri krátkodobých vonkajších silách dochádza k deformáciám v reálnych materiáloch úmerných veľkosti šmykového napätia:
+
+$$
+\gamma_{x y}=\frac{1}{G}\cdot\tau_{x y}
+$$
+
+Tento vzťah je matematickým vyjadrením Hookeovho zákona.
+
+Ak v pevnej alebo viskóznej látke pôsobí tangenciálne napätie $\tau_{xy}$, elementárna častica látky sa najprv deformuje elasticky a potom trvalo. Trvalá deformácia je spôsobená viskóznym tečením. Predpokladáme, že napätie pôsobí na časticu materiálu počas času t. Celková šmyková deformácia za tento čas sa bude rovnať
+
+::: {#rov-3-20}
+$$
+\gamma_{\mathrm{xy}}=\frac{\tau_{\mathrm{xy}}}{G}+\frac{\tau_{\mathrm{xy}}\cdot t}{\eta}=\frac{\tau_{\mathrm{xy}}}{\eta}\left(\frac{\eta}{G}+t\right)
+\tag{3.20}
+$$
+:::
+
+Pomer $\frac{\eta}{G}$, ktorý má rozmer času, možno nazvať relaxačnou periódou r. Rovnicu [(3.20)](#rov-3-20) možno potom zapísať v tomto tvare:
+
+$$
+\gamma_{\mathrm{xy}}=\frac{\tau_{\mathrm{xy}}}{\eta}(r+t)
+$$
+
+Ak je v tejto rovnici relaxačná doba veľmi krátka a čas t je dostatočne dlhý, môžeme zanedbať veličinu r v porovnaní s t a zohľadniť iba deformácie
+
+$$
+\gamma_{\mathrm{xy}}^{\prime}=\frac{\tau_{\mathrm{xy}}}{\eta}\cdot t
+$$
+
+V tomto prípade ide o trvalé deformácie spôsobené viskóznym tečením. Naopak, ak je relaxačná perióda r veľká v porovnaní s časom, keď pôsobí vonkajšia sila t, veličinu t možno zanedbať a veľkosť šmykovej deformácie vyjadriť vzťahom
+
+$$
+\gamma_{\mathrm{xy}}^{}\!^{\prime\prime}=\frac{\tau_{\mathrm{xy}}}{\eta}\cdot r=\frac{\tau_{\mathrm{xy}}}{G}
+$$
+
+V tomto prípade ide o elastické deformácie spôsobené jednoduchým šmykom.
+
+::: {#obr-61}
+![Obr. 61. Pohyb vrstvy viskóznej kvapaliny](../obrazky/obr61.png)
+:::
+
+Plasticitné podmienky počas viskózneho tečenia kovov možno odvodiť na základe laminárneho tečenia viskóznej kvapaliny medzi dvoma paralelnými doskami. Podľa [obrázka 61](#obr-61) je spodná doska nehybná, horná doska sa pohybuje rýchlosťou v. Vďaka viskozite sa kvapalina pohybuje, pričom rýchlosti v jednotlivých vrstvách sú rozložené, ako je znázornené na obrázku. Vrstva v kontakte so spodnou, nepohyblivou doskou má nulovú rýchlosť (v = 0), zatiaľ čo vrstva v kontakte s hornou doskou má rýchlosť v.
+
+Povrchová sila potrebná na pohyb kvapalinovej vrstvy je úmerná ploche, rýchlosti pohybu a odporu vnútorného trenia:
+
+$$
+P=\eta\cdot F\cdot\frac{\partial v}{\partial y}
+$$
+
+kde F je plocha;
+
+$\eta$ je vnútorný koeficient trenia (dynamická viskozita), závislý od vlastností kvapaliny;
+
+$\frac{\partial v}{\partial y}$ – relatívna rýchlosť vrstiev vo výške y. Označujeme ju w.
+
+Na základe tejto rovnice možno odvodiť vzťah pre tangenciálne napätie pri viskoplastickom tečení kovov. Je to povrchová sila na jednotku plochy, ktorá spôsobuje relatívny pohyb, t. j. vzájomné posuny jednotlivých vrstiev plastického materiálu. Dotyčné napätie bude teda úmerné koeficientu vnútorného trenia, viskozity $\eta$ a výslednej relatívnej rýchlosti deformácie w:
+
+$$
+\tau_{\max}^{\prime}=\eta \cdot w
+$$
+
+Toto napätie charakterizuje viskózne tečenie. Na rozhraní medzi elastickým a plastickým stavom existuje šmykové napätie, ktoré musí prekonať odpor voči šmyku. Podľa hypotézy stálosti maximálneho šmykového napätia a výslednej matematickej podmienky plasticity má toto napätie určitú konštantnú hodnotu:
+
+$$
+\tau_{\mathrm{max}}^{\prime\prime}=\mathrm{konst}=k
+$$
+
+Podľa týchto úvah hypotéza viskoplastických deformácií predpokladá, že najväčšie šmykové napätie spôsobujúce plastické deformácie je súčtom oboch zložiek a potom má veľkosť:
+
+::: {#rov-3-22}
+$$
+\tau_{\max}=k+\eta \cdot w
+\tag{3.22}
+$$
+:::
+
+Táto rovnica je matematickým vyjadrením podmienky viskoplastickej deformácie. Pre nízke rýchlosti deformácie je predpoklad $\tau_{\max} = \mathrm{konst} = k$ postačujúci, ale pre vysoké rýchlosti je potrebné vychádzať z rovnice [(3.22)](#rov-3-22). V takom prípade nemožno opomenuť vplyv vnútorného odporu voči trvalej deformácii, ktorý závisí od rýchlosti deformácie a príslušného súčiniteľa $\eta$.
+
+::: {#obr-62}
+![Obr. 62. Určenie výslednej rýchlosti pri rovinnej deformácii](../obrazky/obr62.png)
+:::
+
+Maximálnu rýchlosť výslednej deformácie za predpokladu rovinného pohybu vypočítame zo zložiek rýchlosti lineárnej a šmykovej deformácie podľa rovníc [(2.75)](#rov-2-75) a [(2.76)](#rov-2-76).
+
+Možno použiť rovnaké vzťahy, ktoré platia pre zložky napätia v rovinnom stave napätosti alebo pre zložky deformácie pri rovinnej deformácii. Rýchlosť deformácie $w$ sa skladá zo zložiek $c_{x}$, $c_{y}$ a $u_{xy}$:
+
+$$
+w=\sqrt{(c_{\mathrm{x}}-c_{\mathrm{y}})^{2}+u_{\mathrm{xy}}^{2}}
+$$
+
+Túto rovnicu možno odvodiť z Mohrovej kružnice rýchlostí deformácie ([obr. 62](#obr-62)).
+
+Konštanta k v rovnici [(3.22)](#rov-3-22) predstavuje medzu klzu v šmyku $\tau_{K}$.
+
+Šmykové napätie $\tau_{\max}$ požadované rovnicou [(3.22)](#rov-3-22) sa musí rovnať hodnote vypočítanej z normálových a dotyčnicových zložiek napätia:
+
+$$
+\tau_{\mathrm{max}}=\frac{\sigma_{1}-\sigma_{2}}{2}=\frac{1}{2}\sqrt{(\sigma_{\mathrm{x}}-\sigma_{\mathrm{y}})^{2}+4\tau_{\mathrm{xy}}^{2}}
+$$

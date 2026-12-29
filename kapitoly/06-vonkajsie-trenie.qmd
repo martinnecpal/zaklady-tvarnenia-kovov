@@ -2,52 +2,758 @@
 
 ## Uplatnenie vonkajšieho trenia pri technologických tvárniacich procesoch {#sec-6-1}
 
+V technologických tvárniacich procesoch má vonkajšie trenie dvojitú úlohu:
+
+a) Úlohu pasívneho činiteľa, ktorý brzdí priebeh deformácie, zvyšuje spotrebu energie potrebnej na deformáciu a spôsobuje opotrebovanie nástroja.
+
+b) Úlohu aktívneho činiteľa, pretože bez prítomnosti vonkajšieho trenia by nemohli prebiehať tvárniace procesy, ako je valcovanie, kde vonkajšie trenie podmieňuje záber materiálu valcami.
+
+Vonkajšie trenie pôsobí na technologické tvárniace procesy nasledovne:
+
+1. ovplyvňuje stav napätosti a deformácie v tvárnenom objeme, ako aj stupeň deformácie;
+
+2. ovplyvňuje rozloženie a veľkosť deformačného odporu, a tým aj výsledný silový efekt na tvárniaci nástroj;
+
+3. ovplyvňuje spotrebu energie potrebnú na vykonanie tvárniaceho procesu;
+
+4. má priamy vplyv na opotrebenie a tým aj na odolnosť nástrojov;
+
+5. ovplyvňuje stav, priebeh a rovnomernosť deformácie, a teda aj mechanické vlastnosti tvárneného kovu;
+
+6. ovplyvňuje celý priebeh tvárniaceho procesu.
+
+Z vyššie uvedeného je zrejmé, že znalosť princípov riadiacich vonkajšie trenie počas tvárniacich procesov má veľký význam nielen pre technologické, ale aj pre ekonomické aspekty tvárniacich procesov.
+
 ### Osobitosti vonkajšieho trenia pri plastickom tvárnení kovov {#sec-6-1-1}
+
+V technologických tvárniacich procesoch je potrebné zohľadniť nasledujúce osobitosti vonkajšieho trenia:
+
+1. Jedno z telies, medzi ktorými vzniká trenie, tvárniaci nástroj, je tvrdé, ale druhé teleso, tvárnený materiál, je mäkké. Veľký rozdiel v tvrdosti medzi nástrojom a tvárneným materiálom je najmä pri tvárnení za tepla.
+
+2. Dotyková plocha nástroja je stále tá istá, ale na strane tvárneného materiálu nové častice a vrstvy tvárneného materiálu prichádzajú do priameho kontaktu s nástrojom.
+
+3. Merné tlaky na dotykovú plochu nástroja a tvárneného materiálu sú výrazne vyššie ako na trecích plochách strojových mechanizmov. To platí ako pre tvárnenie za tepla, tak najmä pre tvárnenie za studena.
+
+Navyše, počas tvárnenia za tepla sa neustále tvoria nové sekundárne okuje, ktoré výrazne ovplyvňujú trenie medzi nástrojom a tvárneným materiálom. Povrch tvárniacich nástrojov je vždy veľmi tvrdý, mnohonásobne tvrdší ako tvárnený materiál. To platí najmä pre tvárnenie za tepla, kde sa elastická deformácia nástroja ani nezohľadňuje. Preto sa podmienky vonkajšieho trenia na dotykovej ploche nemenia, kým sa táto plocha neopotrebuje.
+
+Naopak, podmienky trenia na dotykovej ploche tvárneného materiálu sa neustále menia. Samotná povaha tvárniaceho procesu vyžaduje, aby sa tvárnený materiál čo najviac trvalo deformoval. Zároveň prichádzajú do kontaktu s nástrojom aj vnútorné vrstvy materiálu. Počas tvárnenia za tepla sa na týchto povrchoch navyše tvoria sekundárne okuje. To všetko má veľmi významný vplyv na podmienky vonkajšieho trenia. Táto okolnosť je obzvlášť významná v prípadoch tvárnenia, kde je na dotykových plochách suché alebo polosuché trenie. To platí pre väčšinu tvárniacich procesov. Kvapalinové trenie je výnimkou pri tvárniacich procesoch.
+
+Pri tvárnení za studena je množstvo vonkajšieho trenia výrazne ovplyvnené zmenami mechanických vlastností materiálu spôsobenými spevnením.
+
+Ďalším významným faktorom ovplyvňujúcim vonkajšie trenie je merný tlak. V strojových mechanizmoch ani najťažšie zaťažené ložiská zvyčajne nepresahujú 4 až 5 kp/mm². Naopak, pri tvárnení za tepla dosahuje hodnoty od 10 do 65 kp/mm² a pri tvárnení za studena dokonca 50 až 250 kp/mm².
 
 ### Druhy vonkajšieho trenia pri tvárniacich procesoch {#sec-6-1-2}
 
+V technologických tvárniacich procesoch existujú v podstate tri základné typy trenia, ktoré sa líšia svojou fyzikálnou povahou. Sú to:
+
+a) suché trenie, pri ktorom dochádza k priamemu kontaktu medzi nástrojom a materiálom bez medzivrstvy inej látky. Ide o trenie, keď kovové povrchy prídu do priameho kontaktu;
+
+b) trenie s použitím viskózne plastického maziva, ktoré vytvára súvislú vrstvu na pracovných plochách nástrojov;
+
+c) trenie s uplatnením hydrodynamického efektu maziva, čo je v podstate kvapalné trenie.
+
+Okrem toho je bežné polosuché trenie, keď kontakt medzi nástrojom a materiálom nastáva len na určitých miestach dotykových plôch, zatiaľ čo na iných miestach je trenie viskózne plastické alebo má hydrodynamický účinok maziva.
+
 #### Suché trenie {#sec-6-1-2-1}
+
+Podmienkou suchého trenia je, že povrchová vrstva tvárneného kovu sa priamo dotýka pracovnej plochy nástroja. Odpor proti šmyku na takýchto dotykových plochách možno vyjadriť jednoduchou matematickou závislosťou
+
+::: {#rov-6-1}
+$$
+T=\mu\cdot N
+\tag{6.1}
+$$
+:::
+
+kde T je výsledný odpor trenia;
+
+N – celkový normálny tlak na dotykovej ploche;
+
+$\mu$ – zodpovedajúci koeficient trenia.
+
+Rovnica [(6.1)](#rov-6-1) vyjadruje tzv. Amontonov zákon, niekedy nazývaný aj Coulombov zákon. V skutočnosti zákon pôvodne odvodený Coulombom vyjadruje odpor trenia nielen ako funkciu koeficientu trenia, ale aj ako funkciu molekulových síl pôsobiacich na dotykovú plochu nástroja a materiálu:
+
+::: {#rov-6-2}
+$$
+T=\mu_{0}\cdot N+F
+\tag{6.2}
+$$
+:::
+
+kde $\mu_{0}$ je koeficient trenia s inou číselnou hodnotou ako vyššie uvedený koeficient;
+
+F – molekulová sila na dotykovej ploche oboch trecích telies.
+
+Podľa rovnice [(6.2)](#rov-6-2) zložka odporu $\mu_{0} \cdot N$ závisí od normálového tlaku N a rastie s jeho veľkosťou lineárne. Zložka F, ktorá vyjadruje odpor molekulových síl, nezávisí od normálového tlaku a má konštantnú hodnotu.
+
+::: {#obr-134}
+![Obr. 134. Zmena koeficientu trenia s rýchlosťou posuvu: 1 – oceľ na oceli, 2 – oceľ na sivej liatine](../obrazky/obr134.png)
+:::
+
+Pri skúmaní veľkosti šmykového trenia v strojoch sa zistilo, že zložka celkového odporu trenia $\mu_{0} \cdot N$ výrazne prevyšuje zložku molekulovej sily F. Preto je úplne oprávnené, že sa odpor trenia počíta z rovnice [(6.1)](#rov-6-1), ktorá potom zahŕňa celkový odpor trenia. Naopak, v technologických tvárniacich procesoch môžu molekulové sily významne ovplyvňovať veľkosť celkového odporu trenia. Takéto vplyvy experimentálne zistili I. M. PAVLOV a P. S. KOSTYČEV pri tvárnení za studena. Pri tvárnení za studena je možné dosiahnuť čisté suché trenie, teda priamy styk kovových povrchov nástroja a materiálu. Tým sa vytvárajú podmienky na výrazné pôsobenie molekulových síl. Pri tvárnení za tepla sa takéto pokusy zatiaľ nevykonali. Za bežných podmienok tvoria na tvárnenom kove medzivrstvu okuje, o ktorých možno predpokladať, že pri suchom trení zabraňujú pôsobeniu molekulových síl.
+
+V technických výpočtoch tiež vypočítavame odpor vonkajšieho trenia v technologických tvárniacich procesoch z rovnice [(6.1)](#rov-6-1), t. j. ako súčin normálneho tlaku a koeficientu trenia. Tento odpor rastie lineárne s normálovým tlakom, za predpokladu, že koeficient trenia $\mu$ nezávisí od merného tlaku. Lineárna závislosť odporu trenia od tlakovej sily bola potvrdená mnohými experimentmi.
+
+V teórii suchého trenia vychádzame z myšlienky drsných povrchov dotýkajúcich sa trecích telies. Výčnelky povrchu jedného telesa zapadajú do preliačin dotykovej plochy druhého telesa, čím vytvárajú odpor voči vzájomnému posunu oboch telies. Tento odpor bude úmerný nejakej veličine, ktorá vyjadruje stupeň drsnosti povrchu a normálnu tlakovú silu. Stupeň drsnosti povrchu je určený koeficientom trenia $\mu$, ktorý je jednoduchou číselnou veličinou a rovná sa tangensu uhla trenia $\beta$. Koeficient suchého šmykového trenia má inú veľkosť pri prechode telesa z pokoja do pohybu a inú počas pohybu telesa. Preto aj v technologických tvárniacich procesoch musíme rozlíšiť dva typy týchto koeficientov:
+
+**a) Koeficienty šmykového trenia v pokoji**
+
+S hodnotami týchto koeficientov treba počítať napr. pri zábere materiálu valcami valcovacích stolíc alebo na začiatku ťahania v prievlaku. Dosahujú pomerne značné hodnoty, napríklad pri trení tvrdej ocele na tvrdej oceli.
+
+**b) Koeficienty šmykového trenia za pohybu**
+
+Hodnoty týchto koeficientov sa vypočítavajú pri ustálených tvárniacich procesoch. Tieto koeficienty majú oveľa menšiu číselnú hodnotu ako šmykové koeficienty trenia v pokoji.
+
+Ako sa veľkosť koeficientu trenia mení s rýchlosťou relatívneho posunu v porovnaní s pokojovým koeficientom, je zrejmé z diagramu na [obr. 134](#obr-134).
 
 #### Kvapalinové trenie {#sec-6-1-2-2}
 
+Kvapalinové trenie umožňuje vhodná viskozita mazív a priľnavosť ich molekúl k povrchu dotykových plôch. Tekuté viskózne mazivá vytvárajú na povrchu kovu veľmi tenkú vrstvu svojich molekúl, ktoré na ňom pevne držia. Spôsobujú to molekulové sily, ktoré sú pomerne veľké, takže sa molekuly od kovového povrchu neoddeľujú. Výsledkom je, že nedochádza k priamemu styku kovových povrchov. Kvapalné mazivo potom vytvorí tenkú vrstvu. Podmienkou je, aby táto vrstva bola súvislá a mala rovnomernú hrúbku, takže pri vzájomnom pohybe oboch telies dochádza k pohybu medzi molekulami vo vnútri maziva. Odpor proti tomuto pohybu je daný iba vnútorným odporom viskóznej kvapaliny. Koeficientom tohto odporu je koeficient dynamickej viskozity kvapalného maziva. Číselná hodnota týchto koeficientov je veľmi malá, a preto je aj odpor pri kvapalinovom trení nepatrný.
+
+Mechanickými prostriedkami a fyzikálno-chemickými vlastnosťami niektorých mazív je možné vytvoriť súvislú vrstvu maziva medzi tvárniacim nástrojom a tvárneným materiálom. Mazivo musí mať silnú priľnavosť k nástroju aj k tvárnenému kovu, aby nebolo vytlačené z dotykových plôch ani pri výrazne vysokom mernom tlaku. Ďalším prípadom, ktorý sa podobá kvapalinovému treniu počas tvárniacich procesov, je použitie roztaveného skla ako maziva pri vytláčaní oceľových rúrok a profilov za tepla. Použité sklo však musí mať vhodné chemické zloženie.
+
+Kvapalné trenie roztaveného skla počas pretláčania znižuje pretláčacie tlaky dvakrát až trikrát, zabezpečuje rovnomernú deformáciu tvárneného materiálu, výrazne znižuje opotrebovanie nástroja a zlepšuje kvalitu povrchu produktu.
+
+Opísaný hydrodynamický efekt súvislého mazacieho povlaku predpokladá, že mazivo má primeranú „plasticitu“, takže jeho povlak sa na dotykových plochách nepretrhne. Najmä je potrebné, aby sa molekuly maziva neoddeľovali od kovového povrchu. Veľkosť príslušných molekulárnych síl závisí od chemického zloženia mazív a štruktúry ich molekúl. Vo všeobecnosti sa v tomto ohľade najlepšie osvedčujú rôzne mazacie zmesi.
+
 #### Polosuché trenie {#sec-6-1-2-3}
+
+Pri tvárnení kovov najčastejšie pôsobí na dotykovej ploche nástroja a tvárneného kovu polosuché trenie. S týmto druhom trenia treba počítať pri tvárnení za studena aj za tepla.
+
+Pri tvárnení za studena väčšina technologických tvárniacich procesov využíva rôzne pevné alebo kvapalné mazivá či chladiace kvapaliny, ktoré zároveň slúžia ako mazivá. Keďže dotykové plochy nástrojov nie sú dokonale hladké, priamy kontakt kov s kovom nastáva na vyvýšených miestach a mazacia vrstva zostáva v priehlbinách. Či v takýchto prípadoch prevláda suché alebo kvapalné trenie, závisí od kvality povrchov a kvality maziva. Za určitých okolností sa aj súvislý mazací povlak roztrhne, čo spôsobí priamy kontakt kovových povrchov, teda opäť polosuché trenie.
+
+Mazivo sa zvyčajne nepoužíva pri tvárnení za tepla, okrem niektorých špeciálnych prípadov, ako je použitie grafitovej suspenzie pri valcovaní na pútnických tŕňoch alebo na tŕňoch automatík pri výrobe bezšvových rúrok, alebo pri ubíjaní krkov rúrok. V iných prípadoch sa kuchynská soľ používa ako mazivo pri automatickom valcovaní rúrok. Avšak vo väčšine procesov tvárnenia za tepla, napr. valcovanie, kovanie, ťahanie, pracovné plochy nástrojov nie sú mazané. Na dotykových plochách sa potom uplatňuje vplyv vrstvy okují. V závislosti od chemického zloženia a hrúbky vrstvy okují môže dôjsť k suchému alebo polosuchému treniu.
+
+Okuje ako oxidy môžu často pôsobiť ako mazivo, ak majú nízky bod tavenia a sú dostatočne mäkké. Účinok oxidov je dobre zdokumentovaný v prípade valcovania hliníka (v tomto prípade valcovania za studena). Pri morenom, teda kovovo čistom povrchu hliníka, sa na oceľových valcoch nameral koeficient trenia 0,54. Po určitom čase, keď bol hliník pokrytý tenkou vrstvou oxidu hlinitého, koeficient trenia sa znížil na 0,3.
+
+Veľkosť koeficientu trenia počas valcovania za tepla závisí od chemického zloženia, mechanických vlastností a hrúbky oxidovej vrstvy. To mení podmienky polosuchého trenia. Na určenie celkového odporu trenia pri polosuchom trení používame rovnaké vzťahy ako pri suchom trení. Na výpočet sa používa rovnica [(6.1)](#rov-6-1), ale s koeficientom $\mu$ pre polosuché trenie.
 
 ### Pásma deformácie na dotykovej ploche nástroja a materiálu {#sec-6-1-3}
 
+Trenie na dotykovej ploche nástroja a materiálu má významný vplyv na napätie v povrchových vrstvách materiálu a na priebeh deformácie v celom tvárnenom objeme. Mnohé experimenty zistili, že nerovnomerné rozloženie deformácie v objeme valca alebo hranola, ktorý sa ubíja, ovplyvňujú dva faktory: predovšetkým vonkajšie trenie na dotykovej ploche telesa a po druhé pomer výšky telesa k jeho priemeru alebo šírke. Vrstvy, ktoré sa priamo dotýkajú nástroja a sú teda priamo vystavené vonkajšiemu treniu, sa buď nedeformujú v smeroch kolmých na smer pôsobiacich síl, alebo sa deformujú len nebadateľne. Takýto priebeh deformácie v tvárnenom objeme, zodpovedajúci priestorovému stavu deformácie, súvisí s pomerom výšky telesa k priemeru alebo jeho šírky. Pri deformácii so šírením a pri pomere výšky k priemeru
+
+$$
+\frac{h}{d}>1
+$$
+
+vo vrstvách v kontakte s nástrojom nedochádza k žiadnej priečnej deformácii. Počas ubíjania bez šírenia, kde deformácia nastáva v priečnej rovine iba v jednom smere, teda v rovinnom stave deformácie, nebola v povrchovej vrstve materiálu zistená žiadna deformácia v pomere
+
+$$
+\frac{h}{d}>0{,}5
+$$
+
+Pri týchto pomeroch výšky k priemeru (šírke) skúšobnej vzorky môžeme hovoriť o povrchových vrstvách materiálu, ktoré priľnú na dotykovú plochu nástroja v dôsledku vonkajšieho trenia.
+
+Za rôznych geometrických deformačných podmienok, s rôznym pomerom výšky valca k priemeru, je priebeh priečnej deformácie v povrchovej vrstve valca odlišný. Ak je pomer h : d menší ako dané hodnoty, možno v povrchovej vrstve zistiť zložitejší priebeh deformácie. V strede čelnej plochy je pásmo, kde materiál priľne na dotykovú plochu nástroja; na okrajových častiach povrchu valca dochádza k výraznému sklzu materiálu po dotykovej ploche nástroja.
+
+Podrobným rozborom priebehu priečnej deformácie povrchových vrstiev materiálu na čelných plochách sa zvyčajne identifikujú tri pásma deformácie, za predpokladu, že pomer výšky k priemeru valca sa mení v pomerne širokom rozsahu za inak identických podmienok ubíjania:
+
+1. Vonkajšie, okrajové pásmo sklzu, kde trenie spôsobuje posúvanie tenkej povrchovej vrstvy materiálu na pracovnej ploche nástroja. Hoci sa táto vrstva materiálu tiež plasticky deformuje, jej priečna deformácia je brzdená vonkajším trením. To znamená, že odpor trenia na konci tohto pásma dosiahol takú veľkosť, že sa rovná odolnosti materiálu voči plastickému šmyku.
+
+2. Vnútorné pásmo priľnutia, v ktorom v tenkej povrchovej vrstve materiálu vôbec nenastáva priečny posun častíc materiálu.
+
+3. Medzi týmito dvoma pásmami existuje tretie pásmo, ktoré možno nazvať prechodovým pásmom. Existencia prechodového pásma sa vysvetľuje tým, že prechod z jedného stavu deformácie (v pásme priľnutia) do iného stavu deformácie (v pásme sklzu) musí byť súvislý, plynulý. Túto plynulosť zabezpečuje práve prechodové pásmo deformácie.
+
+Existenciu týchto troch pásiem deformácie v povrchovej dotykovej vrstve tvárneného kovu možno experimentálne zistiť nielen počas ubíjania, ale aj počas valcovania. Rozsah pásma priľnutia, čo je stredné pásmo deformácie v povrchovej vrstve materiálu, závisí od výšky ubíjaného telesa. S. I. GUBKIN a A. I. CELIKOV uvádzajú nasledujúci vzťah pre šírku pásma priľnutia:
+
+::: {#obr-135}
+![Obr. 135. Vplyv vonkajšieho trenia na rozloženie normálových a tangenciálnych napätí pri ubíjaní](../obrazky/obr135.png)
+:::
+
+$$
+l=c\cdot h
+$$
+
+kde c je koeficient úmernosti závislý od akosti povrchu nástroja, od tvárneného materiálu a jeho fyzikálnych vlastností. CELIKOV uvádza tieto hodnoty: pre tvárnenie za studena $c = 0{,}3$ až $1{,}0$, pre tvárnenie za tepla $c = 0{,}5$ až $2{,}0$.
+
+Deformácia v dotykovej povrchovej vrstve prebieha nerovnomerne a podobne sa aj napätia v tejto povrchovej vrstve materiálu rozdeľujú nerovnomerne. Rozdielnosť pásiem deformácií je spôsobená rozdielnym rozložením tangenciálnych napätí. Podľa E. P. UNKSOVA a V. M. ZAVARCEVA možno rozloženie normálového a tangenciálneho napätia na dotykovej ploche valca schematicky znázorniť podľa [obr. 135](#obr-135). Nakreslené diagramy sa vzťahujú na rôzne prípady pomeru výšky valca k jeho priemeru. Prípad A sa vzťahuje na valec s veľmi malým pomerom výšky k priemeru, prípad B pre väčší pomer a prípad C pre výrazne veľký pomer výšky k priemeru. Diagramy ukazujú tri rôzne pásma deformácie: I pásmo sklzu, II prechodové pásmo, III pásmo priľnutia. Diagram tiež ukazuje rozloženie normálového napätia $\sigma$ a tangenciálneho napätia $\tau$ v týchto pásmach. Diagramy sú nakreslené pre prípad zaťaženia, pri ktorom výsledný ubíjací tlak pôsobí v osi ubíjaného valca.
+
 ### Výpočet sily trenia {#sec-6-1-4}
+
+Pri výpočte sily trenia počas technologických tvárniacich procesov je potrebné rozlíšiť, či je trenie kvapalné, suché alebo polosuché.
+
+**a) Sila trenia pri kvapalinovom trení**
+
+V tomto prípade môžeme vypočítať celkový odpor z dobre známeho hydraulického vzťahu:
+
+::: {#rov-6-3}
+$$
+T=\eta\cdot\frac{v\cdot U}{\delta}
+\tag{6.3}
+$$
+:::
+
+kde T je celková sila na prekonanie trenia;
+
+$\eta$ – koeficient dynamickej viskozity maziva;
+
+v – relatívna rýchlosť posunu nástroja a tvárneného materiálu;
+
+U – celková dotyková plocha medzi nástrojom a tvárneným materiálom;
+
+$\delta$ – hrúbka mazacej vrstvy.
+
+**b) Sila trenia pri suchom a polosuchom trení**
+
+Šmykové napätie v jednotlivých pásmach deformácie povrchovej vrstvy tvárneného materiálu možno určiť v závislosti od normálového napätia, ktoré v tejto povrchovej vrstve materiálu pôsobí.
+
+V teórii plasticity vychádzame z myšlienky, že sila trenia na jednotku plochy povrchovej vrstvy materiálu v čase plastickej deformácie sa rovná zodpovedajúcemu tangenciálnemu (šmykovému) napätiu. Preto podľa rovnice [(6.1)](#rov-6-1) možno tento výraz pre príslušné šmykové napätie zapísať:
+
+::: {#rov-6-4}
+$$
+\tau = \mu \cdot \sigma
+\tag{6.4}
+$$
+:::
+
+Ak chceme zohľadniť aj vplyv molekulových síl, potom podľa rovnice [(6.2)](#rov-6-2) rovnica pre príslušné tangenciálne napätie podľa J. M. OCHRIMENKA platí:
+
+::: {#rov-6-5}
+$$
+\tau=\mu\cdot\sigma+q
+\tag{6.5}
+$$
+:::
+
+kde q je dodatočný odpor proti sklzu, ktorá vyjadruje vplyv molekulových síl na jednotku plochy.
+
+Tangenciálne napätie $\tau$ sa v jednotlivých pásmach deformácie rozdeľuje tak, že v pásme sklzu a priľnutia má premenlivú hodnotu, ale v prechodovom pásme má konštantnú hodnotu. Hodnota konštantného napätia $\tau$ v prechodovom pásme súčasne predstavuje medzu, t. j. maximálnu hodnotu šmykových napätí ostatných dvoch pásiem. V prípade plastickej deformácie sa napätie rovná medzi klzu v šmyku $\tau_{K}$.
+
+Ak výpočet založíme na hypotéze stálosti rozdielu hlavných napätí, je
+
+$$
+\tau=\tau_{\mathrm{K}}=0{,}5 \cdot \sigma_{\mathrm{Kt}}
+$$
+
+kde $\sigma_{Kt}$ je medza klzu pri jednoduchom ťahu. Vychádzajúc z energetickej hypotézy plasticity, na pravej strane tejto rovnice musíme zvážiť súčin medze klzu $\sigma_{Kt}$ a koeficientu stavu napätosti $\nu_{\sigma}$, ktorý má číselnú hodnotu $\frac{2}{\sqrt{3}} = 1{,}155$. Potom dostaneme tento výraz:
+
+$$
+\tau=\tau_{\mathrm{K}}=0{,}5\cdot\frac{2}{\sqrt{3}}\cdot\sigma_{\mathrm{Kt}}=0{,}5775\cdot\sigma_{\mathrm{Kt}}
+$$
+
+Tieto šmykové napätia sa rovnajú jednotkovej trecej sile na dotykovej ploche nástroja a materiálu na začiatku plastickej deformácie. Podľa hypotézy stálosti rozdielu hlavných napätí sa jednotková sila trenia rovná
+
+::: {#rov-6-6}
+$$
+t=\tau_{\mathrm{K}}=0{,}5\cdot \sigma_{\mathrm{Kt}}
+\tag{6.6}
+$$
+:::
+
+podľa energetickej podmienky plasticity
+
+::: {#rov-6-7}
+$$
+t=\tau_{\mathrm{K}}=0{,}5775 \cdot \sigma_{\mathrm{Kt}}
+\tag{6.7}
+$$
+:::
+
+Výpočty podľa rovníc [(6.6)](#rov-6-6) alebo [(6.7)](#rov-6-7) uvádzajú správnu hodnotu jednotkovej trecej sily len vtedy, keď medza klzu $\sigma_{Kt}$ správne vyjadruje mechanické vlastnosti povrchových vrstiev tvárneného materiálu.
+
+Sila trenia, a teda aj jednotková sila trenia, však závisí od činiteľov, ktoré ovplyvňujú koeficient trenia. Preto je jednotková sila trenia vo všeobecnosti funkciou viacerých veličín:
+
+$$
+t=\varphi(\tau_{\mathrm{Kn}}, T_{\mathrm{n}}, v, \sigma)
+$$
+
+V tomto všeobecnom funkčnom vzťahu
+
+$\tau_{Kn}$ je medza klzu v šmyku povrchovej vrstvy tvárneného materiálu;
+
+$T_{n}$ – teplota povrchovej vrstvy;
+
+v – relatívna rýchlosť nástroja a materiálu na dotykovej ploche;
+
+$\sigma$ – normálne napätie (merný tlak).
+
+Funkcia $\varphi(\tau_{Kn}, T_n, v, \sigma)$ je vo všeobecnosti zložitá funkcia, najmä ak sa ešte uplatňuje vplyv maziva. V mnohých prípadoch však stačí nahradiť ju jednoduchým výrazom
+
+$$
+t=\alpha\cdot\tau_{\mathrm{K}}=\xi\cdot\sigma_{\mathrm{Kt}}
+$$
+
+V tejto rovnici sú $\alpha$ a $\xi$ ukazovateľmi vonkajšieho trenia.
+
+Ukazovateľ $\xi$ môže mať hodnotu väčšiu alebo menšiu ako jedna. Pri tvárnení so spevnením je $\xi > 1$. Ak $\xi \geq 1$, môžeme v prvej aproximácii zapísať tento vzťah:
+
+$$
+t=\mu\cdot\sigma_{\mathrm{Kt}}
+$$
+
+V ňom $\mu$ je koeficient trenia. Táto rovnica je analogická rovnici [(6.4)](#rov-6-4).
 
 ## Závislosť vonkajšieho trenia od akosti povrchu dotykových plôch {#sec-6-2}
 
 ### Vplyv stupňa drsnosti dotykovej plochy nástrojov na koeficient trenia {#sec-6-2-1}
 
+Pracovná plocha nástrojov, ktorá je dotykovou plochou, po ktorej sa pri deformácii kĺže tvárnený kov, môže mať rôzne stupne drsnosti alebo hladkosti. Veľkosť vonkajšieho koeficientu trenia sa podľa toho mení. Tento koeficient môže dosiahnuť veľmi vysokú hodnotu až 0,7 počas suchého trenia pri tvárnení za tepla, a naopak veľmi nízku hodnotu 0,05 pri tvárnení za studena. Avšak koeficient trenia má zvyčajne vyššiu hodnotu pri tvárnení za tepla a nižšiu pri tvárnení za studena.
+
+Stupeň drsnosti pracovných plôch nástrojov sa volí rozdielne podľa druhu tvárniaceho procesu a podľa toho, či ide o tvárnenie za tepla alebo za studena. Určujú ho aj požiadavky na akosť povrchu výrobkov. Napríklad pracovné plochy valcov na blokovniach sa umelo zdrsňujú zásekmi alebo ryhovaním, alebo sa na nich vytvárajú výstupky, aby sa zvýšil koeficient trenia a zlepšili podmienky záberu materiálu valcami. Naopak, pracovné plochy hotových kalibrov sú úplne hladké, aby bol povrch vývalkov čo najhladší. Povrch valcov na valcovanie pásov za studena sa brúsi do lesku. Pracovné plochy prievlakov sa leštia do zrkadlového lesku.
+
+Stupeň hladkosti trecích plôch ovplyvňuje nielen koeficient trenia, ale aj molekulové sily medzi týmito povrchmi. So zvyšujúcou sa hladkosťou dotykových plôch klesá koeficient trenia, ale molekulové sily rastú, čo tiež zvyšuje odpor trenia. Podrobné skúmanie ukazuje, že hodnota koeficientov trenia klesá s mierou drsnosti dotykových plôch len na pomerne drsných povrchoch. Na veľmi hladkých povrchoch vedie ďalšie zvýšenie hladkosti k zvýšenému odporu trenia. To možno vysvetliť len zvýšeným vplyvom molekulových síl, ktoré sú výrazne veľké na dokonale rovných a hladkých povrchoch, ktoré na seba dobre doliehajú.
+
+V technologických tvárniacich procesoch môžeme pracovné plochy nástrojov urobiť veľmi hladké (napr. valce na valcovanie za studena alebo zrkadlovo lesklé prievlaky), ale povrch tvárneného kovu má vždy vyššiu mieru drsnosti. Preto účinok molekulových síl nemôže prevážiť nad vlastným koeficientom trenia. Je to tak najmä preto, že nástroje majú mimoriadne hladké a lesklé povrchy pri tvárnení za studena, keď sa používajú mazivá, ktoré odolávajú vysokým merným tlakom a z dotykových plôch sa nevytláčajú. Pri tvárnení za tepla sú pracovné plochy nástrojov vždy pomerne drsné.
+
+Veľkosť koeficientov trenia závisí nielen od hladkosti pracovnej plochy nástroja, ale aj od stavu povrchu tvárneného kovu. Pri nástrojoch tento koeficient ovplyvňuje aj druh materiálu, z ktorého sú nástroje vyrobené. Napríklad liatinové valce majú iný koeficient trenia ako oceľové valce. Pri valcovaní za tepla na valcoch s hrubým povrchom možno počítať s koeficientom trenia 0,5. Ak sa vyžaduje hladký povrch vývalku, napríklad pri valcovaní oceľových pásov za tepla, musia byť pracovné plochy valcov hladké. V takom prípade treba počítať s nižším koeficientom trenia od 0,2 do 0,3.
+
+Hladkosť povrchu valcov pri valcovaní za studena má na koeficient trenia významný vplyv. Koeficient trenia sa tu ďalej znižuje mazaním dotykových plôch. Pri valcovaní na valcoch s brúseným, nemazaným povrchom sa koeficient trenia pohybuje od 0,1 do 0,18, na leštených nemazaných valcoch je 0,08 a na leštených valcoch mazaných palmovým olejom 0,05.
+
+Akosť povrchu pracovných plôch nástroja sa často mení nalepením častíc tvárneného kovu na tieto povrchy. Tento jav je známy napríklad pri valcovaní neželezných kovov za studena na oceľových valcoch alebo pri ťahaní oceľových rúrok z veľmi mäkkých ocelí alebo rúrok s oduhličeným povrchom. Nalepovanie materiálu na pracovné plochy nástrojov spôsobujú molekulové sily povrchu nástroja. Keď príde kov pri vysokom mernom tlaku do priameho styku s kovom, častice tvárneného kovu sa odtrhávajú a pevne priľnú na nástroj. Nalepovanie nastáva pri tvárnení za tepla aj za studena, najmä keď je tvárnený kov veľmi mäkký. Výrazný sklon k nalepovaniu majú hliník a jeho zliatiny. Nalepujú sa však aj iné kovy, ako meď, mosadz a mäkká oceľ.
+
 ### Anizotropnosť šmykového trenia {#sec-6-2-2}
+
+V mechanike sa zvyčajne predpokladá, že koeficient šmykového trenia nezávisí od smeru vzájomného posunu telies. Tento predpoklad platí v prípadoch, keď povrch trecích plôch nemá po obrábaní výrazne orientované stopy. V takom prípade by sa dalo hovoriť o izotropnom trení. Nástroje pri technologických tvárniacich procesoch však majú pracovné plochy viac-menej drsné, s orientovanými stopami po trieskovom obrábaní. V takom prípade sa koeficient trenia v pozdĺžnom smere týchto stôp bude líšiť od koeficientu v priečnom smere. Potom treba uvažovať anizotropnosť trenia.
+
+::: {#obr-136}
+![Obr. 136. Vplyv anizotropnosti vonkajšieho trenia na veľkosť tlaku a priebeh deformácie](../obrazky/obr136.png)
+:::
+
+Anizotropia trenia v dôsledku určitej orientácie stôp na pracovnej ploche nástrojov vedie k významným rozdielom vo veľkosti koeficientu trenia. Podľa experimentov vykonaných P. S. KOSTYČEVOM sa tieto rozdiely prejavujú nielen pri suchom trení, ale aj v prípadoch, keď je mazivo na pracovnej ploche nástroja. Rozdiely v koeficiente veľkosti trenia v smere obrábania pracovnej plochy a v priečnom smere boli približne 20 %. Väčšie rozdiely boli pozorované pri suchom trení a menšie pri mazaní dotykovej plochy.
+
+Anizotropia trenia však nie je spôsobená len určitou orientáciou stôp obrábania pracovných plôch nástroja. Počas tvárnenia za tepla sa na pracovných plochách nástrojov často objavuje sieť jemných trhlín spôsobených vnútorným napätím. Napríklad trhliny na povrchu valcov do tepla spôsobujú, že koeficient trenia v smere valcovania má menšiu číselnú hodnotu ako koeficient v smere osi valca. Takáto anizotropia trenia na valcoch potom ovplyvňuje deformačný priebeh počas valcovania, koeficient predĺženia a veľkosť šírenia. Ďalšou príčinou anizotropie trenia je opotrebenie pracovných plôch nástroja sprevádzané poškodením povrchu. Drážky, trhliny a iné povrchové defekty, ktoré vznikajú, vedú k tomu, že koeficient trenia v pozdĺžnom smere týchto defektov je iný ako v priečnom smere.
+
+Anizotropia trenia môže byť tiež vyvolaná kinematickými podmienkami tvárnenia. Najmä pri valcovaní sa môže stať, že aj keď je drsnosť povrchu valcov rovnomerná, koeficient trenia v smere valcovania a v priečnom smere nie je rovnako veľký. Obvodová sila valcov spôsobuje na valcoch v smere valcovania odlišné podmienky šmyku než pri šmyku v priečnom smere. To potom vedie k koeficientom trenia rôznych veľkostí v pozdĺžnom a priečnom smere.
+
+Anizotropia vonkajšieho trenia významne ovplyvňuje zmenu tvaru tvárneného telesa, pretože rôzne koeficienty trenia majú veľmi výrazný vplyv na deformáciu v smeroch rôznych koeficientov trenia. To je jasne znázornené na diagrame na [obr. 136](#obr-136). Diagram ukazuje výsledky skúšok ubíjania olovených hranolov. Veľkosť šírenia hranola počas ubíjania je zobrazená na horizontálnej osi a potrebná sila na vertikálnej osi. Krivka 1 sa vzťahuje na ubíjanie, keď bol povrch nástroja obrobený kruhovým brúsením, a krivka 2 na ubíjanie, keď bol povrch brúsený v pozdĺžnom smere. Z priebehu kriviek je zrejmé, ako anizotropia trenia počas jednosmerného obrábania pracovnej plochy nástroja spôsobuje väčšie šírenie. Anizotropia trenia je spôsobená anizotropiou drsnosti pracovných povrchov nástrojov. Rôzna drsnosť povrchu tvárneného materiálu, orientovaná v určitom smere, nemá významný vplyv na anizotropiu trenia na dotykovej ploche nástroja. Je to spôsobené výrazne vyššou tvrdosťou nástroja v porovnaní s tvrdosťou tvárneného materiálu. Toto sa týka najmä tvárnenia za tepla.
 
 ## Vplyv tvárneného kovu na koeficient trenia {#sec-6-3}
 
+Tvárnený kov ovplyvňuje koeficient trenia predovšetkým akosťou svojho povrchu. To súvisí aj s vplyvom okují počas tvárnenia za tepla a vplyvom priľnavosti materiálu k valcom. Okrem toho chemické zloženie tvárneného kovu ovplyvňuje aj koeficient trenia.
+
 ### Vplyv akosti povrchu tvárneného kovu na koeficient trenia {#sec-6-3-1}
 
+Vplyv rôznych stupňov drsnosti povrchu kovu je do značnej miery potlačený veľkým rozdielom v tvrdosti medzi nástrojom a kovom, ktorý sa formuje. Tento rozdiel je obzvlášť výrazný pri tvárnení za tepla, kde má rozhodujúci vplyv na koeficient trenia. Preto sa vplyv rôznej kvality povrchu tvárneného kovu v praxi neskúma. Praktické zistenia z valcovania však ukazujú, že akosť povrchu predvalku ovplyvňuje koeficient trenia. Napríklad pri valcovaní za tepla sa stáva, že valce predvalok nezaberú a po niekoľkých otočeniach vyhladia koniec, ktorý sa ochladzuje od valcov. Uskutočnenie záberu takéhoto predvalku je potom bez špeciálneho zásahu nemožné, pretože koeficient trenia klesá a podmienky záberu sa zhoršujú.
+
+Počas valcovania za studena alebo ťahania sa počiatočný polotovar morí, aby mal čistý povrch bez okují. Takto ošetrený povrch je drsný a výrazne zvýši koeficient trenia. Preto musí byť správne ošetrený, zvyčajne fosfátovaním a vhodným mazivom. Pri ťahaní oceľových rúr je ich povrch niekedy pokrytý vrstvou ľahko tvárniteľného kovu, medi alebo olova.
+
 ### Vplyv okují na koeficient trenia {#sec-6-3-2}
+
+Pri tvárnení za tepla sa na povrchu kovu vždy nachádzajú okuje, ktoré majú rozhodujúci vplyv na podmienky trenia. Patria sem primárne okuje, ktoré vznikajú pri ohreve materiálu v peci, a sekundárne okuje, ktoré vznikajú počas tvárnenia pôsobením kyslíka z okolitej atmosféry.
+
+Hrúbka vrstvy okují a ich chemické zloženie ovplyvňujú veľkosť koeficientu trenia. Oceľ, meď, nikel, tombak a pakfong sa pokrývajú výraznou vrstvou okují. Na niektorých druhoch vysokolegovaných žiaruvzdorných ocelí a na mosadzi sa tvorí jemná vrstva oxidu, ktorú len ťažko možno nazvať okujami. Pri tvárnení zinku, hliníka a ich zliatin za tepla sa na povrchu týchto kovov vytvorí takmer nepostrehnuteľný povlak oxidov, ale jeho vplyv na koeficient trenia je významný.
+
+Vrstva okují a jemných oxidových povlakov zvyčajne koeficient trenia zvyšuje. Závisí to však od ich chemického zloženia. Krehké a zároveň tvrdé oxidy sa na dotykovej ploche drvia a zvyšujú odpor trenia. Môžu spôsobiť oder povrchu tvárneného kovu a nástroja. Niektoré okuje v určitom teplotnom rozsahu zmäknú a potom pôsobia ako mazivo. Takáto zmena fyzikálnych vlastností okují závisí nielen od teploty, ale aj od ich chemického zloženia. Mazací účinok majú napríklad okuje medi, ktoré sú pri teplotách 900 až 950 °C dosť plastické.
+
+Ak sa na tvárnenom kove vytvorí hrubá vrstva okují, ako je to pri väčšine druhov uhlíkovej ocele, musia sa tieto okuje ľahko odlupovať a odpadávať, aby sa nevtláčali do tvárneného kovu a neodierali povrch nástroja. Na mäkkých uhlíkových oceliach sa pri teplotách 500 až 700 °C tvoria okuje, ktoré pevne priliehajú na povrch materiálu. Okuje, ktoré sa tvoria pri vyšších teplotách 900 až 1 000 °C, sa ľahko odlupujú. Súvisí to s ich chemickým zložením, teda s podielom jednotlivých druhov oxidov železa. Čím vyšší je vo vrstve okují podiel oxidu železnatého FeO, tým ťažšie sa okuje odlupujú. Okuje nízkouhlíkovej ocele pritom držia na kove pevnejšie ako okuje ocele s vyšším obsahom uhlíka. Okuje uhlíkových ocelí začínajú mäknúť pri teplotách medzi 1 215 a 1 225 °C. Potom majú aj určitý mazací účinok a koeficient trenia má menšiu číselnú hodnotu. Pri teplotách medzi 1 370 a 1 385 °C sa okuje roztavia.
+
+Povrch kovu, ktorý sa počas tvárnenia za tepla odkryje oddelením okují, je vystavený pôsobeniu vzdušného kyslíka a znovu sa okysličuje. Tvoria sa sekundárne okuje, ktoré sú oveľa jemnejšie ako primárne. Majú aj iný pomer jednotlivých druhov oxidov železa a svojimi vlastnosťami sa od primárnych okují líšia. Zvyčajne pevne priliehajú k tvárnenému kovu a na podmienky trenia majú významný vplyv.
 
 ### Vplyv chemického zloženia tvárneného kovu a nástroja na koeficient trenia {#sec-6-3-3}
 
 #### Vplyv chemického zloženia nástroja {#sec-6-3-3-1}
 
+Chemické zloženie nástrojov ovplyvňuje ich mechanické vlastnosti a tým aj koeficient trenia. Nástroje s veľmi tvrdými povrchmi majú väčšiu odolnosť proti oderu a opotrebeniu ako mäkké nástroje, pri ktorých treba počítať s väčšou drsnosťou povrchu, a teda aj s väčším koeficientom trenia.
+
+Niektoré typy ocelí, z ktorých sa vyrábajú zápustky, ubíjacie tŕne, valce a pod., majú také chemické zloženie, že sú náchylné na povrchové trhliny počas tvárnenia za tepla. Tieto trhliny vytvárajú na pracovných plochách sieť, čo výrazne ovplyvňuje koeficient trenia. Preto musia byť tieto nástroje vyrobené z ocele s takým chemickým zložením, ktoré zaručuje, že povrch nástroja po zahrievaní počas tvárnenia a následnom chladení nepraskne.
+
+Vplyv chemického zloženia a štruktúry materiálov nástrojov na trenie možno demonštrovať na sivých liatinových valcoch používaných na tratiach na ťažké profily. Tieto valce majú po obrábaní drsný povrch, čo zlepšuje podmienky záberu. Zároveň grafitové zrnká v štruktúre sivej liatiny pôsobia ako mazivo. To zlepšuje odolnosť kalibrov týchto valcov.
+
 #### Vplyv chemického zloženia tvárneného kovu {#sec-6-3-3-2}
+
+Chemické zloženie kovu tvárneného počas tvárnenia za tepla sa odráža vo významnom vplyve rôznych vlastností okují na koeficient trenia. L. F. MOLOTKOV zistil, že v oceliach koeficient trenia počas tvárnenia za tepla klesá so zvyšujúcim sa obsahom uhlíka. Pokles veľkosti koeficientu trenia je výraznejší, čím je nižšia teplota tvárnenia.
+
+Jasným príkladom závislosti koeficientu trenia od obsahu uhlíka vo tvárnenej oceli počas valcovania za tepla je diagram na [obr. 137](#obr-137), zostavený na základe výsledkov experimentov vykonaných L. F. Molotkovom. Pokles koeficientu trenia so zvýšeným obsahom uhlíka bol zistený v celom teplotnom rozsahu (od 1 200 do 700 °C).
+
+Pri tvárnení za studena sa chemické zloženie tvárneného kovu prejavuje najmä tým, že ovplyvňuje molekulovú väzbu medzi mazivom a tvárneným kovom. Ak spôsob tvárnenia vyžaduje suché trenie, chemické zloženie ovplyvňuje molekulovú väzbu medzi tvárneným kovom a nástrojom.
+
+::: {#obr-137}
+![Obr. 137. Vplyv chemického zloženia na koeficient trenia ocele pri rôznych teplotách](../obrazky/obr137.png)
+:::
+
+Počas tvárnenia za studena a suchého trenia je potrebné zohľadniť opotrebenie tvárneného kovu aj pracovných plôch nástrojov. Produkty oderu zvyčajne zvyšujú koeficient trenia, pričom ich množstvo a fyzikálne vlastnosti závisia od ich chemického zloženia.
 
 ## Vplyv podmienok tvárnenia na vonkajšie trenie {#sec-6-4}
 
+Medzi technologickými podmienkami tvárniacich procesov, ktoré významne ovplyvňujú koeficient vonkajšieho trenia a tým celý priebeh tvárniaceho procesu, sú hlavnými faktormi teplota a rýchlosť deformačného procesu, ako aj merný tlak na dotykové plochy.
+
 ### Vplyv merného tlaku na koeficient trenia {#sec-6-4-1}
+
+Pri výpočtoch technologických tvárniacich procesov musíme rešpektovať nerovnomerné rozloženie merného tlaku na dotykových plochách nástroja a tvárneného kovu. Príkladom môžu byť diagramy normálových tlakov pri ubíjaní na [obr. 135](#obr-135). Pri približných výpočtoch možno uvažovať strednú hodnotu merného tlaku, ale presné výpočty vyžadujú, aby sa odpor trenia počítal zo skutočných hodnôt merného tlaku. Takto získame merný alebo jednotkový odpor trenia zodpovedajúci prvku dotykovej plochy:
+
+::: {#rov-6-9}
+$$
+t=\mu \cdot p
+\tag{6.9}
+$$
+:::
+
+kde t je merný odpor trenia pripadajúci na prvok dotykovej plochy, na ktorom sa merný tlak p považuje za konštantný;
+
+p – merný tlak na prvku dotykovej plochy;
+
+$\mu$ – koeficient trenia na uvažovanej elementárnej ploche, ktorý na tejto ploche považujeme za konštantný.
+
+Rovnica [(6.9)](#rov-6-9) je identická s rovnicou [(6.4)](#rov-6-4).
+
+Závislosť koeficientu trenia od merného tlaku bola skúmaná za podmienok trenia podobných tým, ktoré sa nachádzajú v mechanizmoch strojov, kde sa dotykové plochy oboch navzájom sa trúcich telies opotrebúvajú rovnomerne. Zistilo sa, že za takýchto okolností závisí najmä od toho, či sa produkty oderu z dotykových plôch odstránia alebo nie. Ak sa tieto produkty odstránia, koeficient suchého trenia sa pri nízkych merných tlakoch takmer nič nemení s veľkosťou tlaku. Ak produkty oderu zostávajú na dotykových plochách, koeficient trenia sa zvyšuje. Výraznejší nárast koeficientu suchého trenia však bolo možné v týchto experimentoch zaznamenať iba pri vyšších merných tlakoch nad 10 až 50 kp/mm². Napríklad pri suchom trení ocele na liatine boli zistené nasledujúce hodnoty koeficientu trenia:
+
+| Merný tlak | Koeficient trenia |
+|:---|:---:|
+| $k p/mm^{2}$ | $\mu$ |
+| 8,8 | 0,166 |
+| 13,1 | 0,300 |
+| 20,1 | 0,344 |
+| 34,1 | 0,356 |
+| 42,2 | 0,359 |
+| 47,2 | 0,403 |
+
+Keď sú dotykové plochy mazané, koeficient trenia sa pri vyšších merných tlakoch nemení, alebo naopak klesá. Závisí to od vlastností maziva.
+
+Iné závislosti koeficientu trenia od merného tlaku sa zistili pri tvárnení kovov. Pokusy vykonali I. M. PAVLOV a N. N. GET na osobitnom valcovacom zariadení. Koeficient trenia sa určoval pri valcovaní na suchých oceľových valcoch a na mazaných valcoch, a to pri valcovaní mäkkej ocele, hliníka, medi a mosadze. Vo všetkých prípadoch sa zistilo, že veľkosť koeficientu suchého trenia sa so zvyšujúcim merným tlakom mení podľa toho istého zákona. Merný tlak sa menil v rozmedzí od 2 do 40 kp/mm². S rastúcim merným tlakom sa koeficient trenia znižuje, spočiatku výraznejšie, pri vyšších merných tlakoch pomalšie.
+
+Keď sa merný tlak zvýšil z hodnoty 2 kp/mm² na 40 kp/mm², t. j. 20-násobne, veľkosť koeficientu trenia sa znížila 2 až 2,5-násobne. Najväčší pokles koeficientu trenia sa pozoroval pri merných tlakoch v rozsahu od 2 do 10 kp/mm².
+
+::: {#obr-138}
+![Obr. 138. Závislosť koeficientu trenia od merného tlaku: 1 – valcovanie s mazaním, 2 – valcovanie bez mazania](../obrazky/obr138.png)
+:::
+
+Experimentálne určené závislosti sú zrejmé z diagramu na [obr. 138](#obr-138), kde sú vykreslené hodnoty koeficientu trenia pre valcovanie mäkkej ocele s mazaním a bez neho, teda na suchých valcoch. Tieto výsledky sú v priamom rozpore s výsledkami experimentov simulujúcich podmienky trenia v mechanizmoch strojov. Ukazujú, ako zmena koeficientu trenia závisí od konkrétnych podmienok tvárniaceho procesu. Možno konštatovať, že počas valcovacích skúšok sa uplatnil vplyv rozdielnej tvrdosti a skutočnosť, že nové vrstvy materiálu prišli do kontaktu s valcami, čím sa zmenili podmienky trenia.
 
 ### Vplyv rýchlosti deformácie na koeficient trenia {#sec-6-4-2}
 
+Veľkosť koeficientu trenia ovplyvňuje aj vzájomná rýchlosť posunu trecích telies. O významných rozdieloch medzi veľkosťou koeficientu trenia pri prechode z pokoja do pohybu a počas pohybu sa už hovorilo. Pri pohybe sa však koeficient trenia mení aj so zvyšujúcou sa relatívnou rýchlosťou posunu. Tento vplyv je obzvlášť významný pri valcovaní, pretože od neho závisí plynulosť valcovacieho procesu.
+
 #### Vplyv rýchlosti valcovania za tepla na koeficient trenia {#sec-6-4-2-1}
+
+Z prevádzkovej praxe valcovania za tepla je známe, že so zvyšujúcou sa obvodovou rýchlosťou valcov sa zhoršujú podmienky záberu a môže dôjsť k nežiaducemu sklzu valcov po materiáli. Pri nízkych rýchlostiach valcovania sa koeficient trenia s rýchlosťou mení len málo. Pri určitej medznej rýchlosti (v rozmedzí 2 až 3 m/s) však dochádza k náhlemu poklesu koeficientu trenia. Pri vyšších obvodových rýchlostiach valcov zostáva koeficient trenia prakticky nemenný. Napríklad, ak počas valcovania ocele pri obvodovej rýchlosti valcov pod 1 m/s je koeficient trenia približne 0,46, klesá na približne 0,18 pri rýchlosti 3 m/s a nemení sa s ďalším zvyšovaním obvodovej rýchlosti. Tieto vzťahy sú zrejme znázornené na diagrame na [obr. 139](#obr-139). Preto musí byť uhol záberu prispôsobený zmene koeficientu trenia.
+
+Podľa pokusov M. V. VRACKÉHO sa zistila podobná závislosť, ale veľkosť koeficientu trenia prudko klesla až pri obvodovej rýchlosti približne 3,5 m/s. Zistené závislosti sú graficky znázornené na [obr. 140](#obr-140). Výsledky oboch pokusov ukazujú, že pri valcovaní ocelí sa pri určitej hraničnej obvodovej rýchlosti koeficient trenia výrazne znižuje. Podľa podmienok valcovania sa táto hraničná rýchlosť pohybuje od 2 do 3 m/s alebo sa posúva až na 3,5 m/s.
+
+::: {#obr-139}
+![Obr. 139. Závislosť koeficientu trenia od otáčok valcov pri valcovaní ocele za tepla](../obrazky/obr139.png)
+:::
+
+::: {#obr-140}
+![Obr. 140. Závislosť koeficientu trenia od obvodovej rýchlosti valcov pri valcovaní ocele za tepla](../obrazky/obr140.png)
+:::
+
+Pre porovnanie, tu je príklad zmeny koeficientu trenia pri valcovaní olova. Hoci ide o valcovanie za studena, tvárnený kov sa nespevňuje. Z hľadiska mechanických vlastností je toto valcovanie teda porovnateľné s valcovaním za tepla. Pri valcovaní olova sa zistila taká závislosť, že spočiatku, pri nízkych obvodových rýchlostiach až do približne 0,9 m/s, sa koeficient trenia s rýchlosťou valcovania zvyšuje. Až pri rýchlostiach nad 1 m/s sa pozoroval pokles koeficientu trenia ([obr. 141](#obr-141)). Aj výsledky tohto pokusu však dokazujú, že od určitej hranice obvodovej rýchlosti valcov treba počítať s nižším koeficientom trenia. S tým súvisí menší uhol záberu a znížený úber hrúbky prevalku.
+
+::: {#obr-141}
+![Obr. 141. Závislosť koeficientu trenia od obvodovej rýchlosti valcov pri valcovaní olova](../obrazky/obr141.png)
+:::
+
+Vo valcovacej praxi sa zvyčajne uvádza závislosť koeficientu trenia od obvodovej rýchlosti valcov, ktorá je ľahko zistiteľná. Je však správne skúmať túto závislosť od vzájomnej rýchlosti sklzu valcov a valcovaného materiálu. Hoci sa táto rýchlosť mení pozdĺž záberového oblúka, jej priemerná hodnota sa dá zohľadniť s dostatočnou presnosťou. Priemerná rýchlosť šmyku závisí od geometrických podmienok valcovania a dá sa určiť približným vzorcom
+
+::: {#rov-6-10}
+$$
+V_{\mathrm{sk}}=\frac{1}{3}\cdot\frac{\Delta h}{h_{1}}\cdot v=\frac{v}{3}\cdot\frac{\Delta h}{h_{0}}\cdot\frac{1}{1-\frac{\Delta h}{h_{0}}}
+\tag{6.10}
+$$
+:::
+
+kde $h_{0}$ je hrúbka predvalku pred vstupom do valcov;
+
+$h_1$ – hrúbka prevalku na výstupe z pásma deformácie;
+
+$\Delta h = h_0 - h_1$ – úber hrúbky prevalku;
+
+v – obvodová rýchlosť valcov.
+
+Ako ukazuje táto rovnica, priemerná rýchlosť šmyku závisí od pomerného úberu hrúbky $\frac{\Delta h}{h_0}$.
+
+Výsledky experimentov vykonaných A. P. ČEKMAREVOM a L. F. MOLOTKOVOM ukazujú, že koeficient trenia skutočne závisí od rýchlosti valcovania, teda obvodovej rýchlosti valcov, ale hlavne od priemernej rýchlosti šmyku. Relevantné údaje o koeficiente trenia získané počas valcovania ocele pri mierne premenlivej teplote 910 až 930 °C sú uvedené v [tabuľke 10](#tab-10).
+
+Z týchto údajov je zrejmé, že koeficient trenia klesá so zvyšujúcou sa rýchlosťou valcovania, ale veľmi výrazne klesá so zvyšujúcou sa priemernou rýchlosťou sklzu.
+
+Koeficient trenia, experimentálne určený pri rôznych rýchlostiach valcovania, je silne ovplyvnený teplotou valcovania a akosťou povrchu valcov a valcovaného materiálu. Tieto vplyvy často skresľujú jasnosť získaných výsledkov. Pri kvalitatívnom hodnotení vplyvu rýchlosti valcovania je však vždy možné spoľahnúť sa na tieto zistenia.
+
+::: {#tab-10}
+| Stredná rýchlosť sklzu V_sk m/s | Rýchlosť valcovania V m/s | Koeficient trenia $\mu$ m/s |
+|:---|:---:|:---:|
+| 0,32 | 4,2 | 0,464 |
+| 0,37 | 5,6 | 0,368 |
+| 0,38 | 3,8 | 0,364 |
+| 0,65 | 0,5 | 0,344 |
+| 0,85 | 4,5 | 0,284 |
+| 0,95 | 4,7 | 0,284 |
+| 1,10 | 6,5 | 0,285 |
+| 1,20 | 6,5 | 0,284 |
+| 1,30 | 4,2 | 0,208 |
+| 1,50 | 5,9 | 0,176 |
+| 2,50 | 9,0 | 0,137 |
+
+: Tabuľka 10. Závislosť koeficientu trenia od strednej rýchlosti sklzu a rýchlosti valcovania
+:::
 
 #### Vplyv rýchlosti valcovania za studena na koeficient trenia {#sec-6-4-2-2}
 
+Pri valcovaní za studena pásov, kde je možné meniť rýchlosť vo veľmi širokých medziach, sa vplyv rýchlosti uplatňuje na koeficient trenia, najmä pri nízkych rýchlostiach. Dôležité je, že tieto zistenia z valcovania pásov možno aplikovať napríklad na pútnické valcovanie presných rúr za studena a tiež na ťahanie za studena. Pri valcovaní za studena je koeficient trenia výrazne ovplyvnený akosťou povrchu valca a druhom a akosťou použitého maziva. Tieto vplyvy často môžu skresľovať účinky rýchlosti valcovania.
+
+Napríklad boli experimentálne stanovené nasledujúce hodnoty koeficientu trenia: Pri rýchlostiach valcovania 0,025 m/s na valcoch s leštenými povrchmi bol koeficient trenia $\mu = 0{,}077$ až 0,12 s rôznymi mazivami. Na valcoch s iba brúseným, dosť drsným povrchom bol $\mu = 0{,}15$. Podľa iných pokusov s rýchlosťami valcovania až 0,6 m/s boli zistené koeficienty trenia od $\mu = 0{,}08$ do 0,12. Experimenty s valcovaním pásov pri vysokých rýchlostiach od 2,67 do 18 m/s ukázali, že pri dosiahnutí určitého limitu obvodovej rýchlosti valcov (približne 6 m/s) sa koeficient trenia takmer nemení. Od najnižších rýchlostí valcovania až po 5 až 6 m/s bol pozorovaný výrazný pokles koeficientu trenia. Nad touto hranicou až do 18 m/s prakticky nedošlo k ďalšiemu zníženiu koeficientu trenia; skôr koeficient mierne vzrástol. Opísané závislosti sú zrejmé z [obr. 142](#obr-142). Krivka 1 sa vzťahuje na valcovanie oceľových pásov, pri ktorom sa ako mazivo používal palmový olej, krivka 2 sa vzťahuje na olejovú emulziu.
+
+::: {#obr-142}
+![Obr. 142. Zmena koeficientu trenia s rýchlosťou valcovania oceľových pásov za studena](../obrazky/obr142.png)
+:::
+
 ### Vplyv teploty na koeficient trenia {#sec-6-4-3}
+
+Závislosť koeficientu trenia od teploty tvárneného kovu je pomerne zložitá. Táto závislosť bola skúmaná veľmi podrobne pri valcovaní. Treba poznamenať, že experimentálne získané hodnoty často zahŕňajú súčet rôznych vplyvov. Okrem vplyvu okují a ich fyzikálnych vlastností a chemického zloženia valcovaného kovu platí aj vplyv drsnosti valcovacích plôch, merného tlaku, zmien mechanických vlastností a pod. Ak pozorujeme vplyv teploty tvárneného kovu na koeficient trenia, v skutočnosti sledujeme pôsobenie všetkých faktorov, ktoré ovplyvňujú veľkosť koeficientu trenia a menia sa s teplotou. Keďže však účinok teploty je v podstate súhrnom všetkých ostatných vplyvov, má štúdium tejto závislosti koeficientu trenia mimoriadny teoretický a praktický význam.
+
+Všeobecnú závislosť zmeny veľkosti koeficientu trenia od teploty možno ilustrovať diagramom podľa [obr. 143](#obr-143). Tento všeobecný diagram platí pre väčšinu kovov a zliatin a vyjadruje závislosť koeficientov trenia začínajúc od normálnej teploty 20 °C. Od normálnej teploty koeficient trenia s teplotou spočiatku klesá, ale potom výrazne stúpa a najvyššie hodnoty dosahuje v teplotnom rozsahu $\Delta t$. S ďalším zvyšovaním teploty sa pozoruje pokles koeficientu trenia. Teplotný rozsah $\Delta t$ pre uhlíkové ocele je približne v rozmedzí 500 až 800 °C. V tomto teplotnom rozsahu pôsobia tak vplyvy, ktoré koeficient trenia znižujú, ako aj tie, ktoré ho zvyšujú.
+
+::: {#obr-143}
+![Obr. 143. Teoretická závislosť koeficientu trenia od teploty](../obrazky/obr143.png)
+:::
+
+Koeficient trenia sa pri týchto teplotách zvyšuje, pretože valcovaný materiál sa výrazne spevňuje a okuje, ktoré sa pri týchto teplotách tvoria, pevne priliehajú na kov.
+
+Okrem toho klesá pevnosť ocele, a tým aj deformačný odpor, čo súvisí so znížením merného tlaku. Pri nižších merných tlakoch je koeficient trenia vyšší (pozri [obr. 138](#obr-138)).
+
+Zmeny deformačného odporu v rámci špecifikovaného teplotného rozsahu však majú aj opačný účinok ako bolo práve spomenuté, pretože nižší deformačný odpor zároveň spôsobuje zníženie koeficientu trenia. To možno vysvetliť tým, že kov s nižším deformačným odporom sa ľahšie tvárni, a preto vyvoláva menší odpor trenia na dotykové plochy. Drsnosť jeho povrchu sa tiež ľahšie vyrovnáva. Pri vyšších teplotách prevládajú vplyvy, ktoré koeficient trenia znižujú. Je to hlavne spôsobené zmenami chemického zloženia okují a ich fyzikálnych vlastností. Pri vyšších teplotách sa okuje ľahko odlupujú, a keď sú mäkké, pôsobia ako mazivo.
+
+Vedecká literatúra často cituje výsledky Ekelundových experimentov o vplyve teploty na koeficient trenia počas valcovania ([obr. 144](#obr-144)). V rozsahu valcovacích teplôt medzi 700 a 1 200 °C bola určená lineárna závislosť koeficientu trenia od teploty a na výpočet koeficientu trenia v tomto teplotnom rozsahu bola odvodená nasledujúca rovnica:
+
+::: {#obr-144}
+![Obr. 144. Lineárna závislosť koeficientu trenia od teploty pri vyšších teplotách](../obrazky/obr144.png)
+:::
+
+::: {#rov-6-11}
+$$
+\mu=a\cdot(1{,}05-0{,}0005\cdot t)
+\tag{6.11}
+$$
+:::
+
+kde t je teplota [°C] a a je koeficient vyjadrujúci vplyv materiálu valcov na koeficient trenia. Pre oceľové valce je $a = 1$, pre liatinové valce $a = 0{,}8$.
+
+Nižšiu hodnotu koeficientu a, a teda aj nižšiu hodnotu koeficientu trenia $\mu$ možno pri liatinových valcoch vysvetliť mazacím účinkom grafitových zŕn na obrábaných povrchoch valcov.
+
+Vzťahy odvodené Ekelundom sa vzťahujú na mäkkú uhlíkovú oceľ s obsahom uhlíka 0,12 %, ale koeficient trenia klesá so zvyšujúcim sa obsahom uhlíka, ako je znázornené na diagrame na [obr. 137](#obr-137). Na základe výsledkov rôznych experimentov možno tento vplyv vyjadriť empirickým vzťahom
+
+::: {#rov-6-12}
+$$
+\frac{\mu_{E}}{\mu_{C}}=1+1{,}35\cdot C
+\tag{6.12}
+$$
+:::
+
+kde $\mu_{E}$ je koeficient trenia vypočítaný z rovnice [(6.11)](#rov-6-11);
+
+$\mu_{C}$ – koeficient trenia pri vyššom obsahu uhlíka;
+
+C – obsah uhlíka v %.
+
+Lineárna závislosť koeficientu trenia od zvýšeného obsahu uhlíka je odôvodnená podľa kriviek na [obr. 137](#obr-137) pri obsahu uhlíka nad 0,12 %. Pre nižšie obsahy uhlíka však nie je možné použiť rovnicu [(6.12)](#rov-6-12).
+
+Rozsiahlejšie pokusy o vplyve teploty na koeficient vonkajšieho trenia počas valcovania vykonal N. N. GET. Študoval vplyv teploty v rozmedzí 300 až 1 200 °C počas valcovania uhlíkových ocelí s obsahom uhlíka 0,5 až 0,9 %. Výsledky experimentálne získaných hodnôt sú zobrazené v diagrame na [obr. 145](#obr-145). Krivka tohto diagramu v podstate sleduje podobný priebeh ako krivka všeobecnej závislosti koeficientu trenia od teploty na [obr. 143](#obr-143). Maximálna hodnota koeficientu je pri 700 °C. Pri vyšších teplotách koeficient trenia klesá lineárne s teplotou, čo je v súlade s Ekelundovými experimentmi.
+
+Podobný priebeh sa pozoruje v krivke závislosti koeficientu trenia od teploty počas valcovania medi, opäť zostavenej podľa výsledkov experimentov vykonaných N. N. Gettom ([obr. 146](#obr-146)). Aj v tomto prípade nastáva zvýšenie koeficientu trenia so stúpajúcou teplotou, jeho maximum pri určitej teplote v rozmedzí 700 až 850 °C a pri vyšších teplotách pokles koeficientu trenia. Že ide o zákonitý jav, dokazuje aj diagram na [obr. 147](#obr-147). Tento diagram, ktorý sa týka valcovania medi, ukazuje závislosť uhla záberu od teploty tvárnenia. Je z neho zrejmé, že v teplotnom rozsahu 750 až 800 °C je možné valcovať s väčším uhlom záberu. To možno vysvetliť len vyššou hodnotou koeficientu trenia.
+
+::: {#obr-145}
+![Obr. 145. Závislosť koeficientu trenia od teploty pri valcovaní ocele](../obrazky/obr145.png)
+:::
+
+::: {#obr-146}
+![Obr. 146. Závislosť koeficientu trenia od teploty pri valcovaní medi](../obrazky/obr146.png)
+:::
+
+Opísané zistenia potvrdzuje aj prevádzková prax pri valcovaní ocele. Pri nízkych teplotách valcovania má oceľ silný sklon k šíreniu, čo priamo súvisí so zvýšením koeficientu trenia. Meď tiež vykazuje väčšie šírenie pri nízkych teplotách valcovania než pri vysokých teplotách, čo potvrdzuje zistenie, že koeficient trenia je pri týchto teplotách vyšší.
+
+Novší výskum ukazuje, že závislosť koeficientu trenia od tvárniacej teploty možno najpresnejšie vyjadriť exponenciálnym vzťahom, podobným vzťahu deformačného odporu. S. I. GUBKIN navrhol tento matematický výraz:
+
+::: {#obr-147}
+![Obr. 147. Závislosť záberového uhla od teploty pri valcovaní medi](../obrazky/obr147.png)
+:::
+
+::: {#rov-6-13}
+$$
+\mu = \mu_{0} \cdot \mathrm{e}^{-b \cdot T}
+\tag{6.13}
+$$
+:::
+
+kde $\mu$ je hľadaný koeficient trenia pri danej (absolútnej) teplote;
+
+$\mu_{0}$ − známy koeficient trenia pri určitej základnej teplote;
+
+b − číselná konštanta.
+
+Rovnica [(6.13)](#rov-6-13) je matematická formulácia Kurnakovovho všeobecného zákona teploty. Preto môžeme rovnicu [(6.13)](#rov-6-13) po logaritmovaní upraviť do tvaru:
+
+::: {#rov-6-14}
+$$
+\ln\mu=\ln\mu_{0}+b\cdot(T_{\mathrm{t}}-T)
+\tag{6.14}
+$$
+:::
+
+kde $\mu_{0}$ je základný koeficient trenia pre uhlíkovú oceľ s pevnosťou 35 až 42 kp/mm² pri rýchlosti sklzu $v_{sk} = 0{,}25$ m/s. Číselná hodnota tohto koeficientu trenia je $\mu_{0}$ = 0,33;
+
+$T_{t}$ — teplota tavenia.
+
+Podľa rovnice [(6.14)](#rov-6-14) je koeficient $\mu_{0}$ veličina extrapolovaná na teplotu $T_{t}$. Číselná hodnota konštanty b je $4{,}21 \cdot 10^{-4}$. Teplotu topenia $T_{t}$ možno vypočítať na základe obsahu uhlíka z rovnice
+
+::: {#rov-6-15}
+$$
+T_{\mathrm{t}}=1\,800-225\cdot C
+\tag{6.15}
+$$
+:::
+
+kde C je obsah uhlíka v percentách.
+
+Rovnicu [(6.14)](#rov-6-14) na výpočet koeficientu trenia možno ďalej upresniť zohľadnením nielen teploty, ale aj rôznych rýchlostí sklzu materiálu na valcoch a rôzneho obsahu uhlíka. Pre takýto prípad možno zapísať nasledujúce matematické vzťahy:
+
+::: {#rov-6-16}
+$$
+\mu = \mu_{0} \cdot z
+\tag{6.16}
+$$
+:::
+
+Do tejto rovnice sa dosadí hodnota:
+
+$$
+\mu_{0}=0{,}21\ \text{až}\ 0{,}33
+$$
+
+kde $\mu_{0}=0{,}33$ platí pre rýchlosť sklzu 0,25 m/s a nižšie hodnoty pre vyššiu rýchlosť sklzu $v_{sk}$:
+
+::: {#rov-6-17}
+$$
+\mu_{0}=0{,}33-0{,}06\cdot v_{\mathrm{sk}}
+\tag{6.17}
+$$
+:::
+
+Na výpočet rýchlosti šmyku používame tú istú rovnicu [(6.10)](#rov-6-10) ako pri valcovaní za studena.
+
+Veličina z v rovnici [(6.16)](#rov-6-16) je exponenciálnym členom v matematickom vyjadrení Kurnakovovho teplotného zákona, aplikovaného na koeficient trenia:
+
+::: {#rov-6-18}
+$$
+\mu=\mu_{0} \cdot e^{b(T_{\mathrm{t}}-T)}
+\tag{6.18}
+$$
+:::
+
+Porovnaním rovníc [(6.16)](#rov-6-16) a [(6.18)](#rov-6-18) vidíme, že
+
+$$
+z=e^{b(T_{t}-T)}
+$$
+
+Odtiaľ vypočítame logaritmus veličiny z:
+
+$$
+\log z=b\ .(T_{\mathrm{t}}-T)\ .\log e
+$$
+
+Pre veľkosť tohto výrazu bola nájdený nasledujúci vzťah:
+
+$$
+\log z=\frac{T_{\mathrm{t}}-T}{C \cdot v_{\mathrm{sk}}}\cdot10^{-4}
+$$
+
+kde $T_{t}$ je teplota tavenia v K, ktorú možno vypočítať z rovnice [(6.15)](#rov-6-15);
+
+T – teplota v K, pri ktorej sa vypočíta koeficient trenia;
+
+C – obsah uhlíka v %;
+
+$v_{sk}$ – rýchlosť sklzu vypočítaná z rovnice [(6.10)](#rov-6-10).
+
+Ak poznáme koeficient trenia $\mu_0$, ktorý možno pri daných podmienkach valcovania vypočítať z rovnice [(6.17)](#rov-6-17), dá sa z rovnice [(6.16)](#rov-6-16) určiť správny koeficient trenia pri akýchkoľvek podmienkach valcovania. Koeficient trenia však ešte závisí od akosti pracovných plôch valcov a od druhu valcovanej ocele. Preto vypočítaný koeficient trenia ešte násobíme opravnými koeficientmi, ktoré oba tieto vplyvy vyjadrujú. Opravný koeficient, ktorým sa spresňuje výpočet pri rôznej akosti povrchu valcov, má tieto hodnoty:
+
+| Povrch valcov | Opravný koeficient |
+|:---|:---:|
+| valce so zásekmi | 1,45 |
+| oceľové valce s drsným povrchom | 1,25 |
+| liatinové valce s tvrdeným povrchom (profily) | 1,00 |
+| valce s jemne brúseným povrchom (plechy) | 0,80 |
+
+Opravný koeficient pre rôzne druhy zliatinových ocelí je uvedený v [tab. 11](#tab-11).
+
+::: {#tab-11}
+| Druh materiálu | Opravný koeficient |
+|:---|:---:|
+| Mäkká uhlíková oceľ | 1,0 |
+| Rýchlorezná oceľ | 1,1 |
+| Oceľ na guľôčkové ložiská (0,95–1,1 % C, 1,3–1,65 % Cr) | 1,24–1,35 |
+| Austenitická oceľ Cr – Ni | 1,36–1,52 |
+| Austenitická oceľ s feritom | 1,44–1,53 |
+| Feritická oceľ Cr | 1,55 |
+| Austenitická oceľ s karbidmi | 1,56–1,64 |
+| Zliatiny hliníka | 1,1–1,3 |
+| Zliatiny horčíka | 0,8–1,0 |
+| Zliatiny ťažkých neželezných kovov | 0,75–0,85 |
+| Neželezné žiaruvzdorné zliatiny | 0,6–0,7 |
+
+: Tabuľka 11. Opravné koeficienty na výpočet koeficientu trenia
+:::
 
 ## Úloha mazív pri technologických tvárniacich procesoch {#sec-6-5}
 
+Mazivo je určené na zníženie odporu trenia, čím umožňuje väčšiu mieru deformácie, zníženie spotreby energie na prekonanie pasívneho odporu, zvýšenie účinnosti deformácie, zníženie opotrebenia nástroja, zabránenie jeho zadieraniu a predĺženie jeho životnosti. Okrem toho sa dosahuje hladší povrch tvárneného kovu. Keďže javy ako šírenie závisia od veľkosti koeficientu trenia, je možné ovplyvniť priebeh a veľkosť deformácie v rôznych smeroch pomocou vhodných mazív. Mazivo sa používa predovšetkým pri tvárnení za studena. Ale v mnohých prípadoch musí byť mazivo použité aj pri tvárnení za tepla.
+
 ### Fyzikálna podstata mazacieho účinku mazív {#sec-6-5-1}
 
+Mazací účinok mazív spočíva v tom, že ich molekuly sa prichytávajú na kovový povrch a vytvárajú vrstvu medzi dotykovou plochou nástroja a tvárneným kovom. Ak je vrstva maziva poškodená, dochádza k priamemu kontaktu kov s kovom a na týchto povrchoch platia aj zákony suchého trenia.
+
+Mazivá majú zložité molekuly. Mazacia vrstva pozostáva čiastočne z polarizovaných molekúl, orientovaných a pevne pripevnených k kovovému povrchu, a čiastočne z voľných molekúl. Orientované polarizované molekuly pokrývajú pracovnú plochu nástroja aj povrch tvárneného kovu ([obr. 148](#obr-148)).
+
+Voľné molekuly medzi nimi tvoria súvislú vrstvu, „olejový film“, ktorý umožňuje kvapalinové trenie. Táto mazacia vrstva musí mať určitú hrúbku, aby sa vrstvy polarizovaných orientovaných molekúl navzájom nedotýkali. Ak sa orientované molekuly na niektorých miestach dotýkajú, vzniká hraničný prípad tzv. hraničnej vrstvy ([obr. 148](#obr-148) B). Pri ďalšom zmenšení hrúbky maziva dochádza k polosuchému treniu.
+
+Mazací účinok kvapalných mazív teda predpokladá, že mazivo má polarizované molekuly, z ktorých sa na povrchu vytvára súvislý orientovaný povlak. Preto musia byť molekuly maziva aktívne vzhľadom na kov. Takéto vlastnosti majú molekuly mastných kyselín a ich solí (mydiel). Rovnaké vlastnosti majú aj niektoré zlúčeniny glycerínu. Pri valcovaní plechov za studena je najlepším mazivom palmový olej. Jeho veľmi dobré mazacie vlastnosti sú spôsobené vysokým obsahom kyseliny palmitovej.
+
+::: {#obr-148}
+![Obr. 148. Mazacia vrstva](../obrazky/obr148.png)
+:::
+
+Roztavené sklo alebo niektoré roztavené soli majú podobný účinok ako mazivá na báze mastných kyselín. Už sme uviedli príklady použitia skla ako maziva pri pretláčaní alebo kuchynskej soli pri valcovaní rúrok na automatike. Aj v týchto prípadoch je potrebné, aby molekuly týchto látok boli aktívne voči tvárnenému kovu a nástroju a umožnili vytvorenie súvislej vrstvy roztaveného skla alebo soli medzi dotykovými plochami.
+
+::: {#tab-12}
+| Mazivo | Obsah voľných mastných kyselín [%] | mäkká oceľ | meď | mosadz | hliník |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| Ricínový olej | 0,674 | 125,1 | 39,5 | 36,6 | 18,5 |
+| Tuhé mazivo | 0,594 | 124,8 | 31,8 | 35,8 | 14,0 |
+| Kostný tuk | 0,530 | 109,0 | 30,1 | 35,5 | 16,2 |
+| Mazací mazut | 0,295 | 93,4 | 30,2 | 30,0 | 11,6 |
+| Strojový olej | 0,154 | 70,0 | 25,8 | 29,1 | 13,1 |
+| Vretenový olej | 0,123 | 72,8 | 25,3 | 28,6 | 9,5 |
+| Strojový olej s petrolejom (2:1) |  |  |  |  |  |
+| Glycerín | 0,102 | 63,2 | 13,4 |  | 10,7 |
+| Petrolej | 0,089 | 52,5 | 15,3 | 16,6 | 3,1 |
+| Voda | 0,059 | 40,9 | 11,7 | 29,3 | 5,1 |
+|  | 0,000 | 21,3 | 14,9 | 14,7 | 14,2 |
+
+: Tabuľka 12. Vplyv rôznych mazív na koeficient predĺženia (pomerné zväčšenie koeficientu predĺženia v %)
+:::
+
+Účinok zmesi strojového oleja a grafitu, ktorý sa používa ako mazivo pri tvárnení za tepla, je odlišný. Veľmi dobre odoláva vysokým teplotám. Táto suspenzia sa používa napríklad na mazanie zápustiek, ubíjacích tŕňov, pútnických tŕňov a podobne. Grafit dobre funguje ako mazivo pri pretláčaní ocele za tepla na mechanických lisoch. Jeho mazací účinok spočíva v tom, že pozostáva z jemných šupiniek (vločiek), ktoré sa po sebe kĺžu. Mazací účinok podporujú olejové pary, ktoré vyplňujú medzeru medzi nástrojom a tvárneným kovom.
+
 ### Mazanie pri valcovaní za studena {#sec-6-5-2}
+
+Mazanie je obzvlášť dôležité pri valcovaní za studena, pretože znižuje koeficient trenia a tým uľahčuje deformáciu v smere valcovania. Valcovanie na mazaných valcoch dosahuje vyšší koeficient predĺženia a znižuje šírenie. Ak je koeficient predĺženia pri valcovaní na suchých, nemazaných valcoch $\lambda_{s}$ a na mazaných valcoch $\lambda_{m}$, pomerné zvýšenie koeficientu predĺženia pri valcovaní na mazaných valcoch možno určiť podľa vzorca:
+
+$$
+\Delta\lambda=\frac{\lambda_{\mathrm{m}}-\lambda_{\mathrm{s}}}{\lambda_{\mathrm{s}}}
+$$
+
+Takéto zvýšenie koeficientu predĺženia sa líši medzi rôznymi kovmi, ale nie je zanedbateľné. Čím vyšší je obsah voľných mastných kyselín v mazive, tým výraznejší je jeho priaznivý vplyv na veľkosť koeficientu predĺženia.
+
+[Tabuľka 12](#tab-12) obsahuje číselné údaje o pomernom zvýšení koeficientu predĺženia pri valcovaní pásov z rôznych kovov s použitím rôznych mazív. Diagram na [obr. 149](#obr-149) ukazuje pomerné zvýšenie koeficientu predĺženia $\Delta\lambda$ pri niektorých kovoch v závislosti od obsahu voľných mastných kyselín v mazivách. Z priebehu kriviek pre jednotlivé kovy je zrejmý vzťah medzi $\Delta\lambda$ a obsahom voľných kyselín.
+
+::: {#obr-149}
+![Obr. 149. Zmena koeficientu predĺženia s obsahom mastnej kyseliny v mazive pri valcovaní za studena](../obrazky/obr149.png)
+:::
+
+Mazanie valcov vhodným mazivom má zvyčajne priaznivý účinok pri valcovaní pásov. V dôsledku zmien koeficientov trenia sa znižuje aj celkový deformačný odpor. Tým sa znižuje tlak materiálu na valce a tým sa znižujú elastické deformácie celej valcovacej stolice. Preto je možné zvoliť väčší úber hrúbky. Povrch valcovaných pásov je hladký, ale nie lesklý. Ak sa majú valcovať pásy s lesklým povrchom, je potrebné valcovať bez mazania.
+
+V niektorých prípadoch sa valcovaný materiál lepí na oceľové valce. Aby sa tomu zabránilo, je potrebné použiť valcovanie s nižšími mierami úberu, čím sa zmenšia tlaky medzi valcami a materiálom. Tomu sa však dá zabrániť aj intenzívnym chladením valcov vodou alebo olejovými emulziami.
+
+::: {#tab-13}
+| Kov | bez mazania | mazanie petrolejom | mazanie minerálnym olejom |
+|:---|:---:|:---:|:---:|
+| Mäkká oceľ | 0,16–0,24 | 0,12–0,14 | 0,08–0,10 |
+| Meď | 0,16–0,20 | 0,10–0,12 | 0,08–0,10 |
+| Hliník | 0,16–0,24 | 0,08–0,12 | 0,06–0,07 |
+| Mosadz | 0,10–0,12 | 0,05 | 0,04 |
+| Zinok | 0,20–0,24 | 0,10–0,12 |  |
+
+: Tabuľka 13. Koeficienty trenia $\mu$ pri valcovaní za studena
+:::
+
+Koeficienty trenia pre valcovanie za studena rôznych kovov s použitím rôznych mazív sú uvedené v [tabuľke 13](#tab-13).

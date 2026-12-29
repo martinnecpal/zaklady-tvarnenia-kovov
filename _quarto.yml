@@ -50,3 +50,6 @@ format:
         % Čísla obrázkov sú súčasťou popisu (Obr. 256.), automatické sa nevypisujú.
         \usepackage{caption}
         \captionsetup{labelformat=empty}
+        % Menšie písmo v tabuľkách, aby sa na stranu zmestili aj široké.
+        \usepackage{etoolbox}
+        \AtBeginEnvironment{longtable}{\footnotesize\setlength{\tabcolsep}{3pt}}

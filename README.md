@@ -46,6 +46,20 @@ Obrázok a odkaz naň:
 Na [obr. 12](#obr-12) ...
 ```
 
+Tabuľka a odkaz na ňu:
+
+```markdown
+::: {#tab-7}
+| Kov | Teplota [°C] |
+|:---|:---:|
+| Olovo | 327 |
+
+: Tabuľka 7. Popis tabuľky
+:::
+
+V [tabuľke 7](#tab-7) ...
+```
+
 Odkaz na sekciu: `[kap. 2.3.3](#sec-2-3-3)`.
 
 Obrázok `deformacny_odpor` je vektorový: web používa verziu `.svg`, PDF verziu `.pdf`. Pri úprave treba zmeniť obe.
