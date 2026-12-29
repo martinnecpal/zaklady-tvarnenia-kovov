@@ -1,0 +1,33 @@
+# Mechanické podmienky plasticity {#sec-3}
+
+## Všeobecne o mechanických podmienkach vzniku plastického stavu kovov {#sec-3-1}
+
+### Kov ako homogénna polykryštalická látka {#sec-3-1-1}
+
+### Všeobecné otázky mechanických podmienok plasticity {#sec-3-1-2}
+
+### Plochy plasticity {#sec-3-1-3}
+
+## Hypotézy plasticity {#sec-3-2}
+
+### Hypotéza stálosti najväčšieho šmykového napätia {#sec-3-2-1}
+
+### Hypotéza stálosti intenzity tangenciálnych napätí {#sec-3-2-2}
+
+### Hypotéza funkčného vzťahu medzi šmykovým a normálovým napätím {#sec-3-2-3}
+
+### Viskózno-plastická hypotéza {#sec-3-2-4}
+
+## Mechanické podmienky plasticity {#sec-3-3}
+
+### Podmienka stálosti najväčšieho šmykového napätia {#sec-3-3-1}
+
+### Podmienka stálosti intenzity napätí {#sec-3-3-2}
+
+#### Energetická podstata podmienky plasticity Sσ = konšt. {#sec-3-3-2-1}
+
+#### Rozbor podmienok plasticity podľa hypotézy stálosti intenzity napätí {#sec-3-3-2-2}
+
+### Porovnanie oboch hypotéz plasticity {#sec-3-3-3}
+
+### Podmienka viskózneho tečenia kovov {#sec-3-3-4}

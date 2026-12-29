@@ -1,1 +1,0 @@
-# Mechanické podmienky plasticity

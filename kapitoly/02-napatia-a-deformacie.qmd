@@ -1,0 +1,1169 @@
+# Napätia a deformácie pri plastickom tvárnení {#sec-2}
+
+## Osobitosti mechaniky plastických telies {#sec-2-1}
+
+### Vonkajšie sily pri plastických deformáciách {#sec-2-1-1}
+
+Pri technologických tvárniacich procesoch, ktorých základom sú plastické, tj. trvalé deformácie sa uplatňujú dva druhy vonkajších síl. Sú  to jednak síly vyvolané nástrojom, jednak sily trenia na dotykovej ploche medzi tvárneným kovom a nástrojom. Tieto sily trenia majú pri niektorých tvárniacich procesoch, ako napríklad pri valcovaní, rovnakú aktívnu funkciu ako sily priamo vyvodzované nástrojom. Pri iných tvárniacich procesoch, napríklad ťahaní v prievlaku sa uplatňujú sily trenia ako pasívne a k ich prekonaniu je potrebné vyvodiť vonkajšiu ťahovú silu.
+
+::: {#obr-1}
+![Obr. 1. Vonkajšie sily pri pechovaní v matrici](../obrazky/sly_matrica.png)
+:::
+
+::: {#obr-2}
+![Obr. 2. Vonkajšie sily pri pechovaní v dutine lisovníku](../obrazky/sily_dutina.png)
+:::
+
+Z hľadiska účinku vonkajších síl vyvodzovaných nástrojom a síl vonkajšieho trenia na dotykovej ploche rozdelujeme pri deformačných procesoch vonkajšie sily na:
+
+a) aktívne vonkajšie sily, ktoré sú primárnymi silami spôsobenými ťahaním alebo tlačením (alebo nárazom) nástroja,
+
+b) pasívne vonkajšie sily spôsobené trením na kontaktnej ploche medzi materiálom a nástrojom.
+
+Tieto odvodené sekundárne sily majú tiež aktívny vplyv na tvárnené teleso. Aktívny alebo pasívny vplyv vonkajších trecích síl ovplyvňuje priebeh plastického deformovania. To je zrejmé z príkladov dvoch rôznych metód pechovania v uzavretej dutine. [Obrázok 1](#obr-1) znázorňuje prípad pechovania v pevnej matrici. Lisovník pechuje východiskový valcovitý polotovar, ktorý sa pritom vydúva do tvaru suda. Zhutnený materiál vyplňuje dutinu matrice a je vystavený jej kolmému tlaku $N$. Tento tlak na kontaktnej ploche spôsobuje treciu silu $F = \mu \cdot N$ ($\mu$ je koeficient vonkajšieho trenia), ktorá pôsobí proti relatívnemu pohybu materiálu, t. j. aj proti tlaku lisu $P$. Z podmienok rovnováhy vyplýva nasledovné v smere primárnej aktívnej sily $P$:
+
+$$
+P = F + R
+$$
+
+V tomto prípade vonkajšie trenie zvyšuje požadovanú primárnu vonkajšiu silu, čím pôsobí ako odpor.
+[Obrázok 2](#obr-2) znázorňuje ďalšiu metódu pechovania v dutine vytvorenej v lisovacej forme. V tomto prípade trecia sila $F$ opäť pôsobí proti relatívnemu pohybu tvárneného materiálu, ale smer tohto relatívneho pohybu je v súlade so smerom primárneho účinku lisovacej formy $P$. Sila potrebná na pechovanie sa odvodzuje z podmienok rovnováhy:
+
+$$
+P = R - F
+$$
+
+V tomto prípade vonkajšie trenie znižuje požadovanú primárnu silu a znižuje celkový odpor počas plastického deformovania.
+
+Rôzne účinky trecej sily ovplyvňujú priebeh deformácie. V prvom prípade bude predná časť dutiny $b$ vyplnená tvárneným materiálom pomalšie a neskôr ako zadná časť $a$. V druhom prípade naopak vonkajšie trenie prispeje k lepšiemu vyplneniu prednej časti dutiny $b$ a zadná časť $a$ bude vyplnená pomalšie a neskôr.
+
+### Pôsobenie vonkajších síl na tvárnený objem telesa {#sec-2-1-2}
+
+Pri tvárnení v oblasti plastického deformovania závisí účinok vonkajších síl od miesta ich pôsobenia. V mechanike pevných, dokonale tuhých telies môžeme posunúť bod pôsobenia vonkajšej sily v smere jej vektora a účinok na teleso zostane rovnaký. Pri objektoch v plastickom stave však tento bod pôsobenia nemožno posunúť v smere vektora, ani nemožno nahradiť účinok viacerých síl účinkom ich výslednice. Deformačný účinok výslednice nie je rovnaký ako účinok jednotlivých zložiek.
+
+Tak napríklad tlakový účinok sily $P$ ([obr.3](#obr-3)) na valček bude iný, ak pôsobí táto sila v bode $O_2$ rezu $\xi-\xi$, ako keď pôsobí v bode $O_1$ na čelnej ploche valčeku.
+
+::: {#obr-3}
+![Obr. 3. Posunutie pôsobišťa vonkajšej sily](../obrazky/posunutie_posobista.png)
+:::
+
+::: {#obr-4}
+![Obr. 4. Posunutie pôsobišta silovej dvojice](../obrazky/posunustie_dvojica.png)
+:::
+
+Pri jej pôsobení v bode $O_2$  sa časť valca $I$ nad rezom $\xi - \xi$ nedeformuje. To isté platí pre pôsobenie dvojice síl na prednú plochu valcovitého telesa a v reze $\xi - \xi$ ([obr. 4](#obr-4)). Ak moment dvojice síl $P$ pôsobí na prednú plochu, celé teleso sa skrúti, ak pôsobí v reze $\xi - \xi$, skrúti sa len časť $II$.
+
+Tieto osobitosti pôsobenia vonkajších síl na plastické teleso majú veľký význam pre pomer síl a deformácií v technologických procesoch tvárnenia. Ich výsledkom sú trvalé deformácie, ktoré sú obmedzené iba na časť objemu tvárneného telesa, ktorá je v priamom kontakte s nástrojom. Napríklad pri priečnom valcovaní valca je plastická deformácia obmedzená iba na časť objemu znázornenú na [obr. 5](#obr-5) šrafovaním. Preto pri riešení úloh tvárnenia v oblasti plastickej deformácie zavádzame pojem „tvárnený objem“.
+
+::: {#obr-5}
+![Obr. 5. Tvárnený objem](../obrazky/tvarneny_objem.png)
+:::
+
+Popisované rozloženie plastického deformovania vedie k nerovnomernému deformovaniu tvárneného telesa a s tým spojenému dodatočnému vnútornému napätiu.
+Veľkosť tvárneného objemu závisí od veľkosti vonkajšej sily a veľkosti kontaktnej plochy medzi materiálom a nástrojom. Preto pre dokonalé tvárnenie ovplyvňujúce celý objem materiálu nestačí zvoliť len primerane veľkú vonkajšiu silu, ale aj vhodný tvar a veľkosť nástroja, alebo tvárniť teleso v rôznych smeroch.
+
+### Plastická deformácia ideálnych a reálnych materiálov {#sec-2-1-3}
+
+V mechanike sa zavádza pojem „dokonale tuhé teleso“. Takéto teleso sa pod vplyvom vonkajších síl nedeformuje a prenáša celý ich účinok na iné telesa. Tento predpoklad sa potom používa napríklad pri určovaní reakcií alebo pri určovaní výslednice síl. Umožňuje nám presunúť bod pôsobenia sily v rámci telesa do ľubovoľného bodu v smere jej vektora.
+
+Pri štúdiu pružnosti a pevnosti zohľadňujeme vplyv vonkajších síl na zmeny tvaru a rozmerov telesa. Zvyčajne zohľadňujeme len pružné, t. j. vratné deformácie, a tým aj zmeny objemu. V závislosti od vplyvu vonkajších síl sa objem telesa buď zväčšuje, alebo zmenšuje.
+
+Tento vplyv vonkajších síl závisí od fyzikálnych vlastností materiálu. Preto sa pri výpočtoch pevnosti komponentov a konštrukcií zavádzajú rôzne fyzikálne konštanty (napr. modul pružnosti), ktoré sú funkciou vlastností materiálov.
+
+Počas procesov deformácie, keď je materiál v plastickom stave, dochádza k zmenám tvaru telesa. Celkový objem telesa sa nemení, pretože elastické deformácie, ktoré sú sprevádzané zmenami objemu, zmiznú, akonáhle vonkajšie sily prestanú pôsobiť. V telese zostávajú iba trvalé plastické deformácie.
+
+Je preto zrejmé, že pri výpočte plastických deformácií je potrebné do výpočtov zaviesť rôzne fyzikálne veličiny, ktoré sú funkciou materiálu a jeho stavu. Tieto veličiny nemusia byť konštantné; môžu sa meniť napríklad v závislosti od teploty alebo stupňa deformácie atď.
+
+Pri riešení problémov s tvárnením kovov vychádzame v našich teoretických úvahách z ideálneho (modelového) telesa, ktoré môže byť:
+
+a) ideálne pružné,
+
+b) ideálne viskózne,
+
+c) ideálne plastické.
+
+**U ideálne pružného telesa** vznikajú len vratné deformácie. Všetka energia vynaložená na deformáciu sa akumuluje v telese ako potenciálna energia. Preto je teleso po deformácii v stave energetickej nerovnováhy a keď vonkajšia sila prestane pôsobiť, vráti sa do stavu energetickej rovnováhy s minimálnou potenciálnou energiou.
+Predpokladáme, že medzi napätím a deformáciou existuje lineárny funkčný vzťah. Predpokladáme tiež, že deformácia nezávisí od trvania zaťaženia. Je to preto, lebo deformácie sú veľmi malé a materiál sa pohybuje len veľmi málo v porovnaní s rozmermi telesa, dokonca aj s jeho najmenšími rozmermi, ktoré sa menia v dôsledku elastických deformácií.
+
+**U ideálne viskózneho telesa** vychádzame z predstavy vzniku trvalých, nevratných deformácií s analógiou tokom viskóznych kvapalín. Podľa tejto koncepcie ide o deformáciu v tenkých vrstvách, ktoré sa posúvajú voči sebe ako vrstvy viskóznych kvapalín v laminárnom prúdení. Rýchlosť týchto posunov závisí, ako je známe z hydrodynamiky, od veľkosti tangenciálnych napätí na kĺzavých rovinách ako aj od hrúbky vrstiev.Termín „viskózna“ látka preto znamená, že napätie, ktoré spôsobuje deformáciu, závisí od rýchlosti tejto deformácie. Viskózne teleso sa nemôže elasticky deformovať, a preto nemôže akumulovať žiadnu potenciálnu energiu. Zároveň je tangenciálne napätie v jednotlivých vrstvách priamo a lineárne úmerné rýchlosti deformácie.
+
+Materiál **ideálne plastického telesa** prechádza do plastického stavu, keď napätie spôsobené vonkajšími silami dosiahne určitú kritickú hranicu. Plastická deformácia tohto telesa pokračuje aj v prípade, že sa kritické napätie na hranici plastického stavu nezmení. Toto napätie potom nezávisí od veľkosti deformácie, pokiaľ nedôjde k spevneniu kovu. Kritická hodnota šmykového napätia je počas procesu deformácie konštantná pri rôznych rýchlostiach. Predpokladá sa, že teleso nemení svoj objem. Plastické deformácie sprevádzajú elastické deformácie, ale tieto deformácie sú v porovnaní s veľkými trvalými deformáciami zanedbateľné.
+
+Skutočné materiály sa deformujú spôsobmi, ktoré sa vo väčšej alebo menšej miere líšia od deformácií ideálnych telies. Často sú tieto odchýlky pomerne malé, napr. odchýlky závislé od stupňa deformácie, kedy prestáva platiť lineárny vzťah medzi napätím a elastickou deformáciou. V iných prípadoch ide o kombináciu jednotlivých typov trvalej deformácie, napr. elasticko-plastická deformácia, alebo elasticko-viskózny stav, alebo viskózno-plastický stav materiálu.
+
+V mechanike vyjadrujeme deformáciu reálneho telesa ako stav rovnováhy jednotlivých častíc materiálu a ich posun v priestore ako funkciu času. Preto je potrebné vytvoriť určitý model reálneho telesa ako súčet uvedených častíc materiálu. Celý objem telesa je súvisle vyplnený týmito časticami, ktoré budeme označovať ako materiálové prvky alebo prvky telesa, takže ide o súvislú hmotu. Geometrický stred prvku telesa je takzvaný materiálový bod, ktorý je zároveň jeho ťažiskom. Keďže ide o súvislú hmotu, každý geometrický bod telesa je jeho materiálovým bodom.
+
+Veľkosť elementárnych častíc, na ktorých skúmame deformáciu telesa, musí byť dostatočne malá, aby bolo možné predpokladať rovnomernú deformáciu v rámci ich objemu. V prípade kovov je však potrebné zohľadniť ich kryštalickú štruktúru. V tomto prípade je potrebné, aby prvok telesa bol dostatočne veľký v porovnaní s jednotlivými zrnami, aby sa nemohla prejaviť anizotropia mechanických vlastností jednotlivých zŕn. Prvok telesa musí vyjadrovať priemerné izotropné vlastnosti telesa alebo vytvoreného objemu.
+
+## Stav napätosti tvárneného telesa {#sec-2-2}
+
+### Všeobecný stav napätosti {#sec-2-2-1}
+
+Všeobecný stav napätosti v bode telesa sa mení v závislosti od roviny, ktorá týmto bodom prechádza. Na určenie polohy zvoleného bodu a roviny v priestore môžeme použiť rôzne súradnicové systémy: karteziánsky, valcový alebo sférický. Riešenia v týchto rôznych súradnicových systémoch sú ekvivalentné, ale líšia sa svojím matematickým vyjadrením. Spravidla volíme súradnice, ktoré podľa technologickej povahy tvárniaceho procesu poskytujú najilustratívnejšie a najjednoduchšie matematické vyjadrenie a riešenie. Napríklad pre kovanie medzi paralelnými plochými kovadlinami je vhodné použiť karteziánske súradnice, pre extrudovanie vo valcovom extrudéri valcové súradnice a pre ťahanie v kužeľovej matrici sférické súradnice.
+
+V ďalšom uvedieme spôsob vyjadrenia všeobecného stavu napätosti v ortogonálnych súradniciach.
+
+V oblasti plastických deformácií, ako aj v oblasti elastických deformácií, ktoré zohľadňujú pružnosť a pevnosť, je možné v ľubovoľnom bode telesa určiť všeobecný stav napätia  pomocou troch zložiek vektorov normálneho napätia $\sigma_x, \sigma_y, \sigma_z$ a šiestimi zložkami tangenciálnych (šmykových) napäťových vektorov $\tau_{xy}, \tau_{yx}, \tau_{yz}, \tau_{zy}, \tau_{zx}, \tau_{xz}$. Združené tangenciálne napätia  $\tau_{xy}$ a $\tau_{yx}$ atď. sú rovnaké čo do veľkosti. Preto môžeme pre vyjadrenie stavu napätosti uvažovať len s tromi zložkami napätia: $\tau_{xy}, \tau_{yz}, \tau_{zx}$. Všeobecný stav napätosti je teda definovaný šiestimi zložkami napätia.
+
+Pokiaľ je stav napätia rovnaký vo všetkých bodoch materiálu telesa alebo tvárneného objemu, tento stav označujeme ako stav homogénneho napätia. Takýto stav zvyčajne existuje len v jednoduchých prípadoch zaťaženia telesa a zvyčajne len v oblasti elastických a malých plastických deformácií. Príkladom je napätie v skúšobnej tyči počas ťahovej skúšky; pokiaľ sa tyč miestami nezúži, nevytvorí sa známy „krčok“. Vo všeobecnosti sa však napätia v jednotlivých bodoch materiálu telesa líšia veľkosťou a priestorovou orientáciou. Ide potom o nehomogénny stav napätia.
+
+V ľubovoľnej rovine v karteziánskom súradnicovom systéme $X, Y, Z$, ktorá pretína bod telesa, v ktorom skúmame napätie, zložky normálového a tangenciálneho napäťového vektora dávajú výsledné normálne napätie $\sigma$ a výsledné tangenciálne napätie $\tau$ ([obr. 6](#obr-6)).
+
+::: {#obr-6}
+![Obr. 6. Zložky napätia v bode telesa](../obrazky/zlozly_nap_v_boe_tel.png)
+:::
+
+Táto rovina vytvára v pravouhlých súradniciach trojuholník $a,b,c$ ktorý je jednou stenou štvorstenu. Predpokladajme, že veľkosť plochy tohto trojuholníka je rovná jednej. Smerové uhly normály $N$ plochy trojuholníka určujú sklon zvolenej roviny k súradnicovým osiam a sú $\alpha_x, \alpha_y, \alpha_z$.
+
+Výsledné sily v uvažovanom bode telesa v smere jednotlivých súradnicových osí sú pri jednotkovej veľkosti šikmej steny štvorstena rovnaké ako napätie v danom smere. Sily v uvažovanom bode telesa teda môžu byť určené z nasledujúcich rovníc:
+
+::: {#rov-2-1}
+$$
+\begin{aligned}
+S_x &= \sigma_x \cos\alpha_x + \tau_{yx} \cos\alpha_y + \tau_{zx} \cos\alpha_z \\
+S_y &= \tau_{xy} \cos\alpha_x + \sigma_y \cos\alpha_y + \tau_{zy} \cos\alpha_z \\
+S_z &= \tau_{xz} \cos\alpha_x + \tau_{yz} \cos\alpha_y + \sigma_z \cos\alpha_z
+\end{aligned}
+\tag{2.1}
+$$
+:::
+
+Tento systém troch lineárnych rovníc teda predstavuje matematický výraz všeobecného stavu napätosti v bode telesa v pravouhlom súradnicovom systéme.
+
+Celkové napätie $S$ na jednotke plochy ľubovoľnej roviny, preloženej zvoleným bodom telesa je dané geometrickým súčtom vektorov zložiek napätia $S_x, S_y, S_z$ ([obr. 7](#obr-7)). Priemet výsledného napätia $S$ do smeru normály $N$ ku zvolenej rovine sa označuje ako normálové napätia $\sigma_n$.
+
+::: {#obr-7}
+![Obr. 7. Napätia na elementárnej ploche](../obrazky/nap_na_elem_ploche.png)
+:::
+
+Veľkosť $\sigma_n$ je možné vypočítať z rovnice:
+
+$$
+\sigma_{\mathrm{n}}=S_{\mathrm{x}} \cdot \cos \alpha_{\mathrm{x}}+S_{\mathrm{y}} \cdot \cos \alpha_{\mathrm{y}}+S_{\mathrm{z}} \cdot \cos \alpha_{\mathrm{z}}
+$$
+
+Pokiaľ dosadíme do tejto rovnice za zložky $S_{\mathrm{x}}, S_{\mathrm{y}}$ a $S_{\mathrm{z}}$ výrazy z rovnice [(2.1)](#rov-2-1), dostaneme tento vztah:
+
+$$
+\begin{aligned}
+\sigma_{\mathrm{n}}= & \left(\sigma_{\mathrm{x}} \cdot \cos \alpha_{\mathrm{x}}+\tau_{\mathrm{yx}} \cdot \cos \alpha_{\mathrm{y}}+\tau_{\mathrm{zx}} \cdot \cos \alpha_{\mathrm{z}}\right) \cdot \cos \alpha_{\mathrm{x}}+ \\
+& +\left(\tau_{\mathrm{xy}} \cdot \cos \alpha_{\mathrm{x}}+\sigma_{\mathrm{y}} \cdot \cos \alpha_{\mathrm{y}}+\tau_{\mathrm{zy}} \cdot \cos \alpha_{\mathrm{z}}\right) \cdot \cos \alpha_{\mathrm{y}}+ \\
+& +\left(\tau_{\mathrm{xz}} \cdot \cos \alpha_{\mathrm{x}}+\tau_{\mathrm{yz}} \cdot \cos \alpha_{\mathrm{y}}+\sigma_{\mathrm{z}} \cdot \cos \alpha_{\mathrm{z}}\right) \cdot \cos \alpha_{\mathrm{z}}
+\end{aligned}
+$$
+
+Po vyčíslení a úprave, při ktorých dosádzame $\tau_{\mathrm{xy}}=\tau_{\mathrm{yx}} ; \tau_{\mathrm{yz}}=\tau_{\mathrm{zy}} ; \tau_{\mathrm{zx}}=\tau_{\mathrm{xz}}$, dostaneme všeobecný tvar rovnice pre normálové napätia:
+
+::: {#rov-2-2}
+$$
+\begin{aligned}
+\sigma_{\mathrm{n}}= & \sigma_{\mathrm{x}} \cdot \cos ^2 \alpha_{\mathrm{x}}+\sigma_{\mathrm{y}} \cdot \cos ^2 \alpha_{\mathrm{y}}+\sigma_{\mathrm{z}} \cdot \cos ^2 \alpha_{\mathrm{z}}+ \\
+& +2\left(\tau_{\mathrm{xy}} \cdot \cos \alpha_{\mathrm{x}} \cdot \cos \alpha_{\mathrm{y}}+\tau_{\mathrm{xz}} \cdot \cos \alpha_{\mathrm{x}} \cdot \cos \alpha_{\mathrm{z}}+\right. \\
+& \left.+\tau_{\mathrm{yz}} \cdot \cos \alpha_{\mathrm{y}} \cdot \cos \alpha_{\mathrm{z}}\right)
+\end{aligned}
+\tag{2.2}
+$$
+:::
+
+Geometricky táto rovnica predstavuje plochu druhého stupňa pre neznáme kosínusy uhlov smeru. Túto plochu nazývame plochou napätia.
+
+Súradnicový systém $X, Y, Z$ znázornený na [obr. 7](#obr-7) možno otočiť tak, aby normála $N$ k elementárnej rovine zhodovala so smerom výsledného vektora napätia $S$. V tomto špeciálnom prípade bude v uvažovanej elementárnej rovine pôsobiť iba normálne napätie $\sigma_{\mathrm{n}}$, zatiaľ čo tangenciálna zložka napätia $\tau$ bude rovná nule.
+
+Súradnicové osi s touto orientáciou sa nazývajú hlavné osi a zodpovedajúce normálne napätia v smere týchto osí sa nazývajú hlavné normálne napätia a označujú sa symbolmi $\sigma_1, \sigma_2, \sigma_3$.
+
+Matematický výraz pre povrch napätia v súradnicovom systéme hlavných osí má potom tvar podľa rovnice [(2.2)](#rov-2-2):
+
+::: {#rov-2-3}
+$$
+\begin{aligned}
+\sigma_n=\sigma_1 \cdot \cos ^2 \alpha_1+\sigma_2 \cdot \cos ^2 \alpha_2+\sigma_3 \cdot \cos ^2 \alpha_3
+\end{aligned}
+\tag{2.3}
+$$
+:::
+
+kde $\alpha_1, \alpha_2, \alpha_3$ sú smerové uhly normály vzhľadom k hlavným osiam.
+Pre zložky výsledného napätia $S_1, S_2, S_3$ v smere hlavných os vychádzajú z výrazu [(2.1)](#rov-2-1) tieto rovnice:
+
+::: {#rov-2-1a}
+$$
+\left.\begin{array}{l}
+S_1 = \sigma_1 \cdot \cos \alpha_1 \\
+S_2 = \sigma_2 \cdot \cos \alpha_2 \\
+S_3 = \sigma_3 \cdot \cos \alpha_3
+\end{array}\right\}
+\tag{2.1a}
+$$
+:::
+
+Celkové napätie na elementárnej ploche sa potom rovná:
+
+::: {#rov-2-4}
+$$
+\begin{aligned}
+S^2 & =S_1^2+S_2^2+S_3^2= \\
+& =\sigma_1^2 \cdot \cos ^2 \alpha_1+\sigma_2^2 \cdot \cos ^2 \alpha_2 + \sigma_3^2 \cdot \cos ^2 \alpha_3= \\
+& =\sigma_n^2 + \tau^2
+\end{aligned}
+\tag{2.4}
+$$
+:::
+
+Odtiaľto je možné vypočítať tangenciálne napätia zo vzťahu:
+
+::: {#rov-2-5}
+$$
+\begin{aligned}
+\tau^2 & =S^2-\sigma_{\mathrm{n}}^2= \\
+& =\sigma_1^2 \cdot \cos ^2 \alpha_1+\sigma_2^2 \cdot \cos ^2 \alpha_2+\sigma_3^2 \cdot \cos ^2 \alpha_3- \\
+& -\left(\sigma_1 \cdot \cos ^2 \alpha_1+\sigma_2 \cdot \cos ^2 \alpha_2+\sigma_3 \cdot \cos ^2 \alpha_3\right)^2
+\end{aligned}
+\tag{2.5}
+$$
+:::
+
+Medzi druhými mocninami kosínusov smerových uhlov platí známy vzťah z analytickej geometrie.
+
+$$
+\cos ^2 \alpha_1+\cos ^2 \alpha_2+\cos ^2 \alpha_3=1
+$$
+
+Pomocou tohto vzťahu získame z rovníc [(2.1a)](#rov-2-1a) po ich umocnení a sčítaní nasledujúci výraz
+
+$$
+\frac{S_1^2}{\sigma_1^2}+\frac{S_2^2}{\sigma_2^2}+\frac{S_3^2}{\sigma_3^2}=\cos ^2 \alpha_1+\cos ^2 \alpha_2+\cos ^2 \alpha_3=1
+$$
+
+Táto rovnica predstavuje trojosový elipsoid s polosami $\sigma_1, \sigma_2, \sigma_3$. Ide o takzvaný napäťový elipsoid, ktorý je špeciálnym prípadom napäťových plôch v súradnicovom systéme $S_1, S_2, S_3$.
+
+### Invariantnosť stavu napätosti {#sec-2-2-2}
+
+Pri riešení problémov plasticity a teoretickom skúmaní otázok plastickej deformácie ako základu technologických tvárniacich procesov je obzvlášť dôležité určiť závislosť napäťového stavu od priestorovej orientácie zvoleného súradnicového systému. To isté platí pre určenie závislosti deformácie a rýchlosti deformácie od súradnicového systému.
+
+Vyberme ľubovoľný pravouhlý súradnicový systém $X,Y,Z$ orientovaný tak, aby jeho osi tvorili uhly s hlavnými osami $\beta_{1},\beta_{2},\beta_{3}$. Podľa analytickej geometrie možno projekcie hlavného normálneho napätia na smer zvolených súradnicových osí vypočítať z rovníc:
+
+$$
+\begin{aligned}
+& \sigma_{\mathrm{nx}}=\sigma_{\mathrm{n}} \cdot \cos \beta_1 \\
+& \sigma_{\mathrm{ny}}=\sigma_{\mathrm{n}} \cdot \cos \beta_2 \\
+& \sigma_{\mathrm{nz}}=\sigma_{\mathrm{n}} \cdot \cos \beta_3
+\end{aligned}
+$$
+
+Povrchy naklonené k osám $X,Y,Z$ tak, že na ne pôsobí iba normálové napätie $\sigma_{n}$, tvoria v priestore pravidelný osemsten, pretože normála týchto povrchov je zhodná s vektorom $\sigma_{n}$. Každá z týchto osemstenových rovín tvorí so súradnicovými rovinami $XY, YZ, ZX$ štvorsten. Podľa [obr. 6](#obr-6) a v súlade s rovnicou [(2.1)](#rov-2-1) možno projekcie normálneho napätia do smerov zvolených súradnicových osí vypočítať z rovníc:
+
+::: {#rov-2-6}
+$$
+\left.\begin{array}{l}
+\sigma_{\mathrm{n}} \cdot \cos \beta_1=\sigma_{\mathrm{x}} \cdot \cos \beta_1+\tau_{\mathrm{yx}} \cdot \cos \beta_2+\tau_{\mathrm{zx}} \cdot \cos \beta_3 \\
+\sigma_{\mathrm{n}} \cdot \cos \beta_2=\tau_{\mathrm{xy}} \cdot \cos \beta_1+\sigma_{\mathrm{y}} \cdot \cos \beta_2+\tau_{\mathrm{zy}} \cdot \cos \beta_3 \\
+\sigma_{\mathrm{n}} \cdot \cos \beta_3=\tau_{\mathrm{xz}} \cdot \cos \beta_1+\tau_{\mathrm{yz}} \cdot \cos \beta_2+\sigma_{\mathrm{z}} \cdot \cos \beta_3
+\end{array}\right\}
+\tag{2.6}
+$$
+:::
+
+Na základe tohto systému lineárnych rovníc je možné skúmať závislosť napätia od orientácie zvoleného súradnicového systému, t. j. od uhlov $\beta_1,\beta_2,\beta_3$. Rovnica [(2.6)](#rov-2-6) sa dá modifikovať takto:
+
+$$
+\begin{aligned}
+& \left(\sigma_{\mathrm{x}}-\sigma_{\mathrm{n}}\right) \cdot \cos \beta_1+\tau_{\mathrm{yx}} \cdot \cos \beta_2+\tau_{\mathrm{zx}} \cdot \cos \beta_3=0 \\
+& \tau_{\mathrm{xy}} \cdot \cos \beta_1+\left(\sigma_{\mathrm{y}}-\sigma_{\mathrm{n}}\right) \cdot \cos \beta_2+\tau_{\mathrm{zy}} \cdot \cos \beta_3=0 \\
+& \tau_{\mathrm{xz}} \cdot \cos \beta_1+\tau_{\mathrm{yz}} \cdot \cos \beta_2+\left(\sigma_{\mathrm{z}}-\sigma_{\mathrm{n}}\right) \cdot \cos \beta_3=0
+\end{aligned}
+$$
+
+Z tvaru týchto lineárnych rovníc je zrejmé, že ich riešenie podľa $\beta_1, \beta_2, \beta_3$ nám dá netriviálne (nenulové) riešenie, ak sa determinant koeficientov pri $\beta_1, \beta_2, \beta_3$ (t. j. pri ich kosínusoch) bude rovnať nule:
+
+::: {#rov-2-7}
+$$
+\left|\begin{array}{lll}
+\left(\sigma_{\mathrm{x}}-\sigma_{\mathrm{n}}\right) & \tau_{\mathrm{yx}} & \tau_{\mathrm{zx}}\\
+\tau_{\mathrm{xy}} & \left(\sigma_{\mathrm{y}}-\sigma_{\mathrm{n}}\right) & \tau_{\mathrm{zy}} \\
+\tau_{\mathrm{xz}} & \tau_{\mathrm{yz}} & \left(\sigma_{\mathrm{z}}-\sigma_{\mathrm{n}}\right)
+\end{array}\right|=0
+\tag{2.7}
+$$
+:::
+
+Ak podľa známych pravidiel rozvinieme tento determinant, dostaneme rovnicu tretieho stupňa:
+
+::: {#rov-2-8}
+$$
+-\sigma_n^3+A_1 \cdot \sigma_n^2-A_2 \cdot \sigma_n+A_3=0
+\tag{2.8}
+$$
+:::
+
+kde
+
+$$
+\begin{aligned}
+A_1= & \sigma_{\mathrm{x}}+\sigma_{\mathrm{y}}+\sigma_{\mathrm{z}} \\
+A_2= & \sigma_{\mathrm{x}} \cdot \sigma_{\mathrm{y}}+\sigma_{\mathrm{y}} \cdot \sigma_{\mathrm{z}}+\sigma_{\mathrm{z}} \sigma_{\mathrm{x}}-\left(\tau_{\mathrm{xy}}^2+\tau_{\mathrm{yz}}^2+\tau_{\mathrm{zx}}^2\right) \\
+A_3= & \sigma_{\mathrm{x}} \cdot \sigma_{\mathrm{y}} \cdot \sigma_{\mathrm{z}}+2 \tau_{\mathrm{xy}} \cdot \tau_{\mathrm{yz}} \cdot \tau_{\mathrm{zx}}-\left(\sigma_{\mathrm{x}} \cdot \tau_{\mathrm{yz}}^2+\sigma_{\mathrm{y}} \cdot \tau_{\mathrm{zx}}^2+\right. \\
+& \left.+\sigma_{\mathrm{z}} \cdot \tau_{\mathrm{xy}}^2\right)
+\end{aligned}
+$$
+
+Rovnica [(2.8)](#rov-2-8) tretieho stupňa pre $\sigma_{\mathrm{n}}$ má tri reálne korene $\sigma_{\mathrm{n}}=\sigma_1 ; \sigma_{\mathrm{n}}=\sigma_2 ; \sigma_{\mathrm{n}}=\sigma_3$. Tieto korene sú vyjadrené pomocou koeficientov $A_1, A_2, A_3$. Z toho je zrejmé, že nezávisia od orientácie súradnicových osí $X, Y, Z$, lebo výrazy pre $A_1, A_2, A_3$ obsahujú iba zložky napätia, ale neobsahujú žiadny vzťah k uhlom $\beta_1, \beta_2, \beta_3$. Preto je možné z hľadiska matematiky označiť koeficienty $A_1, A_2, A_3$ za invarianty napätia, t. j. veličiny nezávislé od súradnicového systému.
+
+Podľa týchto poznatkov je možné invarianty napätia vyjadriť i v systéme hlavných osí, a to pomocou hlavných normálových napätí.
+
+::: {#rov-2-9}
+$$
+A_1=\sigma_1+\sigma_2+\sigma_3
+\tag{2.9}
+$$
+:::
+
+::: {#rov-2-10}
+$$
+A_2=\sigma_1 \cdot \sigma_2+\sigma_2 \cdot \sigma_3+\sigma_3 \cdot \sigma_1
+\tag{2.10}
+$$
+:::
+
+::: {#rov-2-11}
+$$
+A_3=\sigma_1 \cdot \sigma_2 \cdot \sigma_3
+\tag{2.11}
+$$
+:::
+
+Podľa tohto matematického vyjadrenia nazývame koeficient $A_1$ lineárnym invariantom, $A_2$ kvadratickým invariantom a $A_3$ kubickým invariantom stavu napätia.
+
+Invarianty napätia (a ďalej aj invarianty deformácie a rýchlosti deformácie) majú veľký význam pri výpočtoch a riešení úloh z oblasti plasticity. Každý z týchto invariantov má určitý fyzikálny význam:
+
+a) Lineárny invariant $A_1$ určuje oktaedrické napätie, ktoré má význam stredného, priemerného hlavného normálneho napätia. V tvárnenom materiáli má analogický fyzikálny účinok a význam ako všestranný hydrostatický tlak.
+b) Kvadratický invariant $A_2$ (spolu s $A_1$) určuje tzv. intenzitu napätia, ktorá pri všeobecnom pôsobení napätia vyjadruje stav napätosti. Intenzita napätia potom priamo súvisí s intenzitou deformácie a s intenzitou rýchlosti deformácie. S ich pomocou je možné matematicky riešiť všeobecné prípady plasticity a veľkých deformácií pri technologických tvárniacich procesoch.
+c) Kubický invariant $A_3$ súvisí s tangenciálnou zložkou napätia a určuje jej polohu v rovine kolmej na $\sigma_n$. Tým je možné presne určiť aj polohu výsledného napätia v rovinnom reze vo zvolenom bode telesa, čo je nevyhnutné pre úplný matematický popis stavu napätia.
+
+### Hlavné tangenciálne napätia {#sec-2-2-3}
+
+Pre plastický stav kovov má osobitný význam tangenciálne (šmykové) napätie, ktoré ako jediné môže vyvolať plastické deformácie. Ak sa rezy, v ktorých leží tangenciálne napätie, zhodujú s kĺzavými kryštalografickými rovinami kovových zŕn, predstavujú tangenciálne napätia šmykové napätia, ktoré môžu vyvolať kĺzanie na kĺzavých rovinách, a tým aj plastickú deformáciu jednotlivých zŕn. Preto musíme hľadať extrémne hodnoty týchto napätí potrebných na vyvolanie plastickej deformácie jednotlivých kryštálov aj kovového telesa ako celku.
+
+Všeobecný stav napätia v bode telesa $A[x, y, z]$ je daný tromi zložkami normálnych napätí $\sigma_{\mathrm{x}}, \sigma_{\mathrm{y}}, \sigma_{\mathrm{z}}$ a tromi zložkami tangenciálnych napätí $\tau_{\mathrm{xy}}, \tau_{\mathrm{yz}}, \tau_{\mathrm{zx}}$. Podľa [obrázku 7](#obr-7) má normála $N$ k ľubovoľnej elementárnej ploche $d U$ vo zvolenom bode $A$ smerové uhly $\alpha_{\mathrm{x}}, \alpha_{\mathrm{y}}, \alpha_{\mathrm{z}}$. Vzdialenosť $\overline{O A}$ sa rovná veľkosti polomerového vektora $\bar{r}$ bodu $A$. Tento polomerový vektor leží v smere normály $N$ a má preto rovnaké smerové uhly.
+
+Celkové napätie na elementárnej ploche $dU$ je $S$ a rozkladá sa na tri zložky $S_{\mathrm{x}}, S_{\mathrm{y}}, S_{\mathrm{z}}$, ktoré sa vypočítajú z rovnice [(2.1)](#rov-2-1). Pre veľkosť normálneho napätia bola odvodená rovnica [(2.2)](#rov-2-2). Medzi normálnym napätím v bode $A$ a polomerovým vektorom tohto bodu platí známy vzťah
+
+$$
+\sigma_{\mathrm{n}} \cdot r^2=\text { konst }=C
+$$
+
+Tento vzťah vyplýva z predstavy ekvipotenciálnych plôch napätia, na ktorých je normálne napätie nepriamo úmerné druhej mocnine polomerového vektora.
+
+Tangenciálne napätie je možné vypočítať z rovnice [(2.5)](#rov-2-5). Zo vzťahu, podľa ktorého sa súčet druhých mocnín smerových kosínusov rovná jednej, vyplýva pre smerový kosínus napríklad tretieho hlavného normálneho napätia výraz:
+
+$$
+\cos ^2 \alpha_3=1-\left(\cos ^2 \alpha_1+\cos ^2 \alpha_2\right)
+$$
+
+Ak tento výraz dosadíme do rovnice [(2.5)](#rov-2-5), dostaneme pre výpočet tangenciálneho napätia túto rovnicu:
+
+$$
+\begin{aligned}
+\tau^2= & \sigma_1^2 \cdot \cos ^2 \alpha_1+\sigma_2^2 \cdot \cos ^2 \alpha_2+\sigma_3^2\left(1-\cos ^2 \alpha_1-\cos ^2 \alpha_2\right)- \\
+& -\left[\sigma_1 \cdot \cos ^2 \alpha_1+\sigma_2 \cdot \cos ^2 \alpha_2+\sigma_3\left(1-\cos ^2 \alpha_1-\cos ^2 \alpha_2\right)\right]^2= \\
+& =\left(\sigma_1^2-\sigma_3^2\right) \cdot \cos ^2 \alpha_1+\left(\sigma_2^2-\sigma_3^2\right) \cdot \cos ^2 \alpha_2+\sigma_3^2- \\
+& -\left[\left(\sigma_1-\sigma_3\right) \cdot \cos ^2 \alpha_1+\left(\sigma_2-\sigma_3\right) \cdot \cos ^2 \alpha_2+\sigma_3\right]^2
+\end{aligned}
+$$
+
+Aby sme našli extrémnu hodnotu $\tau$, derivujeme túto rovnicu podľa $\alpha_1$ a $\alpha_2$ a nastavíme prvé derivácie na nulu:
+
+$$
+\begin{aligned}
+& \left(\sigma_1^2-\sigma_3^2\right) \cdot \cos \alpha_1-2\left[\left(\sigma_1-\sigma_3\right) \cdot \cos ^2 \alpha_1+\left(\sigma_2-\sigma_3\right) \cdot \cos ^2 \alpha_2+\right. \\
+& \left.+\sigma_3\right] \cdot\left(\sigma_1-\sigma_3\right) \cdot \cos \alpha_1=0 \\
+& \left(\sigma_2^2-\sigma_3^2\right) \cdot \cos \alpha_2-2\left[\left(\sigma_1-\sigma_3\right) \cdot \cos ^2 \alpha_1+\left(\sigma_2-\sigma_3\right) \cdot \cos ^2 \alpha_2+\right. \\
+& \left.+\sigma_3\right] \cdot\left(\sigma_2-\sigma_3\right) \cdot \cos \alpha_2=0
+\end{aligned}
+$$
+
+Po úprave budú mať rovnice tvar:
+
+$$
+\begin{aligned}
+& \left\{\sigma_1-\sigma_3-2\left[\left(\sigma_1-\sigma_3\right) \cdot \cos ^2 \alpha_1+\left(\sigma_2-\sigma_3\right) \cdot \cos ^2 \alpha_2\right]\right\} \cdot \cos \alpha_1=0 \\
+& \left\{\sigma_2-\sigma_3-2\left[\left(\sigma_1-\sigma_3\right) \cdot \cos ^2 \alpha_1+\left(\sigma_2-\sigma_3\right) \cdot \cos ^2 \alpha_2\right]\right\} \cdot \cos \alpha_2=0
+\end{aligned}
+$$
+
+Tieto rovnice môžu mať rôzne riešenia, čím dostaneme priestorový zväzok rovín s extrémnymi hodnotami tangenciálnych napätí.
+
+Tangenciálne napätie má jednu extrémnu hodnotu v rovine, ktorá je kolmá na $\sigma_3$ (alebo analogicky aj na os $\sigma_2$ resp. $\sigma_1$). Je to nulová hodnota $\tau$, a predstavuje teda prvý extrém. Maximálnu hodnotu ako druhý extrém má tangenciálne napätie v ostatných rovinách, ktoré prechádzajú niektorou z hlavných osí a rozpoľujú uhol dvoch ďalších hlavných osí. Z tohto poznatku je možné odvodiť výrazy pre druhý extrém tangenciálnych napätí, t. j. pre ich maximum.
+
+Ak dosadíme do rovnice [(2.5)](#rov-2-5) za smerové kosínusy hodnoty $\pm \frac{1}{\sqrt{2}}$, dostaneme vzťahy:
+
+$$
+\begin{aligned}
+& \tau_1^2=\frac{\sigma_1^2+\sigma_2^2}{2}-\left(\frac{\sigma_1+\sigma_2}{2}\right)^2 \\
+& \tau_2^2=\frac{\sigma_2^2+\sigma_3^2}{2}-\left(\frac{\sigma_2+\sigma_3}{2}\right)^2 \\
+& \tau_3^2=\frac{\sigma_3^2+\sigma_1^2}{2}-\left(\frac{\sigma_3+\sigma_1}{2}\right)^2
+\end{aligned}
+$$
+
+Po úprave týchto rovníc dostávame:
+
+::: {#rov-2-12}
+$$
+\left.\begin{array}{l}
+\tau_1=\frac{\sigma_1-\sigma_2}{2}\\
+\tau_2=\frac{\sigma_2-\sigma_3}{2} \\
+\tau_3=\frac{\sigma_3-\sigma_1}{2}
+\end{array}\right\}
+\tag{2.12}
+$$
+:::
+
+Toto sú známe vzťahy, ktoré možno odvodiť aj z Mohrových kružníc napätia. Platia algebraicky.
+
+Rovnica [(2.12)](#rov-2-12) predstavuje výraz na určenie hlavných šmykových napätí. Tieto hlavné šmykové napätia sú navzájom prepojené vzťahom vyplývajúcim z vyššie uvedenej rovnice:
+
+::: {#rov-2-13}
+$$
+\tau_1+\tau_2+\tau_3=0
+\tag{2.13}
+$$
+:::
+
+Je to dôležitý poznatok, ktorý odlišuje zložky hlavných šmykových napätí od zložiek hlavných normálnych napätí, ktorých súčet nie je nulový.
+
+## Napätia v oktaedrických rovinách {#sec-2-3}
+
+Matematické skúmanie plastických deformácií možno vyjadriť jednoduchými vzorcami, ktoré platia pre plochu pravidelného osemstenu. Matematické vzorce pre stav napätia, deformácie a rýchlosti deformácie na tejto ploche plne vystihujú uvedené všeobecné stavy. Preto v teórii plasticity zavádzame tieto pomocné veličiny:
+
+* [Oktaedrické napätie](#sec-2-3-1), taktiež oktaedrická deformácia a oktaedrická rýchlosť deformácie
+* [Redukované napätia](#sec-2-3-2), taktiež redukovaná deformácia a redukovaná rýchlosť deformácie
+* [Intenzita napätia](#sec-2-3-3), taktiež intenzita deformácie a intenzita rýchlosti deformácie
+Treba poznamenať, že nejde len o matematické výrazy, ale o veličiny ktoré tiež majú svoj fyzikálny význam.
+
+### Oktaedrické napätie {#sec-2-3-1}
+
+#### Objasnenie a vyjadrenie oktaedrického napätia {#sec-2-3-1-1}
+
+Ide o výsledné napätie pôsobiace v rovine oktaédra. Možno ho rozložiť na zložku, ktorá pôsobí kolmo na túto rovinu a označuje sa ako normálové oktaédrické napätie, a ďalej na zložku, ktorá leží v oktaédrickej rovine a ktorá sa označuje ako tangenciálne (šmykové) oktaédrické napätie.
+
+Normálové oktaedrické napätie sa svojím matematickým vyjadrením rovná priemernej hodnote zložiek normálového napätia v smere súradnicových osí, a preto sa nazýva aj stredné napätie. Na každej z ôsmich plôch oktaédra má rovnakú veľkosť a jeho fyzikálny význam je teda možné prirovnať k všesmerovému hydrostatickému tlaku kvapalín. Preto sa označuje aj ako hydrostatické napätie, alebo priamo ako hydrostatický tlak, ak ide o tlakové napätie. Ak ide o ťahové napätie, označuje sa ako záporný hydrostatický tlak.
+
+Oktaedrické napätie ako matematická veličina má svojím účinkom rovnaký vplyv ako zložky napätia v smere súradnicových osí v prípade normálových napätí alebo v súradnicových rovinách v prípade tangenciálnych napätí.
+
+Poloha normálového oktaedrického napätia je v priestore jednoznačne určená smerom normály na plochu oktaedru. Ak je stav napätia v bode telesa určený hlavnými normálovými napätiami $\sigma_1, \sigma_2, \sigma_3$, rovina oktaédra vyrezáva na súradnicových osiach $\sigma_1, \sigma_2, \sigma_3$ rovnako veľké úseky $\overline{01}, \overline{02}, \overline{03}$ ([obr. 8](#obr-8)). Normála $N$ tejto roviny zviera s osami súradníc rovnako veľké smerové uhly $\alpha_1=\alpha_2=\alpha_3=\alpha$. Keďže súčet štvorcov smerových kosínusov tejto normály sa rovná jednej,
+
+::: {#obr-8}
+![Obr. 8. Napätie na oktaedrickej rovine](../obrazky/napatie_na_okt_rovine.png)
+:::
+
+$$
+\cos ^2 \alpha_1+\cos ^2 \alpha_2+\cos ^2 \alpha_3=1
+$$
+
+vychádza veľkosť kosínusu smerového uhla:
+
+$$
+|\cos \alpha|=\frac{1}{\sqrt{3}}
+$$
+
+Tomuto kosínusu ktorého číselná hodnota je 0,57735, zodpovedá uhol $\alpha=54^{\circ} 44^{\prime} 08^{\prime \prime}$.
+
+Výsledné napätie zo zložiek $\sigma_1, \sigma_2$ a $\sigma_3$, spadajúce do smeru normály $N$, rovná sa podľa rovnice [(2.3)](#rov-2-3):
+
+::: {#rov-2-14}
+$$
+\begin{aligned}
+& \sigma_{\mathrm{okt}}=\sigma_8=\sigma_1 \cdot \cos ^2 \alpha+\sigma_2 \cdot \cos ^2 \alpha+\sigma_3 \cdot \cos ^2 \alpha \\
+& \sigma_{\mathrm{okt}} \equiv \sigma_8=\frac{\sigma_1+\sigma_2+\sigma_3}{3}
+\end{aligned}
+\tag{2.14}
+$$
+:::
+
+Z tohto odvodenia a matematického vyjadrenia je zrejmé, že čo sa týka veľkosti, normálne oktaedrické napätie sa rovná aritmetickému priemeru troch hlavných normálových napätí $\sigma_1, \sigma_2, \sigma_3$. Preto je označenie stredné normálové napätie úplne oprávnené. Hodnoty hlavných napätí v rovnici [(2.14)](#rov-2-14) je potrebné dosadiť s ohľadom na ich znamienko. Preto môže mať stredné normálové napätie ako zápornú hodnotu (hydrostatický tlak), tak aj kladnú hodnotu (záporný hydrostatický tlak).
+
+Z hľadiska plastického správania a podľa spôsobu matematického vyjadrenia určuje normálne oktaedrické napätie veľkosť deformačného odporu častice materiálu pri zmene objemu. Všestranný rovnomerný ťah alebo tlak, ako je vyjadrený oktaedrickým napätím, môže vyvolať len takú deformáciu, pri ktorej sa objem zmení, t. j. zväčší alebo zmenší.
+
+Ak porovnáme výraz [(2.14)](#rov-2-14) s výrazom [(2.9)](#rov-2-9), vidíme, že oktaedrické (stredné) normálne napätie je tretinou lineárneho invariantu $A_1$. Keďže ide o invariantnú veličinu, nezávislú od orientácie súradníc, veľkosť normálneho oktaedrického napätia možno vyjadriť aj ako aritmetický priemer všeobecných zložiek normálnych napätí $\sigma_{\mathrm{x}}, \sigma_{\mathrm{y}}, \sigma_{\mathrm{z}}$ :
+
+::: {#rov-2-14a}
+$$
+\sigma_{\mathrm{okt}} \equiv \sigma_8=\frac{\sigma_1+\sigma_2+\sigma_3}{3}=\frac{\sigma_{\mathrm{x}}+\sigma_{\mathrm{y}}+\sigma_{\mathrm{z}}}{3}
+\tag{2.14a}
+$$
+:::
+
+Druhou zložkou výsledného napätia na ploche osemstenu 1-2-3 ([obr. 8](#obr-8)) je osemstenové tangenciálne (šmykové) napätie. Jeho veľkosť určíme z rovnice [(2.5)](#rov-2-5):
+
+$$
+\begin{aligned}
+\tau_{\mathrm{okt}}^2=\tau_8^2 & =\sigma_1^2 \cdot \cos ^2 \alpha+\sigma_2^2 \cdot \cos ^2 \alpha+\sigma_3^2 \cdot \cos ^2 \alpha- \\
+& -\left(\sigma_1 \cdot \cos ^2 \alpha+\sigma_2 \cdot \cos ^2 \alpha+\sigma_3 \cdot \cos ^2 \alpha\right)^2 \\
+\tau_8^2 & =\frac{2}{9}\left[\sigma_1^2+\sigma_2^2+\sigma_3^2-\left(\sigma_1 \sigma_2+\sigma_2 \sigma_3+\sigma_3 \sigma_1\right)\right]
+\end{aligned}
+$$
+
+Po vyčistení a úprave dostávame rovnicu:
+
+::: {#rov-2-15}
+$$
+\tau_{\mathrm{okt}}=\tau_8=\frac{1}{3} \cdot \sqrt{\left(\sigma_1-\sigma_2\right)^2+\left(\sigma_2-\sigma_3\right)^2+\left(\sigma_3-\sigma_1\right)^2}
+\tag{2.15}
+$$
+:::
+
+Umocnením dvojčlenov pod odmocninou a ich úpravou dostávame výraz
+
+$$
+2 \cdot\left(\sigma_1+\sigma_2+\sigma_3\right)^2-6 \cdot\left(\sigma_1 \sigma_2+\sigma_2 \sigma_3+\sigma_3 \sigma_1\right)
+$$
+
+Prvý člen tohto výrazu predstavuje podľa rovnice [(2.9)](#rov-2-9) dvojnásobok druhej mocniny lineárneho invariantu napätia a druhý člen podľa rovnice [(2.10)](#rov-2-10) šesťnásobok kvadratického invariantu napätia. Preto môžeme rovnicu [(2.15)](#rov-2-15) pre tangenciálne oktaedrické napätie zapísať aj v tvare:
+
+::: {#rov-2-16}
+$$
+\tau_{\text {okt }} \equiv \tau_8=\frac{1}{3} \sqrt{2 A_1^2 - 6 A_2}
+\tag{2.16}
+$$
+:::
+
+Ak porovnáme rovnicu [(2.15)](#rov-2-15) s rovnicou [(2.12)](#rov-2-12), zistíme, že súčet štvorcov rozdielov hlavných normálnych napätí je
+
+$$
+\left(\sigma_1-\sigma_2\right)^2+\left(\sigma_2-\sigma_3\right)^2+\left(\sigma_3-\sigma_1\right)^2
+$$
+
+sa rovná štvornásobku súčtu štvorcov hlavných tangenciálnych napätí
+
+$$
+4 .\left(\tau_1^2+\tau_2^2+\tau_3^2\right)
+$$
+
+Ak tento výraz dosadíme do rovnice [(2.15)](#rov-2-15), dostaneme vzťah medzi tangenciálnym oktaedrickým napätím a zložkami hlavných tangenciálnych napätí:
+
+::: {#rov-2-17}
+$$
+\tau_{\mathrm{okt}} \equiv \tau_8=\frac{2}{3} \sqrt{\tau_1^2+\tau_2^2+\tau_3^2}
+\tag{2.17}
+$$
+:::
+
+Pri výpočte tangenciálneho oktaedrického napätia z rovnice [(2.15)](#rov-2-15) je potrebné dosadiť hlavné normálne napätia s ohľadom na ich znamienko.
+
+#### Oktaedrické napätie v cylindrických súradniciach {#sec-2-3-1-2}
+
+Doterajšie metódy určovania veľkosti oktaedrických napätí sa týkali skúmania napätia v ortogonálnych súradniciach. Názorné je riešenie tejto úlohy aj v cylindrických súradniciach.
+
+Cylindrické súradnice $[z, r, \varphi]$ zvolíme tak, aby sa ich os $Z$ zhodovala s normálou oktaedrickej roviny prechádzajúcej počiatkom ortogonálneho súradnicového systému. Tým sa táto os zhoduje s vektorom $\sigma_8$. Potom je oktaedrická rovina rovinou parametrov $r, \varphi$ valcového súradnicového systému. Keďže v tejto rovine leží oktaedrické tangenciálne napätie $\tau_8$, stotožníme parameter $r$ s týmto napätím. Parameter $\varphi$ bude označovať veľkosť uhla $\omega_\sigma$, ktorý zviera oktaedrické napätie $\tau_8$ s premietnutím niektorej ortogonálnej osi na plochu oktaedru. Valcové súradnice budú potom mať označenie $\sigma_8, \tau_8, \omega_\sigma$.
+
+Priamky $1^{\prime}, 2^{\prime}, 3^{\prime}$ osi ortogonálneho súradnicového systému $1 \equiv \sigma_1, 2 \equiv \sigma_2, 3 \equiv \sigma_3$ zvierajú v oktaédrickej rovine uhly $120^{\circ}$ ([obr. 9](#obr-9)).
+
+::: {#obr-9}
+![Obr. 9. Priemety hlavných normálových napätí do oktaedrickej roviny](../obrazky/priemety_hlavnych_norm_napati_do_okta_roviny.png)
+:::
+
+Na určenie projekcií hlavných normálnych napätí $\sigma_1, \sigma_2, \sigma_3$ v smere osí $1^{\prime}, 2^{\prime}, 3^{\prime}$ je potrebné poznať smerové kosínusy uhlov, ktoré zviera oktaedrická rovina, t. j. jej normála, so súradnicovými osami $1,2,3$ a so súradnicovými rovinami $1-2,2-3,3-1$. So súradnicovými osami zviera uhol so smerovým kosínusom $\frac{1}{\sqrt{3}}$, so súradnicovými rovinami uhol so smerovým kosínusom $\sqrt{\frac{2}{3}}$. Priemety $\sigma_1, \sigma_2, \sigma_3$ je potrebné vypočítať ako priemety vektorov síl na súradnicových rovinách, pričom veľkosť oktaedrickej roviny sa rovná jednotke. Veľkosti projekcií hlavných napätí $\sigma_1, \sigma_2, \sigma_3$ do smerov $1^{\prime}, 2^{\prime}, 3^{\prime}$ sa preto určia zo vzťahov:
+
+$$
+\begin{aligned}
+& \sigma_1^{\prime}=\frac{1}{\sqrt{3}} \cdot \sqrt{\frac{2}{3}} \cdot \sigma_1=\frac{\sqrt{2}}{3} \cdot \sigma_1 \\
+& \sigma_2^{\prime}=\frac{1}{\sqrt{3}} \cdot \sqrt{\frac{2}{3}} \cdot \sigma_2=\frac{\sqrt{2}}{3} \cdot \sigma_2 \\
+& \sigma_3^{\prime}=\frac{1}{\sqrt{3}} \cdot \sqrt{\frac{2}{3}} \cdot \sigma_3=\frac{\sqrt{2}}{3} \cdot \sigma_3
+\end{aligned}
+$$
+
+Vektorový súčet zložiek $\sigma_1^{\prime}, \sigma_2^{\prime}, \sigma_3^{\prime}$ dáva výsledný vektor, ktorý leží v oktaedrickej rovine a je teda vektorom tangenciálneho oktaedrického napätia. Grafické znázornenie vektora $\tau_8$ je uvedené na [obr. 9](#obr-9).
+
+Podľa [obrázku 9](#obr-9) sa oktaedrické šmykové napätie $\tau_8$ vypočíta ako prepona v trojuholníku OBP:
+
+$$
+\begin{aligned}
+& \tau_8^2=\overline{O P^2}=m^2+l^2 \\
+& m=\sigma_1^{\prime}-\left(\sigma_2^{\prime} \cdot \cos 60^{\circ}+\sigma_3^{\prime} \cos 60^{\circ}\right)=\sigma_1^{\prime}-\frac{\sigma_2^{\prime}+\sigma_3^{\prime}}{2} \\
+& l=\sigma_2^{\prime} \cdot \sin 60^{\circ}-\sigma_3^{\prime} \cdot \sin 60^{\circ}=\frac{\sqrt{3}}{2} \cdot\left(\sigma_2^{\prime}-\sigma_3^{\prime}\right)
+\end{aligned}
+$$
+
+Po dosadení týchto výrazov do vyššie uvedenej rovnice dostaneme výraz pre druhú mocninu oktaedrického šmykového napätia v tvare:
+
+$$
+\tau_8^2=\left[\sigma_1^{\prime}-\frac{\sigma_2^{\prime}+\sigma_3^{\prime}}{2}\right]^2+\left[\frac{\sqrt{3}}{2} \cdot\left(\sigma_2^{\prime}-\sigma_3^{\prime}\right)\right]^2
+$$
+
+Jeho úpravou dostaneme rovnicu:
+
+$$
+\tau_8=\sqrt{\sigma_1^{\prime 2}+\sigma_2^{\prime 2}+\sigma_3^{\prime 2}-\left(\sigma_1^{\prime} \sigma_2^{\prime}+\sigma_2^{\prime} \sigma_3^{\prime}+\sigma_3^{\prime} \sigma_1^{\prime}\right)}
+$$
+
+Ak dosadíme za $\sigma_1^{\prime}, \sigma_2^{\prime}, \sigma_3^{\prime}$ hodnoty $\frac{\sqrt{2}}{3} \cdot \sigma_1$ atď., dostaneme konečný tvar rovnice pre $\tau_8$:
+
+$$
+\begin{aligned}
+& \tau_8=\frac{1}{3} \sqrt{2\left[\sigma_1^2+\sigma_2^2+\sigma_3^2-\left(\sigma_1 \sigma_2+\sigma_2 \sigma_3+\sigma_3 \sigma_1\right)\right]} \\
+& \tau_8=\frac{1}{3} \sqrt{\left(\sigma_1-\sigma_2\right)^2+\left(\sigma_2-\sigma_3\right)^2+\left(\sigma_3-\sigma_1\right)^2}
+\end{aligned}
+$$
+
+Táto rovnica, odvodená na základe grafického riešenia, je zhodná s rovnicou [(2.15)](#rov-2-15), ktorá bola odvodená analyticky. Tým sa potvrdzuje správnosť grafického riešenia podľa [obr. 9](#obr-9).
+
+Uhol $\omega_\sigma$ je podľa [obr. 9](#obr-9) vztiahnutý k osi $1^{\prime}$, ale rovnako by bolo možné urobiť riešenie vzhľadom na osi $2^{\prime}$ alebo $3^{\prime}$.
+
+Veľkosť uhla $\omega_\sigma$ určíme pomocou tangensu:
+
+::: {#rov-2-18}
+$$
+\begin{aligned}
+& \operatorname{tg} \omega_\sigma=\frac{l}{m}=\frac{\frac{\sqrt{3}}{2}\left(\sigma_2^{\prime}-\sigma_3^{\prime}\right)}{\sigma_1^{\prime}-\frac{\sigma_2^{\prime}+\sigma_3^{\prime}}{2}}=\frac{\frac{\sqrt{3}}{2}\left(\sigma_2-\sigma_3\right)}{\sigma_1-\frac{\sigma_2+\sigma_3}{2}} \\
+& \operatorname{tg} \omega_\sigma=\frac{\sqrt{3} \cdot\left(\sigma_2-\sigma_3\right)}{2 \sigma_1-\left(\sigma_2+\sigma_3\right)}
+\end{aligned}
+\tag{2.18}
+$$
+:::
+
+V tomto prípade sa smerový uhol $\omega_\sigma$ vypočíta z veľkosti hlavných normálnych napätí. Je však možné ho určiť aj pomocou kosínusu, a to vo vzťahu k intenzite napätia, ako bude uvedené ďalej.
+
+Ak teraz poznáme veľkosti oktaedrických napätí a smer tangenciálnej zložky, týmto spôsobom je jednoznačne určené napätie v oktaedrickej rovine v závislosti od hlavných normálnych napätí. Rovnica [(2.14)](#rov-2-14) určuje veľkosť normálneho oktaedrického napätia, z rovnice [(2.15)](#rov-2-15) alebo [(2.17)](#rov-2-17) je možné vypočítať veľkosť tangenciálneho, t. j. šmykového oktaedrického napätia a z rovnice [(2.18)](#rov-2-18) sa vypočíta veľkosť uhla, ktorým sa určí poloha tangenciálneho oktaedrického napätia v oktaedrickej rovine.
+
+### Redukované napätia {#sec-2-3-2}
+
+Redukované napätie je rozdiel medzi hlavným normálovým napätím v uvažovanom smere a stredným, t. j. normálovým oktaedrickým napätím. Redukované normálové napätia sú teda vektory napätia v smere hlavných osí, ktorých veľkosť je daná rozdielom medzi veľkosťou hlavného normálového napätia a normálového oktaedrického napätia. Ako bude vysvetlené v ďalšej kapitole, sú to zložky deviátora napätia.
+
+Podľa tejto definície možno pre redukované normálové napätie zapísať tieto matematické výrazy:
+
+::: {#rov-2-19}
+$$
+\left.\begin{array}{l}
+s_1=\sigma_1-\sigma_8\\
+s_2=\sigma_2-\sigma_8 \\
+s_3=\sigma_3-\sigma_8
+\end{array}\right\}
+\tag{2.19}
+$$
+:::
+
+Ak vezmeme do úvahy rovnicu [(2.14)](#rov-2-14), sústava rovníc [(2.19)](#rov-2-19) spĺňa zrejmú identitu:
+
+::: {#rov-2-20}
+$$
+s_1+s_2+s_3=0
+\tag{2.20}
+$$
+:::
+
+Platí teda, že súčet redukovaných normálových napätí sa rovná nule. Ide o podobný vzťah, ktorý platí pre tangenciálne napätia. Preto je možné vo výpočtoch namiesto redukovaných normálnych napätí použiť hlavné tangenciálne napätia, pre ktoré platia rovnice [(2.12)](#rov-2-12) a [(2.13)](#rov-2-13).
+
+Ak do rovníc [(2.19)](#rov-2-19) dosadíme pre oktaedrické normálne napätie výraz [(2.14)](#rov-2-14), dostaneme rovnice pre redukované napätia v tomto tvare:
+
+$$
+\begin{aligned}
+& s_1=\frac{2}{3}\left[\sigma_1-\frac{1}{2}\left(\sigma_2+\sigma_3\right)\right] \\
+& s_2=\frac{2}{3}\left[\sigma_2-\frac{1}{2}\left(\sigma_3+\sigma_1\right)\right] \\
+& s_3=\frac{2}{3}\left[\sigma_3-\frac{1}{2}\left(\sigma_1+\sigma_2\right)\right]
+\end{aligned}
+$$
+
+Výrazy v hranatých zátvorkách sa rovnajú pravouhlým priemetom intenzity napätia $S_\sigma$ (pozri [kap. 2.3.3](#sec-2-3-3)) na priemety súradnicových osí 1, 2, 3 v oktaedrickej rovine:
+
+$$
+\begin{aligned}
+& \sigma_1-\frac{1}{2}\left(\sigma_2+\sigma_3\right)=S_\sigma \cdot \cos \omega_\sigma \\
+& \sigma_2-\frac{1}{2}\left(\sigma_3+\sigma_1\right)=S_\sigma \cdot \cos \left(\omega_\sigma-120^{\circ}\right) \\
+& \sigma_3-\frac{1}{2}\left(\sigma_1+\sigma_2\right)=S_\sigma \cdot \cos \left(\omega_\sigma-240^{\circ}\right)
+\end{aligned}
+$$
+
+Závislosť zložiek redukovaných napätí od intenzity napätia možno potom vyjadriť týmito rovnicami:
+
+$$
+\begin{aligned}
+& s_1=\frac{2}{3} \cdot S_\sigma \cdot \cos \omega_\sigma \\
+& s_2=\frac{2}{3} \cdot S_\sigma \cdot \cos \left(\omega_\sigma-120^{\circ}\right) \\
+& s_3=\frac{2}{3} \cdot S_\sigma \cdot \cos \left(\omega_\sigma-240^{\circ}\right)
+\end{aligned}
+$$
+
+Tieto výrazy použijeme ako základ pre grafické určenie redukovaných napätí v oktaedrickej rovine ([obr.10](#obr-10)).
+
+::: {#obr-10}
+![Obr. 10. Grafické stanovenie redukovaných napätí](../obrazky/obr10.png)
+:::
+
+Úsečka $\overline{O P}$ znázorňuje intenzitu napätia $S_\sigma$. Pravouhlé priemety dvoch tretín tohto úseku, $\overline{O B}=\frac{2}{3} \overline{O P}$, na súradnicových osiach $1,2,3$, priamo udávajú veľkosť redukovaných napätí $s_1, s_2, s_3$.
+
+T. Pelczynský použil uvedené vzťahy pre redukované napätia na zostavenie „polárneho diagramu redukovaných napätí“. Tento diagram, znázornený na [obr. 11](#obr-11), označovaný tiež ako „hviezdicový diagram napätí“, určuje priamo pre dané hlavné napätia $\sigma_1, \sigma_2, \sigma_3$ nielen veľkosti redukovaných napätí, ale aj smerový uhol $\omega_\sigma$ oktaedrických napätí. Diagram zostavíme tak, že zo stredu $A$, ktorého vzdialenosť od počiatku súradníc $O$ je $\overline{O A}=\sigma_8$, opíšeme kružnicu s polomerom $\frac{2}{3} \cdot S_\sigma$. Súradnice v koncových bodoch $\sigma_1, \sigma_2, \sigma_3$ pretínajú túto kružnicu v bodoch $1,2,3$, ktoré určujú veľkosti $s_1, s_2, s_3$ a uhol $\omega_\sigma$.
+
+::: {#obr-11}
+![Obr. 11. Hviezdicový diagram napätí](../obrazky/obr11.png)
+:::
+
+### Intenzita napätí {#sec-2-3-3}
+
+Intenzita napätia vyjadruje súčasný vplyv jednotlivých zložiek napäťového stavu v určitom bode telesa. Z geometrického hľadiska ide o výsledný vektor napätia, ktorý je priamo vektorovým súčtom hlavných normálnych napätí v oktaedrickej rovine. Jeho veľkosť je možné vypočítať ako z hlavných normálnych, tak aj z hlavných tangenciálnych napätí. Keďže veľkosť aj polohu vektora intenzity napätia určujeme v oktaedrickej rovine, ktorá je rovinou vektora oktaedrického tangenciálneho napätia, ide v skutočnosti o vektor intenzity tangenciálnych (šmykových) napätí.
+
+Geometrické objasnenie vektorov intenzity tangenciálnych napätí je zrejmé z [obr. 12](#obr-12).
+
+::: {#obr-12}
+![Obr. 12. Grafické stanovenie tangenciálnych (šmykových) napätí](../obrazky/obr12.png)
+:::
+
+Osi $1^{\prime}, 2^{\prime}, 3^{\prime}$, ktoré sú projekciami hlavných osí do oktaedrálnej roviny, medzi sebou tvoria uhly $120^{\circ}$. Na tieto osi vynášame veľkosti hlavných normálnych napätí $\sigma_1, \sigma_2, \sigma_3$. Priemety napätí $\sigma_2$ a $\sigma_3$ v smere napätia $\sigma_1$ majú veľkosť
+
+$$
+\sigma_2 \cdot \cos 60^{\circ}+\sigma_3 \cdot \cos 60^{\circ}=\frac{\sigma_2+\sigma_3}{2}
+$$
+
+Ak porovnáme diagram na [obr. 12](#obr-12) s [obr. 9](#obr-9), ide v podstate o rovnaký postup geometrického sčítania vektorov, ktoré medzi sebou tvoria uhly $120^{\circ}$. V prvom prípade však, na [obr. 9](#obr-9), boli vynesené priemety hlavných napätí $\sigma_1^{\prime}, \sigma_2^{\prime}, \sigma_3^{\prime}$, čím sme ako výslednicu dostali šmykové oktaedrické napätie $\tau_8$. V druhom prípade, podľa [obr. 12](#obr-12), sa v smeroch osí $1^{\prime}, 2^{\prime}, 3^{\prime}$ vynášajú priamo hodnoty hlavných napätí $\sigma_1, \sigma_2, \sigma_3$, teda hodnoty vynásobené pomerom $\frac3{\sqrt2}$ v porovnaní s predchádzajúcim diagramom. Výsledným vektorom príslušného geometrického súčtu vektorov $\sigma_1, \sigma_2, \sigma_3$ je vektor intenzity napätia $S_\sigma$.
+
+Túto intenzitu je možné vypočítať ako preponu v trojuholníku $O B P$:
+
+$$
+\begin{aligned}
+S_\sigma^2 & =\left[\sigma_1-\frac{1}{2} \cdot\left(\sigma_2+\sigma_3\right)\right]^2+\left[\frac{\sqrt{3}}{2} \cdot\left(\sigma_2-\sigma_3\right)\right]^2= \\
+& =\sigma_1^2+\sigma_2^2+\sigma_3^2-\left(\sigma_1 \sigma_2+\sigma_2 \sigma_3+\sigma_3 \sigma_1\right)
+\end{aligned}
+$$
+
+Po úprave tohto výrazu vychádza:
+
+::: {#rov-2-21}
+$$
+S_\sigma=\sqrt{\frac{1}{2}\left[\left(\sigma_1-\sigma_2\right)^2+\left(\sigma_2-\sigma_3\right)^2+\left(\sigma_3-\sigma_1\right)^2\right]}
+\tag{2.21}
+$$
+:::
+
+Ak porovnáme túto rovnicu s rovnicou [(2.15)](#rov-2-15), ktorá vyjadruje tangenciálne oktaedrické napätie, vychádza nám vzťah medzi veličinami $S_\sigma$ a $\tau_8$ :
+
+::: {#rov-2-22}
+$$
+S_\sigma=\frac{3}{\sqrt{2}} \cdot \tau_8
+\tag{2.22}
+$$
+:::
+
+To znamená, že v diagrame na [obr. 12](#obr-12) je aj výsledný vektor intenzity napätia, t. j. úsečka $\overline{O P}$, zväčšený oproti analogickej veličine na [obr. 9](#obr-9) v rovnakom pomere $\frac{3}{\sqrt{2}}$ ako veličiny v smeroch 1, 2, 3.
+Z rovnice [(2.21)](#rov-2-21) vyplýva veľkosť intenzity napätia v závislosti od hlavných tangenciálnych napätí v tvare:
+
+::: {#rov-2-22a}
+$$
+S_\sigma=\sqrt{2 \cdot\left(\tau_1^2+\tau_2^2+\tau_3^2\right)}
+\tag{2.22a}
+$$
+:::
+
+Túto intenzitu možno vypočítať aj z redukovaných hlavných normálnych napätí. S ohľadom na rovnice [(2.19)](#rov-2-19) a [(2.14)](#rov-2-14) vyplýva nasledujúci vzťah:
+
+::: {#rov-2-22b}
+$$
+S_\sigma=\sqrt{\frac{3}{2} \cdot\left(s_1^2+s_2^2+s_3^2\right)}
+\tag{2.22b}
+$$
+:::
+
+Z hľadiska plasticity a podľa uvedených spôsobov matematického vyjadrenia určuje intenzita napätia veľkosť deformačného odporu častice materiálu voči zmene tvaru. Intenzita napätia, ktorá podľa rovnice [(2.22)](#rov-2-22) charakterizuje účinok šmykových napätí, vyjadruje tým podmienky deformácie, za ktorých dochádza k zmene tvaru.
+
+Intenzitu napätia možno vypočítať aj pre všeobecný prípad napätia, ak zohľadníme energetické podmienky plastickej deformácie. Analytické riešenie tejto úlohy je uvedené v ďalšej časti knihy „Mechanické podmienky plasticity“ v rámci tzv. energetickej podmienky, ktorá je podmienkou stálosti intenzity napätia. Rovnica na výpočet tejto intenzity má tento všeobecný tvar:
+
+::: {#rov-2-23}
+$$
+S_\sigma=\sqrt{\frac{1}{2} \cdot\left[\left(\sigma_x-\sigma_y\right)^2+\left(\sigma_y-\sigma_z\right)^2+\left(\sigma_z-\sigma_x\right)^2\right]+3 \cdot\left(\tau_{x y}^2+\tau_{y z}^2+\tau_{z x}^2\right)}
+\tag{2.23}
+$$
+:::
+
+Ak majú $\tau_{x y}, \tau_{y z}, \tau_{z x}$ nulové hodnoty, čo je prípad hlavných normálových napätí, vychádza pre intenzitu napätia z rovnice [(2.23)](#rov-2-23) výraz [(2.21)](#rov-2-21).
+
+#### Poloha vektora intenzity napätí v stene oktaédra {#sec-2-3-3-1}
+
+Na úplné matematické vyjadrenie stavu napätia pomocou intenzity napätia musíme poznať polohu jeho vektora v oktaedrálnej rovine. Túto polohu určuje podľa [obr. 12](#obr-12) kosínus uhla $\omega_\sigma$ :
+
+::: {#rov-2-24}
+$$
+\cos \omega_\sigma=\frac{\overline{O B}}{\overline{O P}}=\frac{\sigma_1-\frac{\sigma_2+\sigma_3}{2}}{S_\sigma}=\frac{2 \sigma_1-\left(\sigma_2+\sigma_3\right)}{2 \cdot S_\sigma}
+\tag{2.24}
+$$
+:::
+
+Keďže $\sigma_1-\frac{\sigma_2+\sigma_3}{2}=\frac{3}{2} s_1$, dostaneme úpravou tohto vzťahu rovnicu na výpočet veľkosti smerového uhla $\omega_\sigma$ v závislosti od intenzity šmykového napätia $S_\sigma$ a redukovaného napätia $s_1$ :
+
+::: {#rov-2-25}
+$$
+\cos \omega_\sigma=\frac{3 s_1}{2 \cdot S_\sigma}
+\tag{2.25}
+$$
+:::
+
+V tomto prípade ide o smerový uhol $\omega_\sigma$, meraný od vektora $\sigma_1$. Podobné výrazy dostaneme aj pre uhol $\omega_\sigma$, meraný od vektora $\sigma_2$, resp. $\sigma_3$, avšak s tým rozdielom, že v rovnici [(2.25)](#rov-2-25) bude redukované napätie $s_2$, resp. $s_3$.
+
+Rovnicu [(2.24)](#rov-2-24) je možné ešte upraviť tak, že v čitateľovi zlomku budú rozdiely hlavných normálnych napätí, ktoré sa rovnajú dvojnásobku príslušných tangenciálnych napätí. Takéto rozdiely sa zohľadňujú pri stanovení podmienky plasticity:
+
+::: {#rov-2-26}
+$$
+\cos \omega_\sigma=\frac{\left(\sigma_1-\sigma_2\right)-\left(\sigma_3-\sigma_1\right)}{2 \cdot S_\sigma}
+\tag{2.26}
+$$
+:::
+
+#### Rozbor intenzity napätí {#sec-2-3-3-2}
+
+Vykonáme analýzu matematických výrazov pre intenzitu napätia.
+V prípade jednoduchého ťahu, ako prípadu jednoosového napätia, platí: $\sigma_1>0, \sigma_2=\sigma_3=0$. Intenzita tangenciálnych napätí sa potom vyjadrí z rovnice [(2.21)](#rov-2-21) vzťahom:
+
+$$
+S_\sigma=\sigma_1
+$$
+
+To znamená, že v tomto prípade priamo veľkosť intenzity napätia určuje príslušné ťahové napätie. Jeho priestorovú orientáciu určuje uhol $\omega_\sigma$, ktorého kosínus podľa rovnice [(2.24)](#rov-2-24) vychádza
+
+$$
+\cos \omega_\sigma=\frac{2 \sigma_1}{2 \sigma_1}=1, \quad \text { tj. } \quad \omega_\sigma=0
+$$
+
+Vektor intenzity napätia má smer napätia $\sigma_1$.
+Podobný je prípad jednoduchého tlaku. V tomto prípade platí $\sigma_1<0, \sigma_2=\sigma_3=0$ a intenzita napätia
+
+$$
+S_\sigma=\left|\sigma_1\right|
+$$
+
+Aj v tomto prípade sa intenzita napätia rovná veľkosti príslušného tlakového napätia. Smer vektora tejto intenzity:
+
+$$
+\cos \omega_\sigma=\frac{2 \sigma_1}{2\left|\sigma_1\right|}=-1, \text { tj. } \omega_\sigma=180^{\circ}
+$$
+
+Tento vektor má rovnaký smer ako vektor tlakového napätia $-\sigma_1$.
+
+Pri jednoduchom šmyku je jedno z hlavných normálnych napätí rovné nule, napr. $\sigma_2=0$, a ostatné dve hlavné napätia sú rovnako veľké, ale majú opačné znamienka, $\sigma_1=-\sigma_3$. Intenzita napätia sa rovná:
+
+$$
+S_\sigma=\sqrt{\sigma_1^2+\sigma_3^2-\sigma_1 \cdot \sigma_3}=\sigma_1 \cdot \sqrt{3}
+$$
+
+Smerový uhol vektorov intenzity napätia je:
+
+$$
+\begin{aligned}
+& \cos \omega_\sigma=\frac{2 \sigma_1-\sigma_3}{2\sqrt{\sigma_1^2+\sigma_3^2-\sigma_1 \sigma_3}}= \pm \frac{\sqrt{3}}{2} \\
+& \omega_\sigma=30^{\circ} \text{ a } 210^{\circ}
+\end{aligned}
+$$
+
+Pri rovinnom napätí, s ktorým sa pri riešení úloh plastického tvárnenia kovov často stretávame, je jedno hlavné napätie, napr. $\sigma_3$, rovné nule a z ostatných dvoch je jedno ťahové napätie, napr. $\sigma_1$, a druhé tlakové napätie, napr. $\sigma_2$. Ak platí $\left|\sigma_1\right| \neq\left|\sigma_2\right|$, vyplýva z toho nasledujúca rovnica pre intenzitu napätia:
+
+$$
+S_\sigma=\sqrt{\sigma_1^2+\sigma_2^2-\sigma_1 \cdot \sigma_2}
+$$
+
+Smerový uhol tejto intenzity je:
+
+$$
+\cos \omega_\sigma=\frac{2 \sigma_1-\sigma_2}{2\sqrt{\sigma_1^2+\sigma_2^2-\sigma_1 \cdot \sigma_2}}
+$$
+
+Z rovníc [(2.21)](#rov-2-21), ktoré vyjadrujú veľkosť intenzity napätia, a [(2.26)](#rov-2-26), ktorá určuje polohu jej vektora v oktaedrickej rovine, je zrejmé, že tak veľkosť intenzity, ako aj jej smer závisia od rozdielu hlavných normálnych napätí. Z toho vyplýva, že ak sa zmenia napätia $\sigma_1, \sigma_2, \sigma_3$ o rovnakú hodnotu, ich rozdiely sa nezmenia a veľkosť intenzity ani smerový uhol sa takisto nezmenia. K hodnotám napätí $\sigma_1, \sigma_2, \sigma_3$ môžeme pripočítať rovnakú kladnú hodnotu alebo od nich odpočítať rovnakú zápornú hodnotu. Tým sa síce zmení stav napätia, vyjadrený hlavnými normálnymi napätiami, ale veľkosť a smer intenzity sa nezmenia.
+
+Takáto pripočítaná alebo odpočítaná hodnota predstavuje oktaedrické napätie. Zmenou oktaedrického napätia je možné získať niekoľko ekvivalentných stavov napätia s rovnakými hodnotami $S_\sigma$ a $\omega_\sigma$, ktoré sa líšia iba hodnotou oktaedrického napätia.
+
+Na [obrázku 13](#obr-13) je znázornených niekoľko schém napäťového stavu s rôznymi hodnotami a rôznymi znamienkami hlavných normálnych napätí $\sigma_1, \sigma_2, \sigma_3$. Každé z týchto napätí môžeme vyjadriť ako jednoduchý súčet redukovaných napätí $s_1, s_2, s_3$ a oktaedrického napätia $\sigma_8$. Z priložených diagramov intenzity napätia $S_\sigma$ v systéme priemetov pravouhlých osí $1, 2, 3$ v rovine oktaédra je zrejmé, že vo všetkých prípadoch má vektor $S_\sigma$ rovnakú veľkosť, smer a znamienko.
+
+::: {#obr-13}
+![Obr. 13. Ekvivalentné stavy napätosti s rovnakou intenzitou napätia](../obrazky/obr13.png)
+:::
+
+#### Grafické stanovenie intenzity napätí {#sec-2-3-3-3}
+
+V. M. Rozenberg vypracoval metódu grafického stanovenia intenzity napätia a jeho smerového uhla, ktorú možno dobre spojiť s grafickým znázornením vzťahov medzi napätiami v známom Mohrovom diagrame. Pri geometrickom sčítaní v súradnicovom systéme 1, 2, 3 na oktaedrálnej rovine vytvárajú vektory zložiek napätia uhol $60^{\circ}$. Ich smernice tvoria rovnostranný trojuholník.
+
+Vytvorme teda rovnostranný trojuholník $\overline{A B C}$, ktorého strany majú dĺžku $\left(\sigma_1-\sigma_3\right)$ ([obr. 14](#obr-14)):
+
+::: {#obr-14}
+![Obr. 14. Grafické stanovenie intenzity napätia](../obrazky/obr14.png)
+:::
+
+$$
+\overline{A B}=\overline{B C}=\overline{C A}=\sigma_1-\sigma_3
+$$
+
+Bod $N$ delí stranu $\overline{A B}$ na polovice. Úsečka $\overline{N C}$ je výškou trojuholníka, ktorá zviera so stranou $\overline{A C}$ i so stranou $\overline{B C}$ uhol $30^{\circ}$.
+
+Strana $\overline{A B}$ je v Mohrovom diagrame osou hlavných napätí. Bodu $B$ zodpovedá najväčšie napätie $\sigma_1$, bodu $A$ najmenšie napätie $\sigma_3$ a určitému bodu $D$ na tejto strane napätie $\sigma_2$. Potom
+
+$$
+\overline{A B}=\sigma_1-\sigma_3=\overline{A D}+\overline{D B}=\left(\sigma_2-\sigma_3\right)+\left(\sigma_1-\sigma_2\right)
+$$
+
+Spojnica $\overline{D C}$ vymedzuje so stranou $\overline{A D}$ smerový uhol $\omega_\sigma$.
+
+Z trojuholníka vyplýva:
+
+$$
+\begin{aligned}
+& \overline{N B}=\overline{A N}=\frac{1}{2} \cdot\left(\sigma_1-\sigma_3\right) \\
+& \overline{N D}=\overline{A D}-\overline{A N}=\left(\sigma_2-\sigma_3\right)-\frac{1}{2}\left(\sigma_1-\sigma_3\right)= \\
+& =\frac{1}{2} \cdot\left(\sigma_2-\sigma_3\right)-\frac{1}{2} \cdot\left(\sigma_1-\sigma_2\right)
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+& \overline{C B}^2-\overline{N B}^2=\left(\sigma_1-\sigma_3\right)^2-\frac{1}{4} \cdot\left(\sigma_1-\sigma_3\right)^2= \\
+& =\frac{3}{4} \cdot\left(\sigma_1-\sigma_3\right)^2=\frac{1}{2} \cdot\left(\sigma_1-\sigma_3\right)^2+\frac{1}{4} \cdot\left(\sigma_1-\sigma_3\right)^2
+\end{aligned}
+$$
+
+Pretože
+
+$$
+\frac{1}{4}\left(\sigma_1-\sigma_3\right)^2=\left[\frac{1}{2}\left(\sigma_1-\sigma_2\right)+\frac{1}{2}\left(\sigma_2-\sigma_3\right)\right]^2
+$$
+
+je možné písať:
+
+$$
+\begin{aligned}
+& \overline{C D}^2=\overline{N C}^2+\overline{N D}^2=\frac{1}{2} \cdot\left(\sigma_1-\sigma_3\right)^2+\left[\frac{1}{2} \cdot\left(\sigma_1-\sigma_2\right)+\frac{1}{2} \cdot\left(\sigma_2-\sigma_3\right)\right]^2+ \\
+& +\left[\frac{1}{2} \cdot\left(\sigma_2-\sigma_3\right)-\frac{1}{2} \cdot\left(\sigma_1-\sigma_2\right)\right]^2
+\end{aligned}
+$$
+
+Po roznásobení a úprave dostaneme tieto vzťahy:
+
+$$
+\begin{aligned}
+& \overline{C D}^2=\frac{1}{2} \cdot\left(\sigma_1-\sigma_3\right)^2+\frac{1}{2} \cdot\left(\sigma_1-\sigma_2\right)^2+\frac{1}{2} \cdot\left(\sigma_2-\sigma_3\right)^2= \\
+& =\frac{1}{2} \cdot \overline{A B}^2+\frac{1}{2} \cdot \overline{D B}^2+\frac{1}{2} \cdot \overline{A D}^2
+\end{aligned}
+$$
+
+Z tohoto geometrického vzťahu vychádza dĺžka úsečky  $C D$ :
+
+$$
+\overline{C D}=\sqrt{\frac{1}{2}\left[\left(\sigma_1-\sigma_2\right)^2+\left(\sigma_2-\sigma_3\right)^2+\left(\sigma_3-\sigma_1\right)^2\right]}
+$$
+
+Tento výraz sa zhoduje s rovnicou [(2.21)](#rov-2-21) a určuje teda (v zvolenom meradle) veľkosť intenzity napätia.
+
+Poloha bodu $D$ určuje druh napäťového stavu.
+
+Úsek
+
+$$
+\begin{aligned}
+& \overline{N D}=\frac{1}{2}\left(\sigma_2-\sigma_3\right)-\frac{1}{2}\left(\sigma_1-\sigma_2\right)=\sigma_2-\frac{\sigma_1+\sigma_3}{2} \\
+& \overline{N B}=\frac{1}{2}\left(\sigma_1-\sigma_3\right)
+\end{aligned}
+$$
+
+takže ich pomer, t. j. poloha bodu $D$, sa dá vyjadriť výrazom
+
+$$
+\frac{\overline{N D}}{\overline{N B}}=\frac{\sigma_2-\frac{\sigma_1+\sigma_3}{2}}{\frac{\sigma_1-\sigma_3}{2}}=\frac{2 \sigma_2-\sigma_1-\sigma_3}{\sigma_1-\sigma_3}=\nu_\sigma
+$$
+
+Ak je bod $D$ vľavo od stredu $N$, úsek $N D$ treba považovať za záporný.
+Pri jednoduchom ťahu platí $\sigma_2=\sigma_3$ a bod $D$ sa zhoduje s bodom $A$. Ukazovateľ napätia má v tomto prípade hodnotu
+
+$$
+\nu_\sigma=\frac{2 \sigma_3-\sigma_1-\sigma_3}{\sigma_1-\sigma_3}=-1
+$$
+
+Pri jednoduchom tlaku, ak $\sigma_2=\sigma_1$, bod $D$ sa zhoduje s bodom $B$ a ukazovateľ napätia má hodnotu
+
+$$
+\nu_\sigma=\frac{2 \cdot \sigma_1-\sigma_1-\sigma_3}{\sigma_1-\sigma_3}=1
+$$
+
+Pri jednoduchom šmyku sa bod $D$ zhoduje so stredom $N$ a ukazovateľ napätí má nulovú hodnotu, ak $\sigma_2=\frac{1}{2}\left(\sigma_1+\sigma_3\right)$ :
+
+$$
+\nu_\sigma=\frac{2 \cdot \frac{1}{2}\left(\sigma_1+\sigma_3\right)-\sigma_1-\sigma_3}{\sigma_1-\sigma_3}=0
+$$
+
+Z grafického znázornenia intenzity napätia podľa [obr. 14](#obr-14) je možné odvodiť aj vzorce pre hlavné normálne napätia vo vzťahu k intenzite napätia a k hydrostatickému tlaku.
+
+Hydrostatický tlak, ako vieme, sa rovná zápornej hodnote oktaedrického (stredového) napätia:
+
+$$
+p=-\frac{\sigma_1+\sigma_2+\sigma_3}{3}
+$$
+
+Podľa [obr. 14](#obr-14) sa dĺžka úseku $\overline{N D}$ rovná
+
+$$
+\begin{aligned}
+& \overline{N D}=\sigma_2-\frac{\sigma_1+\sigma_3}{2}=\frac{3}{2} \sigma_2-\frac{\sigma_1+\sigma_2+\sigma_3}{2} \\
+& =\frac{3}{2}\left(\sigma_2+p\right)
+\end{aligned}
+$$
+
+Z geometrického vzťahu plynie:
+
+$$
+\overline{N D}=\overline{C D} \cdot \sin \measuredangle N C D=S_\sigma \cdot \sin \measuredangle N C D
+$$
+
+Porovnaním s vyššie uvedeným vzťahom dostaneme:
+
+$$
+\begin{aligned}
+& \frac{3}{2}\left(\sigma_2+p\right)=S_\sigma \cdot \sin \measuredangle N C D \\
+& \sigma_2=\frac{2}{3} \cdot S_\sigma \cdot \sin \measuredangle N C D-p
+\end{aligned}
+$$
+
+Pretože uhol $N C D=\omega_\sigma-30^{\circ}$, je možné písať výraz pre $\sigma_2$ v tvare:
+
+$$
+\sigma_2=\frac{2}{3} \cdot S_\sigma \sin \left(\omega_\sigma-30^{\circ}\right)-p
+$$
+
+Teraz nakreslíme z bodu $D$ kolmice jednak na $\overline{A C}$, jednak na $\overline{B C}$. Dostaneme body $N^{\prime}$ a $N^{\prime \prime}$.
+
+Z geometrických vzťahov vychádza:
+
+$$
+\begin{aligned}
+\overline{C N^{\prime}} & =\overline{C A}-\overline{N^{\prime} A}=\overline{C A}-\overline{A D} \cdot \cos 60^{\circ}= \\
+& =\sigma_1-\sigma_3-\frac{\sigma_2-\sigma_3}{2}=\sigma_1-\frac{\sigma_2+\sigma_3}{2} \\
+\overline{C N^{\prime \prime}} & =\overline{C B}-\overline{D B} \cdot \cos 60^{\circ}=\sigma_1-\sigma_3-\frac{\sigma_1-\sigma_2}{2}= \\
+& =\frac{\sigma_1+\sigma_2}{2}-\sigma_3
+\end{aligned}
+$$
+
+Úsečky $\overline{C N^{\prime}}$ a $\overline{C N^{\prime \prime}}$ možno určiť aj vo vzťahu k úsečke $\overline{C D}$, ktorá vyjadruje intenzitu napätia:
+
+$$
+\begin{aligned}
+& \overline{C N^{\prime}}=\overline{C D} \cdot \cos \measuredangle A C D=S_\sigma \cdot \cos \omega_\sigma \\
+& \overline{C N^{\prime \prime}}=\overline{C D} \cdot \cos \measuredangle D C B=S_\sigma \cdot \cos \left(60^{\circ}-\omega_\sigma\right)
+\end{aligned}
+$$
+
+Z týchto vzťahov vyplývajú nasledujúce výrazy pre hlavné normálne napätia:
+
+$$
+\begin{aligned}
+& \sigma_1-\frac{\sigma_2+\sigma_3}{2}=\frac{3}{2}\left(\sigma_1+p\right)=S_\sigma \cdot \cos \omega_\sigma \\
+& \sigma_1=\frac{2}{3} S_\sigma \cdot \cos \omega_\sigma-p \\
+& \frac{\sigma_1+\sigma_2}{2}-\sigma_3=-\frac{3}{2}\left(\sigma_3+p\right)=S_\sigma \cdot \cos \left(60^{\circ}-\omega_\sigma\right) \\
+& \sigma_3=-\frac{2}{3} S_\sigma \cdot \cos \left(60^{\circ}-\omega_\sigma\right)-p
+\end{aligned}
+$$
+
+Takto sme odvodili sústavu troch rovníc pre hlavné normálne napätia v závislosti od intenzity napätia a jej smerového uhla, ako aj od hydrostatického tlaku:
+
+::: {#rov-2-27}
+$$
+\left.\begin{array}{l}
+\sigma_1=\frac{2}{3} \cdot S_\sigma \cdot \cos \omega_\sigma-p\\
+\sigma_2=\frac{2}{3} \cdot S_\sigma \sin \left(\omega_\sigma-30^{\circ}\right)-p \\
+\sigma_3=-\frac{2}{3} \cdot S_\sigma \cdot \cos \left(60^{\circ}-\omega_\sigma\right)-p
+\end{array}\right\}
+\tag{2.27}
+$$
+:::
+
+Dĺžka úsečky $C D$, t. j. veľkosť intenzity napätia, sa mení s uhlom $\omega_\sigma$. Pri hodnotách $\omega_\sigma=0$ a $\omega_\sigma=60^{\circ}$ sa dĺžka úsečky $\overline{C D}$ rovná strane trojuholníka $\overline{A C}=\overline{B C}$. V tomto prípade má intenzita napätia najväčšiu hodnotu.
+
+$$
+S_{\sigma \max }=\sigma_1-\sigma_3
+$$
+
+Pri uhle $\omega_\sigma=30^{\circ}$ sa dĺžka úsečky $\overline{C D}$ rovná výške $\overline{C N}$. V tomto prípade má intenzita napätia najmenšiu hodnotu
+
+$$
+\begin{array}{ll}
+S_{\sigma \min } & =\left(\sigma_1-\sigma_3\right) \cdot \sin 60^{\circ}=\frac{\sqrt{3}}{2} \cdot\left(\sigma_1-\sigma_3\right) \\
+S_{\sigma \min } & =\frac{\sigma_1-\sigma_3}{1{,}155}
+\end{array}
+$$
+
+Z geometrického znázornenia je zrejmé, že uhol $\omega_\sigma$ sa môže meniť v rozmedzí od 0 do $60^{\circ}$. Pritom sa intenzita napätia mení od jedného maxima $S_{\sigma \max }=\left(\sigma_1-\sigma_3\right)$ po minimum $S_{\sigma \min }=\frac{\sqrt{3}}{2} \cdot\left(\sigma_1-\sigma_3\right)$ pri $\omega_\sigma=30^{\circ}$ a ďalej opäť k maximu $S_{\sigma \max }=\left(\sigma_1-\sigma_3\right)$.
+Tieto teoretické poznatky pomerne dobre súhlasia s experimentálne zistenými hodnotami a majú veľký význam pre energetické podmienky plasticity.
+
+## Tenzorové vyjadrenie stavu napätosti {#sec-2-4}
+
+### Tenzor a deviátor napätia {#sec-2-4-1}
+
+### Schéma hlavných napätí {#sec-2-4-2}
+
+### Deviátorová schéma napätí {#sec-2-4-3}
+
+### Hodnotenie stavov napätosti {#sec-2-4-4}
+
+#### Ukazovateľ stavu napätosti {#sec-2-4-4-1}
+
+#### Pomerné oktaedrické napätie {#sec-2-4-4-2}
+
+#### Graf tenzora pomerných hlavných normálových napätí {#sec-2-4-4-3}
+
+## Diferenciálne rovnice rovnováhy stavu napätosti {#sec-2-5}
+
+### Diferenciálne rovnice rovnováhy v ortogonálnych súradniciach {#sec-2-5-1}
+
+### Diferenciálne rovnice rovnováhy v cylindrických a sférických súradniciach {#sec-2-5-2}
+
+## Rovinná deformácia {#sec-2-6}
+
+### Rovinný stav deformácie {#sec-2-6-1}
+
+### Rovinný stav napätosti {#sec-2-6-2}
+
+### Mohrov diagram napätí pri rovinnej deformácii {#sec-2-6-3}
+
+## Stav deformácie v tvárnenom telese {#sec-2-7}
+
+### Všeobecné znaky plastických deformácií {#sec-2-7-1}
+
+#### Spôsob vyjadrenia deformácie {#sec-2-7-1-1}
+
+#### Monotónnosť deformácie {#sec-2-7-1-2}
+
+### Malé plastické deformácie {#sec-2-7-2}
+
+#### Všeobecný stav deformácie {#sec-2-7-2-1}
+
+#### Hlavné deformácie {#sec-2-7-2-2}
+
+#### Vzťah hlavných lineárnych deformácií {#sec-2-7-2-3}
+
+### Logaritmické (skutočné) deformácie {#sec-2-7-3}
+
+### Konečné šmykové deformácie {#sec-2-7-4}
+
+### Redukované lineárne deformácie {#sec-2-7-5}
+
+### Intenzita deformácie {#sec-2-7-6}
+
+## Tenzorové vyjadrenie stavu deformácie {#sec-2-8}
+
+### Tenzor a deviátor deformácie {#sec-2-8-1}
+
+### Geometrické znázornenie tenzorov lineárnych deformácií {#sec-2-8-2}
+
+#### Mechanická schéma deformácií {#sec-2-8-2-1}
+
+## Rýchlosť deformácie pri plastických deformáciách {#sec-2-9}
+
+### Objasnenie pojmu rýchlosti deformácie {#sec-2-9-1}
+
+### Zložky rýchlosti deformácie {#sec-2-9-2}
+
+#### Stredná deformačná rýchlosť {#sec-2-9-2-1}
+
+#### Intenzita rýchlostí deformácie {#sec-2-9-2-2}
+
+## Vzťahy medzi napätiami a deformáciami {#sec-2-10}
+
+### Malé pružno-plastické deformácie {#sec-2-10-1}
+
+#### Všeobecné matematické závislosti napätí od pružno-plastických deformácií {#sec-2-10-1-1}
+
+### Vzťahy medzi napätiami a rýchlosťami deformácie {#sec-2-10-2}
+
+### Veľké plastické deformácie {#sec-2-10-3}
+
+#### Závislosť intenzity napätí od intenzity deformácie {#sec-2-10-3-1}
+
+#### Grafické znázornenie vzťahov medzi napätiami a deformáciami {#sec-2-10-3-2}

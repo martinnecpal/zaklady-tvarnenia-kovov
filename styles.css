@@ -1,0 +1,5 @@
+/* Obrázky majú čierne čiary, v tmavom režime potrebujú svetlé pozadie. */
+body.quarto-dark .quarto-figure img {
+  background-color: #fff;
+  padding: 0.5rem;
+}
