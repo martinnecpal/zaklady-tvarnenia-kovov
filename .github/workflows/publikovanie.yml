@@ -1,0 +1,46 @@
+name: Publikovanie knihy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kniha-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  zostavenie:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.11.10
+          tinytex: true
+      - name: Zostaviť web a PDF
+        run: quarto render
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _book
+
+  # Na web sa dostane iba hlavná vetva, pri pull requeste sa kniha len zostaví.
+  zverejnenie:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: zostavenie
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5

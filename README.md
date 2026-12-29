@@ -2,6 +2,8 @@
 
 Zdrojové súbory knihy v systéme [Quarto](https://quarto.org).
 
+Kniha na webe: <https://martinnecpal.github.io/zaklady-tvarnenia-kovov/>. Po každej zmene v hlavnej vetve sa obnoví automaticky (`.github/workflows/publikovanie.yml`).
+
 ## Zostavenie knihy
 
 1. Nainštalujte [Quarto](https://quarto.org/docs/get-started/). Na PDF je potrebný aj LaTeX: `quarto install tinytex`.
