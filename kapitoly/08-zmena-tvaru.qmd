@@ -4,88 +4,2591 @@
 
 ### Zákon stálosti objemu {#sec-8-1-1}
 
+V technologických tvárniacich procesoch ide o veľké nehomogénne deformácie charakterizované v jednotlivých zvolených súradnicových smeroch koeficientmi skutočných alebo logaritmických deformácií. Pritom sa predpokladá platnosť zákona stálosti objemu, podľa ktorého je súčet pomerných logaritmických deformácií rovný nule. Inak sa tento dôsledok zákona stálosti objemu vyjadruje tak, že súčin koeficientov lineárnych deformácií v troch súradnicových smeroch je jedna. Zákon stálosti objemu je teda jedným zo základných zákonov platných pre deformácie počas technologických tvárniacich procesov.
+
+Tento zákon sa prakticky presne vzťahuje na tvárnenie kovov s homogénnou štruktúrou. Ide o kovy a kovové zliatiny, ktoré už boli tvárnené. Pri kovoch s liacou štruktúrou, plynovými bublinami a stiahnutinami sa merný objem mení a merná hmotnosť sa počas tvárnenia zväčšuje. Napríklad pre oceľové ingoty je stredná merná hmotnosť 6,9 kg/dm³, zatiaľ čo pri prekovaných alebo tvárnených ingotoch možno počítať s mernou hmotnosťou 7,85 kg/dm³. Tejto zmene zodpovedá zmena objemu polotovaru alebo výkovku v priemere o 12 %. Pri technických výpočtoch zmeny tvaru a lineárnych rozmerov telesa pri technologických tvárniacich procesoch sa však predpokladá platnosť zákona stálosti objemu.
+
+Riešenie problémov plastického tečenia kovov v technologických tvárniacich procesoch závisí od toho, ako tvar pracovnej časti nástrojov ovplyvňuje koeficienty deformácie, t. j. koeficient predĺženia $\lambda$, koeficient šírenia $\beta$ a koeficient stlačenia (ubíjania) $\zeta$. Z tohto pohľadu je možné rozlíšiť:
+
+a) Usmernené deformácie, pri ktorých sú všetky tri koeficienty určené tvarom a rozmermi pracovnej časti nástroja. Tým je vopred určená aj ich veľkosť.
+
+Napríklad pri ťahaní drôtu a tyčí kruhového prierezu je veľkosť deformačných koeficientov vopred určená priemerom prievlaku. Pri ťahaní rúr sú tieto koeficienty určené priemerom prievlaku a tŕňa. Pri ťahaní tyčí obdĺžnikového prierezu určuje šírkový a výškový rozmer prievlaku vopred veľkosť priečnej deformácie v horizontálnom aj vertikálnom smere a veľkosť koeficientu predĺženia. To isté platí pre valcovanie v kalibroch.
+
+b) Voľné deformácie, pri ktorých je rozmermi pracovného obrysu nástroja vopred určený len jeden z koeficientov, zatiaľ čo lineárne deformácie v ostatných smeroch prebiehajú samovoľne.
+
+Napríklad pri valcovaní pásu na hladkých valcoch je výškou medzery medzi valcami vopred určená len veľkosť koeficientu stlačenia (ubíjania). Deformácia v smere šírky, a teda aj deformácia v smere dĺžky, prebieha samovoľne podľa určitých zákonitostí voľného plastického tečenia kovu. Ďalším príkladom je ťahanie rúry bez tŕňa, pri ktorom nie je vnútorný obrys rúry určený nástrojom. V tomto prípade určuje priemer otvoru prievlaku len zmenšenie priemeru rúry, ale neurčuje tečenie materiálu v stene rúry v priečnom a pozdĺžnom smere.
+
+Pri riešení problémov usmernenej deformácie postačuje zákon stálosti objemu na výpočet veľkosti všetkých troch deformačných koeficientov zo známych rozmerov pracovnej kontúry nástroja. Na riešenie problémov s voľnou deformáciou samotný zákon stálosti objemu nestačí. Musíme poznať ďalšie výpočtové podmienky vyplývajúce zo zákonov prirodzeného voľného plastického tečenia tvárneného kovu.
+
 ### Metóda premiestneného objemu {#sec-8-1-2}
+
+Lineárne koeficienty deformácie, ako je pomerné predĺženie alebo pomerné stlačenie, udávajú veľkosť deformácie, ale nevyjadrujú, ako k nej došlo alebo jej celkový všeobecný priebeh v tvárnenom telese. Ak chceme pochopiť kvalitatívny aspekt deformácie, musíme vychádzať z elementárnej deformácie dĺžkového rozmeru telesa.
+
+Avšak na kvalitatívne hodnotenie zmeny tvaru telesa nestačí hodnotenie založené výlučne na skutočných (logaritmických) lineárnych koeficientoch deformácie. Pri hodnotení procesu tvarovania z hľadiska energie je rozhodujúcim faktorom pre jeho kvalitatívne hodnotenie spotreba energie na zmenu tvaru telesa. Ako vyplýva z energetickej hypotézy plasticity, veľkosť tejto energie je úmerná objemu vystavenému trvalej deformácii. Veľkosť deformácie v ľubovoľnom smere je úmerná veľkosti objemu premiestneného počas tvárnenia v danom smere. Preto sa metóda štúdia deformácií založená na tomto princípe nazýva metóda premiestneného objemu.
+
+Premiestnený objem je časť objemu telesa, ohraničená jeho vonkajším obrysom, ktorá sa premiestni v smere uvažovanej deformácie.
+
+::: {#obr-193}
+![Obr. 193. Elementárny premiestnený objem pri ubíjaní hranola](../obrazky/obr193.png)
+:::
+
+Pojem „premiestnený objem“ a spôsob vyjadrenia deformácií vysvetlíme na prípade ubíjania hranola. Nech má hranol výšku h a rozmery základne a, b ([obr. 193](#obr-193)). Ak uvažujeme homogénnu a izotropnú látku a ideálny prípad ubíjania bez trenia na dotykovej ploche hranola a nástrojov, zachová si teleso pri ubití výšky o hodnotu –dh svoj hranolový tvar. Elementárny objem materiálu vytlačený pôsobením sily P pri ubití o –dh je
+
+$$
+\mathrm{d}V_{\mathrm{h}}=-U\cdot\mathrm{d}h=-a\cdot b\cdot\mathrm{d}h
+$$
+
+kde $U = a \cdot b$ je čelná plocha hranola.
+
+Deformácia pri ubíjaní bez trenia na dotykovej ploche je homogénna a prejaví sa zväčšením dĺžky základne a o hodnotu da a jej šírky b o hodnotu db. Elementárny objem premiestnený v smere dĺžky základne je
+
+$$
+\mathrm{d}V_{a}=b\cdot h\cdot\mathrm{d}a
+$$
+
+a v smere šírky základne
+
+$$
+\mathrm{d}V_{b}=a \cdot h \cdot \mathrm{d}b
+$$
+
+Keďže platí zákon stálosti objemu, rovnicu možno zapísať ako:
+
+$$
+\begin{array}{l}\mathrm{d}V_{\mathrm{h}}=\mathrm{d}V_{\mathrm{a}}+\mathrm{d}V_{\mathrm{b}}\\ -a\cdot b\cdot\mathrm{d}h=b\cdot h\cdot\mathrm{d}a+a\cdot h\cdot\mathrm{d}b\end{array}
+$$
+
+Ak bol počiatočný objem hranola
+
+$$
+V=a\cdot b\cdot h
+$$
+
+Platí aj nasledujúci vzťah:
+
+$$
+-V\cdot\frac{\mathrm{d}h}{h}=V\cdot\frac{\mathrm{d}a}{a}+V\cdot\frac{\mathrm{d}b}{b}
+$$
+
+Po integrácii v medziach od $h_{0}$ do $h_{1}$, od $b_{0}$ do $b_{1}$ a od $a_{0}$ do $a_{1}$ vychádza
+
+::: {#rov-8-1}
+$$
+V\cdot \ln\frac{h_{0}}{h_{1}}=V\cdot \ln\frac{a_{1}}{a_{0}}+V\cdot \ln\frac{b_{1}}{b_{0}}
+\tag{8.1}
+$$
+:::
+
+Je to základná rovnica na vyjadrenie veľkosti objemov premiestnených pri ubíjaní v jednotlivých súradnicových smeroch a, b, h.
+
+Rovnica [(8.1)](#rov-8-1) vyjadruje vzájomný vzťah objemov premiestnených v jednotlivých smeroch pri absolútnej hodnote ubitia výšky $\Delta h = h_0 - h_1$:
+
+::: {#obr-194}
+![Obr. 194. Diagram premiestnených objemov](../obrazky/obr194.png)
+:::
+
+::: {#rov-8-2}
+$$
+V_{\mathrm{h}}=V_{\mathrm{a}}+V_{\mathrm{b}}
+\tag{8.2}
+$$
+:::
+
+Podľa výpočtu premiestnených objemov $V_{a}$, $V_{b}$, $V_{h}$ nie je priebeh zmien dĺžkových rozmerov hranola lineárny. Vrcholy hranola sa pri ubíjaní pohybujú po krivkách, ktoré ležia vo zvislých diagonálnych rovinách hranola ([obr. 194](#obr-194)). Sú to krivky $\overline{A_{0}A_{1}}$, $\overline{B_{0}B_{1}}$, $\overline{C_{0}C_{1}}$, $\overline{D_{0}D_{1}}$. Tieto krivky sa premietajú do pôdorysu základne hranola ako úseky uhlopriečok $A_{0}'A_{1}'$, $B_{0}'B_{1}'$, $C_{0}'C_{1}'$, $D_{0}'D_{1}'$.
+
+Označme pomerné zmeny hrán hranola ako koeficienty deformácie, a to:
+
+$$
+\frac{h_{1}}{h_{0}}=\zeta\ \text{– koeficient ubíjania,}
+$$
+
+$$
+\frac{b_{1}}{b_{0}}=\beta\ \text{– koeficient šírenia,}
+$$
+
+$$
+\frac{a_{1}}{a_{0}}=\lambda\ \text{– koeficient predĺženia.}
+$$
+
+Potom môžeme zapísať túto rovnicu pre posunuté objemy:
+
+$$
+V \cdot \ln\frac{1}{\zeta}=V \cdot \ln\beta+V \cdot \ln\lambda
+$$
+
+Jej úpravou získame tento vzťah:
+
+::: {#rov-8-3}
+$$
+\frac{\ln\beta}{\ln\frac{1}{\zeta}}+\frac{\ln\lambda}{\ln\frac{1}{\zeta}}=1
+\tag{8.3}
+$$
+:::
+
+Keďže ide o pomer prirodzených logaritmov, tento pomer možno vyjadriť aj pomocou dekadických logaritmov:
+
+::: {#rov-8-3a}
+$$
+\frac{\log\beta}{\log\frac{1}{\zeta}}+\frac{\log\lambda}{\log\frac{1}{\zeta}}=1
+\tag{8.3a}
+$$
+:::
+
+Obe rovnice majú veľký význam pri riešení problémov súvisiacich s deformáciami pri tvárnení kovov. Vzťahujú sa na voľné deformácie. Prvý člen na ľavej strane rovníc [(8.3)](#rov-8-3) a [(8.3a)](#rov-8-3a) vyjadruje podiel objemu posunutého v smere šírky, zatiaľ čo druhý člen na ľavej strane týchto rovníc podiel objemu posunutého v smere dĺžky od celkového posunutého objemu. Príslušné výrazy teda charakterizujú priebeh voľnej priečnej a pozdĺžnej deformácie spôsobenej ubíjaním hranola v smere jeho výšky.
+
+Pomerné deformácie v smere výšky hranola a dĺžky a šírky jeho základne možno tiež vyjadriť nasledovne:
+
+$$
+\frac{-\Delta h}{h_{0}},\quad\text{pričom}\quad -\Delta h=h_{1}-h_{0}
+$$
+
+$$
+\frac{\Delta b}{b_{0}},\quad\text{pričom}\quad \Delta b=b_{1}-b_{0}
+$$
+
+$$
+\frac{\Delta a}{a_{0}},\quad\text{pričom}\quad \Delta a=a_{1}-a_{0}
+$$
+
+Tieto vzťahy nie sú rovnocenné logaritmickým deformáciám, pretože
+
+$$
+\frac{-\Delta h}{h_{0}}+\frac{\Delta b}{b_{0}}+\frac{\Delta a}{a_{0}}\neq0
+$$
+
+čo je v rozpore so zákonom stálosti objemu. Naopak, spôsob vyjadrenia deformácií podľa metódy posunutého objemu dáva tento vzťah:
+
+$$
+\ln\beta+\ln\lambda+\ln\zeta=0
+$$
+
+čo je v súlade so zákonom stálosti objemu.
+
+::: {#obr-195}
+![Obr. 195. Voľné dierovanie (príklad premiestneného objemu pri premenlivom tvárnenom objeme)](../obrazky/obr195.png)
+:::
+
+Pri veľkom ubití môže byť objem premiestnený v smere výšky väčší, než je celkový objem ubíjaného hranola. Určí sa to metódou výpočtu premiestneného objemu. Podľa rovnice [(8.1)](#rov-8-1) je veľkosť objemu premiestneného v smere výšky:
+
+$$
+V_{\mathrm{h}}=V\cdot\ln\frac{h_{0}}{h_{1}}
+$$
+
+Z toho vyplýva logaritmus pomeru výšok $h_0$ a $h_1$:
+
+$$
+\ln\frac{h_{0}}{h_{1}}=\frac{V_{h}}{V}
+$$
+
+Ak sa tento logaritmus rovná jednej, je $V_{h} = V$, teda premiestnený objem sa svojou veľkosťou rovná celkovému objemu hranola. Vtedy je $\frac{h_{0}}{h_{1}} = 2{,}73$, alebo $h_{1} = 0{,}366 \cdot h_{0}$.
+
+Pri väčšom ubití, keď $h_{1} < 0{,}366 \cdot h_{0}$, je $V_h > V$. Možno to vysvetliť takto: Pri určitom stupni ubitia je elementárny premiestnený objem v smere výšky $\mathrm{d}V_h$. Pri ďalšom ubíjaní sa premiestňuje ďalšia časť objemu hranola, ale ďalej sa premiestňuje aj objem premiestnený pri predchádzajúcom ubíjaní. Už premiestnené elementárne objemy sa teda premiestňujú znova.
+
+Metóda premiestneného objemu sa môže použiť v prípadoch, keď celkový objem telesa vystaveného deformácii (napr. ubíjanie) zostáva konštantný. Ak sa tento objem zmení, odvodené vzťahy neplatia.
+
+Príkladom je voľné dierovanie podľa schémy na [obr. 195](#obr-195). Tŕň s priemerom d vniká do materiálu, ktorý má možnosť voľného tečenia v radiálnom smere. Elementárny premiestnený objem sa vypočíta zo vzťahu:
+
+$$
+\mathrm{d}V_{\mathrm{h}}=-\frac{\pi\cdot d^{2}}{4}\cdot\mathrm{d}h
+$$
+
+Ak integrujeme tento vzťah v medziach od $h_{0}$ do $h_{1}$, dostaneme rovnicu:
+
+$$
+V_{\mathrm{h}}=\frac{\pi\cdot d^{2}}{4}(h_{0}-h_{1})=\frac{\pi\cdot d^{2}}{4}\cdot\Delta h
+$$
+
+Z tohto výrazu vyplýva, že pre takýto prípad deformácie, kde sa mení celkový objem tvárneného materiálu, nie je možné použiť pomerné logaritmické deformácie na vyjadrenie koeficientov deformácie. V tomto prípade musí byť pomer absolútnej zmeny lineárneho rozmeru k tomuto rozmeru použitý na vyjadrenie deformácií, napr. $\Delta h : h$.
 
 ### Zákon najmenšieho odporu {#sec-8-1-3}
 
+V oblasti elastických deformácií sú vzťahy medzi silami a elastickými deformáciami vyjadrené Hookovým zákonom. Aj v oblasti plastických deformácií by bolo potrebné poznať zákony, ktorými sa riadi všeobecný priebeh priestorových deformácií, a ich vzťahy k napätiam. Takéto všeobecné vzťahy sú však väčšinou neznáme. Za určitých podmienok a predpokladov ich môžeme pre určité tvárniace procesy matematicky formulovať ako približné vzťahy medzi deformačným odporom a deformáciami. Vychádzame pritom zo zákona najmenšieho odporu, ktorý možno vyjadriť tak, že častica materiálu sa pri plastickej deformácii pohybuje v smere najmenšieho odporu. Toto pravidlo platí pre voľné deformácie, pri ktorých sa častica materiálu môže pohybovať rôznymi smermi a pohybuje sa potom v tom smere, v ktorom naráža na najmenší odpor. Zákon najmenšieho odporu vyjadruje popri zákone stálosti objemu ďalšiu podmienku na riešenie problémov voľnej deformácie.
+
+Názorným príkladom použitia zákona najmenšieho odporu je prípad ubíjania hranola, pri ktorom sa zohľadňuje vonkajšie trenie na dotykových plochách nástrojov. Pôvodne obdĺžniková základňa hranola má po ubíjaní tvar znázornený na [obr. 196](#obr-196) čiarkovane. Veľkosť deformačného odporu závisí priamo od dĺžky dráhy, ktorú musí častica materiálu prejsť pri pohybe k obrysu tvárneného objemu. Vyplýva to z energetických podmienok deformácie, podľa ktorých sa energia vynaložená na trvalú deformáciu rovná práci vykonanej na dráhe častice. Táto energia je mierou deformačného odporu.
+
+::: {#obr-196}
+![Obr. 196. Použitie zákona najmenšieho odporu pri ubíjaní hranolov](../obrazky/obr196.png)
+:::
+
+Ak platí zákon najmenšieho odporu, musí byť zodpovedajúca energia minimálna. To nastáva vtedy, keď sa častica materiálu pohybuje do novej polohy po najkratšej dráhe smerom k vonkajšiemu obrysu tvárneného objemu. Tieto smery sú vždy kolmé na tento obrys. Preto bude dráha častice A na [obr. 196](#obr-196) kolmá na stranu a základne hranola a dráha častice B bude kolmá na stranu b. Častica C má rovnakú kolmú vzdialenosť od strany b aj od strany a. Leží na osi vrcholového uhla základne, takže uhol $\alpha$ v obdĺžnikovom priereze sa rovná 45°. Osi vrcholových uhlov a os X rozdelia plochu obdĺžnikovej základne hranola na štyri časti: 1, 2, 3, 4. V každej časti hranola nad týmito plochami majú priečne deformácie iný priebeh, ale vždy sa dodržiava zákon najmenšieho odporu. Zodpovedajúce trajektórie častíc materiálu pri ubíjaní hranola sú zobrazené na pravej strane obrázka.
+
+Opísaný jav a energetická podmienka minimálnej energie vynaloženej na pohyb častíc tvárneného kovu vedú k tomu, že obrys priečneho prierezu telesa nadobúda pri určitej veľkosti plochy prierezu najmenšiu dĺžku. Experimenty skutočne dokazujú, že štvorcový alebo obdĺžnikový prierez hranola alebo eliptický prierez valca sa pri dostatočne veľkom ubití mení na približne kruhový prierez.
+
+Preto sa niekedy pri voľných deformáciách hovorí aj o zákone najmenšieho obrysu priečneho prierezu tvárneného telesa. Podľa predchádzajúceho vysvetlenia však tento zákon nie je ničím iným ako ďalšou formuláciou zákona najmenšieho odporu. Voľné deformácie teda prebiehajú tak, že priečny prierez telesa postupne prechádza na tvar s minimálnou dĺžkou jeho obrysu.
+
+Vzťah medzi koeficientmi deformácie
+
+::: {#rov-8-4}
+$$
+\frac{1}{\zeta}=\beta\cdot\lambda
+\tag{8.4}
+$$
+:::
+
+odvodený zo zákona stálosti objemu, umožňuje pri usmernenej deformácii vypočítať koeficient predĺženia $\lambda$ z koeficientov šírenia $\beta$ a ubíjania $\zeta$, ktoré sú dané rozmermi pracovného obrysu nástrojov. Tým je problém jednoznačne riešiteľný. Pre voľné deformácie poskytuje ďalšiu rovnicu na riešenie problému zákon najmenšieho odporu. Tento zákon zohľadňuje kinematiku tvárniaceho procesu. Smery najmenšieho odporu je možné vopred určiť v jednoduchých prípadoch tvárnenia, napríklad pri ubíjaní valca. V zložitejších prípadoch tvárnenia je určenie smeru najmenšieho odporu náročnejšie a často sa musíme uspokojiť len s približným riešením.
+
+Vzťahy vyplývajúce zo zákona najmenšieho odporu používame pri navrhovaní zložitých technologických procesov, ako je kovanie alebo valcovanie v kalibroch. Na základe relevantných vzťahov najmenšieho deformačného odporu určujeme smery tečenia materiálu a predpoklady pre dokonalé vyplnenie dutiny zápustky a kalibru. Pri štúdiu takýchto zložitých deformácií a tvárniacich procesov je potrebné určiť tieto všeobecné zákony tečenia materiálu, t. j. všeobecné kinematické zákony tvárniaceho procesu:
+
+1. stanoviť kinematickú schému toku materiálu;
+
+2. objasniť schému vonkajších síl a ich veľkosti a spotrebu práce v tvárniacom procese;
+
+3. stanoviť vzťah medzi silovými podmienkami a kinematikou procesu.
+
+Ide o všeobecnú metodiku štúdia technologických tvárniacich procesov.
+
 ### Rovnomerné a nerovnomerné deformácie {#sec-8-1-4}
+
+Vysvetlené pojmy a charakteristiky rovnomerných (homogénnych) lineárnych deformácií možno aplikovať na ubíjanie valcového alebo hranolového telesa takto: Pri rovnomernom ubíjaní je pomerná zmena polohy ľubovoľného bodu telesa v smere ubíjania konštantná a rovná sa pomernej zmene výšky telesa. Ak označíme zvislú súradnicu ľubovoľného bodu z a výšku telesa h, môžeme túto definíciu rovnomerného ubíjania matematicky vyjadriť týmto vzťahom:
+
+$$
+\frac{\mathrm{d}z}{z}=\frac{\mathrm{d}h}{h}
+$$
+
+Rovnomerné ubíjanie, ako základná tvárniaca operácia, na ktorej sa skúmajú podmienky a zákonitosti iných technologických tvárniacich operácií, je možné len za určitých okolností. Tieto okolnosti sa týkajú vlastností samotného materiálu a podmienok tvárniaceho procesu:
+
+1. Predpokladáme, že ubíjaný materiál je izotropný, resp. pri kryštalických látkach kvázi-izotropný.
+
+Tento predpoklad je technicky dosiahnuteľný.
+
+2. Zvažuje sa materiál s homogénnymi vlastnosťami, ktorý primárne predpokladá jednotné chemické zloženie a rovnomernú teplotu v celom ubíjanom telese. Tento predpoklad je technicky tiež uskutočniteľný.
+
+3. Predpokladáme, že pomerné ubíjanie v ľubovoľnom bode na dotykovej ploche telesa je rovnakej veľkosti.
+
+Tento predpoklad je dosiahnuteľný iba pre rovinné a navzájom paralelné plochy nástroja a čelné plochy telesa, pri ktorých sa zvislá os ubíjaného telesa zhoduje s osou ubíjania.
+
+4. Ďalšou podmienkou je, že celý objem tvárneného telesa je súčasne vystavený účinku nástrojov. To znamená metódu ubíjania bez voľných vonkajších koncov materiálu.
+
+5. Rovnomerné ubíjanie predpokladá, že na dotykovej ploche materiálu a nástroja nepôsobí žiadne vonkajšie trenie, a teda sa neprejavuje žiadny silový účinok trenia.
+
+Táto podmienka nie je technicky presne dosiahnuteľná. Ubíjanie bez vplyvu trenia je teoretický prípad; skutočné prípady sa k nemu približujú len za určitých podmienok.
+
+Ak nie sú splnené všetky tieto podmienky, ubíjanie je nerovnomerné. Pri štúdiu tvárniacich procesov predpokladáme, že prvá a druhá podmienka sú splnené. Preto v porovnaní s teoretickým prípadom rovnomerného ubíjania skúmame nerovnomerné ubíjanie spôsobené týmito vplyvmi:
+
+a) vplyv vonkajšieho trenia na dotykovú plochu nástroja;
+
+b) vplyv voľných vonkajších koncov materiálu, ktoré nie sú súčasne vystavené tlaku nástrojov;
+
+c) vplyv pracovných plôch nástroja, ktoré majú tvar iný ako dve rovnobežné roviny.
+
+Kinematika deformácie pri plastickom tvárnení kovov sa dá dobre študovať pri ubíjaní valca kruhového prierezu alebo hranola obdĺžnikového prierezu. Predpokladá sa, že kov je homogénny s homogénnymi mechanickými vlastnosťami. Ak vezmeme do úvahy prípad ubíjania, kde je deformácia rovnomerná v celom tvárnenom objeme telesa, matematické vzťahy pre tok materiálu počas ubíjania možno odvodiť len na základe zákona stálosti objemu. V skutočnosti však treba zohľadniť nerovnomerný vzor deformácie v tvárnenom telese. V takom prípade musí byť matematické riešenie problému založené nielen na zákone stálosti objemu, ale aj na zákone najmenšieho odporu. Jeho dôsledky sa prejavujú na trajektórii častíc tvárneného materiálu.
 
 ## Trajektórie častíc materiálu pri rovnomernom pechovaní {#sec-8-2}
 
+Pri riešení mnohých technických problémov pri tvárnení kovov počas technologických tvárniacich procesov je potrebné poznať nielen napätia a silové podmienky týchto procesov, ako je uvedené v siedmej časti knihy, ale aj kinematické podmienky zmeny tvaru celého tvárneného objemu. To znamená vedieť určiť dráhy materiálových častíc a rýchlosti, akou sa častice pohybujú po týchto dráhach.
+
 ### Schéma radiálneho toku materiálu {#sec-8-2-1}
+
+Ak sú splnené všetky podmienky rovnomerného ubíjania, najmä podmienka, že na dotykovej ploche nepôsobí vonkajšie trenie, zachováva si ubíjané teleso svoj pôvodný základný tvar. Valec kruhového prierezu si aj po ubití zachováva valcový tvar a hranol zostáva hranolom so stenami rovnobežnými s pôvodnými stenami. Je to geometrická podmienka rovnomernej deformácie a nevyhnutne znamená, že dráhy častíc materiálu musia byť rovinné krivky.
+
+::: {#obr-197}
+![Obr. 197. Trajektória častíc materiálu pri rovnomernom ubíjaní](../obrazky/obr197.png)
+:::
+
+Zvolené súradnicové osi X, Y a Z sú umiestnené tak, aby ich počiatok O bol v geometrickom strede hranola, teda v jeho ťažisku. Tieto súradnicové osi sú orientované tak, že os X je smerom dĺžky priečneho prierezu, os Y smerom jeho šírky a os Z je rovnobežná s vertikálnou osou hranola. Celý objem hranola je rozdelený na osem čiastočných častí súradnicovými rovinami $\overline{XY}$, $\overline{YZ}$ a $\overline{ZX}$. Deformáciu ktorejkoľvek častice materiálu stačí sledovať na deformácii jednej z týchto častí.
+
+Uvažujme ľubovoľný bod vo vnútri telesa v počiatočnej polohe $A_0$ $[x_0, y_0, z_0]$ a v polohe A $[x, y, z]$ po ubití ([obr. 197](#obr-197)). Trajektória tejto častice je krivka v rovine $\psi$, ktorá prechádza osou Z a uhlopriečkou základne $\overline{OA_0'}$, kde $A_0'$ je priemet bodu $A_0$ do základnej roviny XY. Keďže platí zákon stálosti objemu, možno napísať vzťah:
+
+$$
+x_{0}\cdot y_{0}\cdot z_{0}=x\cdot y\cdot z=\mathrm{konst}=C_{1}
+$$
+
+Toto je prvý vzťah na určenie rovnice trajektórie. Druhou rovnicou je podmienka, že pri rovnomernom ubíjaní je pomer strán priečneho prierezu hranola konštantný. Preto možno napísať vzťah:
+
+$$
+\frac{y_{0}}{x_{0}}=\frac{y}{x} =\mathrm{konst}=C_{2}
+$$
+
+Tento výraz vyjadruje tangens uhla $\alpha$, ktorý podľa tohto vzťahu zostáva konštantný. Priamka $\overline{OA_0'A'}$ je stopou roviny $\psi$ v pôdorysnej rovine $\overline{XY}$. Keďže tg $\alpha$ = konst = $C_2$, je poloha roviny $\psi$ stála a zodpovedajúca trajektória $\overline{A_0A}$ je teda rovinná krivka.
+
+Šírka priečneho prierezu
+
+$$
+y_{0}=x_{0}\cdot C_{2};\quad y=x\cdot C_{2}
+$$
+
+Dĺžka priečneho rezu
+
+$$
+x_{0}=y_{0}\cdot\frac{1}{C_{2}};\quad x=y\cdot\frac{1}{C_{2}}
+$$
+
+Ak tieto vzťahy dosadíme do prvej rovnice, dostaneme rovnicu trajektórie častice telesa pri ubíjaní:
+
+$$
+\left.\begin{array}{c}z\cdot x^{2}=C_{3}\\ z\cdot y^{2}=C_{4}\end{array}\right\}
+$$
+
+Tieto rovnice predstavujú hyperbolickú krivku. Z odvodeného výrazu možno vyvodiť nasledujúci záver: Pri rovnomernom ubíjaní hranola je trajektória ľubovoľnej častice telesa hyperbolická krivka ležiaca vo vertikálnej rovine prechádzajúcej vertikálnou súradnicovou osou zhodujúcou sa s osou ubíjania.
+
+Toto pravidlo platí pre ktorýkoľvek bod hranola vrátane bodov na jeho povrchu. Preto bude aj trajektória vrcholu hranola $B_{0}$ hyperbolickou krivkou $\overline{B_{0}B}$, ktorej rovinou je zvislá rovina $\varrho$ prechádzajúca osou Z a vrcholom $B_{0}$. Uhol, ktorý zviera táto rovina s osou X, sa líši od uhla roviny $\psi$; v tomto prípade je menší ako uhol $\alpha$ ([obr. 197](#obr-197)).
+
+::: {#obr-198}
+![Obr. 198. Schéma radiálneho toku materiálu](../obrazky/obr198.png)
+:::
+
+Trajektórie $\overline{A_0A}$ a $\overline{B_0B}$ sa premietajú do súradnicovej roviny XY ako lúče $\overline{A'_0A'}$ a $\overline{B'_0B'}$. To platí pre trajektórie všetkých bodov hranola. Tieto lúče vychádzajú zo spoločného stredu O. Tvoria teda zväzok radiálnych lúčov, ktoré vychádzajú z geometrického stredu priečneho prierezu ubíjaného hranola. Tento zväzok radiálnych lúčov ([obr. 198](#obr-198)) predstavuje smery tečenia častíc materiálu vo vodorovnej rovine a znázorňuje kinematickú schému tečenia materiálu pri rovnomernom ubíjaní. Preto sa táto schéma podľa I. J. TARNOVSKÉHO nazýva radiálna schéma toku materiálu.
+
+Z charakteru radiálneho toku materiálu, ako je zrejmé aj z [obr. 198](#obr-198), vyplýva, že v určitom štádiu ubíjania je zväčšenie dĺžky obdĺžnikového prierezu väčšie ako zväčšenie jeho šírky:
+
+$$
+\Delta a > \Delta b
+$$
+
+$$
+\Delta a = \Delta b \cdot \frac{a_0}{b_0}
+$$
+
+Z toho je zrejmé, že v tomto prípade sa rozdiel medzi dĺžkou a šírkou zväčšuje, zatiaľ čo pomer $\frac{a}{b}$ zostáva zachovaný.
+
+Naopak, štvorcové a kruhové prierezy si zachovávajú svoj tvar aj po ubíjaní. Znalosť tvarov prierezov obdĺžnikových a štvorcových hranolov a kruhových valcov je dôležitá pre určenie rýchlosti tečenia materiálu pri nerovnomernom ubíjaní.
 
 ### Rýchlosti pri radiálnom toku materiálu {#sec-8-2-2}
 
 #### Priebeh rýchlostí pri rovnomernom pechovaní valca {#sec-8-2-2-1}
 
+Vzhľadom na radiálnu povahu tečenia materiálu počas rovnomerného ubíjania, v kruhovom valci s osou Z totožnou s osou ubíjania je rýchlosť pohybu častíc na rovnakom polomere v ľubovoľnom radiálnom smere rovnako veľká. Preto môžeme úlohu riešiť ako rovinnú vo zvislom osovom reze, v ktorom možno pre ľubovoľný bod stanoviť rýchlosť v radiálnom smere aj v smere ubíjania.
+
+Uvažujme ľubovoľný bod A [x, z] vo vnútri valca podľa [obr. 199](#obr-199). Súradnicové osi umiestnime tak, aby ich počiatok O bol v ťažisku valca, ktorý má priemer d = 2r a výšku 2h. Bod A leží na obrysovej ploche valca ABCD s polomerom x a výškou 2z. Objem tohto valca je
+
+::: {#obr-199}
+![Obr. 199. Priebeh rýchlostí pri rovnomernom ubíjaní valca](../obrazky/obr199.png)
+:::
+
+$$
+V=\pi\cdot x^{2}\cdot2\cdot z
+$$
+
+Pri ubíjaní, a teda aj pri rovnomernom ubíjaní, sa objem valca nemení, t. j. dV = 0. Ak teda uvedenú rovnicu diferencujeme a jej deriváciu položíme rovnú nule, môžeme vypočítať vzájomný vzťah prírastkov dráh pozdĺž osí X a Z:
+
+::: {#rov-8-5}
+$$
+\begin{array}{l}\mathrm{d}V=2\pi(2x\cdot z\cdot\mathrm{d}x+x^{2}\cdot\mathrm{d}z)=0\\ \displaystyle\frac{\mathrm{d}x}{x}=-\frac{1}{2}\cdot\frac{\mathrm{d}z}{z}\end{array}
+\tag{8.5}
+$$
+:::
+
+Vektor rýchlosti častice A je dotyčnicou k príslušnej trajektórii, ktorá má tvar hyperbolickej krivky v radiálnej rovine XZ. Zložky tohto vektora rýchlosti sú $v_x$ a $v_z$.
+
+Zložka vektora rýchlosti v smere ubíjania je
+
+$$
+v_{z}=-\frac{\mathrm{d}z}{\mathrm{d}t}
+$$
+
+Body na hornej dotykovej ploche valca sa pohybujú pozdĺž osi Z rýchlosťou ubíjania $v_0$, ktorá sa rovná rýchlosti nástroja. Pre túto rýchlosť platí vzťah:
+
+$$
+v_{0}=-\frac{\mathrm{d}h}{\mathrm{d}t}
+$$
+
+Z tejto rovnice vypočítame výraz pre časový prírastok
+
+$$
+\mathrm{d}t=-\frac{\mathrm{d}h}{v_{0}}
+$$
+
+a dosadíme ho do rovnice na výpočet zložky vektora rýchlosti $v_{z}$:
+
+::: {#rov-8-6}
+$$
+v_{z}=v_{0}\cdot\frac{\mathrm{d}z}{\mathrm{d}h}
+\tag{8.6}
+$$
+:::
+
+Pre rovnomerné ubíjanie platí vzťah
+
+$$
+\frac{\mathrm{d}z}{z}=\frac{\mathrm{d}h}{h}
+$$
+
+ktorý dosadíme do rovnice [(8.6)](#rov-8-6), čím získame konečný tvar rovnice pre $v_{z}$:
+
+::: {#rov-8-7}
+$$
+v_{z}=v_{0}\cdot\frac{z}{h}
+\tag{8.7}
+$$
+:::
+
+Z tejto rovnice je zrejmé, že zložky rýchlosti $v_{z}$ v smere osi ubíjania majú lineárny priebeh v závislosti od z, a teda aj od h. Pre z = h je $v_{z} = v_{0}$. Pre z = 0 je $v_{z} = 0$. Zložka vektora rýchlosti $v_{x}$ v horizontálnom smere sa vypočíta z pomeru:
+
+$$
+v_{x}=\frac{\mathrm{d}x}{\mathrm{d}t}
+$$
+
+Ak dosadíme odvodený výraz pre časový prírastok, dostaneme vzťah:
+
+$$
+v_{x}=-v_{0}\cdot\frac{\mathrm{d}x}{\mathrm{d}h}
+$$
+
+Za dx dosadíme do tejto rovnice zodpovedajúci výraz z rovnice [(8.5)](#rov-8-5) a pomer $\frac{\mathrm{d}z}{z}$ nahradíme pomerom $\frac{\mathrm{d}h}{h}$. Tým dostaneme konečný tvar rovnice pre zložku rýchlosti $v_x$:
+
+::: {#rov-8-8}
+$$
+v_{x}=\frac{v_{0}}{2h}\cdot x
+\tag{8.8}
+$$
+:::
+
+Podľa tejto rovnice majú zložky rýchlosti $v_x$ lineárny priebeh aj vo vodorovnom smere. Na vonkajšom obryse valca, pre x = r, je rýchlosť
+
+$$
+v_{\mathrm{x}0}=\frac{v_{0}}{2h}\cdot r
+$$
+
+Na osi valca pre x = 0 je $v_{x} = 0$.
+
+Výsledná rýchlosť v v bode A sa rovná druhej odmocnine zo súčtu štvorcov zložiek $v_{x}$ a $v_{z}$, pre ktoré platia rovnice [(8.8)](#rov-8-8) a [(8.7)](#rov-8-7):
+
+::: {#rov-8-9}
+$$
+v=\frac{v_{0}}{h}\sqrt{\left(\frac{x}{2}\right)^{2}+z^{2}}
+\tag{8.9}
+$$
+:::
+
+Smer vektora rýchlosti možno ľahko určiť z tohto vzťahu
+
+$$
+\mathrm{tg}\alpha=\frac{v_{\mathrm{x}}}{v_{\mathrm{z}}}
+$$
+
+Použitím rovníc [(8.7)](#rov-8-7) a [(8.8)](#rov-8-8) sa to zjednoduší na:
+
+$$
+\operatorname{tg}\alpha=\frac{1}{2}\cdot\frac{x}{z}
+$$
+
+Je to smernica dotyčnice k trajektórii pohybu častice materiálu pri rovnomernom ubíjaní v ľubovoľnej polohe A [x, z]. Rovná sa polovici tangensu uhla, ktorý zviera sprievodič $\overline{OA}$ so zvislou osou.
+
+V rovnici [(8.9)](#rov-8-9) je pred odmocninou pomer $\frac{v_0}{h}$. Tento pomer predstavuje rýchlosť deformácie $c_z$ v smere ubíjania. Preto môžeme odvodené rovnice pre rýchlosti pohybu častíc napísať aj v tomto tvare:
+
+$$
+\left.\begin{array}{l}v_{\mathrm{z}}=c_{\mathrm{z}}\cdot z\\ \displaystyle v_{\mathrm{x}}=c_{\mathrm{z}}\cdot\frac{x}{2}\end{array}\right\}
+$$
+
+Priebeh rýchlostí $v_{x}$ a $v_{z}$ zobrazený na [obr. 199](#obr-199) platí pre ktorýkoľvek vodorovný alebo zvislý rez valca. Rýchlosťou $v_{0}$ sa pohybujú v smere ubíjania všetky body na hornej dotykovej ploche valca. Všetky body ležiace v rovinnom reze pozdĺž osi X majú zložky $v_{z}$ rovné nule. Podobne sa všetky častice na plášti valca pohybujú vodorovne (t. j. radiálne) rýchlosťou $v_{x0}$. Všetky častice na osi ubíjania Z majú nulové zložky rýchlosti v radiálnom smere. Diagramy zložiek rýchlosti zobrazené na [obr. 199](#obr-199) môžeme preto použiť na grafické určenie výsledného vektora rýchlosti v ľubovoľnom bode objemu valca. Obálkou výsledných vektorov je trajektória častice materiálu pri ubíjaní.
+
 #### Priebeh rýchlostí pri rovnomernom pechovaní hranola {#sec-8-2-2-2}
+
+Systém ortogonálnych súradníc, v ktorom problém vyriešime, je umiestnený tak, že jeho počiatok je v strede hranola ([obr. 200](#obr-200)). Rozmery časti hranola definovanej súradnicovými rovinami sú výška h, dĺžka základne a, šírka základne b. Ľubovoľná častica A má súradnice x, y, z. Platí zákon stálosti objemu:
+
+$$
+V=x\cdot y\cdot z=\mathrm{konst}
+$$
+
+Diferenciáciou tejto rovnice po úprave získame vzťah
+
+::: {#rov-8-12}
+$$
+\frac{\mathrm{d}x}{x}+\frac{\mathrm{d}y}{y}+\frac{\mathrm{d}z}{z}=0
+\tag{8.12}
+$$
+:::
+
+Zvolený systém súradnicových osí X, Y, Z, umiestnený v ťažisku hranola, predstavuje osi symetrie. Ide teda o hlavné osi. Keďže uvažujeme rovnomernú deformáciu v smere osi Z, existuje lineárny stav napätosti , t. j. $\sigma_1 \equiv \sigma_x = 0$, $\sigma_{2} \equiv \sigma_{y} = 0$, $\sigma_{3} \equiv \sigma_{z} \neq 0$. V takom prípade vyplýva zo známych vzťahov medzi napätiami $\sigma_{1}$, $\sigma_{2}$, $\sigma_{3}$ a deformáciami $\varepsilon_{1} \equiv \varepsilon_{x}$, $\varepsilon_{2} \equiv \varepsilon_{y}$, $\varepsilon_{3} \equiv \varepsilon_{z}$
+
+::: {#obr-200}
+![Obr. 200. Priebeh rýchlostí pri rovnomernom ubíjaní hranola](../obrazky/obr200.png)
+:::
+
+$$
+\varepsilon_{1}=\frac{1}{D}\left[\sigma_{1}-\frac{1}{2}\left(\sigma_{2}+\sigma_{3}\right)\right]
+$$
+
+$$
+\varepsilon_{2}=\frac{1}{D}\left[\sigma_{2}-\frac{1}{2}\left(\sigma_{3}+\sigma_{1}\right)\right]
+$$
+
+$$
+\varepsilon_{3}=\frac{1}{D}\left[\sigma_{3}-\frac{1}{2}\left(\sigma_{1}+\sigma_{2}\right)\right]
+$$
+
+a z platnosti vzťahu
+
+$$
+\varepsilon_{1}+\varepsilon_{2}+\varepsilon_{3}=0
+$$
+
+, že pomerné deformácie v priečnom smere sú rovnako veľké:
+
+$$
+\varepsilon_{1}=\varepsilon_{2}
+$$
+
+Veličina D v daných rovniciach je modul plasticity.
+
+Z rovnosti pomerných deformácií $\varepsilon_1$ a $\varepsilon_2$ vyplýva v uvažovanom prípade rovnomerného ubíjania hranola tento vzťah:
+
+::: {#rov-8-13}
+$$
+\frac{\mathrm{d}x}{x}=\frac{\mathrm{d}y}{y}
+\tag{8.13}
+$$
+:::
+
+Z rovníc [(8.12)](#rov-8-12) a [(8.13)](#rov-8-13) potom vyplýva:
+
+::: {#rov-8-14}
+$$
+\frac{\mathrm{d}x}{x}=\frac{\mathrm{d}y}{y}=-\frac{1}{2}\cdot\frac{\mathrm{d}z}{z}
+\tag{8.14}
+$$
+:::
+
+Pre zložky rýchlosti $v_x$, $v_y$, $v_z$ možno použiť výrazy odvodené pre ubíjanie valca. Rýchlosť všetkých častíc na hornej dotykovej ploche hranola zodpovedá rýchlosti ubíjania $v_0$. Pri výške hranola h nad priečnou súradnicovou rovinou $\overline{XY}$ majú zložky rýchlosti častice A v smeroch súradnicových osí podľa rovnice [(8.8)](#rov-8-8) túto veľkosť:
+
+::: {#rov-8-15}
+$$
+\left.\begin{array}{l}\displaystyle v_{\mathrm{x}}=\frac{v_{0}}{h}\cdot\frac{x}{2}\\ \displaystyle v_{\mathrm{y}}=\frac{v_{0}}{h}\cdot\frac{y}{2}\end{array}\right\}
+\tag{8.15}
+$$
+:::
+
+Pre zložku rýchlosti $v_z$ v smere ubíjania platí nasledujúca rovnica podľa výrazu [(8.7)](#rov-8-7):
+
+::: {#rov-8-16}
+$$
+v_{z}=\frac{v_{0}}{h}\cdot z
+\tag{8.16}
+$$
+:::
+
+Podľa rovníc [(8.16)](#rov-8-16) a [(8.15)](#rov-8-15) sú zložky rýchlosti $v_x, v_y, v_z$ lineárnymi funkciami súradníc $x, y, z$. Ich priebeh je znázornený na [obr. 200](#obr-200).
+
+Na povrchu hranola, t. j. v jeho vrchole B so súradnicami x = a, y = b, z = h, majú príslušné zložky rýchlosti nasledujúce veľkosti:
+
+$$
+\begin{array}{l}\displaystyle v_{\mathrm{x}0}=\frac{v_0}{h}\cdot\frac{a}{2}\\ \displaystyle v_{\mathrm{y}0}=\frac{v_0}{h}\cdot\frac{b}{2}\\ v_{\mathrm{z}0}=v_0\end{array}
+$$
+
+Výsledná rýchlosť častice telesa v bode A [x, y, z] sa rovná druhej odmocnine zo súčtu štvorcov zložiek $v_x$, $v_y$, $v_z$:
+
+$$
+v=\frac{v_{0}}{h}\cdot\sqrt{\left(\frac{x}{2}\right)^{2}+\left(\frac{y}{2}\right)^{2}+z^{2}}
+$$
+
+Podobne ako pri rovnomernom valcovom ubíjaní, pri ubíjaní hranola môžeme pomer $\frac{v_0}{h}$ nahradiť rýchlosťou deformácie $c_z$ a potom napísať túto rovnicu pre výslednú rýchlosť pohybu objemovej častice:
+
+$$
+v=c_{\mathrm{z}}\sqrt{\left(\frac{x}{2}\right)^{2}+\left(\frac{y}{2}\right)^{2}+z^{2}}
+$$
+
+Výsledný vektor rýchlosti v je dotyčnica k trajektórii častice A, ktorá, ako už bolo odvodené, je hyperbolická krivka vo vertikálnej rovine definovaná osou Z a bodom A.
 
 ## Nerovnomerné pechovanie plochými kovadlami {#sec-8-3}
 
 ### Podmienky rovnomerného a nerovnomerného pechovania valca a hranola {#sec-8-3-1}
 
+Pri ubíjaní valca alebo hranola môžeme pomerne ľahko splniť všetky podmienky homogénnej deformácie uvedené v prvej kapitole tejto časti knihy s výnimkou toho, že na dotykovej ploche nesmie pôsobiť vonkajšie trenie. Vplyv vonkajšieho trenia na dotykovej ploche je však možné obmedziť tak, aby bola deformácia rozložená prakticky rovnomerne v celom objeme ubíjaného valca alebo hranola. Deformácia je takmer homogénna pri ubíjaní na dokonale vyleštených a dobre mazaných dotykových plochách pri veľmi malom stupni ubitia, keď malý merný tlak nevytlačí z týchto plôch vrstvu maziva. Deformácia je rovnomerne rozložená aj vtedy, keď sa medzi čelnú plochu valca alebo hranola a pracovnú plochu kovadiel vloží doska z veľmi mäkkého kovu, napríklad z olova.
+
+Na porovnanie vplyvu vonkajšieho trenia na deformáciu pri ubíjaní boli vykonané dve skúšky ubíjania olovených valcov. Valce boli vopred rozrezané pozdĺžnym osovým rezom a na reznej ploche bola ryskami vyznačená štvorcová sieť. V prvom prípade bol olovený valec s výškou 35 mm ubitý na výšku 23,7 mm, teda na 67,5 % pôvodnej výšky. Aby sa vylúčil vplyv vonkajšieho trenia na priebeh deformácie, boli pracovné plochy kovadiel vyleštené, namazané strojovým olejom a medzi čelné plochy valca a kovadlá boli navyše vložené olovené platne. V tomto prípade sa pôvodná štvorcová sieť deformovala na pravidelnú obdĺžnikovú sieť. Zvislé a vodorovné rysky zostali na seba kolmé a navzájom rovnobežné. Tým boli splnené podmienky homogénnej deformácie.
+
+::: {#obr-201}
+![Obr. 201. Deformovaná štvorcová sieť po nerovnomernej deformácii valca](../obrazky/obr201.png)
+:::
+
+V druhom prípade bol valec s počiatočnou výškou 40 mm ubíjaný na výšku 28,1 mm, teda na 65,6 % pôvodnej výšky. Stupeň ubíjania bol prakticky rovnaký ako v prvom prípade. Ubíjanie sa vykonávalo na bežne obrábaných kovadlách bez mazania. Po ubíjaní mal valec typický sudovitý tvar a pôvodná štvorcová sieť bola deformovaná, ako je znázornené na [obr. 201](#obr-201). Tvar ubíjaného valca, ale najmä vzhľad deformovanej siete jasne ukazuje nerovnomerný priebeh deformácie.
+
+Základom takých dôležitých technologických tvárniacich procesov, ako je kovanie a valcovanie, je v podstate ubíjanie tvárneného materiálu medzi pracovnými plochami nástrojov. Preto sa rôzne javy pri veľkých plastických deformáciách technologických tvárniacich procesov s výhodou skúmajú ubíjacími skúškami. Ubíjanie hranola alebo valca má aj tú výhodu, že je pomerne jednoduché na vykonanie a vyjadruje vplyv trojosovej napätosti na priebeh priestorovej deformácie. Ubíjacími skúškami sa overujú teoretické závery alebo je možné získať výsledky, z ktorých možno teoretické závery vyvodiť.
+
+Pri rovnomernom ubíjaní valca alebo hranola platil vzťah, že pomerná zmena výškovej súradnice ktoréhokoľvek bodu telesa $\frac{dz}{z}$ je konštantná veličina a rovná sa pomernej zmene celkovej výšky $\frac{dh}{h}$ telesa. Pri nerovnomernom ubíjaní nie je pomerná deformácia $\frac{dz}{z}$ konštantnou veličinou. Nie je len funkciou súradnice z, ale aj súradnice x, a v hranoloch aj súradnice y. Podobne je pomerná deformácia $\frac{dx}{x}$, alebo $\frac{dy}{y}$ aj funkciou z. Vznik súdkovitého tvaru ubitého valčeka ako prejavu nerovnomernej deformácie závisí od pomeru počiatočného priemeru $d_0$ k výške $h_0$ a od veľkosti trenia na dotykových plochách. Pri nízkom pomere $\frac{d_0}{h_0}$, teda v štíhlych valcoch, sa pri hornej a dolnej základni tvoria dve sudovité výdutiny. Len v pomerne nízkych valcoch sa jedna výduť vytvorí uprostred výšky. Experimentálne sa zistilo, že pri koeficiente trenia $\mu = 0{,}25$ až 0,30 sa v strede výšky vytvorí jedno vydutie pri pomere $\frac{d_0}{h_0} \geq 0{,}5$ až 0,6.
+
+Priebeh nerovnomernej deformácie v celom valci závisí aj od rozloženia trecích síl na čelnej ploche. Najmä záleží na rozsahu pásma priľnutia, ktorý vieme, že za určitých podmienok môže obsadiť celú čelnú plochu. Rozsah pásma priľnutia závisí od pomeru $\frac{d_0}{h_0}$ a koeficientu trenia $\mu$. Čím vyššia je číselná hodnota koeficientu $\mu$, tým väčší je rozsah pásma priľnutia spolu s prechodovým pásmom. Štíhle valce majú menší rozsah týchto pásiem, najmä pásma priľnutia, než valce s vysokým pomerom $\frac{d}{h}$. Pri rovnomernom ubíjaní, kde $\mu = 0$, nie je na čelnej strane pásmo priľnutia ani prechodové pásmo, bez ohľadu na pomer $\frac{d}{h}$.
+
 ### Trajektórie častíc materiálu pri nerovnomernom pechovaní {#sec-8-3-2}
+
+Uvažujme ubíjanie valca s počiatočným priemerom $d_0 = 2r_0$ a výškou $2h_0$. Súradnicový systém osí X a Z umiestnime tak, aby jeho počiatok O ležal v geometrickom strede valca. Dráha a zmeny rýchlosti ktorejkoľvek častice $A_0[x_0, z_0]$ v objeme valca sú určené vzťahmi vyplývajúcimi zo zákona stálosti objemu ([obr. 202](#obr-202)). Pri rovnomernom ubíjaní platí:
+
+$$
+\pi\cdot x_{0}^{2}\cdot z_{0}=\pi\cdot x_{1}^{2}\cdot z_{1}=\mathrm{konst}=C
+$$
+
+V tomto prípade by trajektóriou zvolenej častice bola hyperbolická krivka $\overline{A_0A_1}$, ležiaca vo zvislom radiálnom reze.
+
+::: {#obr-202}
+![Obr. 202. Trajektórie častíc materiálu pri nerovnomernom ubíjaní](../obrazky/obr202.png)
+:::
+
+Pri nerovnomernom ubíjaní uvedené vzťahy neplatia. Ak sa výška valca zmenší o –dh, t. j. ak sa valec ako celok ubije o stupeň $\frac{\mathrm{d}h}{h}$, zmení sa výšková súradnica z ľubovoľného bodu A v jeho objeme o dz. Pre nerovnomernosť deformácie však rovnosť medzi $\frac{\mathrm{d}z}{z}$ a $\frac{\mathrm{d}h}{h}$ neplatí:
+
+$$
+\frac{\mathrm{d}z}{z}\neq\frac{\mathrm{d}h}{h}
+$$
+
+Predpokladáme, že rovina preložená pred ubíjaním zvoleným bodom a rovnobežná s osou X bude po ubití, v novej polohe tohto bodu, naďalej rovnobežná s osou X. Pomerné ubitie výškovej súradnice z môže byť podľa polohy zvoleného bodu buď menšie, alebo väčšie ako pomerné ubitie výšky h:
+
+$$
+\frac{\mathrm{d}z}{z}\lessgtr\frac{\mathrm{d}h}{h}
+$$
+
+Uvažujme prípad, keď $\frac{\mathrm{d}z}{z} > \frac{\mathrm{d}h}{h}$. Pri rovnomernom ubití celej výšky h o dh by sa častica materiálu premiestnila z polohy $A_{0}$ do polohy $A_{1}$ [$x_{1}$, $z_{1}$]. Keďže pri nerovnomernom ubíjaní je $\frac{\mathrm{d}z}{z} > \frac{\mathrm{d}h}{h}$, musí byť nová súradnica bodu na osi Z menšia ako súradnica $z_{1}$. Podľa [obr. 202](#obr-202) bude novou polohou častice materiálu bod $A_{2}$ [$x_{2}$, $z_{2}$], kde $x_{2} < x_{1}$ a $z_{2} < z_{1}$.
+
+Ale aj pri nerovnomernom ubíjaní musí platiť zákon stálosti objemu. Preto možno napísať vzťah
+
+$$
+\pi\cdot x_{0}^{2}\cdot z_{0}=\pi\cdot x_{2}^{2}\cdot z_{2}+\varphi(x,\ z)
+$$
+
+Podľa [obrázka 202](#obr-202) ľavá strana tejto rovnice vyjadruje objem počiatočného valca s polomerom $x_{0}$ a výškou $z_{0}$. Prvý člen na pravej strane rovnice určuje objem valca s polomerom $x_{2}$ a výškou $z_{2}$, a druhý člen, zapísaný vo všeobecnom funkčnom vzťahu, určuje objem telesa vytvoreného rotáciou plochy pod bodom $A_{2}$ okolo osi Z. Vonkajší obrys tohto povrchu je teda vonkajší obrys valca v tvare sudu. Podobne sa deformuje aj obrys celého valca s počiatočným polomerom $r_{0}$ a výškou $h_{0}$. Čiara $\overline{A_0A_2}$ je trajektória materiálovej častice počas nerovnomerného ubíjania.
+
+K podobným záverom dospejeme, keď vyberieme časticu materiálu v takom bode objemu, pre ktorý platí vzťah $\frac{dz}{z} < \frac{dh}{h}$. V tomto prípade bude pri ubití výšky h celého valca o dh zvislá súradnica novej polohy bodu A vnútri valca väčšia ako súradnica $z_1$ pri rovnomernom ubíjaní. Nová poloha častice je $A_3[x_3, z_3]$.
+
+Zo zákona stálosti objemu vyplýva, že:
+
+$$
+\pi\cdot x_{0}^{2}\cdot z_{0}=\pi\cdot x_{3}^{2}\cdot z_{3}+\psi(x,\ z)
+$$
+
+Výraz $\psi(x, z)$ predstavuje objem vytvorený rotáciou povrchu pod bodom $A_3$ okolo osi Z. Obrys tohto povrchu je vonkajší obrys valca s počiatočným polomerom $x_0$ a výškou $z_0$ po ubíjaní. Čiara $\overline{A_0A_3}$ je trajektória častice A.
+
+Uvedený postup umožňuje len kvalitatívne posúdenie priebehu deformácie pri nerovnomernom ubíjaní. Na určenie tvaru trajektórie by bolo potrebné poznať matematické vyjadrenie všeobecných funkcií $\varphi(x, z)$ a $\psi(x, z)$ v uvedených rovniciach. Takéto všeobecne platné výrazy sa však zatiaľ nepodarilo nájsť. Úloha sa komplikuje ešte tým, že pri skutočnom ubíjaní prestáva byť priečny rez zvoleným bodom A v jeho novej polohe po ubití rovinným rezom rovnobežným s osou X. Aj tieto vodorovné rezy sa zakrivujú, ako je zrejmé z [obr. 201](#obr-201). Pomerné ubitie zvislej súradnice z nezávisí len od tejto súradnice, ale aj od príslušnej vodorovnej súradnice x.
 
 ### Priebeh rýchlostí pri nerovnomernom pechovaní valca {#sec-8-3-3}
 
+Rovnomernosť alebo nerovnomernosť deformácie priamo súvisí so zmenou rýchlostí materiálových častíc pozdĺž ich trajektórie. Zmena rýchlostí počas nerovnomerného ubíjania valca sa hodnotí rozložením ich zložiek v smeroch jednotlivých súradnicových osí v rezoch kolmých na tieto osi. V valci s kruhovým priečnym prierezom sú všetky zvislé diametrálne rezy rovinami symetrie. Preto môžeme úlohu riešiť ako úlohu rovinného stavu deformácie a skúmať deformácie a ich rýchlosti v smere zvislej osi Z a v radiálnom smere, ktorým je os X.
+
+Rýchlosť posunu akejkoľvek častice materiálu pri ubíjaní pozdĺž vertikálnej osi Z je určená pomerom elementárnej zmeny dráhy v tomto smere k elementárnemu časovému intervalu dt:
+
+$$
+v_{z}=-\frac{\mathrm{d}z}{\mathrm{d}t}
+$$
+
+To isté platí pre zložku rýchlosti v radiálnom smere, teda pozdĺž osi X:
+
+$$
+v_{x}={\frac{\mathrm{d}x}{\mathrm{d}t}}
+$$
+
+Na určenie veličiny dt použijeme vzťah pre rýchlosť častíc materiálu na čelnej ploche valca. Celá táto plocha je v dotyku s plochou kovadla kolmou na os Z. Preto majú všetky častice materiálu na tejto dotykovej ploche rovnakú rýchlosť $v_{0}$, ktorá sa rovná rýchlosti pohybu nástroja. V časovom intervale dt sa výška valca h zmení o hodnotu –dh. Pre príslušný elementárny časový interval platí tento vzťah:
+
+$$
+\mathrm{d}t=-\frac{\mathrm{d}h}{v_{0}}
+$$
+
+Tento výraz dosadíme do vyššie uvedených rovníc za zložky rýchlosti:
+
+$$
+\begin{array}{c}\mathrm{v}_{\mathrm{z}}=\mathrm{v}_{0}\cdot\frac{\mathrm{d}z}{\mathrm{d}h}\\ \mathrm{v}_{\mathrm{x}}=-\mathrm{v}_{0}\cdot\frac{\mathrm{d}x}{\mathrm{d}h}\end{array}
+$$
+
+Prvú z dvoch rovníc možno upraviť na tvar:
+
+::: {#rov-8-19}
+$$
+v_{z}=\frac{v_{0}}{h}\cdot z\cdot\frac{\frac{\mathrm{d}z}{z}}{\frac{\mathrm{d}h}{h}}
+\tag{8.19}
+$$
+:::
+
+Druhú rovnicu upravíme do podobného tvaru, pričom s prihliadnutím na rovnicu [(8.5)](#rov-8-5) dostaneme tento výraz:
+
+::: {#rov-8-20}
+$$
+v_{\mathrm{x}}=\frac{v_{0}}{h}\cdot\frac{x}{2}\cdot\frac{2\cdot\frac{\mathrm{d}x}{x}}{-\frac{\mathrm{d}h}{h}}
+\tag{8.20}
+$$
+:::
+
+Zo zákona stálosti objemu vypočítame vzťah pre pomernú zmenu výšky ako funkciu pomernej zmeny polomeru:
+
+$$
+\begin{array}{l}\pi\cdot r^2\cdot h=\mathrm{konst}\\ 2r\cdot h\cdot\mathrm{d}r+r^2\cdot\mathrm{d}h=0\\ \displaystyle\frac{\mathrm{d}r}{r}=-\frac{1}{2}\cdot\frac{\mathrm{d}h}{h}\end{array}
+$$
+
+Tento výraz dosadíme do rovnice [(8.20)](#rov-8-20) a získame rovnicu, v ktorej je zložka rýchlosti pozdĺž osi X, teda pozdĺž polomeru, viazaná na pomernú zmenu polomeru:
+
+::: {#rov-8-21}
+$$
+v_{\mathrm{x}}=\frac{v_{0}}{h}\cdot\frac{x}{2}\cdot\frac{\frac{\mathrm{d}x}{x}}{\frac{\mathrm{d}r}{r}}
+\tag{8.21}
+$$
+:::
+
+Táto rovnica má rovnaký základný tvar ako rovnica [(8.19)](#rov-8-19) pre zložku rýchlosti vo vertikálnom smere.
+
+Obe rovnice [(8.19)](#rov-8-19) a [(8.21)](#rov-8-21) sa líšia od rovníc [(8.7)](#rov-8-7) a [(8.8)](#rov-8-8), ktoré platia pre rovnomerné ubíjanie, tým, že pravá strana rovnice je vynásobená pomermi pomerných deformácií. Tieto výrazy vyjadrujú mieru nerovnomernosti deformácie, a preto ich možno označiť ako koeficienty nerovnomernosti deformácie v smere osi Z, ktorá je osou ubíjania, a v smere osi X, teda v smere radiálneho pohybu častíc materiálu.
+
+Koeficient nerovnomernosti deformácie v smere ubíjania sa vyjadruje výrazom
+
+::: {#rov-8-22}
+$$
+\psi_{\mathrm{z}}=\frac{\mathrm{d}z}{z}:\frac{\mathrm{d}h}{h}
+\tag{8.22}
+$$
+:::
+
+a v radiálnom smere výrazom
+
+::: {#rov-8-23}
+$$
+\psi_{\mathrm{x}}=\frac{\mathrm{d}x}{x}:\frac{\mathrm{d}r}{r}
+\tag{8.23}
+$$
+:::
+
+Pomocou týchto vzťahov môžeme potom zapísať rovnice pre zložky rýchlosti deformácie v tomto tvare:
+
+::: {#rov-8-21a}
+$$
+v_{x}=\frac{v_{0}}{h}\cdot\frac{x}{2}\cdot\psi_{x}
+\tag{8.21a}
+$$
+:::
+
+::: {#rov-8-19a}
+$$
+v_{z}=\frac{v_{0}}{h}\cdot z\cdot\psi_{z}
+\tag{8.19a}
+$$
+:::
+
+V dôsledku týchto závislostí nie je priebeh zložiek rýchlostí $v_x$ a $v_z$ v príslušných rezoch pre určité x alebo z lineárny, ale zakrivený. To je zásadný rozdiel v porovnaní s rovnomerným ubíjaním, kde sú zložky rýchlostí $v_x$, $v_y$ a $v_z$ lineárnymi funkciami súradníc.
+
 #### Rozbor nerovnomernosti deformácie {#sec-8-3-3-1}
+
+Stupeň nerovnomernosti deformácie v smere ubíjania je podľa rovnice [(8.22)](#rov-8-22) funkciou z-súradnice. Ale ako ukazuje experiment a ako je zrejmé aj z [obr. 201](#obr-201), je táto nerovnomernosť deformácie v rôznych zvislých rezoch rôzna. To znamená, že koeficient nerovnomernosti deformácie $\psi_{z}$ je tiež funkciou x-súradnice.
+
+::: {#obr-203}
+![Obr. 203. Stupeň nerovnomernosti deformácie vo zvislých rezoch valca](../obrazky/obr203.png)
+:::
+
+Koeficient deformačnej nerovnomernosti v smere osi X, teda radiálne, je funkciou súradnice x podľa rovnice [(8.23)](#rov-8-23). [Obrázok 201](#obr-201) ukazuje, že v horizontálnych rezoch vedených v rôznych výškach nad priečnou rovinou osi X sa veľkosť nerovnomernosti deformácie mení. Preto je koeficient nerovnomernosti deformácie $\psi_{x}$ tiež funkciou súradnice z.
+
+Z porovnania rovníc [(8.7)](#rov-8-7) a [(8.8)](#rov-8-8) pre rovnomerné ubíjanie a rovníc [(8.19a)](#rov-8-19a) a [(8.21a)](#rov-8-21a) vyplýva, že pri rovnomernej deformácii sú koeficienty nerovnomernosti deformácie rovné jednej: $\psi_{x} = 1$, $\psi_{z} = 1$. Z rovníc pre $\psi_{x}$ a $\psi_{z}$ je zrejmé, že pri určitom stupni ubíjania, vyjadrenom ako pomer $\frac{dh}{h}$, môžu mať obe veličiny $\psi_{x}$ a $\psi_{z}$ hodnoty väčšie alebo menšie ako jedna. Závisí to od polohy skúmanej častice materiálu v ubíjanom valci.
+
+Z doterajšieho rozboru je zrejmé, že na výpočet veľkosti veličín $\psi_x$ a $\psi_z$ by sme potrebovali poznať ich funkčnú závislosť od súradníc x a z. Táto závislosť je vo všeobecnosti neznáma, a preto je možné zmeny koeficientov nerovnomernosti deformácie hodnotiť len kvalitatívne. Keďže od nich závisí veľkosť zložiek rýchlosti pohybu materiálu, môžeme aj tieto zložky rýchlosti pri nerovnomernom ubíjaní hodnotiť len kvalitatívne, ale ich veľkosť nemôžeme určiť výpočtom. Preto nie je možné všeobecne kvantitatívne posúdiť nerovnomernosť deformácie na základe matematických vzťahov.
+
+Na čelnej dotykovej ploche ubíjaného valca, teda pre $z = h$, je koeficient deformačnej nerovnomernosti podľa rovnice [(8.22)](#rov-8-22) $\psi_{z} = 1$. Vo vertikálnych rezoch blízko osi $Z$ je $\psi_{z} > 1$, zatiaľ čo v rezoch blízko povrchu valca, teda ďaleko od osi $Z$, je $\psi_{z} < 1$. Z toho vyplýva, že vo valci musí existovať vertikálny rez, v ktorom $\psi_{z} = 1$, teda kde je deformácia rovnomerná.
+
+V každom zvislom reze s určitou súradnicou x je $\psi_{z}$ funkciou súradnice z. Pri z = h, ako už bolo spomenuté, je $\psi_{z} = 1$. V rezoch medzi rezom s rovnomernou deformáciou ($\psi_{z} = 1$) a osou Z koeficient nerovnomernosti deformácie $\psi_{z}$ s klesajúcou súradnicou z rastie. V rezoch medzi vonkajším obrysom valca a rezom s rovnomernou deformáciou sa koeficient nerovnomernosti deformácie $\psi_{z}$ s klesajúcou súradnicou z naopak zmenšuje.
+
+::: {#obr-204}
+![Obr. 204. Stupeň nerovnomernosti deformácie vo vodorovných rezoch valca](../obrazky/obr204.png)
+:::
+
+Tento priebeh veličiny $\psi_z$ vyplýva zo spôsobu jej určenia a je znázornený na [obr. 203](#obr-203). V reze so súradnicou $x_1$ nastáva rovnomerná deformácia, $\psi_z = 1$; v reze so súradnicou $x_2 < x_1$ je $\psi_z > 1$ a nakoniec v reze so súradnicou $x_3 > x_1$ je $\psi_z < 1$.
+
+Koeficient nerovnomernosti deformácie vo vodorovných rezoch pozdĺž osi X má na vonkajšom obryse pri x = r hodnotu $\psi_{x} = 1$. So zmenšujúcou sa súradnicou x jeho veľkosť rastie a je $\psi_{x} > 1$. To platí pre častice materiálu v rezoch blízko osi X, ako je znázornené na [obr. 204](#obr-204).
+
+Na čelnej ploche ubíjaného valca a v rezoch blízko tejto plochy je koeficient nerovnomernosti deformácie $\psi_x$ ovplyvnený vonkajším trením na dotykovej ploche. Pri nízkom koeficiente trenia a nízkom mernom tlaku môže na celej dotykovej ploche existovať pásmo sklzu. Priebeh $\psi_x$ je taký, že jeho veľkosť na dotykovej ploche a v vodorovných rezoch pod touto plochou klesá z hodnoty $\psi_x = 1$ na vonkajšej kontúre na $\psi_x = 0$ v strede prierezu. Ak je vonkajšie trenie na dotykovej ploche dostatočne veľké, v strede tejto plochy existuje pásmo priľnavosti materiálu, v ktorom sa častice nepohybujú horizontálne. Veličina $\psi_x$ bude nulová v celom rozsahu tohto pásma, ktorého obrys určuje polomer $r_p$. Až od tohto polomeru sa $\psi_x$ zvyšuje na $\psi_x = 1$ na vonkajšom kontúre valca.
 
 #### Priebeh rýchlostí {#sec-8-3-3-2}
 
+Výsledná rýchlosť častice materiálu má smer dotyčnice k príslušnej trajektórii. Pri ubíjaní valca je trajektóriou hyperbolická krivka vo zvislých radiálnych rezoch. Výsledná rýchlosť sa preto vypočíta z rovnice
+
+$$
+v=\sqrt{v_{\mathrm{x}}^{2}+v_{\mathrm{z}}^{2}}
+$$
+
+Ak za $v_x$ a $v_z$ dosadíme výrazy [(8.21a)](#rov-8-21a) a [(8.19a)](#rov-8-19a), dostaneme rovnicu tohto tvaru:
+
+::: {#rov-8-24}
+$$
+v=\frac{v_{0}}{h}\cdot\sqrt{\left(\frac{x}{2}\right)^{2}\cdot\psi_{\mathrm{x}}^{2}+z^{2}\cdot\psi_{\mathrm{z}}^{2}}
+\tag{8.24}
+$$
+:::
+
+V tejto rovnici výraz $\frac{v_0}{h}$ predstavuje rýchlosť deformácie $c_z$. Ak je $\psi_x = 1$ a $\psi_z = 1$, rovnica [(8.24)](#rov-8-24) má rovnaký tvar ako rovnica [(8.9)](#rov-8-9) pre rovnomerné ubíjanie valca.
+
+Keďže rovnice pre zložky rýchlosti $v_x$ a $v_z$ obsahujú veličiny $\psi_x$ a $\psi_z$, ktoré môžeme vyhodnotiť len kvalitatívne, nemôžeme pre rôzne x a z vypočítať veľkosť zložiek $v_{x}$ a $v_{z}$, ale ich priebeh v rôznych vodorovných a zvislých rezoch môžeme hodnotiť len kvalitatívne.
+
+::: {#obr-205}
+![Obr. 205. Priebeh zvislých zložiek rýchlosti pri nerovnomernom ubíjaní valca](../obrazky/obr205.png)
+:::
+
+::: {#obr-206}
+![Obr. 206. Priebeh vodorovných zložiek rýchlosti pri nerovnomernom ubíjaní valca](../obrazky/obr206.png)
+:::
+
+Takéto rozdelenie rýchlosti pozdĺž osi Z v dvoch zvislých rezoch je znázornené na [obr. 205](#obr-205). Ľavý diagram ukazuje zložky rýchlosti $v_z$ v osovom reze, pravý diagram na vonkajšom obryse valca na polomere r. Na čelnej dotykovej ploche, kde $\psi_z = 1$, má zložka $v_z$ veľkosť $v_0$. V diagramoch sú čiarkovane zobrazené aj zvislé zložky rýchlosti $v_z$ pri rovnomernom ubíjaní (pozri tiež [obr. 199](#obr-199)). Na osi Z a v rezoch blízko tejto osi je rýchlosť $v_z$ pri nerovnomernom ubíjaní väčšia ako pri rovnomernom ubíjaní. Na vonkajšom povrchu a vo zvislých rezoch blízko tohto povrchu sú rýchlosti $v_z$ pri nerovnomernom ubíjaní menšie než pri rovnomernom ubíjaní.
+
+[Obrázok 206](#obr-206) ukazuje podobné diagramy, ale pre vodorovné zložky rýchlosti $v_{x}$ v reze vedenom osou X a na dotykovej ploche. V diagramoch sú čiarkovane vyznačené rýchlosti pri rovnomernom ubíjaní. Je zrejmé, že v reze vedenom osou X a v rezoch blízko tejto osi sú vodorovné zložky rýchlosti $v_{x}$ pri nerovnomernom ubíjaní väčšie ako pri rovnomernom ubíjaní. Na čelnej dotykovej ploche a v rezoch pod touto plochou sú zložky rýchlosti $v_x$ pri nerovnomernom ubíjaní menšie ako pri rovnomernom ubíjaní. Diagram ukazuje priebeh rýchlostí $v_x$ pre prípad, keď neexistuje pásmo priľnutia, a pre prípad, keď má pásmo priľnutia rozsah $r_p$.
+
 ### Rozbor stavu deformácie pri nerovnomernom pechovaní valca {#sec-8-3-4}
+
+Pri analýze deformačného stavu v celej štruktúre nerovnomerne ubíjaného valca možno vychádzať z týchto poznatkov:
+
+a) z poznatkov o vplyve vonkajšieho trenia na priebeh plastickej deformácie povrchovej vrstvy materiálu na dotykovú plochu;
+
+b) z poznania stavu napätosti v tejto vrstve a napätosti vo vnútri objemu valca;
+
+c) z poznania rozloženia a priebehu rýchlosti pohybu častíc materiálu v celom objeme valca.
+
+Ubíjanie valcovitého telesa medzi rovnobežnými plochami nástrojov je prípad nerovnomernej deformácie spôsobenej vonkajším trením na dotykovej ploche. Priebeh a rozloženie plastickej deformácie v tomto prípade závisia od dvoch faktorov:
+
+1. od pomeru priemeru valca d k jeho výške h;
+
+2. od veľkosti koeficientu vonkajšieho trenia $\mu$ na dotykovej ploche.
+
+Pri veľkom pomere $\frac{d}{h}$, resp. pri počiatočných rozmeroch $\frac{d_0}{h_0}$, prebieha deformácia v celom objeme valca pri ľubovoľnom koeficiente trenia $\mu$ približne ako v ideálnom prípade rovnomerného ubíjania. Podobne pri veľmi malom koeficiente trenia $\mu$ je deformácia v celom objeme telesa približne rovnomerná pri ľubovoľnom pomere $\frac{d}{h}$. Tieto experimentálne zistené javy dokazujú, že pomer $\frac{d}{h}$ a koeficient $\mu$ sú rozhodujúce pre vznik nerovnomernej deformácie v ubíjanom valci.
+
+Vonkajšie znaky nerovnomernej deformácie počas ubíjania, podľa ktorých možno odvodiť rozloženie a priebeh deformácie, sú hlavne súdkovitý tvar ubíjaného valčeka a prítomnosť pásma priľnutia na čelnej dotykovej ploche. Vnútri objemu ubíjaného valčeka sa nerovnomernosť deformácie prejavuje oblasťou, v ktorej je deformácia úplne alebo čiastočne potlačená.
+
+V dôsledku takejto nerovnomernosti deformácie vznikajú vo vnútri tvárneného objemu dodatočné vnútorné napätia, ktoré sa pripočítavajú k napätiam spôsobeným vonkajšou silou. Za určitých podmienok môže dôjsť k narušeniu súdržnosti materiálu. Na druhej strane možno konštatovať, že rôzne veľkosti a rôzne znamienka hlavných normálových napätí pôsobiacich v rôznych bodoch priečneho prierezu ubíjaného valca spôsobujú vznik nerovnomernej deformácie. Preto je potrebné skúmať nielen nerovnomerné deformácie, ale aj nerovnomernosti v stavoch napätosti vo vzájomných vzťahoch.
 
 #### Priebeh deformácie vo vrstve materiálu na dotykovej ploche {#sec-8-3-4-1}
 
+Uvažujme valec s takým veľkým pomerom $\frac{d_0}{h_0}$, že pri nerovnomernom ubití výšky $h_0$ o $\Delta h$ na konečnú výšku $h_1$ vznikne známy súdkovitý tvar valca ([obr. 207](#obr-207)). Pritom sa počiatočný priemer dotykovej plochy $d_0$ zväčší na $d'_1$. Najväčší priemer valca $d_1 > d'_1$ bude v strede výšky $h_1$. V určitom okamihu ubíjania má valec výšku h a priemer jeho čelnej plochy je d.
+
+::: {#obr-207}
+![Obr. 207. Priebeh deformácie v ubíjanom valci](../obrazky/obr207.png)
+:::
+
+V povrchovej vrstve na dotykovej ploche prebiehal radiálny tok materiálu, ale to nie je jediný dôvod, prečo sa počiatočný priemer $d_{0}$ zväčšil na $d'_{1}$. V dôsledku trenia bola časť materiálu, ktorá bola pred ubíjaním na hornom okraji plášťa, vytlačená na čelnú plochu. Tento priebeh deformácie závisí od okamžitého pomeru $\frac{d}{h}$ a koeficientu trenia $\mu$.
+
+Koeficient trenia primárne ovplyvňuje radiálny tok častíc materiálu na čelnej strane valca. Ako už bolo spomenuté a teoreticky vysvetlené, buď na okraji čelnej plochy, alebo v určitej vzdialenosti od jej okraja vzniká medzná hodnota šmykového napätia, ktorá potom smerom do stredu klesá na nulu. Preto plastická deformácia a tečenie materiálu v radiálnom smere neprebieha v tejto centrálnej časti čelnej plochy valca. Táto stredná časť povrchovej vrstvy na čelnej strane valca sa správa, akoby priliehala na pracovnú plochu nástroja. Ešte názornejšie je to pri valcovaní, keď sa častice povrchovej vrstvy materiálu pohybujú na určitej dĺžke záberového oblúka súčasne s rotujúcim valcom, akoby ich valec unášal. Túto časť dotykovej plochy sme nazvali pásmo priľnutia.
+
+Za určitých podmienok, pri ubíjaní, môže pásmo priľnutia zasahovať cez celú plochu valca. Za iných podmienok zaberá len určitú centrálnu časť tejto plochy s priemerom $d_p$ ([obr. 207](#obr-207)). Zvyšná okrajová časť dotykovej plochy materiálu tvorí pásmo sklzu. V tomto pásme materiál kĺže po pracovnej ploche nástroja. Aby bol tento sklz možný, musí byť povrchová vrstva materiálu v plastickom stave. Niekedy sa rozlišuje prechodová zóna medzi pásmom priľnutia a pásmom sklzu, pričom materiál je tiež v plastickom stave.
+
+Pri deformačnom procese povrchovej vrstvy ubíjaného valca je rozhodujúcim faktorom, aký veľký je priemer pásma priľnutia $d_p$ vzhľadom na priemer d čelnej plochy valca v danom okamihu ubíjania. Veľkosť pomeru $\frac{d_p}{d}$ závisí od pomeru okamžitého priemeru k výške valca $\frac{d}{h}$ a od vonkajšieho koeficientu trenia $\mu$.
+
+Pomer $\frac{d_p}{d}$ môže mať najväčšiu veľkosť = 1. V takom prípade pokrýva pásmo priľnutia celú čelnú plochu valca. Sklz nenastáva a priemer $d_0$ sa na $d'_1$ zväčší výlučne na úkor častíc materiálu, ktoré pôvodne tvorili horný okraj plášťa a pri ubíjaní prestúpili na čelnú plochu. Takýto priebeh deformácie na dotykovej ploche je možný pri nízkej hodnote pomeru $\frac{d}{h}$ a vysokej hodnote koeficientu trenia $\mu$. Opísaný priebeh deformácie nastáva aj pri menších deformáciách.
+
+Za určitých okolností môže byť pri ubíjaní pomer $\frac{d_p}{d} < 1$. V takom prípade sa častice materiálu pohybujú v radiálnom smere a zväčšenie pôvodného priemeru $d_{0}$ na $d'_{1}$ vzniká čiastočne na úkor tohto toku a čiastočne na úkor častíc, ktoré pôvodne tvorili vonkajší okraj plášťa.
+
+Počas ubíjania sa pomer $\frac{d}{h}$ zvyšuje, keď d rastie a h klesá. To tiež mení geometrické podmienky pre pomer $\frac{d_p}{d}$ a pásmo priľnutia. Ak bol pôvodne pri určitom pomere $\frac{d}{h}$ pomer $\frac{d_p}{d} = 1$, potom počas ubíjania sa pomer $\frac{d}{h}$ postupne približuje hodnote, kde sa pomer $\frac{d_p}{d}$ začína meniť na hodnotu menšiu ako jedna. Táto zmena pomeru $\frac{d_p}{d}$ je tiež urýchľovaná tým, že priemer d sa zvyšuje nielen v dôsledku radiálneho pohybu povrchových častíc, ale aj preto, že častice materiálu z okraja plášťa prechádzajú na predný povrch. Na okraji čelnej plochy sa vytvára pásmo sklzu. Medzná hodnota $\frac{d}{h}$, keď sa začína tvoriť pásmo sklzu, teda keď dôjde k radiálnemu sklzu materiálových častíc pozdĺž dotykovej plochy nástroja, závisí od veľkosti koeficientu trenia $\mu$. Pri nízkom koeficiente trenia dochádza k sklzu materiálu skôr.
+
+Pri veľmi vysokom pomere $\frac{d}{h}$ a nízkom koeficiente trenia sa pomer $\frac{d_p}{d}$ približuje k nule. Sklz nastáva prakticky po celej čelnej ploche.
+
+Treba tiež poznamenať, že zväčšenie priemeru d čelnej plochy ubíjaného valca, spôsobené radiálnymi deformáciami a prechodom materiálových častíc z okraja plášťa na predný povrch, nezávisí od stupňa deformácie, ale výlučne od pomeru $\frac{d}{h}$ a koeficientu trenia $\mu$.
+
+Experimentálne sa zistilo, že pri vysokých hodnotách koeficientov trenia (napr. $\mu = 0{,}3$ až 0,35) pásmo priľnutia pokrýva celú čelnú plochu ubíjaného valca pri pomere $\frac{d}{h} \leq 10$. Pri zvýšení tohto pomeru nad zadanú hodnotu sa pásmo priľnutia rýchlo zmenšuje a na jeho úkor sa rýchlo zväčšuje aj pásmo sklzu.
+
+Pri nízkom pomere $\frac{d}{h}$ a vysokom koeficiente trenia $\mu$ pásmo sklzu neexistuje; priemer pásma priľnutia sa rovná okamžitému priemeru valca.
+
 #### Priebeh deformácie v tvárnenom objeme {#sec-8-3-4-2}
+
+Rozloženie deformácie na čelnej dotykovej ploche ubíjaného valca a činitele, ktoré pôsobia na deformáciu povrchovej vrstvy, majú rozhodujúci vplyv na priebeh deformácie v celom objeme valca. Sú to pomer $\frac{d}{h}$ a koeficient trenia $\mu$.
+
+Priľnutie častíc materiálu v povrchovej vrstve k pracovnej ploche nástroja spôsobuje, že pod pásmom priľnutia je do určitej hĺbky objemu telesa utlmená plastická deformácia, ako je čiarkovane znázornené na [obr. 208](#obr-208) na ubíjanom valci. Nad základňou, ktorou je kruh s priemerom $d_p$ (pásmo priľnutia), sa nachádza časť objemu siahajúca do určitej hĺbky, v ktorej sa pri plastickej deformácii pohyb častíc materiálu akoby brzdí. Je to dôsledok brzdenia radiálneho pohybu častíc na čelnej ploche valca v pásme priľnutia. Tento objem telesa sa nazýva oblasť utlmenej deformácie.
+
+::: {#obr-208}
+![Obr. 208. Oblasť utlmenej deformácie pri ubíjaní](../obrazky/obr208.png)
+:::
+
+Názorným príkladom je deformácia pri valcovaní zobrazená na [obr. 209](#obr-209). Okolo uhla $\gamma$ neutrálneho rezu je časť $\overline{MN}$ záberového oblúka $\overline{AB}$, na ktorej je povrchová vrstva materiálu priľnutá k valcu. Tento oblúk teda predstavuje pásmo priľnutia. Pod ním je časť objemu materiálu, ktorý práve prechádza pásmom deformácie a je oblasťou utlmenej deformácie. Je to objem nad čiarkovane nakreslenou plochou v pôdoryse ([obr. 209](#obr-209)).
+
+Oblasť utlmenej deformácie je teda objem nad plochou pásma priľnutia, ktorá tvorí jeho základňu. V literatúre sa pri ubíjaní valca tieto objemy označujú ako „kužele deformácie“. V skutočnosti to nie sú časti objemu kužeľového tvaru ani útvary, ktoré by v bodoch M a N ([obr. 209](#obr-209)) zvierali s čelnou plochou uhol 45°. Experimentálne sa zistilo, že tento uhol môže byť oveľa menší. V uvedenom príklade bol stredný uhol bočného obrysu tejto časti objemu pri koeficiente trenia $\mu \leq 0{,}3$ len približne 12°. Nesprávne je aj často uvádzané tvrdenie, že základňa tejto oblasti utlmenej deformácie („kužeľa deformácie“) sa vždy zhoduje s celou čelnou plochou valca. To platí len vtedy, keď je pomer $\frac{d_p}{d} = 1$. Pri pomere $\frac{d_p}{d} < 1$ je základňou oblasti utlmenej deformácie plocha pásma priľnutia.
+
+Hĺbka oblasti utlmenej deformácie závisí od pomeru $\frac{d}{h}$ a koeficientu trenia $\mu$. Príslušné funkčné vzťahy tejto závislosti nie sú známe, ale vplyv oboch činiteľov je možné posúdiť kvalitatívne.
+
+::: {#obr-209}
+![Obr. 209. Oblasť utlmenej deformácie pri valcovaní](../obrazky/obr209.png)
+:::
+
+Pri $\mu = 0$ nevzniká pri ubíjaní oblasť utlmenej deformácie pri žiadnom pomere $\frac{d}{h}$. So zvyšujúcim sa koeficientom $\mu$ sa pri určitom pomere $\frac{d}{h}$ zväčšuje pásmo priľnutia, t. j. základňa oblasti utlmenej deformácie, ktorej hĺbka sa v dôsledku toho tiež zväčšuje. Zväčšuje sa objem materiálu, v ktorom je deformácia v priečnom smere brzdená.
+
+Na druhej strane sa pri danej hodnote $\mu$ a zväčšujúcom sa pomere $\frac{d}{h}$ pásmo priľnutia zmenšuje, čím sa zmenšuje aj oblasť utlmenej deformácie, teda čiastkový objem materiálu s brzdenou priečnou deformáciou. Tento záver však platí len vtedy, ak pri vyššej hodnote pomeru $\frac{d}{h}$ už pri ubíjaní vzniká pásmo sklzu. Pri takých nízkych hodnotách pomeru $\frac{d}{h}$, pri ktorých pásmo priľnutia pokrýva pri ubíjaní celú čelnú plochu, zostáva hĺbka oblasti utlmenej deformácie konštantná.
 
 #### Hodnotenie pechovacích skúšok {#sec-8-3-4-3}
 
+V technickej praxi sú testy ubíjania valcov veľmi bežné ako technologické testy na hodnotenie technologických vlastností kovov za rôznych podmienok tvárnenia. Z predchádzajúcej analýzy vplyvov pôsobiacich na proces deformácie ubíjaného valca vyplýva, že platnosť týchto výsledkov testov je veľmi obmedzená. Môžu byť použité ako porovnávacie testy, ak sú splnené určité podmienky, ale dosiahnutý stupeň ubitia až po objavenie sa prvej trhliny na povrchu vzorky nemôže byť mierou technologickej tvárniteľnosti.
+
+Veľkosť pomerného ubíjania až do vzniku prvej trhliny závisí nielen od teploty a rýchlosti ubíjania, ale rozhodujúco aj od stupňa nerovnomernosti deformácie pri ubíjaní. Keďže nerovnomernosť deformácie závisí od veľkosti vonkajšieho koeficientu trenia na dotykovej ploche a pomeru priemeru valca k výške, môžeme z jednotlivých testov získať úplne odlišné výsledky, ak tieto faktory nie sú rovnaké pre všetky testované vzorky. Pomer priemeru valca k jeho výške sa pritom mení s veľkosťou absolútneho ubitia.
+
+Vplyv vonkajšieho trenia na dotykovej ploche, vyjadrený koeficientom $\mu$, je veľmi premenlivý. Vieme, že závisí od mnohých činiteľov, predovšetkým od akosti povrchu nástrojov a ubíjaného materiálu, od akosti mazania pri ubíjaní za studena, od rozsahu zokujenia a akosti okují pri ubíjaní za tepla. Dodržať pri rôznych skúškach rovnaké podmienky vonkajšieho trenia je prakticky nemožné. Veľkosť koeficientu trenia má pritom rozhodujúci vplyv na priebeh deformácie ubíjaného valca.
+
+Z uvedeného je zrejmé, že metóda testovania technologických vlastností ubíjacími skúškami nie je dostatočne spoľahlivá, ak sa nezohľadnia všetky uvedené vplyvy.
+
 ### Zmena tvaru hranola pri nerovnomernom pechovaní {#sec-8-3-5}
+
+V prípadoch nerovnomerného ubíjania hranola je potrebné problém určenia rýchlostí častíc tvárneného materiálu riešiť ako problém priestorového stavu deformácie. Vertikálna os hranola a osi jeho obdĺžnikového základu sú osi symetrie príslušných zvislých a vodorovných rezov. Tvoria teda pravouhlý systém hlavných súradnicových osí, ktorého počiatok je umiestnený v geometrickom strede telesa. Rýchlosť pohybu ktorejkoľvek častice materiálu stačí sledovať len v jednej časti hranola, ohraničenej súradnicovými rovinami. Deformácie v smeroch jednotlivých súradnicových osí a ich rýchlosti budú funkciami všetkých troch súradníc x, y, z.
+
+Stav deformácie v ľubovoľnom bode hranola závisí od stavu napätosti. Keďže zvolený systém súradnicových osí tvorí hlavné osi, stav napätosti bude určený tromi zložkami hlavných normálových napätí $\sigma_1$, $\sigma_2$, $\sigma_3$. Napätie $\sigma_1$ pôsobí pozdĺž vertikálnej osi Z, napätie $\sigma_2$ v smere dĺžky a napätie $\sigma_3$ v smere šírky priečneho prierezu hranola.
 
 #### Stav napätosti na povrchu hranola {#sec-8-3-5-1}
 
+Stav deformácie v ľubovoľnom bode telesa možno posúdiť na základe kvalitatívneho vyhodnotenia stavu napätosti. Vo vnútri objemu prevláda priestorové napätie vo všetkých bodoch. Avšak na povrchu bočných stien s voľnou deformáciou môže existovať iba rovinné napätie; v smere kolmom na povrch nemôžu byť žiadne normálne napätia. Keďže bočné plochy hranola sú kolmé na súradnicové osi X a Y, ktoré sú hlavnými osami 2 a 3, môžu v bodoch povrchu existovať len stavy napätosti buď s napätiami $\sigma_{1}$ a $\sigma_{2}$, alebo s napätiami $\sigma_{1}$ a $\sigma_{3}$. Schéma takéhoto stavu napätosti je zobrazená na [obr. 210](#obr-210). V bodoch na bočných stenách b, h je napätie $\sigma_{1} < 0$, $\sigma_{3} > 0$, $\sigma_{2} = 0$, v bodoch na stenách a, h je napätie $\sigma_{1} < 0$, $\sigma_{2} > 0$, $\sigma_{3} = 0$.
+
+::: {#obr-210}
+![Obr. 210. Napätie na stenách hranola pri ubíjaní](../obrazky/obr210.png)
+:::
+
+V bodoch na zvislej hrane pôsobí len napätie $\sigma_{1}$, teda jednoosový stav napätosti, pretože na oboch stenách elementárnej kocky sú napätia $\sigma_{2} = 0$, $\sigma_{3} = 0$. Jednoosovej napätosti zodpovedá homogénny stav deformácie, ako je to napríklad v prvej fáze trvalých deformácií pri ťahovej skúške. Preto sa častice tvoriace zvislú hranu hranola môžu pri ubíjaní deformovať len rovnomerne na rozdiel od častíc na stenách hranola, kde je deformácia nerovnomerná. Nerovnomerná deformácia nastáva aj vo všetkých bodoch vo vnútri telesa.
+
+Tento priebeh deformácie a rýchlostí ovplyvňuje celkový tvar hranola po ubíjaní.
+
+Pri ubíjaní hranola nastáva súdkovité vydutie bočných stien vo zvislom smere a zakrivenie hrán vo vodorovných rezoch. Oba javy sú príznakmi nerovnomernej deformácie. Tvar ubíjaného hranola je znázornený na [obr. 211](#obr-211). Častice materiálu na zvislých hranách, kde je deformácia rovnomerná, tvoria akýsi roh, zatiaľ čo častice na bočných stenách, pre ktoré platí zákon najmenšieho odporu, tvoria zakrivený obrys, ktorý sa pri dostatočne veľkom stupni ubitia približuje k elipse a pri veľkej deformácii prechádza do kruhu. Takýto priebeh deformácie predpokladá izotropné trenie na dotykovej ploche nástroja.
+
 #### Priebeh rýchlostí pri nerovnomernom pechovaní {#sec-8-3-5-2}
+
+Analogicky so spôsobom vyjadrenia zložiek rýchlosti pri ubíjaní valca môžeme aj pri nerovnomernom ubíjaní hranola písať príslušné matematické vzťahy v tomto tvare:
+
+::: {#rov-8-25}
+$$
+\left. \begin{array}{l}{v_{\mathrm{x}}=\displaystyle\frac{v_{0}}{h}\cdot\frac{x}{2}\cdot\psi_{\mathrm{x}}}\\ {v_{\mathrm{y}}=\displaystyle\frac{v_{0}}{h}\cdot\frac{y}{2}\cdot\psi_{\mathrm{y}}}\\ {v_{z}=\displaystyle\frac{v_{0}}{h}\cdot z\cdot\psi_{z}}\end{array}\right\}
+\tag{8.25}
+$$
+:::
+
+::: {#obr-211}
+![Obr. 211. Zmena tvaru hranola pri nerovnomernom ubíjaní](../obrazky/obr211.png)
+:::
+
+Táto analógia vyplýva z umiestnenia systému súradnicových osí do geometrického stredu, teda do ťažiska hranola. Súradnicové roviny $\overline{XZ}$ a $\overline{YZ}$ sú analogické vertikálnym radiálnym rezom valca, ktoré sú navzájom kolmé.
+
+::: {#obr-212}
+![Obr. 212. Priebeh rýchlostí vo zvislom smere (smer ubíjania)](../obrazky/obr212.png)
+:::
+
+Význam jednotlivých výrazov v rovniciach [(8.25)](#rov-8-25) je rovnaký ako pri ubíjaní valca. Pritom $\psi_x$, $\psi_y$ a $\psi_z$ sú koeficienty nerovnomernosti deformácie v jednotlivých súradnicových smeroch. Dajú sa vyjadriť nasledujúcimi vzťahmi:
+
+$$
+\psi_{\mathrm{x}}=\frac{\frac{\mathrm{d}x}{x}}{\frac{1}{2}\cdot\frac{-\mathrm{d}h}{h}}
+$$
+
+$$
+\psi_y=\frac{\frac{\mathrm{d}y}{y}}{\frac{1}{2}\cdot\frac{-\mathrm{d}h}{h}}
+$$
+
+$$
+\psi_z=\frac{\frac{\mathrm{d}z}{z}}{\frac{\mathrm{d}h}{h}}
+$$
+
+Koeficienty $\psi_{x}$, $\psi_{y}$, $\psi_{z}$ môžu byť > 1 alebo < 1. Koeficienty rovné jednému zodpovedajú rovnomernému ubíjaniu. Takáto deformácia zodpovedá lineárnemu rozdeleniu rýchlostí $v_{x}$, $v_{y}$, $v_{z}$ s nulovými hodnotami pri x, y a z = 0.
+
+Koeficient deformačnej nejednotnosti vo vertikálnom smere $\psi_{z}$ musí byť rovný jednému vo všetkých bodoch čelnej dotykovej plochy, kde $z = h$ a zodpovedajúce rýchlosti $v_{z}$ sú $v_{0}$.
+
+::: {#obr-213}
+![Obr. 213. Priebeh rýchlostí vo vodorovných smeroch](../obrazky/obr213.png)
+:::
+
+Priebeh rýchlosti v tomto smere je znázornený na [obr. 212](#obr-212). Na diagramoch zložiek rýchlosti $v_z$ je čiarkovane znázornený priebeh pri rovnomernom ubíjaní. V strede bočných stien hranola sú zložky rýchlosti $v_z$ pri nerovnomernom ubíjaní menšie ako pri rovnomernom ubíjaní, podobne ako na obryse plášťa valca. Na osi ubíjania sú, opäť analogicky s nerovnomerným ubíjaním valca, tieto zložky rýchlosti $v_z$ pri nerovnomernom ubíjaní väčšie ako pri rovnomernom ubíjaní. Na zvislej hrane hranola, kde je deformácia homogénna, je rozdelenie rýchlosti $v_z$ lineárne.
+
+Tento priebeh zvislých rýchlostí je spôsobený zmenami veľkosti koeficientu $\psi_{z}$. Na čelnej ploche je $\psi_{z} = 1$ a na osi ubíjania sa jeho veľkosť s klesajúcou súradnicou z zväčšuje podľa určitej krivky. V strede bočných stien sa $\psi_{z}$ s klesajúcou súradnicou z naopak zmenšuje. Pozdĺž zvislej hrany zostáva $\psi_{z}$ konštantný a rovná sa jednej.
+
+Podobne možno pre vodorovné rezy použiť analógiu s priebehom rýchlostí pri nerovnomernom ubíjaní valca. Na povrchu plášťa je vo vodorovnom reze $\overline{XY}$ koeficient nerovnomernosti deformácie $\psi_x = 1$ a $\psi_y = 1$ a zodpovedajúce zložky rýchlosti sú $v_x = \frac{v_0}{h} \cdot \frac{x}{2}$ a $v_y = \frac{v_0}{h} \cdot \frac{y}{2}$. So zmenšujúcimi sa súradnicami x a y sa rýchlosti $v_x$ a $v_y$ menia podľa určitej krivky až na nulu ([obr. 213](#obr-213)). Pri rovnomernom ubíjaní klesajú rýchlosti $v_x$ a $v_y$ lineárne, ako ukazujú rovnice [(8.25)](#rov-8-25) pre $\psi_x = \psi_y = 1$. Tento priebeh je na [obr. 213](#obr-213) zobrazený čiarkovane. Z diagramu je zrejmé, že v tomto reze sú pri nerovnomernom ubíjaní zložky vodorovných rýchlostí $v_x$ a $v_y$ väčšie ako pri rovnomernom ubíjaní.
+
+Na čelnej ploche hranola závisí priebeh vodorovných zložiek rýchlosti od toho, či existuje pásmo priľnutia a aký je jeho rozsah.
+
+Keď sú koeficient vonkajšieho trenia $\mu$ a merný tlak na čelnú plochu veľmi malé, pásmo priľnutia neexistuje. Rýchlosti $v_x$ a $v_y$ majú rozdelenie znázornené na [obr. 213](#obr-213) krivkou vychádzajúcou z osi Z. Ak existuje pásmo priľnutia, vychádza táto krivka z koncových bodov pásma priľnutia so súradnicami $x_p$ a $y_p$. Na obryse plášťa je na čelnej ploche hranola $v_x = \frac{v_0}{h} \cdot \frac{x}{2}$ a $v_y = \frac{v_0}{h} \cdot \frac{y}{2}$. Na porovnanie je čiarkovane zobrazený priebeh rýchlostí $v_x$ a $v_y$ pri rovnomernom ubíjaní. Z obrázka je zrejmé, že na čelnej ploche sú pri nerovnomernom ubíjaní rýchlosti $v_x$ a $v_y$ menšie ako pri rovnomernom ubíjaní.
 
 #### Zmena tvaru hranola {#sec-8-3-5-3}
 
+Opísané rozloženie zložiek rýchlosti častíc materiálu súvisí so zmenou tvaru hranola pri ubíjaní. Pri rovnomernom ubíjaní by rýchlosti častíc v smere výšky hranola a v smere dĺžky a šírky priečnych rezov mali byť lineárne závislé od veľkosti súradníc x, y, z. Pri nerovnomernej deformácii sú tieto rýchlosti buď väčšie, alebo menšie ako pri rovnomernej deformácii. To musí nevyhnutne viesť k zakriveniu bočných obrysov.
+
+Častice materiálu na zvislých hranách hranola podliehajú rovnomernému ubíjaniu. Preto pre ne platí schéma radiálneho toku, ktorá je charakteristickým znakom rovnomerného ubíjania. Z týchto dôvodov sa priemety ich trajektórií v priečnych rezoch zhodujú s uhlopriečkami obdĺžnikového prierezu. Na týchto priemetoch trajektórií budú po každom stupni ubitia ležať vrcholy deformovaného obdĺžnikového prierezu. Vrcholový bod obdĺžnika teda stále leží na predĺženej uhlopriečke.
+
+::: {#obr-214}
+![Obr. 214. Deformácia pravouhlej siete v priečnom reze ubíjaného hranola](../obrazky/obr214.png)
+:::
+
+Nerovnomernosť deformácie vo zvislých rezoch sa prejavuje charakteristickým vydutím bočných stien, ktoré je podobné súdkovitému tvaru valca po ubití. V závislosti od koeficientu trenia na dotykovej ploche a pomeru výšky hranola k rozmerom základne môžu pritom na hornú a dolnú dotykovú plochu prestúpiť aj častice materiálu z okrajov bočných stien.
+
+V priečnom priereze sa pôvodné rovné strany obdĺžnika zakrivujú. Deformácia prebieha rovnakým spôsobom aj vnútri priečneho prierezu, ako možno názorne dokázať na zdeformovanej obdĺžnikovej sieti znázornenej na [obr. 214](#obr-214). Tento tvar priečneho prierezu hranola bol získaný mnohými experimentmi s rôznymi kovmi a zliatinami pri rôznych koeficientoch vonkajšieho trenia a rôznych pomerných rozmeroch hranolov. Ide teda o zákonný jav súvisiaci so zákonom najmenšieho odporu. Toto potvrdzujú experimentálne výsledky, pri ktorých sa vždy zistilo väčšie vydutie dlhšej strany obdĺžnika než jeho kratšej strany. Takže počas intenzívneho ubíjania sa prierez hranola nakoniec približuje kruhovému prierezu, okrem výčnelkov pôvodných vrcholov obdĺžnika v smeroch predĺžených diagonál.
+
+::: {#obr-215}
+![Obr. 215. Postupná zmena tvaru hranola pri ubíjaní](../obrazky/obr215.png)
+:::
+
+[Obrázok 215](#obr-215) ukazuje postupnú zmenu tvaru hranola s počiatočnými rozmermi $a_{0}$, $b_{0}$, $h_{0}$ pri rôznych stupňoch ubitia. Z obrázka je zrejmé, že pri ubíjaní medzi dvoma rovnobežnými rovinnými plochami prebieha deformácia v dôsledku účinku trenia na dotykovej ploche tak, že priečny prierez hranola postupne nadobúda tvar s najmenším obvodom. Je to v súlade s uvedeným zákonom najmenšieho obvodu prierezu, ktorý je iným vyjadrením zákona najmenšieho odporu. Platí však len pri voľnom ubíjaní a vonkajšom trení na dotykovej ploche.
+
+Veľkosť deformačného odporu súvisí so stavom napätosti. Vo zvislom smere pôsobí napätie $-\sigma_{1}$, vo vodorovnej rovine pôsobí $+\sigma_{2}$ v smere dlhšej strany obdĺžnika a $+\sigma_{3}$ v smere kratšej strany. Medzi veľkosťami týchto napätí platí vzťah
+
+$$
+|\sigma_{1}|>|\sigma_{2}|>|\sigma_{3}|
+$$
+
+Priebeh deformácie v priečnom reze závisí od veľkosti rozdielu napätí ($\sigma_{2} - \sigma_{3}$).
+
+Pri ubíjaní hranola so štvorcovou základňou sú obe napätia vzhľadom na symetriu prierezu rovnako veľké: $\sigma_2 = \sigma_3$. Rozdiel medzi týmito dvoma napätiami je nulový:
+
+$$
+\sigma_{2}-\sigma_{3}=0
+$$
+
+Toto je jeden krajný prípad rozdielu vo veľkosti medzi dvoma hlavnými napätiami.
+
+Druhým krajným prípadom rozdielu ($\sigma_{2} - \sigma_{3}$) je obdĺžnikový prierez hranola s dĺžkou a a veľmi malou šírkou b. Ako je známe z teórie napätosti, stredné hlavné napätie je v takomto obdĺžnikovom priereze
+
+$$
+\sigma_{2}=\frac{\sigma_{1}+\sigma_{3}}{2}
+$$
+
+Zároveň pre takéto prípady platí nasledujúca podmienka plasticity:
+
+$$
+\sigma_{1}-\sigma_{3}=\frac{2}{\sqrt{3}}\cdot\sigma_{\mathrm{K}}\quad\text{(podľa energetickej hypotézy plasticity)}
+$$
+
+alebo
+
+$$
+\sigma_{1}-\sigma_{3}=\sigma_{\mathrm{K}}\quad\text{(podľa hypotézy stálosti maximálneho šmykového napätia)}
+$$
+
+Energetická hypotéza dáva rozdielu väčšiu hodnotu:
+
+$$
+\sigma_{1}-\sigma_{3}=1{,}155\cdot\sigma_{\mathrm{K}}
+$$
+
+Porovnaním týchto rovníc sa získa druhá krajná hodnota rozdielu
+
+$$
+\sigma_{2}-\sigma_{3}=0{,}578 \cdot \sigma_{\mathrm{K}}
+$$
+
+Na základe týchto hodnôt môžeme zapísať nasledujúci výraz pre rozdiel napätí v priečnom reze hranola:
+
+$$
+0{,}578\cdot\sigma_{\mathrm{K}}\geqq\sigma_{2}-\sigma_{3}\geqq 0
+$$
+
+Čím bližší je pomer dĺžky a šírky priečneho obdĺžnikového prierezu k jednej, tým viac sa rozdiel napätí ($\sigma_2 - \sigma_3$) blíži k nule. Čím väčší je pomer dĺžky k šírke než jedna, tým viac sa rozdiel ($\sigma_2 - \sigma_3$) blíži k hodnote $0{,}578 \cdot \sigma_K$.
+
+Rozdiel napätí ($\sigma_{2} - \sigma_{3}$) súvisí s geometrickým tvarom hranola a veľkosťou koeficientu trenia $\mu$. Keďže od neho závisí veľkosť deformačného odporu, je zrejmé, že keď sa v dôsledku deformácie dĺžky pozdĺžnych a priečnych strán obdĺžnika navzájom približujú, blíži sa rozdiel ($\sigma_{2} - \sigma_{3}$) k nule. To znamená, že deformačný odpor v pozdĺžnom smere klesá a vyrovnáva sa odporu v priečnom smere. Tým sa objasňuje vzájomná závislosť zákona najmenšieho obvodu a zákona najmenšieho odporu.
+
 #### Normálna schéma toku materiálu pri voľnom pechovaní {#sec-8-3-5-4}
+
+Podľa zákona najmenšieho odporu, ktorý platí pre voľné ubíjanie, keď vonkajšie trenie pôsobí na dotykovú plochu, priemety trajektórií častíc materiálu v priečnom priereze hranola musia tvoriť lúče kolmé na vonkajšiu kontúru. Tieto lúče sú najkratšou cestou zodpovedajúcou najnižšiemu odporu voči pohybu častíc. Na začiatku ubíjania, keď má priečny prierez hranola ešte obdĺžnikový tvar, budú priemety trajektórií rozložené v priečnom priereze, ako je znázornené na [obr. 216](#obr-216). Takáto schéma sa nazýva normálna schéma toku materiálu pri voľnom ubíjaní hranola.
+
+Osi vrcholových uhlov rozdeľujú plochu obdĺžnika na trojuholníky $\overline{ADE}$ a $\overline{BCF}$ a na lichobežníky. Objem materiálu zodpovedajúci trojuholníkovým častiam prierezu sa pri ubíjaní premiestňuje v smere dlhšej strany. Objemy zodpovedajúce lichobežníkom $\overline{CDEF}$ a $\overline{ABFE}$ sa premiestňujú v smere kratšej strany.
+
+Častice materiálu sa takto pohybujú len vtedy, keď sa na dotykovej ploche veľmi výrazne prejavuje vplyv vonkajšieho trenia. Preto možno normálnu schému toku materiálu považovať za jeden z hraničných prípadov.
+
+::: {#obr-216}
+![Obr. 216. Normálna schéma toku materiálu pri voľnom ubíjaní hranola](../obrazky/obr216.png)
+:::
+
+Druhým hraničným prípadom je radiálna schéma toku, ktorá je možná len vtedy, ak $\mu = 0$. Z týchto zistení vyplýva, že v skutočnosti sa zvyčajne vyskytujú schémy toku materiálu medzi radiálnou a normálnou schémou.
+
+Uhol $\alpha$ normálnej schémy toku materiálu sa na začiatku ubíjania rovná $\frac{\pi}{4} = 45^{\circ}$. To je jedna krajná hodnota tohto uhla. Druhú krajnú hodnotu určíme z radiálnej schémy. V radiálnej schéme vychádzajú všetky lúče zo stredu prierezu hranola O. Veľkosť zodpovedajúceho uhla $\alpha'$ je určená vzťahom
+
+$$
+\alpha^{\prime}=\operatorname{arctg}\frac{b}{a}
+$$
+
+V skutočných schémach toku častíc materiálu v priečnom reze obdĺžnikového hranola určuje uhol $\alpha$, ktorá časť objemu sa premiestni v pozdĺžnom smere a ktorá v priečnom smere. Pre tento uhol platí tento vzťah:
+
+$$
+\frac{\pi}{4}\geqq\alpha\geqq\operatorname{arctg}\frac{b}{a}
+$$
+
+Na záver treba poznamenať, že v skutočných prípadoch nerovnomerného voľného ubíjania hranola sú trajektórie častíc materiálu zvyčajne priestorové krivky, nie rovinné. Dráha pohybu ktorejkoľvek častice objemu je funkciou všetkých troch súradníc x, y, z. Priemety týchto trajektórií do priečnej roviny hranola teda nie sú priamky, ale zvyčajne krivky. Pohyb častíc materiálu bude preto aj v tejto rovine zložitejší. Predpoklad normálnej schémy toku materiálu alebo schémy s uhlom $\alpha < \frac{\pi}{4}$, ale s priamočiarym pohybom častíc, však zložitosť problému zjednodušuje. Takto získané výsledky o priebehu deformácií v priečnom smere sa celkom dobre zhodujú s výsledkami experimentov.
 
 ## Výpočet zmeny tvaru telesa pri nerovnomernom pechovaní {#sec-8-4}
 
+Zákonitosti zmeny tvaru telesa pri nerovnomernom ubíjaní možno za určitých zjednodušujúcich predpokladov vyjadriť aj matematicky. Výpočet uvedieme pre prípad eliptického valca a obdĺžnikového hranola za zjednodušujúceho predpokladu, že nezohľadňujeme vydutie bočných obrysov vo zvislom reze.
+
 ### Pechovanie valca eliptického prierezu {#sec-8-4-1}
+
+Valec má výšku h, ktorá sa pri ubíjaní zmenšuje o dh. Hlavná os základne sa označuje 2a, vedľajšia os 2b ([obr. 217](#obr-217)). Súradnicová os X sa zhoduje s hlavnou osou elipsy, os Y s vedľajšou osou elipsy a os Z so zvislou osou valca.
+
+Preskúmajme zväčšenie obrysu priečneho prierezu pri elementárnej zmene výšky dh. Na tento účel vytkneme vo valci malý objem patriaci eliptickému sektoru OFN s malým vrcholovým uhlom $\alpha$. Ak je uhol $\alpha$ pomerne malý, môžeme eliptický oblúk $\overline{FN}$ nahradiť kruhovým oblúkom, pri ktorom sú lúče z bodu O, ohraničujúce eliptický sektor, kolmé na oblúk $\overline{FN}$. Dĺžku lúčov $\overline{OF} = \overline{ON}$ označíme ako polomer r. Pre malý uhol $\alpha$ platí s určitým priblížením aj $\overline{GN} = \overline{EF} = l$.
+
+Problém možno riešiť na objeme sektora v jednom kvadrante elipsy SCB. Ak sa výška valca pri ubíjaní zmenší o dh, zväčší sa polomer r o dr a príslušný prierez sa rozšíri po $\overline{F'H'}$. Počiatočný objem uvažovaného prvku ubíjaného valca má túto veľkosť:
+
+::: {#obr-217}
+![Obr. 217. Deformácia eliptického valca](../obrazky/obr217.png)
+:::
+
+$$
+\Delta V=\left[\frac{r^{2}\cdot\alpha}{2}-\frac{(r-l)^{2}}{2}\cdot\alpha\right]\cdot h=\frac{l\cdot\alpha}{2}(2r-l)\cdot h
+$$
+
+Pri nerovnomernom ubíjaní sa plášť valca v tvare sudu v skutočnosti vydúva. Veličiny r a l majú potom po výške valca rôznu veľkosť. Ak však vypočítame elementárny objem $\Delta V$ podľa uvedenej rovnice, počítame v skutočnosti so strednými hodnotami r a l po výške h.
+
+Pri veľmi malom ubití valca o dh sa plocha prierezu prvku valca zväčší o plochu $\overline{NFF'H'}$. Keďže uhol $\alpha$ je malý, môžeme veľkosť tejto plochy vypočítať približne ako plochu obdĺžnika $r \cdot \alpha \cdot \mathrm{d}l$, kde $\mathrm{d}l = \overline{NH'} = \overline{FF'}$.
+
+Zo zákona stálosti objemu ubíjaného prvku vyplýva nasledujúci vzťah:
+
+$$
+\frac{l \cdot \alpha}{2}(2r-l) \cdot h=\left(\frac{2r-l}{2} \cdot l \cdot \alpha+r \cdot \alpha \cdot d l\right) \cdot (h-d h)
+$$
+
+Rozvedením a úpravou tohto vzťahu získame tento výraz:
+
+$$
+\left(1-\frac{l}{2r}\right)\cdot l\cdot \mathrm{d}h-h\cdot \mathrm{d}l+\mathrm{d}l\cdot \mathrm{d}h=0
+$$
+
+Ak zanedbáme súčin $\mathrm{d}l \cdot \mathrm{d}h$ ako nekonečne malú veličinu vyššieho rádu, má odvodený výraz po úprave tento tvar:
+
+$$
+\frac{\mathrm{d}l}{l}=\left(1-\frac{l}{2r}\right)\cdot\frac{\mathrm{d}h}{h}
+$$
+
+Z tejto rovnice možno odvodiť rovnicu pre body C a D elipsy. V týchto bodoch platí l = b a r = $\frac{a^2}{b}$, kde dl = db. Príslušná rovnica má nasledujúci tvar:
+
+::: {#rov-8-29}
+$$
+\frac{db}{b}=\left[1-\frac{1}{2}\left(\frac{b}{a}\right)^{2}\right]\cdot\frac{dh}{h}
+\tag{8.29}
+$$
+:::
+
+Objem eliptického valca s počiatočnými rozmermi h, 2a, 2b sa vypočíta podľa vzorca:
+
+$$
+V=\pi\cdot a\cdot b\cdot h
+$$
+
+Tento objem sa rovná konštante a z vyššie uvedeného výrazu vyplýva tiež:
+
+$$
+\mathrm{d}V=0=b\cdot h\cdot\mathrm{d}a+a\cdot h\cdot\mathrm{d}b+a\cdot b\cdot\mathrm{d}h
+$$
+
+Po úprave
+
+::: {#rov-8-30}
+$$
+\frac{\mathrm{d}a}{a}+\frac{\mathrm{d}b}{b}+\frac{\mathrm{d}h}{h}=0
+\tag{8.30}
+$$
+:::
+
+Ak za $\frac{\mathrm{d}b}{b}$ dosadíme výraz [(8.29)](#rov-8-29) a ťahovej deformácii priradíme znamienko plus a tlakovej deformácii znamienko mínus, dostaneme po úprave túto rovnicu:
+
+::: {#rov-8-31}
+$$
+\frac{\mathrm{d}a}{a}=\frac{1}{2}\left(\frac{b}{a}\right)^{2}\cdot\frac{\mathrm{d}h}{h}
+\tag{8.31}
+$$
+:::
+
+Z rovníc [(8.29)](#rov-8-29) a [(8.31)](#rov-8-31) vyplýva tento vzťah:
+
+$$
+\frac{\mathrm{d}b}{\mathrm{d}a}=2\cdot\frac{a}{b}-\frac{b}{a}
+$$
+
+ktorý sa dá previesť na tvar
+
+$$
+2a^{2}\cdot\mathrm{d}a=b^{2}\cdot\mathrm{d}a+b\cdot a\cdot\mathrm{d}b
+$$
+
+Vynásobením tohto výrazu veličinou 2a dostaneme rovnicu
+
+$$
+4a^{3}\cdot\mathrm{d}a=2a b^{2}\cdot\mathrm{d}a+2a^{2}b\cdot\mathrm{d}b
+$$
+
+čo je derivácia tohto vzťahu:
+
+::: {#rov-8-32}
+$$
+\mathrm{d}(a^{4})=\mathrm{d}(a^{2}b^{2})
+\tag{8.32}
+$$
+:::
+
+Integráciou rovnice [(8.30)](#rov-8-30) v medziach $a_{0}$, $a_{1}$; $b_{0}$, $b_{1}$; $h_{0}$, $h_{1}$ vychádza:
+
+::: {#rov-8-33}
+$$
+\left.{\begin{array}{c}{\ln{\frac{a_{1}}{a_{0}}}+\ln{\frac{b_{1}}{b_{0}}}+\ln{\frac{h_{1}}{h_{0}}}=0}\\ {\quad}\\ {{\frac{a_{1}}{a_{0}}}\cdot{\frac{b_{1}}{b_{0}}}\cdot{\frac{h_{1}}{h_{0}}}=1}\end{array}}\right\}
+\tag{8.33}
+$$
+:::
+
+Integrácia rovnice [(8.32)](#rov-8-32) v medziach $a_{0}$, $a_{1}$; $b_{0}$, $b_{1}$ vedie k
+
+::: {#rov-8-34}
+$$
+a_{1}^{4}-a_{0}^{4}=a_{1}^{2}b_{1}^{2}-a_{0}^{2} \cdot b_{0}^{2}
+\tag{8.34}
+$$
+:::
+
+Rozmery označené $a_{0}$, $b_{0}$, $h_{0}$ sú rozmery valca pred deformáciou, $a_{1}$, $b_{1}$, $h_{1}$ po deformácii.
+
+Rovnicu [(8.34)](#rov-8-34) je možné prepísať takto:
+
+$$
+\left(\frac{a_{1}}{a_{0}}\right)^{4}-1=\left(\frac{b_{0}}{a_{0}}\right)^{2}\cdot\left[\left(\frac{a_{1}}{a_{0}}\right)^{2}\cdot\left(\frac{b_{1}}{b_{0}}\right)^{2}-1\right]
+$$
+
+Porovnaním s výrazom [(8.33)](#rov-8-33) sú odvodené tieto rovnice na určenie veľkosti oboch poloosí eliptického prierezu po deformácii:
+
+::: {#rov-8-35}
+$$
+a_{1}=a_{0} \cdot \sqrt[4]{1+\left(\frac{b_{0}}{a_{0}}\right)^{2}\cdot\left[\left(\frac{h_{0}}{h_{1}}\right)^{2}-1\right]}
+\tag{8.35}
+$$
+:::
+
+::: {#rov-8-36}
+$$
+b_{1}=\frac{b_{0}\cdot h_{0}}{h_{1}\cdot\sqrt[4]{1+\left(\frac{b_{0}}{a_{0}}\right)^{2}\cdot\left[\left(\frac{h_{0}}{h_{1}}\right)^{2}-1\right]}}
+\tag{8.36}
+$$
+:::
+
+Podľa použitého spôsobu výpočtu sú to rozmery stredného eliptického prierezu pri výške $h_1$.
+
+Ak obe rovnice navzájom vydelíme, dostaneme pomer poloosí elipsy valca ubitého na výšku $h_1$:
+
+::: {#rov-8-37}
+$$
+\frac{b_{1}}{a_{1}}=\frac{b_{0}\cdot h_{0}}{a_{0}\cdot h_{1}}\cdot\frac{1}{\sqrt{1+\left(\frac{b_{0}}{a_{0}}\right)^{2}\cdot\frac{h_{0}^{2}-h_{1}^{2}}{h_{1}^{2}}}}
+\tag{8.37}
+$$
+:::
+
+Z tohto vzťahu medzi poloosami eliptického valca po jeho ubití z výšky $h_{0}$ na $h_{1}$ je zrejmé, že so zmenšujúcou sa výškou $h_{1}$ sa menovateľ zlomku zmenšuje. Pomer $\frac{b_1}{a_1}$ sa zväčšuje a približuje sa k jednej. To znamená, že veľkosť vedľajšej poloosi sa bude čoraz viac približovať k hlavnej poloosi a eliptický prierez sa bude približovať ku kruhovému prierezu.
+
+Tým je matematicky dokázané, že pri ubíjaní eliptického valca s nehomogénnym priebehom deformácie sa obvod priečneho prierezu zmenšuje na najmenší možný.
 
 ### Pechovanie hranola obdĺžnikového prierezu {#sec-8-4-2}
 
+Pri nerovnomernom ubíjaní hranola sa tvar jeho priečneho prierezu mení. Uvažujme hranol s výškou h a rozmermi základne 2a a 2b podľa [obr. 218](#obr-218). Označenie je analogické s predchádzajúcim prípadom eliptického valca. Súradnicové osi X, Y a Z sú opäť umiestnené tak, že os X prechádza stredom základne a je rovnobežná s dĺžkou základne 2a, os Y tiež prechádza stredom základne a je rovnobežná so šírkou základne 2b a os Z sa zhoduje s osou hranola.
+
+Po ubití sa pôvodne obdĺžnikový prierez mení na teoretický tvar uvedený na [obr. 218](#obr-218) čiarkovane. Je to dôsledok toku materiálových častíc v súlade so zákonom najmenšieho odporu. Celý objem hranola pozostáva zo štyroch čiastočných objemov s rôznym tečením častíc materiálu. Sú to dva objemy s lichobežníkovými základňami, AEFD a BEFC, v ktorých dráhy častíc sa zhodujú s osou Y, a dva objemy s trojuholníkovými základňami AEB a DFC, v ktorých je smer tečenia častíc materiálu rovnobežný s osou X. Uhol $\alpha$, ktorý tvorí rozhranie medzi oboma smermi toku materiálu, je rovný 45°. Preto výška trojuholníkovej časti objemu je rovnaká ako b.
+
+::: {#obr-218}
+![Obr. 218. Deformácia hranola obdĺžnikového prierezu](../obrazky/obr218.png)
+:::
+
+Vzhľadom na symetriu počiatočného aj deformovaného prierezu stačí pri riešení problému uvažovať len zmenu objemu zodpovedajúcu jednej štvrtine plochy prierezu.
+
+Pri ubití výšky hranola o dh sa dĺžka základne elementárneho objemu s veľmi malou hrúbkou $\Delta y_{1}$ predĺži v smere osi X o $\Delta x_{1}$ ([obr. 219](#obr-219)). Pri tečení častíc materiálu v objemoch hranola $\overline{AEB}$ a $\overline{DFC}$ bude predĺženie $\Delta x_{1}$ vo vrchole D nulové a jeho najväčšia veľkosť bude na osi X. Podobne je to pri objemoch $\overline{ADEF}$ a $\overline{BCFE}$ v úsekoch dĺžky b. Naopak, v úsekoch (a – b) bude predĺženie $\Delta y_{2}$ rovnako veľké.
+
+Predpokladajme preto, že elementárnej zmene výšky dh zodpovedá stredné elementárne predĺženie dĺžky o da a šírky o db.
+
+Vzťahy pre stredné elementárne predĺženie dĺžky hranola a o da sú určené zákonom stálosti objemu nad trojuholníkovou časťou základne:
+
+$$
+\begin{aligned}&\frac{b^{2}}{2}\cdot h=\frac{b^{2}}{2}\left(h-\mathrm{d}h\right)+\\ &+b\mathrm{d}a\cdot\left(h-\mathrm{d}h\right)\\ \end{aligned}
+$$
+
+Po vynásobení a úprave tohto výrazu, s ohľadom na to, že dh < 0, a pri zanedbaní súčinu nekonečne malých veličín $\mathrm{d}a \cdot \mathrm{d}h$ dostaneme túto rovnicu vyjadrujúcu stálosť objemu
+
+$$
+h\cdot b\cdot da + \frac{b^{2}}{2}\cdot dh = 0
+$$
+
+::: {#obr-219}
+![Obr. 219. Určenie premiestneného objemu pri ubíjaní](../obrazky/obr219.png)
+:::
+
+Rovnicu možno upraviť na tento tvar:
+
+::: {#rov-8-38}
+$$
+\frac{\mathrm{d}a}{a}=-\frac{b}{2a}\cdot\frac{\mathrm{d}h}{h}
+\tag{8.38}
+$$
+:::
+
+Vzťahy pre stredné elementárne zväčšenie šírky b o db sú určené zákonom stálosti objemu nad lichobežníkovou časťou základne:
+
+$$
+\begin{aligned}&(a-b)\cdot b\cdot h+\frac{b^{2}}{2}\cdot h=(a-b)\cdot(b+\mathrm{d}b)\cdot(h-\mathrm{d}h)+\\ &+\frac{b^{2}}{2}(h-\mathrm{d}h)+b\cdot\mathrm{d}b\cdot(h-\mathrm{d}h)\end{aligned}
+$$
+
+Pri výpočte treba uvažovať, že dh < 0. Ak vylúčime členy, v ktorých sa vyskytujú súčiny nekonečne malých veličín, vznikne po úprave táto rovnica pre strednú elementárnu zmenu šírky hranola:
+
+::: {#rov-8-39}
+$$
+\frac{\mathrm{d}b}{b}=-\left(1-\frac{b}{2a}\right)\cdot\frac{\mathrm{d}h}{h}
+\tag{8.39}
+$$
+:::
+
+Porovnaním rovníc [(8.38)](#rov-8-38) a [(8.39)](#rov-8-39) získame vzťah medzi priemernou elementárnou zmenou dĺžky a šírky základne:
+
+$$
+\frac{\mathrm{d}a}{\mathrm{d}b}=\frac{a}{2a-b}
+$$
+
+Odvodený výraz možno prepísať na tento tvar:
+
+$$
+\mathrm{d}(ab)=\mathrm{d}(a^2)
+$$
+
+Integráciou v medziach od $a_{0}$ do $a_{1}$ a od $b_{0}$ do $b_{1}$ dostaneme rovnicu
+
+$$
+a_{1} \cdot b_{1}-a_{0} \cdot b_{0}=a_{1}^{2}-a_{0}^{2}
+$$
+
+ktorú možno upraviť nasledovne:
+
+$$
+\left(\frac{a_{1}}{a_{0}}\right)^{2}-1=\frac{b_{0}}{a_{0}}\left(\frac{a_{1}}{a_{0}}\cdot\frac{b_{1}}{b_{0}}-1\right)
+$$
+
+Zo zákona stálosti objemu hranola pred a po deformácii vyplýva nasledujúci vzťah
+
+$$
+\frac{a_{1}}{a_{0}}\cdot\frac{b_{1}}{b_{0}}\cdot\frac{h_{1}}{h_{0}}=1
+$$
+
+ktorý použijeme na výpočet rozmerov $a_1$ a $b_1$ v závislosti od $h_1$ a $h_0$:
+
+::: {#rov-8-40}
+$$
+a_{1}=a_{0}\cdot\sqrt{1+\frac{b_{0}}{a_{0}}\cdot\frac{h_{0}-h_{1}}{h_{1}}}
+\tag{8.40}
+$$
+:::
+
+::: {#rov-8-41}
+$$
+b_{1}=\frac{h_{0}\cdot b_{0}}{h_{1}\cdot\sqrt{1+\frac{b_{0}}{a_{0}}\cdot\frac{h_{0}-h_{1}}{h_{1}}}}
+\tag{8.41}
+$$
+:::
+
+Pre pomer oboch rozmerov priečneho prierezu ubitého hranola sa z výrazov [(8.40)](#rov-8-40) a [(8.41)](#rov-8-41) odvodzuje nasledujúca rovnica:
+
+::: {#rov-8-42}
+$$
+\frac{b_{1}}{a_{1}}=\frac{b_{0}\cdot h_{0}}{a_{0}\cdot h_{1}}\cdot\frac{1}{1+\frac{b_{0}}{a_{0}}\cdot\frac{h_{0}-h_{1}}{h_{1}}}
+\tag{8.42}
+$$
+:::
+
+Z tejto rovnice vyplýva, že pomer $\frac{b_1}{a_1}$ rastie, keď hodnota $h_1$ klesá a približuje sa k jednej. Teoreticky sa teda šírka základne blíži k jej dĺžke. To tiež potvrdzuje platnosť zákona, že pri voľnom ubíjaní sa obrys priečneho prierezu telesa skracuje.
+
 ### Poznatky z analytického riešenia úlohy pechovania valca a hranola {#sec-8-4-3}
+
+Ak porovnáme odvodené matematické vzťahy [(8.35)](#rov-8-35) až [(8.37)](#rov-8-37) pre eliptický valec a [(8.40)](#rov-8-40) až [(8.42)](#rov-8-42) pre obdĺžnikový hranol, vidíme, že tieto vzťahy vyjadrujú všeobecne platný zákon. Rovnice [(8.35)](#rov-8-35), [(8.36)](#rov-8-36), [(8.40)](#rov-8-40) a [(8.41)](#rov-8-41) možno zapísať v tomto všeobecnom tvare:
+
+::: {#rov-8-43}
+$$
+\left. \begin{array}{l}{a_{1}=a_{0}\cdot\displaystyle\sqrt[2n]{1+\left(\frac{b_{0}}{a_{0}}\right)^{n}\cdot\left[\left(\frac{h_{0}}{h_{1}}\right)^{n}-1\right]}}\\ {b_{1}=\frac{b_{0}\cdot h_{0}}{h_{1}}\cdot\frac{1}{\displaystyle\sqrt[2n]{1+\left(\frac{b_{0}}{a_{0}}\right)^{n}\cdot\left[\left(\frac{h_{0}}{h_{1}}\right)^{n}-1\right]}}}\end{array}\right\}
+\tag{8.43}
+$$
+:::
+
+Pri n = 1 dostaneme rovnice [(8.40)](#rov-8-40) a [(8.41)](#rov-8-41) pre hranol; pri n = 2 rovnice [(8.35)](#rov-8-35) a [(8.36)](#rov-8-36) pre eliptický valec.
+
+Odvodené matematické vzťahy pre obdĺžnikový prierez platia pre začiatok ubíjania a pre malé deformácie. So zvyšujúcim sa ubíjaním sa pôvodný obdĺžnikový základný obrys podľa [obr. 218](#obr-218) mení na mnohouholník približujúci sa k eliptickej kontúre. Preto sa rovnice [(8.40)](#rov-8-40) a [(8.41)](#rov-8-41) vzťahujú na pôvod ubíjania a pri vyššom stupni deformácie musia byť nahradené rovnicami [(8.35)](#rov-8-35) a [(8.36)](#rov-8-36) pre eliptický valec.
+
+Koeficient n v rovniciach [(8.43)](#rov-8-43) teda nemá pevnú veľkosť a pohybuje sa v rozsahu n = 1 až 2. Závisí od stupňa ubitia, ktorý vyjadrujeme ako pomer
+
+$$
+x=\frac{h_{0}-h}{h}
+$$
+
+Pre koeficient n S. I. GUBKIN odvodil nasledujúcu rovnicu na základe experimentálne určených výsledkov:
+
+::: {#rov-8-44}
+$$
+n=2-\exp\left[-\left(0{,}35\,x-0{,}175\,x^{2}+0{,}08\,x^{3}\right)\cdot\frac{4b_{0}}{a_{0}}\right]
+\tag{8.44}
+$$
+:::
+
+Z výsledkov experimentov vyplýva, že pri $x \doteq 4$ sa pôvodne obdĺžnikový prierez mení na eliptický. Pri ďalšom ubíjaní sa potom eliptický prierez približuje ku kruhovému prierezu. Veľkosť tohto medzného stupňa ubitia však závisí aj od rozmerov východiskového obdĺžnikového hranola. Pre obdĺžnik s väčším pomerom dĺžky k šírke je medzný stupeň ubitia vyjadrený vyššou číselnou hodnotou.
+
+Rovnica [(8.44)](#rov-8-44) na výpočet koeficientu n, ktorý sa dosadzuje do rovníc [(8.43)](#rov-8-43), preto správne vyjadruje závislosť tohto koeficientu nielen od stupňa ubitia x, ale aj od pomeru počiatočných rozmerov obdĺžnikového prierezu $\frac{b_{0}}{a_{0}}$.
+
+Odvodené vzťahy platia vtedy, keď je nerovnomerné ubíjanie spôsobené len izotropným trením na dotykových plochách. V takom prípade sa smer najkratšej normály na vonkajší obrys, ktorá je dráhou premiestnenej častice, zhoduje so smerom najmenšieho odporu. Z toho vyplýva pravidlo, že po deformácii nadobúda priečny prierez telesa tvar s najkratším obvodom. Ak nie je splnená podmienka, že sa smery najkratšej normály a najmenšieho odporu zhodujú, určuje premiestnenie častíc tvárneného materiálu zákon najmenšieho odporu. Tvar priečneho prierezu potom závisí od smerov tohto odporu a neriadi sa najkratšími normálami. Odchýli sa od tvaru, pre ktorý boli z geometrických podmienok deformácie odvodené uvedené matematické vzťahy. Tak je to pri anizotropnom trení na dotykových plochách, pri ktorom sa pôvodne kruhový prierez valca môže pri ubíjaní zmeniť na eliptický.
 
 ## Šírenie pri nerovnomernom voľnom pechovaní {#sec-8-5}
 
+Znalosť zákonov upravujúcich voľné šírenie materiálu počas technologických tvárniacich procesov má v technickej praxi veľký význam. Používa sa pri výpočtoch zápustiek, pri navrhovaní kalibrácie valcov a podobne. Najčastejšie používané výpočtové metódy v praxi sú založené na empirických rovniciach a preto majú obmedzenú platnosť. Všeobecné zákony tečenia materiálu počas voľného šírenia možno dobre vysvetliť prípadom nerovnomerného ubíjania hranolov pri použití metódy premiestneného objemu. Keďže ide o riešenie problému nerovnomerných deformácií, musí byť tiež rešpektovaný zákon najmenšieho odporu.
+
 ### Vzťah medzi pozdĺžnou a priečnou deformáciou {#sec-8-5-1}
+
+V predchádzajúcich článkoch bol vzťah medzi deformáciami v jednotlivých hlavných smeroch odvodený pomocou koeficientov deformácie. Tento vzťah je formulovaný rovnicami [(8.3)](#rov-8-3) alebo [(8.3a)](#rov-8-3a) ako pomer logaritmu koeficientov deformácie, t. j. ako pomer logaritmických (skutočných) deformácií. Uvedené matematické vzťahy, odvodené zo zákona stálosti objemu, zatiaľ nezohľadňovali vplyv vonkajšieho trenia na proces šírenia, teda zákon najmenšieho odporu. Preto budú odvodené vzťahy medzi pozdĺžnou a priečnou deformáciou pri voľnom ubíjaní s prihliadnutím na vplyv vonkajšieho trenia a vplyv nerovnomernosti deformácie spôsobenej týmto trením v celom tvárnenom objeme.
+
+Uvažujme hranol s počiatočnou výškou $h_{0}$ a rozmermi obdĺžnikovej základne $a_{0}$ a $b_{0}$.
+
+Po ubití má hranol výšku $h_{1}$ a stredné rozmery priečneho prierezu $a_{1}$, $b_{1}$. Podľa [obr. 215](#obr-215) sú to priemerné hodnoty rozmerov $a_{1}^{\prime}$ a $a_{1}^{\prime\prime}$, alebo $b_{1}^{\prime}$ a $b_{1}^{\prime\prime}$. Dajú sa vypočítať z rovníc
+
+$$
+\left. \begin{array}{l}{a_{1}=a_{1}^{\prime}+k(a_{1}^{\prime \prime}-a_{1}^{\prime})}\\ {b_{1}=b_{1}^{\prime}+k(b_{1}^{\prime \prime}-b_{1}^{\prime})}\end{array}\right\}
+$$
+
+v ktorých je koeficient k daný vzťahom
+
+$$
+\frac{2}{3}\geqq k\geq\frac{1}{2}
+$$
+
+Pri veľkých zakriveniach obrysu priečneho prierezu je $k = \frac{2}{3}$, pri menších zakriveniach na začiatku ubíjania je $k = \frac{1}{2}$.
+
+Lineárne deformácie ubíjaného hranola sú určené pomerom konečného a počiatočného lineárneho rozmeru. Vyjadrujú sa koeficientom ubíjania $\zeta = h_1 : h_0$ v smere výšky hranola, koeficient predĺženia $\lambda = a_1 : a_0$ v smere dĺžky, teda na dlhšej strane priečneho prierezu, a koeficient šírenia $\beta = b_1 : b_0$ v smere šírky, teda kratšej strane prierezu.
+
+V určitom okamihu ubíjania má hranol výšku h a priemerné rozmery priečneho prierezu a, b. Ak sa výška zmení o –dh, priečne rozmery sa zmenia o da a db. Predpokladáme, že odpor voči pohybu častíc je úmerný ich vzdialenosti od obrysu prierezu. Táto vzdialenosť je teda mierou veľkosti odporu. Potom platí pre pomer elementárnych dráh materiálových častíc v pozdĺžnom a priečnom smere priečneho prierezu nasledujúci vzťah:
+
+$$
+\frac{d b}{d a}=\frac{a}{b}
+$$
+
+Tento výraz v diferenciálnom tvare vyjadruje závislosť veľkosti šírenia od predĺženia. V skutočnosti je tento vzťah zložitejší v dôsledku vonkajšieho trenia na dotykovej ploche ubíjaného hranola a nástroja.
+
+Zložitosť deformácií v pozdĺžnom a priečnom smere priečneho prierezu ubíjaného hranola ovplyvňuje aj tvar telesa, teda vzájomný pomer jeho výšky, dĺžky základne a šírky. Preto sa javy šírenia materiálu počas voľného ubíjania najprv skúmajú s ohľadom na účinky vonkajšieho trenia a potom na vplyv tvaru a pomerných rozmerov telesa.
+
+Pri ubíjaní ide v priečnom smere o voľný tok materiálu, ktorý sa riadi prirodzenou zákonitosťou najmenšieho odporu. Takéto prírodné zákony sú matematicky vyjadrené exponenciálnymi vzťahmi, kde faktor, od ktorého závisí skúmaný proces, je exponent. V našom prípade to bude exponenciálny vzťah elementárneho prírastku šírky db a dĺžky da s exponentom, v ktorom je koeficient trenia $\mu$.
+
+Príslušný matematický výraz musí mať všeobecnú platnosť, a preto musí vyhovovať aj ubíjaniu bez trenia, t. j. pre $\mu = 0$. V tomto prípade musí všeobecná funkčná závislosť dať vzťah db : da = b : a. Preto musí mať exponent príslušného všeobecného vzťahu aj člen rovný jednej.
+
+Matematické vzťahy pomeru elementárnych deformácií v priečnom reze možno teda všeobecne zapísať nasledovne:
+
+::: {#rov-8-45}
+$$
+\frac{\mathrm{d}b}{\mathrm{d}a}=\left(\frac{a}{b}\right)^{n\cdot \mu-1}
+\tag{8.45}
+$$
+:::
+
+Analyzujeme tento výraz, aby sme overili jeho presnosť a určili koeficient n.
+
+Pre prípad ubíjania bez trenia na dotykovej ploche, teda pre $\mu = 0$, dostaneme vzťah
+
+$$
+\frac{\mathrm{d}b}{\mathrm{d}a}=\left(\frac{a}{b}\right)^{-1}=\frac{b}{a}
+$$
+
+a po prepísaní
+
+$$
+\frac{d b}{b}=\frac{d a}{a}
+$$
+
+Tento vzťah vyjadruje geometrickú podobnosť, ktorá zodpovedá zmene tvaru priečneho prierezu podľa radiálnej schémy toku materiálu, t. j. pri $\mu = 0$.
+
+Veľkosť koeficientu n možno určiť na základe experimentálne získaných výsledkov. Experimenty ukazujú, že pri nízkych hodnotách koeficientu trenia $\mu$ sa dĺžka a zväčšuje viac ako šírka. Naopak, pri veľkých hodnotách $\mu$ je prírastok šírky b väčší ako prírastok dĺžky a. Preto musí existovať určitá veľkosť koeficientu trenia $\mu$, pri ktorej db = da, t. j.
+
+$$
+\left(\frac{a}{b}\right)^{n\cdot \mu-1}=1
+$$
+
+Logaritmovaním dostaneme:
+
+$$
+(n \cdot \mu-1) \cdot \log\left(\frac{a}{b}\right)=0
+$$
+
+Keďže $\log\left(\frac{a}{b}\right)$ sa nerovná nule, musí sa nule rovnať člen v zátvorke
+
+$$
+n \cdot \mu-1=0
+$$
+
+z čoho
+
+$$
+n=\frac{1}{\mu}
+$$
+
+Podľa experimentov sa db rovná da pri koeficiente trenia $\mu = 0{,}25$. Preto má koeficient n číselnú hodnotu 4. Rovnicu [(8.45)](#rov-8-45) možno zapísať v tomto tvare:
+
+::: {#rov-8-45a}
+$$
+\frac{\mathrm{d}b}{\mathrm{d}a}=\left(\frac{a}{b}\right)^{4\mu-1}
+\tag{8.45a}
+$$
+:::
+
+Táto rovnica vyjadruje veľkosť šírenia iba ako funkciu koeficientu trenia $\mu$. Nevyjadruje vplyv tvaru a veľkosti hranola na nerovnomernosť deformácie. Podľa I. J. TARNOVSKÉHO preto platí len pre pomerne nízke hranoly, ktorých počiatočná výška $h_{0} \leq 1{,}5 \cdot b_{0}$. Pre hranoly väčšej výšky je potrebné zohľadniť vplyv pomeru výšky $h_{0}$ k šírke $b_{0}$.
+
+Rovnicu [(8.45a)](#rov-8-45a) možno prepísať nasledovne:
+
+::: {#rov-8-45b}
+$$
+\frac{\mathrm{d}a}{\mathrm{d}b}=\left(\frac{b}{a}\right)^{4\mu-1}
+\tag{8.45b}
+$$
+:::
+
+Zo vzťahu, ktorý vyjadruje zákon stálosti objemu
+
+$$
+V=a \cdot b \cdot h=\mathrm{konst}
+$$
+
+vyplýva diferencovaním:
+
+::: {#rov-8-46}
+$$
+\frac{\mathrm{d}b}{b}+\frac{\mathrm{d}a}{a}=-\frac{\mathrm{d}h}{h}
+\tag{8.46}
+$$
+:::
+
+Pre ďalšie riešenia túto rovnicu upravíme nasledovne:
+
+$$
+\begin{array}{l}\displaystyle\frac{\mathrm{d}b}{b}+\frac{b}{b}\cdot\frac{\mathrm{d}b}{\mathrm{d}b}\cdot\frac{\mathrm{d}a}{a}=-\frac{\mathrm{d}h}{h}\\ \displaystyle\frac{\mathrm{d}b}{b}\left(1+\frac{b}{a}\cdot\frac{\mathrm{d}a}{\mathrm{d}b}\right)=-\frac{\mathrm{d}h}{h}\end{array}
+$$
+
+Delením tohto vzťahu výrazom $-\frac{dh}{h}$ po úprave dostaneme vzťah
+
+$$
+-\frac{\frac{\mathrm{d}b}{b}}{\frac{\mathrm{d}h}{h}}=\frac{1}{1+\frac{b}{a}\cdot\frac{\mathrm{d}a}{\mathrm{d}b}}
+$$
+
+Táto rovnica vyjadruje závislosť pomernej zmeny šírky od pomernej zmeny výšky hranola. Pomer $\frac{da}{db}$ v menovateli pravej strany rovnice možno nahradiť výrazom [(8.45b)](#rov-8-45b):
+
+$$
+-\frac{\frac{\mathrm{d}b}{b}}{\frac{\mathrm{d}h}{h}}=\frac{1}{1+\left(\frac{b}{a}\right)\cdot\left(\frac{b}{a}\right)^{4\mu-1}}
+$$
+
+Po úprave získame rovnicu vyjadrujúcu závislosť pomernej deformácie v smere šírky hranola od pomernej deformácie v smere jeho výšky, pričom zohľadňujeme vplyv vonkajšieho trenia:
+
+::: {#rov-8-47}
+$$
+-\frac{\frac{\mathrm{d}b}{b}}{\frac{\mathrm{d}h}{h}}=\frac{1}{1+\left(\frac{b}{a}\right)^{4\mu}}
+\tag{8.47}
+$$
+:::
+
+Je to diferenciálna rovnica na výpočet šírenia materiálu v závislosti od zmeny výšky hranola a koeficientu trenia. Na rozdiel od rovníc [(8.45a)](#rov-8-45a) má všeobecnú platnosť pre ľubovoľné rozmery hranola, resp. pre ľubovoľné pomery a, b, h. Vo všeobecnom tvare však diferenciálna rovnica [(8.47)](#rov-8-47) nie je riešiteľná, pretože jej pravá strana nie je konštanta. V menovateli obsahuje premenlivý člen $\frac{b}{a}$, ktorý sa mení v závislosti od stupňa ubitia. Aby bolo matematické riešenie možné a čo najjednoduchšie, môžeme namiesto všeobecného pomeru $\frac{b}{a}$ dosadiť pomer počiatočných rozmerov hranola $\frac{b_0}{a_0}$. Pravá strana rovnice [(8.47)](#rov-8-47) potom bude konštantná a po integrácii v medziach od $b_{0}$ do $b_{1}$ a od $h_{0}$ do $h_{1}$ dostaneme túto rovnicu:
+
+::: {#rov-8-48}
+$$
+\frac{\ln\frac{b_{1}}{b_{0}}}{\ln\frac{h_{0}}{h_{1}}}=\frac{1}{1+\left(\frac{b_{0}}{a_{0}}\right)^{4\mu}}
+\tag{8.48}
+$$
+:::
+
+Keďže táto rovnica je pomerom logaritmov, je tiež možné zapísať
+
+::: {#rov-8-48a}
+$$
+\frac{\log\frac{b_{1}}{b_{0}}}{\log\frac{h_{0}}{h_{1}}}=\frac{1}{1+\left(\frac{b_{0}}{a_{0}}\right)^{4\mu}}
+\tag{8.48a}
+$$
+:::
+
+Označme výraz $\left(\frac{b_0}{a_0}\right)^{4\mu}$ ako konštantu $A$, ktorú možno považovať za pomernú šírku telesa s ohľadom na vonkajšie trenie. Namiesto logaritmov pomerov dĺžkových rozmerov zapíšeme logaritmy koeficientov deformácie. Predchádzajúca rovnica potom bude mať nasledujúci tvar:
+
+::: {#rov-8-49}
+$$
+\frac{\log\beta}{\log\frac{1}{\zeta}}=\frac{1}{1+A}
+\tag{8.49}
+$$
+:::
+
+Skôr sme v rovnici [(8.3a)](#rov-8-3a) odvodili vzájomný vzťah logaritmov koeficientov deformácie vyplývajúci zo zákona stálosti objemu. Tento zákon platí aj pre nerovnomerné ubíjanie. Porovnaním rovníc [(8.49)](#rov-8-49) a [(8.3a)](#rov-8-3a) môžeme teda získať výraz pre pomernú deformáciu v smere dĺžky priečneho prierezu v závislosti od výšky hranola a konštanty A, v ktorej je obsiahnutý vplyv koeficientu trenia:
+
+$$
+\frac{1}{1+A}+\frac{\log\lambda}{\log\frac{1}{\zeta}}=1
+$$
+
+Po úprave:
+
+::: {#rov-8-50}
+$$
+\frac{\log\lambda}{\log\frac{1}{\zeta}}=\frac{A}{1+A}
+\tag{8.50}
+$$
+:::
+
+Rovnice [(8.49)](#rov-8-49) a [(8.50)](#rov-8-50) sú základné rovnice na výpočet veľkosti deformácií pri nerovnomernom ubíjaní hranola, pričom sa zohľadňuje vplyv pomerných rozmerov telesa aj vplyv vonkajšieho trenia, teda vplyvy určujúce nerovnomernosť deformácie. Tieto rovnice preto môžu slúžiť ako základ pre rozbor šírenia materiálu za reálnych podmienok tvárnenia, v tomto prípade počas ubíjania.
+
+Rovnice obsahujú veličinu
+
+$$
+A=\left(\frac{b_{0}}{a_{0}}\right)^{4\mu}
+$$
+
+Ak porovnáme rovnice [(8.49)](#rov-8-49) a [(8.50)](#rov-8-50), zistíme, že
+
+$$
+A=\frac{\log\lambda}{\log\beta}
+$$
+
+Keďže skutočné (logaritmické) deformácie $\log \lambda$ a $\log \beta$ zodpovedajú objemom materiálu posunutému počas ubíjania v smere dĺžky a a šírky b priečneho prierezu, pomerná šírka A sa tiež rovná pomeru posunutých objemov materiálu:
+
+$$
+A=\frac{V_{\mathrm{a}}}{V_{\mathrm{b}}}
+$$
+
+To dáva obom rovniciam [(8.49)](#rov-8-49) a [(8.50)](#rov-8-50) správny fyzikálny význam, vyplývajúci zo štúdia deformácií metódou premiestneného objemu.
 
 ### Ukazovateľ šírenia {#sec-8-5-2}
 
+Skôr odvodené koeficienty deformácie, koeficient predĺženia $\lambda$, koeficient šírenia $\beta$ a koeficient ubíjania $\zeta$, vyjadrujú celkové lineárne deformácie v smeroch dĺžky, šírky a výšky tvárneného telesa. Pomerný objem materiálu premiestneného v smere dĺžky a šírky vzhľadom na objem premiestnený ubíjaním sa vypočíta z rovníc [(8.49)](#rov-8-49) a [(8.50)](#rov-8-50). Tieto rovnice sa preto musia používať pri navrhovaní kalibrov valcov a dutín zápustiek, pretože pri týchto úlohách ide o objemové deformácie, nie o lineárne.
+
+Presnosť výpočtov podľa rovníc bola overená mnohými experimentmi pri rôznych koeficientoch ubíjania $\zeta$, rôznych pomeroch $\frac{b_0}{a_0}$ a rôznych koeficientoch trenia $\mu$.
+
+Pomerná zmena lineárnej deformácie v smere dĺžky a šírky priečneho prierezu súvisí s pomernou šírkou A.
+
+Pre A = 0 vychádza z rovnice [(8.49)](#rov-8-49)
+
+$$
+\log\beta=\log\frac{1}{\zeta}
+$$
+
+z rovnice [(8.50)](#rov-8-50)
+
+$$
+\log\lambda=0
+$$
+
+V takom prípade sa celá deformácia ubíjaním prejaví len šírením materiálu. Objem premiestnený v smere ubíjania sa rovná objemu premiestnenému v smere šírenia. Pre A = 0 by koeficient trenia teoreticky musel byť nekonečne veľký. Ak veľkosť objemu premiestneného v smere ubíjania položíme rovnú jednej, je pri A = 0 log $\beta$ = 1 a log $\lambda$ = 0.
+
+Pre A = 1 vychádza z rovnice [(8.49)](#rov-8-49):
+
+$$
+\log\beta=\frac{1}{2}\cdot\log\frac{1}{\zeta}
+$$
+
+a z rovnice [(8.50)](#rov-8-50)
+
+$$
+\log\lambda=\frac{1}{2}\cdot\log\frac{1}{\zeta}
+$$
+
+V takom prípade sú objemy materiálu premiestnené v smere šírky a dĺžky prierezu rovnaké a rovnajú sa polovici objemu materiálu premiestneného v smere ubíjania. To platí pri $\mu = 0$, teda pri ideálnom ubíjaní bez trenia.
+
+::: {#tab-16}
+| A | 0,00 | 0,10 | 0,20 | 0,30 | 0,40 | 0,50 | 0,60 | 0,70 | 0,80 | 0,90 | 1,00 |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| $\frac{\log\beta}{\log\frac{1}{\zeta}}$ | 1,000 | 0,910 | 0,834 | 0,770 | 0,715 | 0,667 | 0,625 | 0,589 | 0,555 | 0,526 | 0,500 |
+| $\frac{\log\lambda}{\log\frac{1}{\zeta}}$ | 0,000 | 0,090 | 0,166 | 0,230 | 0,285 | 0,333 | 0,375 | 0,411 | 0,445 | 0,474 | 0,500 |
+
+: Tabuľka 16. Závislosť pomerných lineárnych deformácií od pomernej šírky $A$
+:::
+
+Z rovníc [(8.49)](#rov-8-49) a [(8.50)](#rov-8-50) je zrejmé, že pomerné lineárne deformácie $\log \beta : \log \frac{1}{\zeta}$ a $\log \lambda : \log \frac{1}{\zeta}$ ako funkcie veličiny A sa menia podľa kriviek. Tu pomerná deformácia $\log \beta : \log \frac{1}{\zeta} = 1$ pri A = 0 a klesá na 0,5 pri A = 1. Pomerná deformácia $\log \lambda : \log \frac{1}{\zeta}$ naopak rastie z hodnoty rovnej nule pri A = 0 na 0,5 pri A = 1. V [tabuľke 16](#tab-16) sú uvedené číselné hodnoty týchto pomerných lineárnych deformácií pre rôzne veľkosti pomernej šírky A. Táto závislosť je graficky znázornená na diagrame [obr. 220](#obr-220).
+
+V praxi je bežné určiť veľkosť deformácie v smere šírky priečneho prierezu tvárneného telesa pomocou ukazovateľa šírenia. Ukazovateľ šírenia sa vyjadruje ako pomer zväčšenia šírky $\Delta b$ k zníženiu výšky $\Delta h$. S určitou aproximáciou možno tento vzťah zapísať
+
+$$
+\frac{\Delta b}{\Delta h}\doteq\frac{\mathrm{d}b}{\mathrm{d}h}
+$$
+
+Ak dosadíme za pomer diferenciálov šírky a výšky výraz z rovnice [(8.47)](#rov-8-47), dostaneme nasledujúcu rovnicu na vyjadrenie ukazovateľa šírenia:
+
+::: {#rov-8-51}
+$$
+\frac{\Delta b}{\Delta h}=\frac{\frac{b_{0}}{h_{0}}}{1+A}
+\tag{8.51}
+$$
+:::
+
+::: {#obr-220}
+![Obr. 220. Diagram pomerných lineárnych deformácií v závislosti od pomernej šírky](../obrazky/obr220.png)
+:::
+
+V tejto rovnici sme nahradili premenný pomer $\frac{b}{h}$ konštantným pomerom $\frac{b_0}{h_0}$. Presnosť výpočtu ukazovateľa šírenia bude väčšia, čím bližší je pomer $\frac{b_0}{h_0}$ k pomeru $\frac{b}{h}$, teda pri nízkych stupňoch ubíjania. Pri veľkej zmene výšky možno celé ubíjanie rozdeliť na čiastočné segmenty s nízkym ubíjaním a pre každý segment možno vypočítať ukazovateľ šírenia z rovnice [(8.51)](#rov-8-51). Treba zvážiť, že veličina A je funkciou pomeru $\frac{b_0}{a_0}$ a preto bude mať rôzne veľkosti pre jednotlivé segmenty ubíjania.
+
+Napríklad, ak je ubíjanie rozdelené na tri segmenty $h_0 - h_1$, $h_1 - h_2$, $h_2 - h_3$ s priemernou šírkou priečneho prierezu $b_0, b_1, b_2, b_3$ a dĺžkami $a_0, a_1$ a $a_2, a_3$, jednotlivé ukazovatele šírenia budú:
+
+$$
+\left(\frac{\Delta b}{\Delta h}\right)_{1} = \frac{\frac{b_{0}}{h_{0}}}{1 + A_{1}}
+$$
+
+$$
+\left(\frac{\Delta b}{\Delta h}\right)_{2}=\frac{\frac{b_{1}}{h_{1}}}{1+A_{2}}
+$$
+
+$$
+\left(\frac{\Delta b}{\Delta h}\right)_{3}=\frac{\frac{b_{2}}{h_{2}}}{1+A_{3}}
+$$
+
+Jednotlivé čiastkové pomerné šírky A sa vypočítajú z rovníc:
+
+$$
+A_{1}=\left(\frac{b_{0}}{a_{0}}\right)^{4\mu}
+$$
+
+$$
+A_{2}=\left(\frac{b_{1}}{a_{1}}\right)^{4\mu}
+$$
+
+$$
+A_{3}=\left(\frac{b_{2}}{a_{2}}\right)^{4\mu}
+$$
+
+Ukazovateľ šírenia $\frac{\Delta b}{\Delta h}$ podľa rovnice [(8.51)](#rov-8-51) je pre určité A lineárnou funkciou pomeru $\frac{b_0}{h_0}$.
+
+::: {#obr-221}
+![Obr. 221. Diagram závislosti ukazovateľa šírenia $\frac{\Delta b}{\Delta h}$ od pomeru $\frac{b_0}{h_0}$ pri rôznych hodnotách pomernej šírky $A$](../obrazky/obr221.png)
+:::
+
+[Obrázok 221](#obr-221) ukazuje diagram ukazovateľa šírenia pre rôzne hodnoty pomernej šírky A. Pre A = 0 vychádza
+
+$$
+\frac{\Delta b}{\Delta h}=\frac{b_{0}}{h_{0}}
+$$
+
+Ukazovateľ šírenia sa rovná číselnej hodnote pomeru počiatočnej šírky k výške hranola. Pre A = 1 dostaneme vzťah
+
+$$
+\frac{\Delta b}{\Delta h}=\frac{1}{2}\cdot\frac{b_{0}}{h_{0}}
+$$
+
+::: {#tab-17}
+| $\mu$ / $A$ | 0,000 | 0,100 | 0,200 | 0,300 | 0,400 | 0,500 | 0,600 | 0,700 | 0,800 | 0,900 | 1,000 |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 0,050 | 1,000 | 0,612 | 0,580 | 0,560 | 0,545 | 0,534 | 0,525 | 0,517 | 0,511 | 0,505 | 0,500 |
+| 0,075 | 1,000 | 0,667 | 0,620 | 0,590 | 0,570 | 0,551 | 0,539 | 0,527 | 0,516 | 0,509 | 0,500 |
+| 0,100 | 1,000 | 0,717 | 0,655 | 0,620 | 0,590 | 0,570 | 0,551 | 0,536 | 0,522 | 0,511 | 0,500 |
+| 0,125 | 1,000 | 0,760 | 0,690 | 0,647 | 0,612 | 0,586 | 0,564 | 0,545 | 0,528 | 0,514 | 0,500 |
+| 0,150 | 1,000 | 0,800 | 0,725 | 0,674 | 0,634 | 0,601 | 0,576 | 0,554 | 0,533 | 0,516 | 0,500 |
+| 0,175 | 1,000 | 0,834 | 0,755 | 0,700 | 0,655 | 0,620 | 0,589 | 0,561 | 0,539 | 0,519 | 0,500 |
+| 0,200 | 1,000 | 0,865 | 0,785 | 0,723 | 0,675 | 0,635 | 0,601 | 0,570 | 0,545 | 0,522 | 0,500 |
+| 0,225 | 1,000 | 0,889 | 0,810 | 0,749 | 0,696 | 0,651 | 0,612 | 0,579 | 0,550 | 0,526 | 0,500 |
+| 0,250 | 1,000 | 0,910 | 0,834 | 0,770 | 0,715 | 0,666 | 0,625 | 0,589 | 0,555 | 0,530 | 0,500 |
+| 0,275 | 1,000 | 0,930 | 0,855 | 0,790 | 0,733 | 0,682 | 0,636 | 0,596 | 0,561 | 0,531 | 0,500 |
+| 0,300 | 1,000 | 0,940 | 0,874 | 0,810 | 0,750 | 0,697 | 0,650 | 0,605 | 0,566 | 0,532 | 0,500 |
+| 0,325 | 1,000 | 0,953 | 0,890 | 0,830 | 0,766 | 0,711 | 0,660 | 0,615 | 0,574 | 0,534 | 0,500 |
+| 0,350 | 1,000 | 0,962 | 0,905 | 0,844 | 0,784 | 0,726 | 0,671 | 0,624 | 0,577 | 0,536 | 0,500 |
+| 0,375 | 1,000 | 0,966 | 0,920 | 0,860 | 0,796 | 0,739 | 0,683 | 0,631 | 0,583 | 0,539 | 0,500 |
+| 0,400 | 1,000 | 0,975 | 0,930 | 0,874 | 0,810 | 0,752 | 0,693 | 0,639 | 0,589 | 0,542 | 0,500 |
+
+: Tabuľka 17. Číselné hodnoty pomeru $\log\beta:\log\frac{1}{\zeta}$ pre rôzne veľkosti $A$ a $\mu$
+:::
+
+::: {#tab-18}
+| $\mu$ / $A$ | 0,000 | 0,100 | 0,200 | 0,300 | 0,400 | 0,500 | 0,600 | 0,700 | 0,800 | 0,900 | 1,000 |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 0,050 | 0,000 | 0,388 | 0,420 | 0,440 | 0,455 | 0,466 | 0,475 | 0,483 | 0,489 | 0,495 | 0,500 |
+| 0,075 | 0,000 | 0,333 | 0,380 | 0,410 | 0,430 | 0,449 | 0,461 | 0,473 | 0,484 | 0,491 | 0,500 |
+| 0,100 | 0,000 | 0,283 | 0,345 | 0,380 | 0,410 | 0,430 | 0,449 | 0,464 | 0,478 | 0,489 | 0,500 |
+| 0,125 | 0,000 | 0,240 | 0,310 | 0,353 | 0,388 | 0,414 | 0,436 | 0,455 | 0,472 | 0,486 | 0,500 |
+| 0,150 | 0,000 | 0,200 | 0,275 | 0,326 | 0,366 | 0,399 | 0,424 | 0,446 | 0,467 | 0,484 | 0,500 |
+| 0,175 | 0,000 | 0,166 | 0,245 | 0,300 | 0,345 | 0,380 | 0,411 | 0,439 | 0,461 | 0,481 | 0,500 |
+| 0,200 | 0,000 | 0,135 | 0,215 | 0,277 | 0,325 | 0,365 | 0,399 | 0,430 | 0,455 | 0,478 | 0,500 |
+| 0,225 | 0,000 | 0,111 | 0,190 | 0,251 | 0,304 | 0,349 | 0,388 | 0,421 | 0,450 | 0,474 | 0,500 |
+| 0,250 | 0,000 | 0,090 | 0,166 | 0,230 | 0,285 | 0,334 | 0,375 | 0,411 | 0,445 | 0,472 | 0,500 |
+| 0,275 | 0,000 | 0,070 | 0,145 | 0,210 | 0,267 | 0,318 | 0,364 | 0,404 | 0,439 | 0,471 | 0,500 |
+| 0,300 | 0,000 | 0,060 | 0,126 | 0,190 | 0,250 | 0,303 | 0,350 | 0,395 | 0,434 | 0,468 | 0,500 |
+| 0,325 | 0,000 | 0,047 | 0,110 | 0,170 | 0,234 | 0,289 | 0,340 | 0,386 | 0,426 | 0,456 | 0,500 |
+| 0,350 | 0,000 | 0,038 | 0,095 | 0,156 | 0,216 | 0,274 | 0,329 | 0,376 | 0,423 | 0,464 | 0,500 |
+| 0,375 | 0,000 | 0,034 | 0,080 | 0,140 | 0,204 | 0,261 | 0,317 | 0,369 | 0,417 | 0,461 | 0,500 |
+| 0,400 | 0,000 | 0,025 | 0,070 | 0,126 | 0,190 | 0,248 | 0,309 | 0,361 | 0,411 | 0,458 | 0,500 |
+
+: Tabuľka 18. Číselné hodnoty pomeru $\log\lambda:\log\frac{1}{\zeta}$ pre rôzne veľkosti $A$ a $\mu$
+:::
+
+Ukazovateľ šírenia sa rovná polovici číselnej hodnoty uvedeného pomeru. Pre ostatné hodnoty A sa ukazovateľ šírenia nachádza v rozsahu
+
+$$
+\frac{b_{0}}{h_{0}}\geqq\frac{\Delta b}{\Delta h}\geqq\frac{1}{2}\cdot\frac{b_{0}}{h_{0}}
+$$
+
+Veľkosť ukazovateľa šírenia súvisí s veľkosťou lineárnych deformácií v priečnom smere. Na diagrame na [obr. 220](#obr-220) je táto závislosť zobrazená v závislosti od pomernej šírky A bez ohľadu na hodnotu koeficientu trenia. Veličina A sa však s veľkosťou koeficientu trenia mení podľa exponenciálnej krivky. Medzné hodnoty sú $\log \beta : \log \frac{1}{\zeta} = 1{,}0$ a $\log \lambda : \log \frac{1}{\zeta} = 0$ pre A = 0 a $\log \beta : \log \frac{1}{\zeta} = 0{,}5$ a $\log \lambda : \log \frac{1}{\zeta} = 0{,}5$ pre A = 1,0. Tieto medzné hodnoty platia pre všetky $\mu$. Pre ostatné hodnoty veličiny A poskytuje diagram sústavu kriviek pre rôzne koeficienty trenia $\mu$.
+
+::: {#obr-222}
+![Obr. 222. Závislosť pomerných lineárnych deformácií od pomernej šírky $A=\frac{b_0}{a_0}$ pre rôzne koeficienty trenia $\mu$](../obrazky/obr222.png)
+:::
+
+[Tabuľky 17](#tab-17) a 18 ukazujú vypočítané číselné hodnoty pomerných lineárnych deformácií pre rôzne pomery $A = \frac{b_0}{a_0}$ a rôzne koeficienty trenia $\mu$. [Obrázok 222](#obr-222) ukazuje diagram týchto číselných hodnôt.
+
 ### Závislosť šírenia od rozmerov pechovaného hranola {#sec-8-5-3}
+
+Pomer dĺžky a šírky strán obdĺžnikového priečneho prierezu hranola ovplyvňujú absolútnu veľkosť materiálových objemov posunutých v šírke a dĺžke počas ubíjania. Pomerná šírka prierezu k výške hranola ovplyvňuje hĺbku objemu vystaveného deformácii. Preto celková nehomogenita deformácie počas ubíjania závisí od rozmerov hranola.
+
+Pri nerovnomernom ubíjaní je hraničný prípad toku materiálu v priečnom smere určený normálnou schémou toku materiálu podľa [obr. 216](#obr-216). V tomto prípade je hranica medzi trajektóriami materiálových častíc v smere dĺžky a šírky hranola osou symetrie pravých uhlov vo vrcholoch obdĺžnika. Tieto osi zodpovedajú rovinám symetrie vedeným hranolom, ktoré tvoria uhly $\alpha = \frac{\pi}{4} = 45^{\circ}$ s bočnými plochami hranola. V radiálnej schéme toku materiálu je uhol symetrických rovín menší, $\alpha = \operatorname{arc tg} \frac{b}{a}$.
+
+Teraz určíme veľkosť tohto uhla pre prípady toku materiálu, kde uhol symetrických rovín leží medzi oboma krajnými hodnotami. Veľkosť tohto uhla, a teda aj smer symetrických rovín, bude závisieť od nerovnomernosti deformácie a teda od faktorov, ktoré ju ovplyvňujú.
+
+[Obrázok 223](#obr-223) ilustruje priečny obdĺžnikový prierez hranola s vyznačenými krajnými uhlami symetrických rovín $\alpha_{0}$ a $45^{\circ}$ a akýkoľvek medziuhol $\alpha$. Pri ubíjaní sa dĺžka obdĺžnika predlžuje o da v dôsledku premiestnenia objemov nad trojuholníkmi $\overline{AED}$ a $\overline{BFC}$ v smere osi X. Šírka b obdĺžnika sa zväčšuje v dôsledku premiestnenia objemov nad lichobežníkmi $\overline{CFED}$ a $\overline{AEFB}$.
+
+Plocha oboch trojuholníkov sa vypočíta podľa vzorca:
+
+$$
+U_{1}=2\cdot\frac{1}{2}b\cdot p=\frac{b^{2}}{2}\cdot\operatorname{cotg}\alpha
+$$
+
+Plocha oboch lichobežníkov sa vypočíta z týchto rovníc:
+
+$U_{2}$ = plocha ABCD – 2 · plocha AED
+
+$$
+U_{2}=a\cdot b-\frac{b^{2}}{2}\cdot\operatorname{cotg}\alpha
+$$
+
+Súčet objemov pohybujúcich sa pozdĺž osí X a Y sa rovná objemu posunutému v smere ubíjania. Pre posun objemu pozdĺž osi X, keď sa výška zmení o –dh, platí nasledovné:
+
+$$
+\begin{array}{l}V_{\mathrm{a}}=-U_{1} \cdot \,\mathrm{d}h=\\ =b \cdot h \cdot \mathrm{d}a\end{array}
+$$
+
+Podobne, pre posunutie pozdĺž osi Y:
+
+$$
+\begin{array}{l}V_{\mathrm{b}}=-U_{2} \cdot \,\mathrm{d}h=\\ =a \cdot \,h \cdot \,\mathrm{d}b\end{array}
+$$
+
+Tieto vzťahy platia presne na začiatku ubíjania, ale dajú sa aplikovať aj na akýkoľvek moment ubíjania, ak dosadíme priemerné hodnoty rozmerov a a b priečneho prierezu.
+
+::: {#obr-223}
+![Obr. 223. Roviny symetrie pri ubíjaní hranola](../obrazky/obr223.png)
+:::
+
+Ak do uvedených rovníc pre $V_{a}$ a $V_{b}$ dosadíme skôr odvodené výrazy pre $U_{1}$ a $U_{2}$, môžeme vypočítať elementárne prírastky dĺžky a šírky obdĺžnika:
+
+$$
+\mathrm{d}a=-\frac{b}{2}\cdot\operatorname{cotg}\alpha\cdot\frac{\mathrm{d}h}{h}
+$$
+
+$$
+\mathrm{d}b=\left(\frac{b}{2a}\cdot\operatorname{cotg}\alpha-1\right)\cdot b\cdot\frac{\mathrm{d}h}{h}
+$$
+
+Vydelením oboch rovníc získame vzťah medzi elementárnymi prírastkami šírky a dĺžky obdĺžnika:
+
+::: {#rov-8-54}
+$$
+\frac{\mathrm{d}b}{\mathrm{d}a}=\frac{2-\frac{b}{a}\cdot\operatorname{cotg}\alpha}{\operatorname{cotg}\alpha}
+\tag{8.54}
+$$
+:::
+
+Skôr bol pre tento pomer odvodený vzťah [(8.45a)](#rov-8-45a). Porovnaním tohto vzťahu s rovnicou [(8.54)](#rov-8-54) môžeme vypočítať funkciu hľadaného uhla $\alpha$:
+
+::: {#rov-8-55}
+$$
+\left.\begin{array}{l}\displaystyle\operatorname{cotg}\alpha=\frac{2}{\frac{b}{a}\left[1+\left(\frac{b}{a}\right)^{-4\mu}\right]}\\ \displaystyle\operatorname{tg}\alpha=\frac{b\left[1+\left(\frac{b}{a}\right)^{-4\mu}\right]}{2a}\end{array}\right\}
+\tag{8.55}
+$$
+:::
+
+Z týchto rovníc môžeme vypočítať uhol $\alpha$ roviny symetrie pre ľubovoľné rozmery priečneho prierezu a akýkoľvek koeficient vonkajšieho trenia $\mu$.
+
+Pri $\mu = 0$, teda v prípade ubíjania bez trenia, vychádza
+
+$$
+\operatorname{tg}\alpha=\frac{b\left[1+\left(\frac{b}{a}\right)^{0}\right]}{2a}=\frac{b}{a}
+$$
+
+Je to prípad deformácie s radiálnou schémou toku, ktorý zodpovedá skôr uvedeným podmienkam takejto deformácie.
+
+Pri štvorcovom priereze, kde b = a, platí
+
+$$
+\operatorname{tg}\alpha=\frac{a\left[1+\left(\frac{a}{a}\right)^{-4\mu}\right]}{2a}=1
+$$
+
+Stopa roviny symetrie zviera s osou X uhol 45° a prechádza stredom prierezu, ako je to skutočne prípad štvorcového prierezu.
+
+Oba príklady potvrdzujú správnosť rovníc [(8.55)](#rov-8-55).
+
+Z týchto rovníc je možné vypočítať aj veľkosť koeficientov vonkajšieho trenia $\mu$, pri ktorých stopa roviny symetrie zviera s osou X uhol 45°, t. j. pre tg $\alpha$ = 1. Pre rôzne pomery $\frac{b}{a}$ sa tak dajú určiť koeficienty trenia, pri ktorých prebieha tok materiálu v priečnom smere podľa normálnej schémy uvedenej na [obr. 216](#obr-216). Zodpovedajúce vypočítané číselné údaje sú v [tabuľke 19](#tab-19).
+
+Nerovnomernosť deformácie ovplyvňuje aj hĺbka, do ktorej pri ubíjaní preniká vplyv vonkajšieho trenia na dotykových plochách. Pri nízkych hranoloch zasahuje tento vplyv celý objem telesa a nerovnomerná deformácia nastáva v celom jeho objeme. Pri vysokých hranoloch však vonkajšie trenie ovplyvňuje len časť objemu pod oboma čelnými dotykovými plochami. Podľa experimentov dosahuje tento vplyv pri bežných koeficientoch trenia ($\mu = 0{,}25$ až 0,30) hĺbku približne polovice šírky priečneho prierezu. Zvyšný objem v strednej časti výšky sa ubíja rovnomerne. Keďže pri vyšších hranoloch je nerovnomernej plastickej deformácii vystavená len časť výšky telesa, musíme rovnicu [(8.49)](#rov-8-49) upraviť tak, aby mala všeobecnú platnosť pre ľubovoľný pomer $\frac{h_0}{b_0}$.
+
+::: {#tab-19}
+| Pomer $\frac{b}{a}$ | 0,2 | 0,4 | 0,6 | 0,8 | 1,0 |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| Koeficient trenia $\mu$ | 0,341 | 0,378 | 0,413 | 0,454 | ľubovoľný |
+
+: Tabuľka 19. Veľkosť teoretických koeficientov trenia pri normálnej schéme toku materiálu
+:::
+
+Ak zasahuje nerovnomerná deformácia do hĺbky $\frac{b_0}{2}$, kde $b_{0}$ je počiatočná šírka priečneho prierezu, prebieha rovnomerná deformácia v časti objemu hranola s výškou ($h_{0} - b_{0}$). Na zjednodušenie ďalších úvah predpokladajme, že v celej tejto výške je deformácia rovnomerná. Pre vzájomný pomer priečnej a zvislej deformácie v strednej časti hranola možno potom použiť vzťah
+
+$$
+\frac{\log\beta}{\log\frac{1}{\zeta}}=0{,}5
+$$
+
+Zvyšné časti objemu s celkovou výškou $2 \cdot \frac{b_0}{2} = b_0$ sa deformujú nerovnomerne, pričom pomer $\log \beta : \log \frac{1}{\zeta}$ je väčší ako 0,5 (pozri tiež diagram na [obr. 220](#obr-220)).
+
+Podiel pomernej šírkovej deformácie $\log \beta$ a pomernej výškovej deformácie $\log \frac{1}{\zeta}$, zodpovedajúci pomernej časti výšky $\frac{b_0}{h_0}$, v ktorej je deformácia nerovnomerná, je daný výrazom
+
+$$
+\frac{\log\beta}{\log\frac{1}{\zeta}}\cdot\frac{b_{0}}{h_{0}}
+$$
+
+V strednej časti výšky, kde je deformácia rovnomerná a $\log \beta : \log \frac{1}{\zeta} = 0{,}5$, je podiel týchto pomerných deformácií
+
+$$
+0{,}5\cdot\frac{h_{0}-b_{0}}{h_{0}}
+$$
+
+Výraz pre pomernú deformáciu šírky a výšky, platný pre celú výšku $h_{0}$, bude mať teraz tento tvar:
+
+$$
+\frac{\log\beta_{0}}{\log\frac{1}{\zeta}}=\frac{\frac{\log\beta}{\log\frac{1}{\zeta}}\cdot b_{0}+0{,}5(h_{0}-b_{0})}{h_{0}}
+$$
+
+Tento výraz možno upraviť vydelením počiatočnou šírkou $b_{0}$; tým na pravej strane rovnice vystúpi pomer $\frac{h_0}{b_0}$, od ktorého závisí rozdelenie deformácie:
+
+::: {#rov-8-56}
+$$
+\frac{\log\beta_{0}}{\log\frac{1}{\zeta}}=\frac{\frac{\log\beta}{\log\frac{1}{\zeta}}+0{,}5\left(\frac{h_{0}}{b_{0}}-1\right)}{\frac{h_{0}}{b_{0}}}.
+\tag{8.56}
+$$
+:::
+
+To je konečný tvar rovnice na výpočet pomeru skutočnej lineárnej deformácie v priečnom smere $\log \beta_0$ k lineárnej deformácii $\log \frac{1}{\zeta}$ v smere ubíjania. Na pravej strane rovnice je výraz $\frac{\log \beta}{\log \frac{1}{\zeta}}$, ktorý vyjadruje pomernú veľkosť skutočnej lineárnej deformácie v úseku nerovnomerného ubíjania a pre ktorý platí rovnica [(8.49)](#rov-8-49).
+
+Podľa rovnice [(8.56)](#rov-8-56) je možné zostrojiť diagram vzájomného vzťahu pomerných lineárnych deformácií v závislosti od pomeru $\frac{h_0}{b_0}$. Na vodorovnú os vynesieme veličiny $\log \beta : \log \frac{1}{\zeta}$, platné pre hranoly s veľmi malou výškou v porovnaní s ich šírkou. Na zvislú os vynesieme veličiny $\log \beta_0 : \log \frac{1}{\zeta}$, platné pre hranoly ľubovoľnej výšky ([obr. 224](#obr-224)). Pri $\frac{h_0}{b_0} = 1$ sú obe veličiny rovnaké. Podľa rovnice [(8.56)](#rov-8-56) tu zakreslíme sústavu priamok, ktoré sa pretínajú v bode
+
+::: {#obr-224}
+![Obr. 224. Diagram závislosti $\log\beta:\log\frac{1}{\zeta}$ a $\log\beta_0:\log\frac{1}{\zeta}$](../obrazky/obr224.png)
+:::
+
+$$
+\frac{\log\beta}{\log\frac{1}{\zeta}}=\frac{\log\beta_{0}}{\log\frac{1}{\zeta}}=0{,}5
+$$
+
+Ak je pomer $\log \beta$: $\log \frac{1}{\zeta}$ menší ako 0,5, pomer $\log \beta_0$: $\log \frac{1}{\zeta}$ rastie so zvyšujúcim sa pomerom $\frac{h_0}{b_0}$. Naopak, pri pomere $\log \beta$: $\log \frac{1}{\zeta}$ väčší ako 0,5 sa pomer $\log \beta_0$: $\log \frac{1}{\zeta}$ zmenšuje so zvyšujúcou sa hodnotou pomeru $\frac{h_0}{b_0}$.
 
 ## Vplyv voľných koncov na nerovnomernosť priebehu deformácie {#sec-8-6}
 
+Medzi vplyvy spôsobujúce nerovnomernú deformáciu v tvárnenom objeme telesa patrí aj vplyv voľných vonkajších koncov, ktoré nie sú súčasne vystavené pôsobeniu nástrojov. Tento efekt pôsobí súčasne s efektom vonkajšieho trenia a nemožno ho vylúčiť počas samotných tvárniacich procesov. Keďže bol skúmaný vplyv vonkajšieho trenia pri ubíjaní medzi dvoma rovnobežnými rovinnými pracovnými plochami nástrojov, bude skúmaný aj vplyv vonkajších koncov za rovnakých geometrických podmienok tvárnenia.
+
+Tvárnenie s voľnými koncami prevažuje v technologických tvárniacich procesoch. Jednou zo základných kovacích operácií je predĺženie na plochých kovadlách, ale aj pri iných spôsoboch tvárnenia, ako je valcovanie, ťahanie, ohýbanie a pod., je tvárnený objem viazaný na voľné konce materiálu, ktoré následne ovplyvňujú proces deformácie vo tvárnenom objeme.
+
+Tvárnený objem je časť celkového objemu telesa, ktorá je priamo vystavená tlakovému účinku nástrojov. Pri opísanom ubíjaní valca a hranola bol celý objem telesa vystavený tlakovému efektu, ktorý teda tvoril tvárnený objem. Pri predlžovaní na plochých kovadlách je však tvárnený objem len časťou celkového objemu so šírkou b (ktorá je menšia ako šírka nástroja B) a dĺžkou l (ktorá v tomto prípade zodpovedá dĺžke nástroja L, [obr. 225](#obr-225)). Tvárnený objem je potom objemom hranola so základňou $l \cdot b_{1}$ a výškou $h_{1}$. Pri valcovaní na hladkých valcoch s priemerom D a celkovou šírkou, t. j. dĺžkou tela valca B, je tvárneným objemom teleso, ktorého pôdorysom je plocha EFGH a nárysom plocha ABCD ([obr. 226](#obr-226)). Je to objem ohraničený valcovými plochami v rozsahu záberového uhla $\alpha$.
+
+::: {#obr-225}
+![Obr. 225. Tvárnený objem a pásmo deformácie pri predlžovaní na plochých kovadlách](../obrazky/obr225.png)
+:::
+
+Voľné konce tvorí jednak už prekovaný koniec s výškou $h_1$ a šírkou $b_1$, jednak ešte neprekovaný koniec s výškou $h_0$ a šírkou $b_0$. Rovnako sa označujú rozmery voľných koncov vývalku.
+
+Pri väčšine tvárniacich procesov tvoria tvárnený objem postupne nové a nové časti celkového objemu, napr. pri valcovaní, ťahaní tyčí a pod. Preto hovoríme aj o pásme deformácie, cez ktoré postupne prechádza celý objem materiálu. Pri valcovaní je teda pásmo deformácie ohraničené valcovými plochami so záberovými uhlami $\alpha$ a zvislými prierezmi AD a BC. Pri ustálenom valcovaní alebo ťahaní je teda tvárneným objemom materiál, ktorý toto pásmo úplne vyplní. Pri neustálených tvárniacich procesoch, napríklad na začiatku a na konci valcovania, tvárnený objem pásmo deformácie úplne nevyplní.
+
+Pri valcovaní a ťahaní označujeme dĺžku pásma deformácie $l_{d}$ ([obr. 226](#obr-226)). Je to dĺžkový rozmer tvárneného objemu. Preto aj pri ubíjaní s voľnými koncami používame pre dĺžkový rozmer tvárneného objemu označenie $l_{d}$ ([obr. 225](#obr-225)), ktorý je totožný s dlhšou stranou priečneho prierezu ubíjaného hranola, označenou predtým a. Pri predlžovaní kovaním na plochých kovadlách sa často používajú úzke kovadlá, ktorých šírka B je väčšia ako dĺžka L. Dĺžka tvárneného objemu $l_{d}$ je potom menšia ako jeho šírka b, ale napriek tomu budeme hovoriť o dĺžke tvárneného objemu. Rozhodujúci je tu priebeh deformácie v smere celkovej dĺžky výkovku alebo polotovaru.
+
+::: {#obr-226}
+![Obr. 226. Pásmo deformácie pri valcovaní](../obrazky/obr226.png)
+:::
+
+Treba tiež poznamenať, že v sovietskej odbornej literatúre I. M. Pavlov zaviedol pojem „pevné konce“. Ide o voľné konce tvárneného telesa; názov má vystihnúť ich tuhý, teda nepoddajný účinok na samotný tvárnený materiál. V skutočnosti však plastické deformácie plynulo prechádzajú z tvárneného objemu do netvárneného konca a plastická deformácia ovplyvňuje aj časť objemu pozdĺž hrán deformačného pásu. Teda tvárnený objem je väčší ako objem definovaný deformačným pásmom. Pri teoretických úvahách a pri skúmaní skutočných tvárniacich procesov však stotožňujeme tvárnený objem s objemom definovaným deformačným pásmom.
+
 ### Vplyv voľných koncov na pozdĺžne a priečne deformácie {#sec-8-6-1}
+
+Ak je deformovaný objem spojený s voľnými koncami, možno vzájomné vzťahy medzi deformáciou v smere výšky telesa h a priečnou a pozdĺžnou deformáciou dobre vysvetliť na prípade kovania plochými kovadlami. Keďže ide o prípad nerovnomernej deformácie, pri ktorom sa uplatňuje aj vplyv vonkajšieho trenia, musí platiť skôr vysvetlený vzťah pre pomernú šírku pri pomere počiatočnej šírky k dĺžke
+
+$$
+A=\left(\frac{b_{0}}{l_{0}}\right)^{4\mu}
+$$
+
+Ďalej platí zákon stálosti tvárneného objemu, t. j. objemu vystaveného pôsobeniu kovadiel. Vyjadruje stálosť objemu materiálu v pásme deformácie.
+
+Priebeh deformácie na hranici medzi pásmom deformácie a voľnými koncami ovplyvňuje stav napätosti. Stav napätosti sa tu líši od napätosti pri voľnom ubíjaní, kde na voľnom povrchu, ktorý nie je v dotyku s nástrojom, nepôsobia normálové napätia. Pri ubíjaní s voľnými koncami je síce výsledná sila kolmá na rez tvoriaci hranicu medzi pásmom deformácie a voľným koncom nulová, ale stav napätosti v tomto reze je charakterizovaný prítomnosťou normálových napätí. Takýto stav napätosti ovplyvňuje priebeh deformácie.
+
+::: {#obr-227}
+![Obr. 227. Ubíjanie hranolového objemu telesa s voľnými koncami](../obrazky/obr227.png)
+:::
+
+Aj pri ubíjaní hranolového objemu s voľnými koncami sa nerovnomernosť deformácie prejaví ako deformácia kolmá na smer ubíjania, ktorá zmení jeho pôvodný obdĺžnikový tvar na eliptický a potom kruhový. Priebeh deformácie na rozhraní medzi pásmom deformácie a voľným koncom sa však bude líšiť.
+
+Sledujme tento priebeh deformácie podľa [obr. 227](#obr-227). Časť telesa v tvare hranola so základňou ABCD, dĺžkou $l_{0}$, šírkou $b_{0}$ a výškou (hrúbkou) $h_{0}$ by mala pri voľnom ubíjaní nadobudnúť tvar A'B'C'D'. Účinok voľných koncov mení priebeh pozdĺžnej aj priečnej deformácie, teda deformácie v osiach X a Y. V strednej časti bude tvar deformovaného objemu zodpovedať tvaru pri voľnom ubíjaní. Na hranici medzi deformovaným objemom a voľnými koncami však bude vplyvom týchto koncov priečna deformácia menšia, ale v pozdĺžnom smere sa posunie do objemu voľných koncov. Po ubití bude mať teleso obrys A''B''C''D''.
+
+Pod šírením rozumieme strednú priečnu deformáciu určenú strednou šírkou $b = b_s$. Veľkosť šírenia závisí od vzájomného pomeru počiatočných rozmerov pásma deformácie. Pri tomto ubíjaní môžu nastať dva krajné prípady:
+
+a) Prvý prípad, keď je dĺžka pásma deformácie $l_d = l_0$ väčšia ako jeho šírka $b_0$.
+
+V tomto prípade, schematicky znázornenom na [obr. 227](#obr-227), je dĺžka úseku, v ktorom sa tvar obrysu voľného ubíjania a ubíjania s voľnými koncami zhoduje, veľká v porovnaní s okrajovými dĺžkami prechodu do voľných koncov. Môžeme teda povedať, že pomer medzi pozdĺžnou a priečnou deformáciou pri ubíjaní s voľnými koncami a voľnom ubíjaní zostáva približne rovnaký. Rozdiel je menší, čím dlhšia je dĺžka $l_{0}$ v porovnaní so šírkou $b_{0}$.
+
+b) Druhý prípad, keď je dĺžka pásma deformácie $l_d = l_0$ menšia ako jeho šírka $b_0$. Tvar deformovanej časti telesa po ubití je znázornený na [obr. 228](#obr-228). Obrys pred ubíjaním má tvar obdĺžnika ABCD. Ak by išlo o voľné ubíjanie, nadobudol by tento obdĺžnik po deformácii tvar $A'B'C'D'$. Vplyvom voľných koncov sa deformácia nemôže úplne rozvinúť v priečnom smere, ale v pozdĺžnom smere sa prenáša pomerne ďaleko do voľných koncov. Deformovaný objem bude mať obrys $A''B''C''D''$. Je zrejmé, že pri takomto počiatočnom tvare pásma deformácie budú mať voľné konce významný vplyv na šírenie.
+
+::: {#obr-228}
+![Obr. 228. Ubíjanie hranolového objemu telesa s voľnými koncami](../obrazky/obr228.png)
+:::
+
+Z vyššie uvedených zistení, ktoré sú založené na experimentálne zistenom priebehu deformácie, môžeme vyvodiť nasledujúce závery:
+
+1. Pri dlhom a úzkom pásme deformácie nemajú voľné konce v porovnaní s voľným ubíjaním významný vplyv na pozdĺžnu a priečnu deformáciu.
+
+2. Ako sa pomer dĺžky k šírke deformačného pásu zmenšuje, začína sa prejavovať vplyv voľných koncov na deformáciu v pozdĺžnom aj priečnom smere. Predĺženie sa zvyšuje a úmerne tomu sa šírenie zmenšuje.
+
+3. Pri krátkom a širokom pásme deformácie vedú voľné konce k výraznému zmenšeniu šírenia a zväčšeniu predĺženia. Pri veľmi veľkých pomerných šírkach pásma sa už deformácia šírením neprejavuje.
 
 #### Vplyv voľných koncov na priebeh deformácie pri rôzne veľkom vonkajšom trení {#sec-8-6-1-1}
 
+Jedným z krajných prípadov vplyvu voľných koncov na predĺženie a šírenie je ubíjanie s veľmi malým koeficientom trenia, teoreticky pri $\mu$ = 0. Ide teda len o vplyv voľných koncov. Schéma takejto deformácie podľa I. J. TARNOVSKÉHO je zobrazený na [obr. 229](#obr-229). Hranol so základňou ABCD by pri voľnom ubíjaní pri $\mu$ = 0 zmenil svoj obrys na A'B'C'D', geometricky podobný pôvodnému tvaru. Táto zmena je určená radiálnou schémou toku materiálu pri rovnomernom ubíjaní, ktorý nastáva pri voľnom ubíjaní pri $\mu$ = 0. V takom prípade platí nasledovné:
+
+$$
+\frac{\overline{AD}}{\overline{A^{\prime}D^{\prime}}}=\frac{\overline{DC}}{\overline{D^{\prime}C^{\prime}}}=\frac{\overline{BC}}{\overline{B^{\prime}C^{\prime}}}=\frac{\overline{AB}}{\overline{A^{\prime}B^{\prime}}}
+$$
+
+Vplyvom voľných koncov bude mať ubíjaný prierez obrys $A''B''C''D''$.
+
+Z obrázka je zrejmé, že pri $\mu = 0$ bude vplyv voľných koncov na pozdĺžnu aj priečnu deformáciu významný.
+
+Pri vysokom koeficiente trenia $\mu$ sa nerovnomernosť deformácie spôsobená voľným koncom pridá k nerovnomernosti spôsobenej vonkajším trením. Tento súčtový účinok sa však pri pozdĺžnych a priečnych deformáciách prejaví odlišne.
+
+::: {#obr-229}
+![Obr. 229. Vplyv voľných koncov na priebeh deformácie pri $\mu=0$](../obrazky/obr229.png)
+:::
+
+Teoretický vzťah medzi priečnou a pozdĺžnou deformáciou bol vyjadrený rovnicami [(8.49)](#rov-8-49) a [(8.50)](#rov-8-50), kde pomerná šírka je $A = \left(\frac{b_0}{l_0}\right)^{4\mu}$. Podľa predchádzajúceho vysvetlenia sa efekt voľných koncov prejavuje za určitých podmienok zväčšením pozdĺžnej a zmenšením priečnej deformácie. Označme koeficient predĺženia pri voľných koncoch $\lambda_K$ a koeficient šírenia $\beta_K$. Medzi týmito koeficientmi a ich zodpovedajúcimi koeficientmi bez voľných koncov platia nasledujúce vzťahy:
+
+$$
+\frac{\lambda_{\mathrm{K}}}{\lambda}\geqq1;\quad\frac{\beta_{\mathrm{K}}}{\beta}\leqq1
+$$
+
+Keďže platí zákon stálosti objemu v pásme deformácie, z tohto zákona možno odvodiť nasledujúce závislosti pri rovnakom koeficiente ubíjania $\frac{1}{\zeta}$:
+
+$$
+\log\lambda_{\mathrm{K}}+\log\beta_{\mathrm{K}}=\log\lambda+\log\beta=\log\frac{1}{\zeta}
+$$
+
+Tieto vzťahy je možné upraviť nasledovne:
+
+$$
+\frac{\log\lambda}{\log\beta}\left(\frac{\log\lambda_{\mathrm{K}}}{\log\lambda}-1\right)=1-\frac{\log\beta_{\mathrm{K}}}{\log\beta}
+$$
+
+Z rovníc [(8.49)](#rov-8-49) a [(8.50)](#rov-8-50) vyplýva, že
+
+$$
+\frac{\log\lambda}{\log\beta}=A=\left(\frac{b_{0}}{l_{0}}\right)^{4\mu}
+$$
+
+Dosadením tohto výrazu do odvodenej rovnice získame nasledujúcu rovnicu pre vzťahy medzi pozdĺžnou a priečnou deformáciou, zahŕňajúcu vplyv vonkajšieho trenia a voľných koncov:
+
+::: {#rov-8-57}
+$$
+A\cdot\left(\frac{\log\lambda_{\mathrm{K}}}{\log\lambda}-1\right)=1-\frac{\log\beta_{\mathrm{K}}}{\log\beta}
+\tag{8.57}
+$$
+:::
+
 #### Rozbor vplyvu voľných koncov pri kovaní plochými kovadlami {#sec-8-6-1-2}
+
+Vplyv voľných koncov na priebeh bočných a priečnych deformácií pri rôznych pomerných počiatočných rozmeroch telesa možno experimentálne študovať počas kovania na plochých kovadlách, za predpokladu, že je známy koeficient vonkajšieho trenia $\mu$. Pri určitej miere ubíjania, vyjadrenej koeficientom ubíjania $\zeta$, a pri experimentálne určenom koeficiente šírenia $\beta$ možno koeficient $\mu$ vypočítať z rovnice [(8.49)](#rov-8-49) pri voľnom ubíjaní:
+
+$$
+\mu=\frac{\log\left(\frac{\log\frac{1}{\zeta}}{\log\beta}-1\right)}{4\cdot\log\left(\frac{b_{0}}{l_{0}}\right)}
+$$
+
+Pri známej pomernej šírke $\frac{b_0}{l_0}$ umožňuje táto rovnica vypočítať z nameraných hodnôt $\beta$ a $\zeta$ koeficient $\mu$ pri voľnom ubíjaní. Pri rovnakom stupni ubitia s voľnými koncami môžeme zmerať hodnoty koeficientu šírenia $\beta_K$ a koeficientu predĺženia $\lambda_K$ a pri známom $\mu$ vypočítať pomernú šírku
+
+::: {#obr-230}
+![Obr. 230. Diagram závislosti $\frac{\log\lambda_K}{\log\lambda}$ a $\frac{\log\beta_K}{\log\beta}$ od veličiny $A$ pri ubíjaní s voľnými koncami](../obrazky/obr230.png)
+:::
+
+$$
+A=\left(\frac{b_{0}}{l_{0}}\right)^{4\mu}
+$$
+
+Koeficient predĺženia $\lambda$ počas voľného ubíjania sa vypočíta z rovnice [(8.50)](#rov-8-50). Týmto spôsobom je možné určiť pomery koeficientov predĺženia a koeficientov šírenia pre ubíjanie s voľnými koncami a voľné ubíjanie pre rôzne hodnoty veličiny A, ako je uvedené v rovnici [(8.57)](#rov-8-57).
+
+Týmto spôsobom skúmal zmeny veľkosti šírenia a predĺženia pri ubíjaní s voľnými koncami I. J. TARNOVSKIJ. Výsledky jeho experimentov umožnili zostrojiť krivky závislosti $\frac{\log \lambda_K}{\log \lambda}$ a $\frac{\log \beta_K}{\log \beta}$ od pomernej šírky A ([obr. 230](#obr-230)). Z týchto experimentálne určených kriviek boli potom odčítané presnejšie hodnoty pomerov logaritmov koeficientov predĺženia a šírenia, ktoré sú uvedené v [tabuľke 20](#tab-20).
+
+::: {#tab-20}
+| A | 0,670 | 0,80 | 0,90 | 1,00 | 1,10 | 1,20 | 1,30 | 1,40 |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| $\frac{\log \lambda_{\mathrm{K}}}{\log \lambda}$ | 1,00 | 1,064 | 1,104 | 1,136 | 1,164 | 1,184 | 1,200 | 1,216 |
+| $\frac{\log \beta_{\mathrm{K}}}{\log \beta}$ | 1,00 | 0,949 | 0,906 | 0,864 | 0,820 | 0,779 | 0,740 | 0,698 |
+| A | 1,50 | 1,60 | 1,70 | 1,80 | 1,90 | 2,00 | 2,10 | 2,20 |
+| $\frac{\log \lambda_{\mathrm{K}}}{\log \lambda}$ | 1,228 | 1,236 | 1,243 | 1,249 | 1,254 | 1,258 | 1,260 | 1,259 |
+| $\frac{\log \beta_{\mathrm{K}}}{\log \beta}$ | 0,658 | 0,622 | 0,587 | 0,552 | 0,517 | 0,484 | 0,454 | 0,430 |
+| A | 2,40 | 2,60 | 2,80 | 3,00 | 3,50 | 4,00 | 4,50 | 5,00 |
+| $\frac{\log \lambda_{\mathrm{K}}}{\log \lambda}$ | 1,256 | 1,252 | 1,246 |  |  |  |  |  |
+| $\frac{\log \beta_{\mathrm{K}}}{\log \beta}$ | 0,385 | 0,345 | 0,311 | 0,280 | 0,230 | 0,216 | 0,244 | 0,370 |
+
+: Tabuľka 20. Závislosť pomeru $\frac{\log\lambda_K}{\log\lambda}$ a $\frac{\log\beta_K}{\log\beta}$ od veličiny $A$ pri ubíjaní s voľnými koncami
+:::
+
+Diagram na [obr. 230](#obr-230) a numerické údaje z neho získané v [tabuľke 20](#tab-20) sa vzťahujú na rôzne kovy ubíjané pri rôznych teplotách a s rôznymi koeficientmi vonkajšieho trenia:
+
+pre olovo pri 20 °C pre $\mu = 0{,}25$; 0,20; 0,125;
+
+pre oceľ pri 1 000 °C pre $\mu = 0{,}250$;
+
+pre hliník pri 20 °C pre $\mu = 0{,}270$; 0,185.
+
+Možno teda hovoriť o zovšeobecnení experimentálne získaných výsledkov a všeobecne platnej závislosti zmeny $\frac{\log \lambda_{\kappa}}{\log \lambda}$ a $\frac{\log \beta_{\kappa}}{\log \beta}$ od hodnoty pomernej šírky A.
+
+Diagram ukazuje, že pre $A \leqq \frac{2}{3}$, teda podľa [tabuľky 20](#tab-20) pre $A \leqq 0{,}670$, voľné konce neovplyvňujú predĺženie a šírenie. Oba pomery $\log \lambda_K : \log \lambda$ a $\log \beta_K : \log \beta$ sa rovnajú jednej. Až pri vyšších hodnotách veličiny A sa vplyv voľných koncov stáva veľmi výrazným.
+
+Pomer log $\lambda_{K}$ k log $\lambda$ rýchlo rastie až do A = 2,10, dosahujúc maximálnu veľkosť 1,260. Potom tento pomer postupne klesá. To znamená, že so zväčšujúcou sa šírkou $b_{0}$ alebo zmenšujúcou sa dĺžkou pásma deformácie $l_{0}$ majú voľné konce spočiatku významný vplyv na predĺženie. Predĺženie sa zvyšuje až o 26 % v dôsledku voľných koncov v porovnaní s predĺžením počas voľného ubíjania. V rozsahu veličiny A = 0,670 až 2,10 sa pomer logaritmov koeficientov predĺženia mení nasledovne:
+
+$$
+1{,}00\leq\frac{\log\lambda_{\mathrm{K}}}{\log\lambda}\leq1{,}26
+$$
+
+Pri ďalšom zväčšovaní šírky $b_0$ alebo ďalšom zmenšovaní dĺžky pásma deformácie $l_0$ veľkosť tohto pomeru postupne klesá z 1,260 (pri A = 2,10) na 1,246 (pri A = 2,80). To znamená, že pri týchto veľkých hodnotách pomernej šírky A je vplyv voľných koncov na predĺženie menej výrazný.
+
+Pomer log $\beta_{K}$ ku log $\beta$ rýchlo klesá až po veľkosť veličiny A = 4,0, kde má svoju minimálnu hodnotu 0,216. Pri ďalšom zväčšovaní veličiny A rýchlo rastie, napríklad pri A = 5,00 má hodnotu 0,370. V rozsahu veličiny A = 0,670 až 4,00 sa pomer logaritmov koeficientov šírenia mení v rozsahu
+
+$$
+1{,}00\geq\frac{\log\beta_{\mathrm{K}}}{\log\beta}\geq0{,}216
+$$
+
+Je zrejmé, že pri zväčšovaní pomernej šírky A, teda pri zväčšovaní šírky $b_{0}$ alebo zmenšovaní dĺžky $l_{0}$, majú voľné konce veľmi významný vplyv na šírenie materiálu. Koeficient šírenia sa zmenšuje. Len pri veľkých hodnotách pomernej šírky, t. j. pri A > 4,00, vedú voľné konce k opätovnému zväčšeniu koeficientu šírenia.
 
 #### Vplyv voľných koncov na priebeh deformácie pri rôznom stupni pechovania {#sec-8-6-1-3}
 
+Stupeň ubíjania sa vyjadruje koeficientom $\zeta$, pričom závislosť koeficientov šírenia a predĺženia od koeficientu ubíjania je vyjadrená rovnicami [(8.49)](#rov-8-49) a [(8.50)](#rov-8-50).
+
+Pomer logaritmov koeficientov šírenia pri ubíjaní s voľnými koncami a pri voľnom ubíjaní označme ako veličinu B:
+
+::: {#rov-8-58}
+$$
+B=\frac{\log\beta_{\mathrm{K}}}{\log\beta}
+\tag{8.58}
+$$
+:::
+
+Z rovnice [(8.49)](#rov-8-49) možno pomocou tejto veličiny odvodiť výraz pre pomer logaritmov koeficientu šírenia $\beta_{K}$ a koeficientu ubíjania $\zeta$:
+
+::: {#rov-8-59}
+$$
+\begin{array}{l}\displaystyle\frac{\log\beta}{\log\frac{1}{\zeta}}\cdot B=\frac{1}{1+A}\cdot B\\ \displaystyle\frac{\log\beta_{\mathrm{K}}}{\log\frac{1}{\zeta}}=\frac{B}{1+A}\end{array}
+\tag{8.59}
+$$
+:::
+
+Rovnica [(8.59)](#rov-8-59) vyjadruje dôležitú závislosť šírenia od ubíjania ako funkciu veličín B a A, t. j. od pomeru $\frac{\log \beta_K}{\log \beta}$ a od $\left(\frac{b_0}{l_0}\right)^{4\mu}$. Táto rovnica preto zahŕňa vplyv pomeru šírky a dĺžky pásma deformácie, vplyv vonkajšieho trenia (vyjadrený koeficientom $\mu$) a vplyv voľných koncov (vyjadrený koeficientom $\beta_K$). Rozširuje platnosť rovnice [(8.49)](#rov-8-49) aj na ubíjanie s voľnými koncami.
+
+::: {#tab-21}
+| A | 0,00 | 0,20 | 0,40 | 0,60 | 0,80 | 1,00 | 1,20 | 1,40 | 1,60 |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| $\frac{\log\beta_{\mathrm{K}}}{\log\frac{1}{\zeta}}$ | 1,000 | 0,833 | 0,714 | 0,625 | 0,528 | 0,432 | 0,354 | 0,291 | 0,239 |
+| $\frac{\log\lambda_{\mathrm{K}}}{\log\frac{1}{\zeta}}$ | 0,000 | 0,167 | 0,286 | 0,375 | 0,472 | 0,568 | 0,646 | 0,709 | 0,761 |
+| A | 1,80 | 2,00 | 2,20 | 2,40 | 2,60 | 2,80 | 3,00 | 3,50 | 4,00 |
+| $\frac{\log\beta_{\mathrm{K}}}{\log\frac{1}{\zeta}}$ | 0,197 | 0,161 | 0,134 | 0,113 | 0,096 | 0,082 | 0,070 | 0,051 | 0,043 |
+| $\frac{\log\lambda_{\mathrm{K}}}{\log\frac{1}{\zeta}}$ | 0,803 | 0,839 | 0,866 | 0,887 | 0,904 | 0,918 | 0,930 | 0,949 | 0,957 |
+
+: Tabuľka 21. Závislosť pomerov $\frac{\log\beta_K}{\log\frac{1}{\zeta}}$ a $\frac{\log\lambda_K}{\log\frac{1}{\zeta}}$ od veličiny $A$
+:::
+
+Podobne možno vyjadriť aj vzťah medzi koeficientom predĺženia $\lambda$ a koeficientom ubíjania $\zeta$. Zo zákona stálosti objemu vyplýva:
+
+$$
+\frac{\log\beta_{\mathrm{K}}}{\log\frac{1}{\zeta}}+\frac{\log\lambda_{\mathrm{K}}}{\log\frac{1}{\zeta}}=1
+$$
+
+Prvý člen ľavej strany tejto rovnice nahradíme výrazom [(8.59)](#rov-8-59). Po úprave dostaneme túto rovnicu:
+
+::: {#rov-8-60}
+$$
+\frac{\log\lambda_{\mathrm{K}}}{\log\frac{1}{\zeta}}=1-\frac{B}{1+A}
+\tag{8.60}
+$$
+:::
+
+::: {#obr-231}
+![Obr. 231. Diagram závislosti pomerov $\log\beta_K:\log\frac{1}{\zeta}$ (krivka 1) a $\log\lambda_K:\log\frac{1}{\zeta}$ (krivka 2) od veličiny $A$](../obrazky/obr231.png)
+:::
+
+Táto rovnica vyjadruje ďalší dôležitý vzťah pre deformácie pri ubíjaní s voľnými koncami, v praxi napríklad pri predlžovaní kovaním na plochých kovadlách. Koeficienty predĺženia $\lambda_{K}$ a ubíjania $\zeta$ sú v tejto rovnici opäť vyjadrené v závislosti od veličín B a A. Rovnica [(8.60)](#rov-8-60) je teda rozšírená rovnica na určenie predĺženia v závislosti od rozmerov telesa, koeficientu trenia a vplyvu voľných koncov.
+
+Číselné hodnoty pomerov $\log \beta_{K} : \log \frac{1}{\zeta}$ a $\log \lambda_{K} : \log \frac{1}{\zeta}$ pre rôzne hodnoty pomernej šírky A, vypočítané z rovníc [(8.58)](#rov-8-58) až [(8.60)](#rov-8-60), sú uvedené v [tabuľke 21](#tab-21). Na základe číselných hodnôt tejto tabuľky bol zostrojený diagram na [obr. 231](#obr-231).
+
+Vzťahy [(8.59)](#rov-8-59) a [(8.60)](#rov-8-60) možno použiť na výpočet deformácií pri predlžovaní kovaním na plochých kovadlách. Ak poznáme rozmery počiatočného polotovaru $b_{0}$ a $l_{0}$ a koeficient trenia $\mu$, môžeme vypočítať veľkosť pomernej šírky A. Pre určitú hodnotu veličiny A určíme príslušné pomery šírenia a predĺženia z [tabuľky 21](#tab-21) alebo diagramu na [obr. 231](#obr-231). Ak poznáme alebo zvolíme určitý stupeň ubíjania, vyjadrený koeficientom $\zeta$, môžeme ľahko vypočítať koeficienty šírenia $\beta_{K}$ a predĺženia $\lambda_{K}$.
+
 ### Kinematická schéma deformácie pri pechovaní s voľnými koncami {#sec-8-6-2}
 
+Pri voľnom ubíjaní s trením, teda nerovnomernou deformáciou v tvárnenom objeme, možno priebeh deformácie v priečnych rezoch znázorniť normálnou kinematickou schémou toku materiálu. Táto schéma bola odvodená na základe zákona najmenšieho odporu. Tento zákon platí aj pre ubíjanie s voľnými koncami, ale vzhľadom na ich vplyv sa kinematická schéma deformácie mení. Vplyv voľných koncov sa prejavuje v tom, že smery najmenšieho odporu voči pohybu častíc materiálu sa odchyľujú od smeru najkratších normál. To platí pre tie pásma tvárneného objemu, ktoré sú priamo spojené s voľnými koncami. Voľné konce už neovplyvňujú zostávajúce pásma.
+
+::: {#obr-232}
+![Obr. 232. Kinematická schéma deformácie pri predlžovaní širokými kovadlami](../obrazky/obr232.png)
+:::
+
+Tok materiálu v tvárnenom objeme závisí od pomeru šírky $b_{0}$ a dĺžky $l_{0}$ pásma deformácie. Závisí hlavne od toho, či je šírka pásma väčšia, alebo menšia ako jeho dĺžka.
+
+Označme os obdĺžnikového priečneho prierezu pásma deformácie, ktorá je totožná s osou voľných koncov, ako os X a priečnu os ako os Y. Môžu nastať dva prípady kovania: ubíjanie širokými kovadlami alebo ubíjanie úzkymi kovadlami. V prvom prípade je šírka pásma deformácie menšia ako jeho dĺžka, v druhom prípade je šírka pásma deformácie väčšia ako jeho dĺžka.
+
+Pri kovaní širokými kovadlami podľa [obr. 232](#obr-232) je $b_0 < l_0$. Roviny symetrie $\overline{GF}$, $\overline{EF}$, $\overline{HI}$, $\overline{KI}$ pretínajú v tomto prípade dlhšie strany obdĺžnika. Tým sa zmenšuje objem premiestnený v priečnom smere pozdĺž osi Y, teda objem častí hranola nad lichobežníkmi $\overline{FIKG}$ a $\overline{FIHE}$. Naopak sa zväčšuje objem premiestnený v pozdĺžnom smere pozdĺž osi X, t. j. objem nad plochami $\overline{AEFGD}$ a $\overline{BCKIH}$. Z toho vyplýva, že v porovnaní s normálnou schémou toku materiálu je objem premiestnený v smere dĺžky pásma deformácie väčší, a naopak objem premiestnený v smere šírky pásma deformácie menší. Preto je v porovnaní s voľným ubíjaním predĺženie väčšie a šírenie menšie. Priebeh deformácie však závisí od pomernej šírky $A = \left(\frac{b_0}{l_0}\right)^{4\mu}$, čo je zrejmé aj z diagramu na [obr. 230](#obr-230). Uvedené závery platia len pre veľmi malú šírku a veľkú dĺžku pásma deformácie.
+
+::: {#obr-233}
+![Obr. 233. Kinematická schéma deformácie pri predlžovaní úzkymi kovadlami](../obrazky/obr233.png)
+:::
+
+Pri kovaní úzkymi kovadlami podľa [obr. 233](#obr-233) je $b_{0} > l_{0}$. Roviny symetrie IG, IK, FE, FH sa opäť odkláňajú smerom k osi Y, ale teraz pretínajú kratšie strany obdĺžnika. Tým sa zmenšuje objem materiálu nad trojuholníkmi GIK a FEH, ktorý sa premiestňuje v smere šírky, teda pozdĺž osi Y. Objem materiálu nad útvarmi AEFIGD a BCKIFH sa však zväčšuje. Predĺženie je v porovnaní s normálnou schémou väčšie a šírenie menšie. Aj toto rozloženie deformácií však podľa [obrázka 230](#obr-230) závisí od veľkosti pomernej šírky A. Odvodené vzťahy platia pre veľmi úzke kovadlá, pri ktorých A > 2,1.
+
+Schéma toku materiálu podľa [obr. 232](#obr-232) a 233 jasne vysvetľuje známy jav, že pri kovaní s úzkymi kovadlami sa materiál predlžuje viac než pri kovaní širokými kovadlami, pretože objemy materiálu posunuté v smere dĺžky sú podľa [obr. 233](#obr-233) výrazne väčšie ako objemy zobrazené na [obr. 232](#obr-232). Je to zrejmé z veľkosti príslušných plôch priečneho prierezu.
+
+Spôsob kovania podľa [obr. 232](#obr-232) naopak pomáha šíreniu materiálu.
+
+Podobné závery možno vyvodiť aj pri valcovaní, najmä na hladkých valcoch. Podľa [obrázka 226](#obr-226) závisí dĺžka pásma deformácie $l_d$ pri určitom záberovom uhle $\alpha$ od priemeru valcov D. Pri malom priemere je $l_d$ menšia. Pri rovnakej šírke pásma deformácie sa pomer šírky k dĺžke pásma zväčšuje a valcovanie prebieha podobne ako podľa schémy toku materiálu na [obr. 233](#obr-233). Pri rovnakom úbere hrúbky sa so zmenšovaním priemeru valcov zväčšuje predĺženie vývalku.
+
 ### Vplyv anizotropnosti vonkajšieho trenia na kinematickú schému deformácie {#sec-8-6-3}
+
+Anizotropia vonkajšieho trenia má podobný vplyv na proces deformácie ako voľné konce. Tento efekt sa prejavuje na kovadlách a valcoch s takým opracovaním povrchu, že stopy trieskového obrábania zostávajú na pracovných plochách. Anizotropia vonkajšieho trenia výrazne mení kinematickú schému deformácie. Trenie ovplyvňuje smery najmenšieho odporu, ktoré sa odchýlia od smeru najkratších normál.
+
+::: {#obr-234}
+![Obr. 234. Priebeh deformácie pri ubíjaní s voľnými koncami (malý koeficient trenia $\mu$)](../obrazky/obr234.png)
+:::
+
+::: {#obr-235}
+![Obr. 235. Priebeh deformácie pri ubíjaní s voľnými koncami (veľký koeficient trenia $\mu$)](../obrazky/obr235.png)
+:::
+
+Ako závisí priebeh deformácie od veľkosti vonkajšieho trenia, je zrejmé z obrazu deformovanej, pôvodne pravouhlej siete. Experimenty boli vykonané s olovenými hranolovými polotovarmi pri rôznych koeficientoch trenia $\mu$.
+
+Na [obrázku 234](#obr-234) je zobrazená deformovaná pravouhlá sieť pri nízkom koeficiente trenia. Na [obrázku 235](#obr-235) je zobrazená tá istá sieť, ale po ubíjaní pri vysokom koeficiente trenia. Z obrázkov vidno rozdiel v priebehu deformácie pri rôznych koeficientoch trenia. Obrázky však ukazujú aj vplyv voľných koncov v porovnaní s [obr. 214](#obr-214), kde je deformovaná sieť zobrazená pri voľnom ubíjaní. Z priebehu deformácií podľa náčrtov je tiež zrejmé, že pri ubíjaní s voľnými koncami vznikajú na vonkajšom obryse ubíjaného objemu ťahové napätia závislé od koeficientu vonkajšieho trenia.
+
+Vplyv anizotropie vonkajšieho trenia skúmal E. F. ŠARAPIN pri voľnom ubíjaní hranola obdĺžnikového prierezu. Z výsledkov jeho experimentov vyplývajú určité závery o kinematike toku materiálu v závislosti od veľkosti koeficientu trenia.
+
+Ak je najmenšia hodnota koeficientu trenia $\mu_{\min}$ v smere dlhšej strany priečneho obdĺžnika, možno priebeh deformácie znázorniť schémou na [obr. 236](#obr-236). Smery pohybu častíc zvierajú určitý uhol $\omega$ s osou Y na rozdiel od normálnej schémy, v ktorej majú smery najkratších normál. Pretože sa odchyľujú aj roviny symetrie a s osou X zvierajú teraz uhol $\beta < 45^{\circ}$, ktorý by zodpovedal normálnej schéme, je objem materiálu premiestnený v smere osi X väčší ako v normálnej schéme. Anizotropia trenia s najmenšou hodnotou koeficientu v smere dĺžky obdĺžnika podporuje predĺženie a zmenšuje šírenie materiálu.
+
+V druhom prípade je najväčšia hodnota koeficientu trenia $\mu_{\max}$ v smere dlhšej strany obdĺžnika, teda pozdĺž osi X. Schéma priebehu deformácie pri takto orientovanom anizotropnom trení je znázornená na [obr. 237](#obr-237). V tomto prípade zvierajú roviny symetrie s osou X uhol $\beta > 45^{\circ}$. Objem materiálu premiestneného v smere šírky obdĺžnika sa zväčšuje. Ak je koeficient trenia najväčší v smere dlhšej strany obdĺžnika, podporuje anizotropia trenia šírenie materiálu.
+
+::: {#obr-236}
+![Obr. 236. Kinematická schéma deformácie pri anizotropnom trení (v smere dlhšej strany $\mu_{min}$)](../obrazky/obr236.png)
+:::
+
+::: {#obr-237}
+![Obr. 237. Kinematická schéma deformácie pri anizotropnom trení (v smere dlhšej strany $\mu_{max}$)](../obrazky/obr237.png)
+:::
+
+Porovnaním diagramov na [obr. 236](#obr-236) a 237 s diagramami na [obr. 232](#obr-232) a 233 vidíme, že minimálna hodnota koeficientu trenia v smere dĺžky deformačného pásu má podobný efekt ako kovanie s úzkymi kovadlami. Naopak, orientácia najvyššieho koeficientu trenia v smere dĺžky deformačného pásu je podobná kovania so širokými kovadlami.
 
 ## Deformácia v tvarových kovadlách a kalibroch {#sec-8-7}
 
 ### Vplyv tvaru nástrojov na priebeh deformácie {#sec-8-7-1}
 
+Jednou zo základných podmienok rovnomernej deformácie je, aby ubíjanie prebiehalo medzi dvoma navzájom rovnobežnými rovinnými pracovnými plochami nástrojov, kolmými na smer ubíjania. Ak v ideálnom prípade na dotykových plochách nepôsobí vonkajšie trenie a ak ide o ubíjanie bez voľných koncov, je v celom priečnom priereze ubíjaného objemu splnená základná podmienka rovnomerného ubíjania, matematicky formulovaná vzťahom
+
+::: {#obr-238}
+![Obr. 238. Vydutý tvar kovadiel alebo kalibru](../obrazky/obr238.png)
+:::
+
+::: {#obr-239}
+![Obr. 239. Štvorcový kaliber](../obrazky/obr239.png)
+:::
+
+$$
+\frac{\mathrm{d}z}{z}=\frac{\mathrm{d}h}{h}
+$$
+
+Táto podmienka musí platiť pre každú súradnicu z v ktoromkoľvek bode priečneho prierezu tvárneného telesa.
+
+Ak však pracovné plochy nástrojov netvoria dve navzájom paralelné roviny, výška h ubíjaného telesa sa líši v rôznych bodoch priečneho prierezu. Potom je pri určitom ubití o dh pomer $\frac{dh}{h}$ v rôznych bodoch priečneho prierezu rôzne veľký. Potom pomer $\frac{dz}{z}$ výškovej súradnice z nemôže byť rovný pomeru $\frac{dh}{h}$, takže základná podmienka rovnomernej deformácie nie je splnená. Pri ubíjaní v tvarových kovadlách (alebo valcovaní v kalibroch) musí vždy dôjsť k nerovnomernej deformácii.
+
+Nerovnomernosť deformácie je ďalej daná silovým pôsobením pracovných plôch tvarových kovadiel alebo kalibrov. Pri ubíjaní plochými kovadlami je tlak nástrojov zarovnaný s osou ubíjania, teda vertikálnou osou deformácie. Pri ubíjaní tvarovými kovadlami pôsobí tlak pracovných plôch šikmo vzhľadom na os ubíjania. Preto ani ideálne nemôže vzniknúť lineárny stav napätosti bez trenia, čo je zároveň podmienkou rovnomernej deformácie počas ubíjania.
+
+Z oboch dôvodov nie je rovnomerná deformácia vôbec možná pri ubíjaní v tvarových kovadlách alebo tvárnení v kalibroch. Nerovnomerná deformácia nastane vždy, aj keď sa neuplatňujú iné vplyvy, ako sú voľné konce a vonkajšie trenie. Pri ubíjaní v tvarových kovadlách bude priebeh deformácie v pozdĺžnom a priečnom smere v rovine kolmej na smer ubíjania ovplyvnený nielen vonkajším trením na dotykových plochách, ale aj horizontálnymi zložkami tlaku nástroja. Veľkosť týchto horizontálnych tlakových zložiek bude závisieť od tvaru pracovných plôch nástroja.
+
+Tvar pracovných plôch sa môže líšiť, najmä valcové kalibre sa vyznačujú značnou rozmanitosťou. Napriek tomu možno identifikovať dva základné tvary pracovných plôch nástrojov:
+
+1. Pracovné nástroje, kovadlá alebo kalibre s vydutými pracovnými plochami so zakriveným obrysom, najčastejšie s obrysom podľa kruhového oblúka. Takýto tvar kovadiel alebo kalibrov je znázornený na [obr. 238](#obr-238).
+
+Ak oblúk nahradíme dvoma priamkami, bude mať nástroj tvar zobrazený na [obr. 239](#obr-239). Budú to kovadlá alebo kalibre so šikmými, strechovito sklonenými stenami (štvorcový alebo kosoštvorcový kaliber).
+
+2. Pracovné nástroje, kovadlá alebo kalibre s vypuklými pracovnými plochami so zakriveným obrysom, najčastejšie opäť kruhovým. Tento tvar je znázornený na [obr. 240](#obr-240).
+
+::: {#obr-240}
+![Obr. 240. Vypuklý tvar kovadiel alebo kalibru](../obrazky/obr240.png)
+:::
+
+::: {#obr-241}
+![Obr. 241. Skriňový kaliber](../obrazky/obr241.png)
+:::
+
+Namiesto zakriveného vypuklého obrysu môžu mať pracovné plochy nástrojov klinový tvar, ako je uvedené na [obr. 241](#obr-241) (skriňový kaliber).
+
+Tieto základné tvary obrysov pracovných plôch nástroja určujú veľkosť a zmysel vodorovných zložiek ubíjacieho tlaku. Výsledný ubíjací tlak P pôsobí kolmo na obrys dotykovej plochy a rozkladá sa na dve zložky: vodorovnú zložku $P_{y}$ a zvislú zložku $P_{z}$. Tlak pri ubíjaní vyvoláva na dotykovej ploche treciu silu $T = \mu \cdot P$, kde $\mu$ je koeficient vonkajšieho trenia.
+
+Trecia sila T, dotyčnicová k obrysu, sa tiež rozkladá na dve zložky: vodorovnú zložku $T_{y}$ a zvislú zložku $T_{z}$.
+
+Výsledný účinok všetkých týchto zložiek vonkajšej sily bude závisieť od toho, či je pracovná plocha vydutá alebo vypuklá.
+
+Ak má nástroj vydutú pracovnú plochu ([obr. 238](#obr-238)), výsledný silový efekt bude vo vertikálnom smere, teda v smere ubíjania:
+
+$$
+Z=P_{z}-T_{z}
+$$
+
+Výsledný silový efekt v priečnom smere bude
+
+$$
+Y=P_{\mathrm{y}}+T_{\mathrm{y}}
+$$
+
+Rovnaké vzťahy platia aj pre tvary povrchov podľa [obr. 239](#obr-239) (štvorcový kaliber).
+
+Pri vypuklej pracovnej ploche nástroja podľa [obr. 240](#obr-240) a klinovitom tvare podľa [obr. 241](#obr-241) je výsledný silový efekt v smere ubíjania nasledovný:
+
+$$
+Z=P_{z}+T_{z}
+$$
+
+Výsledný silový efekt v priečnom smere
+
+$$
+Y=-P_{\mathrm{y}}+T_{\mathrm{y}}
+$$
+
+Silový efekt v priečnom smere, teda pozdĺž osi Y, ovplyvňuje šírenie materiálu. Všeobecne možno rovnicu vyjadriť ako
+
+$$
+Y=T_{\mathrm{y}}\pm P_{\mathrm{y}}
+$$
+
+Silový efekt v smere ubíjania sa vyjadruje vzorcom
+
+$$
+Z=P_{z}\mp T_{z}
+$$
+
+Je zrejmé, že pri tvaroch pracovných plôch nástrojov podľa [obr. 238](#obr-238) a 239 pôsobí vodorovná zložka trenia aj zložka tlaku proti šíreniu. Účinok ubíjania zložkou $P_{z}$ je znížený zvislou zložkou trecej sily $T_{z}$. Naopak pri nástrojoch tvarovaných podľa [obr. 240](#obr-240) a 241 výsledná zložka, ktorá je rozdielom medzi vodorovnými zložkami $P_{y}$ a $T_{y}$, šíreniu materiálu napomáha. Ubíjací účinok zložky $P_{z}$ je ešte zosilnený zložkou $T_{z}$.
+
 ### Koeficient tvaru nástrojov {#sec-8-7-2}
+
+Tvar nástroja ovplyvňuje celkový priebeh deformácie. Aby sme jeho účinok vyjadrili presnejšie, zavádzame pojem „koeficient tvaru nástroja“. Tento koeficient vyjadruje pomer deformačného odporu v smere predĺženia k odporu v smere šírenia.
+
+V smere predĺženia, t. j. pozdĺž osi X (na [obr. 238](#obr-238) až 241 kolmo na priemetňu), je deformačný odpor v povrchovej vrstve materiálu určený veľkosťou trecej sily T. V smere šírenia, teda pozdĺž osi Y, je odpor materiálu proti deformácii podľa tvaru nástrojov daný buď súčtom, alebo rozdielom zložiek síl $T_y$ a $P_y$. Preto možno „koeficient tvaru nástrojov“ vyjadriť takto:
+
+::: {#rov-8-61}
+$$
+C=\frac{T}{T_{\mathrm{y}}\pm P_{\mathrm{y}}}
+\tag{8.61}
+$$
+:::
+
+Nech je uhol, ktorý zviera normálový tlak nástroja P so zvislou osou, $\beta$ a trecia sila $T = \mu \cdot P$. Potom platí:
+
+$$
+P_{y}=P\cdot\sin\beta
+$$
+
+$$
+T_{y}=T\cdot\cos\beta=\mu\cdot P\cdot\cos\beta
+$$
+
+Dosadením do rovnice [(8.61)](#rov-8-61) dostaneme tento výraz pre tvarový koeficient nástrojov:
+
+::: {#rov-8-62}
+$$
+C=\frac{1}{\cos\beta\pm\frac{\sin\beta}{\mu}}
+\tag{8.62}
+$$
+:::
+
+Z tejto rovnice vyplýva, že tento koeficient je funkciou tvaru aj koeficientu trenia. Má všeobecnú platnosť. Pre $\beta = 0$ je C = 1, čo je koeficient tvaru nástrojov s rovinnými, navzájom rovnobežnými pracovnými plochami.
+
+Z odvodených vzťahov vyplýva nasledujúci záver:
+
+Koeficient tvaru nástrojov vyjadruje pri určitom koeficiente trenia len vplyv tvaru na veľkosť deformačného odporu v pozdĺžnom a priečnom smere. Na vyjadrenie vplyvu rozmerov pásma deformácie na deformačný odpor v hlavných smeroch pásma deformácie je potrebné pre tvarové kovadlá a kalibre, rovnako ako pre hladké kovadlá, použiť pomernú šírku $A = \left(\frac{b_0}{l_0}\right)^{4\mu}$. To znamená, že aj pre tvarové nástroje sa na vyjadrenie pomeru deformácie v priečnom a pozdĺžnom smere používajú skôr odvodené rovnice [(8.49)](#rov-8-49) a [(8.50)](#rov-8-50), ale s korekčným koeficientom tvaru nástrojov C.
+
+::: {#obr-242}
+![Obr. 242. Závislosť koeficientu tvaru nástroja od $\operatorname{tg}\beta$ a od $\mu$](../obrazky/obr242.png)
+:::
+
+::: {#tab-22}
+| tg $\beta$ / $\mu$ | 0,20 | 0,25 | 0,30 | 0,35 | 0,40 | 0,45 |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|
+| 1,00 | 0,236 | 0,283 | 0,327 | 0,366 | 0,404 | 0,439 |
+| 0,90 | 0,245 | 0,293 | 0,337 | 0,377 | 0,414 | 0,449 |
+| 0,80 | 0,256 | 0,305 | 0,350 | 0,390 | 0,427 | 0,461 |
+| 0,70 | 0,271 | 0,322 | 0,367 | 0,407 | 0,445 | 0,478 |
+| 0,60 | 0,292 | 0,344 | 0,389 | 0,429 | 0,466 | 0,500 |
+| 0,50 | 0,319 | 0,373 | 0,420 | 0,460 | 0,497 | 0,529 |
+| 0,40 | 0,359 | 0,415 | 0,462 | 0,502 | 0,539 | 0,570 |
+| 0,30 | 0,417 | 0,475 | 0,522 | 0,562 | 0,597 | 0,626 |
+| 0,20 | 0,510 | 0,566 | 0,611 | 0,649 | 0,680 | 0,706 |
+| 0,10 | 0,610 | 0,717 | 0,754 | 0,782 | 0,805 | 0,823 |
+| 0,00 | 1,000 | 1,000 | 1,000 | 1,000 | 1,000 | 1,000 |
+| -0,10 | 2,008 | 1,675 | 1,505 | 1,406 | 1,340 | 1,292 |
+| -0,20 |  | 5,100 | 3,065 | 2,380 | 2,040 | 1,837 |
+
+: Tabuľka 22. Koeficient tvaru nástroja
+:::
+
+V závislosti od spôsobu výpočtu môže mať koeficient C hodnotu väčšiu alebo menšiu ako 1. V [tabuľke 22](#tab-22) sú uvedené číselné hodnoty tohto koeficientu pre rôzne koeficienty trenia $\mu = 0{,}20$ až 0,45 a pre tg $\beta$ = 1,00 až –0,20. Z hodnôt v tejto tabuľke bol zostrojený diagram na [obr. 242](#obr-242). Pre tg $\beta$ = 0 je pri všetkých koeficientoch trenia $\mu$ koeficient C = 1,0. To znamená, že pri kovaní na hladkých kovadlách alebo valcovaní na hladkých valcoch je z hľadiska koeficientu tvaru nástrojov deformačný odpor v smere predĺženia aj šírenia rovnako veľký.
+
+Podľa [tabuľky 22](#tab-22) je koeficient tvaru nástroja C menší ako jedna pri všetkých kladných hodnotách tg $\beta$. Kladné hodnoty tg $\beta$ sa vyskytujú pri nástrojoch s vydutým obrysom pracovných plôch podľa [obr. 238](#obr-238) alebo pri nástrojoch tvarovaných podľa [obr. 239](#obr-239). Pri nástrojoch tohto tvaru je deformačný odpor v smere šírenia výrazne väčší ako odpor v smere predĺženia. Preto sa v týchto nástrojoch šírenie zmenšuje a predĺženie zväčšuje.
+
+Pre nástroj s negatívnymi hodnotami tg $\beta$, t. j. nástroj s vypuklými pracovnými plochami podľa [obr. 240](#obr-240) alebo nástroj s povrchmi podľa [obr. 241](#obr-241), je koeficient C > 1. To znamená, že odpor materiálu v smere šírenia je výrazne nižší ako odpor v smere predĺženia. Preto sa v takýchto nástrojoch šírenie zvyšuje na úkor predĺženia.
 
 ### Predĺženie a šírenie pri tvárnení v tvarových kovadlách a v kalibroch {#sec-8-7-3}
 
+Pre vzájomný vzťah deformácií v smere predĺženia a šírenia platia predtým odvodené rovnice [(8.49)](#rov-8-49) a [(8.50)](#rov-8-50), ale s korekčným koeficientom tvaru nástrojov C. Ak sa tento koeficient rovná 1, ide o hladké, navzájom rovnobežné kovadlá, pre ktoré platia rovnice [(8.59)](#rov-8-59) a [(8.60)](#rov-8-60), pričom sa zohľadňuje aj vplyv voľných koncov. Ak zohľadníme aj vplyv tvaru nástrojov, tieto rovnice možno zapísať v tomto tvare:
+
+::: {#rov-8-63}
+$$
+\frac{\log\beta_{\mathrm{n}}}{\log\frac{1}{\zeta}}=\frac{B}{1+\frac{A}{C}}
+\tag{8.63}
+$$
+:::
+
+::: {#rov-8-64}
+$$
+\frac{\log\lambda_{\mathrm{n}}}{\log\frac{1}{\zeta}}=1-\frac{B}{1+\frac{A}{C}}
+\tag{8.64}
+$$
+:::
+
+V týchto rovniciach je $\beta_{n}$ koeficient šírenia pri zohľadnení všetkých troch vplyvov, t. j. vonkajšieho trenia, voľných koncov a tvaru nástrojov. Podobne $\lambda_{n}$ je koeficient predĺženia, pri rovnakých vplyvoch.
+
+V rovniciach [(8.63)](#rov-8-63) a [(8.64)](#rov-8-64) musí byť koeficientom tvaru nástrojov C vydelená pomerná šírka A, pretože podľa predchádzajúceho vysvetlenia sa vplyv tvaru nástrojov algebraicky sčíta s vplyvom vonkajšieho trenia. Ak má koeficient C veľkosť 1, čo platí pre rovnobežné hladké kovadlá, prejdú rovnice [(8.63)](#rov-8-63) a [(8.64)](#rov-8-64) na tvar rovníc [(8.59)](#rov-8-59) a [(8.60)](#rov-8-60).
+
+Rovnice [(8.63)](#rov-8-63) a [(8.64)](#rov-8-64) sú preto najvšeobecnejšou formou rovníc na vyjadrenie pomerného šírenia a predĺženia v závislosti od stupňa ubíjania, ktoré zahŕňajú všetky tri faktory ovplyvňujúce nerovnomernosť deformácie počas ubíjania. Sú tiež použiteľné pre valcovanie v kalibroch. Možno z nich odvodiť aj ostatné rovnice pre šírenie a predĺženie vrátane rovníc pre radiálnu schému toku materiálu, ktoré sú ich osobitnými prípadmi pre určité zjednodušujúce predpoklady.
+
 ### Teória premiestneného objemu pri tvárnení v tvarových kovadlách a kalibroch {#sec-8-7-4}
+
+Rovnice [(8.63)](#rov-8-63) a [(8.64)](#rov-8-64) vyjadrujú vzťah medzi koeficientmi šírenia a predĺženia a koeficientom ubíjania. Na rozdiel od tvárnenia medzi plochými kovadlami alebo na hladkých valcoch však objem materiálu pohybujúceho sa smerom ubíjania nemožno určiť z tohto vzťahu
+
+$$
+V_{\mathrm{h}}=V\cdot\ln\frac{1}{\zeta}
+$$
+
+kde $V_{h}$ je premiestnený objem v smere ubíjania,
+
+V – celkový objem telesa v pásme deformácie,
+
+$\zeta$ – koeficient ubíjania.
+
+Tento jednoduchý spôsob určenia objemu premiestneného v smere ubíjania tu nie je možné použiť, pretože pri rovnakom absolútnom úbere výšky $\Delta h$, daného priblížením horného a dolného kovadla, nie je koeficient $\zeta$ konštantný, ale mení sa po šírke tvárneného prierezu.
+
+::: {#obr-243}
+![Obr. 243. Prierez vývalku s premenlivou výškou $h_1$ po valcovaní](../obrazky/obr243.png)
+:::
+
+Koeficient ubíjania sa vyjadruje vzťahom
+
+$$
+\zeta=\frac{h_{1}}{h_{0}}
+$$
+
+kde $h_{0}$ je výška telesa pred ubíjaním a $h_{1}$ jeho výška po ubíjaní. Pri ubíjaní medzi plochými kovadlami alebo pri valcovaní na hladkých nekalibrovaných valcoch sú obe výšky $h_{0}$ aj $h_{1}$ po celej šírke rovnako veľké a aj absolútna veľkosť ubitia $\Delta h = h_{0} - h_{1}$ je rovnaká pre všetky body priečneho prierezu.
+
+Pri tvárnení v tvarových kovadlách, ale najmä pri tvárnení vo valcových kalibroch, sa koeficient ubíjania po šírke mení. Môžu nastať tieto prípady:
+
+::: {#obr-244}
+![Obr. 244. Zmena prierezu prevalku v kalibroch](../obrazky/obr244.png)
+:::
+
+a) polotovar s počiatočnou výškou $h_{0}$ konštantnou po celej šírke prierezu sa tvárni na výrobok, ktorého konečná výška $h_{1}$ je po šírke prierezu premenlivá;
+
+b) polotovar s premenlivou počiatočnou výškou $h_{0}$ po šírke prierezu sa tvárni na výrobok s konštantnou konečnou výškou $h_{1}$;
+
+c) polotovar s premenlivou výškou $h_{0}$ sa tvárni na výrobok, ktorého konečná výška $h_{1}$ je po šírke prierezu tiež premenlivá.
+
+Prvý prípad s konštantnou výškou $h_{0}$ je bežný pri valcovaní polotovarov štvorcového alebo obdĺžnikového prierezu v kosoštvorcových alebo oválnych kalibroch alebo v rozrážacích kalibroch. [Obrázok 243](#obr-243) ukazuje prierez štvorcového polotovaru konštantnej výšky $h_{0}$, valcovaného v oválnom kalibri na výrobok s oválnym prierezom a premenlivou výškou $h_{1}$, ktorá sa spojito mení z hodnoty $h_{1\max}$ na $h_{1\min}$.
+
+::: {#obr-245}
+![Obr. 245. Prierez výkovku s premenlivou výškou $h_0$ pred kovaním](../obrazky/obr245.png)
+:::
+
+Jednotlivé fázy valcovania sú zobrazené na [obr. 244](#obr-244). V prvej fáze sa vstupný prierez dotýka obrysu kalibru hranami v bodoch A, B, C, D. Materiál sa ubíja len na okrajoch polotovaru, jeho stredná časť nie je vystavená tlaku kalibru. V druhej fáze sa prierez polotovaru ubíjaním okrajových častí materiálu postupne prispôsobuje obrysu kalibru a má tvar $A'B'C'D'$. Tlaku valcov je teraz vystavený celý obrys šírky. Šrafovaním sú vyznačené plochy zodpovedajúce objemu materiálu premiestnenému v smere výšky na hranách polotovaru. Nasleduje tretia fáza, v ktorej sa polotovar po celej šírke ubíja o rovnakú absolútnu hodnotu a šírením nadobúda tvar $A''B''C''D''$. Šrafovaním sú opäť vyznačené plochy zodpovedajúce objemom premiestneným v smere výšky a šírky.
+
+::: {#obr-246}
+![Obr. 246. Prierez s premenlivými výškami $h_0$ a $h_1$](../obrazky/obr246.png)
+:::
+
+Druhým prípadom tvárnenia s premenlivým koeficientom ubíjania po šírke telesa, keď je počiatočná výška $h_{0}$ premenlivá, ale konečná výška $h_{1}$ je konštantná, je napríklad zrážanie hrán štvorcového výkovku na plochých kovadlách. Počiatočný tvar polotovaru, nakreslený v polohe, v ktorej sa kuje, a tvar hotového výkovku sú znázornené na [obr. 245](#obr-245). V tomto prípade sa ubíja objem materiálu, ktorého šírka sa mení od $b_{0} = 0$ pri $h_{0\max}$ až po konečnú šírku $b_{1}$ pri požadovanej výške $h_{1}$. Miera ubitia materiálu v jednotlivých zvislých rezoch je rôzna.
+
+Najvšeobecnejší prípad je, keď je stupeň ubíjania v rôznych bodoch priečneho prierezu rôzne veľký, pretože východisková výška $h_{0}$ aj konečná výška $h_{1}$ sú premenlivé.
+
+[Obrázok 246](#obr-246) ukazuje schému tohto prípadu ubíjania s obrysom počiatočného prierezu $ABCD$, medziprierezu $A'B'C'D'$ a konečného prierezu $A''B''C''D''$. V každom zvislom reze I – I je počiatočná výška polotovaru $h_{0}$, potom okamžitá výška h a konečná výška $h_{1}$. V iných zvislých rezoch budú mať výšky $h_{0}$, h, $h_{1}$ inú veľkosť. Šírky zodpovedajúce jednotlivým fázam valcovania sú $b_{0}$, b, $b_{1}$.
+
+Pri výpočte objemu posunutého v smere ubíjania je potrebné vychádzať z objemu materiálu v deformačnom pásme V. Pre zjednodušenie problému zvážme prípad ubíjania medzi rovnobežnými tvarovými kovadlami. Potom tento celkový tvárnený objem zostáva konštantný, pretože s klesajúcou výškou sa zvyšuje šírka a dĺžka tvárneného objemu. Okamžitú dĺžku pásma deformácie označme l a zodpovedajúcu plochu prierezu U. Táto plocha má rovnaký tvar a veľkosť po celej dĺžke l. Dĺžka pásma je
+
+$$
+l=\frac{V}{U}
+$$
+
+Takto vypočítaná dĺžka sa použije na výpočet objemu materiálu premiestneného v smere ubíjania. Elementárny objem premiestnený v smere výšky telesa pri jej zmene o –dh je:
+
+$$
+\mathrm{d}V_{\mathrm{h}}=-b \cdot l \cdot \mathrm{d}h
+$$
+
+Do tejto rovnice dosadíme odvodený výraz za l:
+
+$$
+\mathrm{d}V_{\mathrm{h}}=-b\cdot\frac{V}{U}\cdot\mathrm{d}h=-\frac{V}{\frac{U}{b}}\cdot\mathrm{d}h
+$$
+
+Celkový objem premiestnený v smere výšky pri jej zmene z $h_0$ na $h_1$ je
+
+$$
+V_{\mathrm{h}}=V\cdot\int\limits_{h_{0}}^{h_{1}}\frac{-\mathrm{d}h}{\frac{U}{b}}
+$$
+
+V tomto vzťahu je menovateľom zlomku pomer prierezu U k jeho okamžitej šírke b. Vyjadruje teda strednú výšku telesa po celej šírke b v ľubovoľnom okamihu ubíjania. Na integráciu odvodenej rovnice by sme potrebovali vedieť, ako sa pomer $\frac{U}{b}$ mení s výškou h. Tento vzťah je zvyčajne dosť zložitý alebo neznámy, a preto nie je v bežnom prípade presná integrácia možná. Na zjednodušenie výpočtu budeme uvažovať strednú hodnotu tohto pomeru, pričom treba objem V vynásobiť korekčným koeficientom $k_{0}$. Odvodenú rovnicu potom možno prepísať na tento tvar:
+
+::: {#rov-8-65}
+$$
+V_{\mathrm{h}}=-\frac{k_{0}\cdot V}{\left(\frac{U}{b}\right)_{s}}\cdot\int_{h_{0}}^{h_{1}}\mathrm{d}h
+\tag{8.65}
+$$
+:::
+
+Stredná hodnota pomeru $\frac{U}{b}$ sa vypočíta ako aritmetický priemer tohto pomeru na začiatku a na konci ubíjania:
+
+$$
+\left(\frac{U}{b}\right)_{s}=\frac{1}{2}\left(\frac{U_{0}}{b_{0}}+\frac{U_{1}}{b_{1}}\right)
+$$
+
+Daný integrál dáva rozdiel ($h_0 - h_1$), ktorý je celkovým absolútnym ubitím $\Delta h$ v ľubovoľnom bode naprieč šírkou materiálu. Predstavuje vzájomné priblíženie oboch kovadiel, a preto má rovnakú veľkosť v každom bode šírky. Potom môžeme celý výraz po integrácii upraviť na tento tvar:
+
+::: {#rov-8-66}
+$$
+V_{\mathrm{h}}=k_{0} \cdot V\cdot\frac{\Delta h}{\frac{1}{2}\left(\frac{U_{0}}{b_{0}}+\frac{U_{1}}{b_{1}}\right)}
+\tag{8.66}
+$$
+:::
+
+Predtým sme odvodili tento výraz pre objem premiestnený ubíjaním medzi plochými kovadlami podľa rovnice [(8.1)](#rov-8-1):
+
+$$
+V_{\mathrm{h}}=V\cdot\ln\frac{1}{\zeta}
+$$
+
+Porovnaním s rovnicou [(8.66)](#rov-8-66) vyplýva
+
+::: {#rov-8-67}
+$$
+\ln\frac{1}{\zeta}=k_{0}\cdot\frac{\Delta h}{\frac{1}{2}\left(\frac{U_{0}}{b_{0}}+\frac{U_{1}}{b_{1}}\right)}
+\tag{8.67}
+$$
+:::
+
+Toto je rovnica používaná na výpočet stredného koeficientu ubíjania.
+
+V rovnici [(8.67)](#rov-8-67) je korekčný koeficient $k_{0}$ neznámy. Jeho veľkosť sa určuje porovnaním ubíjania medzi plochými a tvarovými kovadlami. Pre ubíjanie s plochými rovnobežnými kovadlami platí podľa rovnice [(8.1)](#rov-8-1):
+
+$$
+V_{\mathrm{h}}=V\cdot\int\limits_{h_{0}}^{h_{1}}\frac{-\mathrm{d}h}{h}=b\cdot l\cdot h\int\limits_{h_{0}}^{h_{1}}\frac{-\mathrm{d}h}{h}=V\cdot\ln\frac{1}{\zeta}
+$$
+
+Pre ubíjanie medzi tvarovými kovadlami bola odvodená rovnica [(8.65)](#rov-8-65), v ktorej pomer $\left(\frac{U}{b}\right)_{s}$ označuje priemernú výšku $h_{s}$. Táto priemerná výška sa dá vypočítať ako aritmetický priemer
+
+$$
+h_{\mathrm{s}}=\frac{h_{0}+h_{1}}{2}
+$$
+
+Integráciou rovnice [(8.65)](#rov-8-65) dostaneme:
+
+$$
+V_{\mathrm{h}}=k_{0}\cdot V\cdot\frac{h_{0}-h_{1}}{h_{\mathrm{s}}}=k_{0}\cdot V\cdot\frac{\Delta h}{h_{\mathrm{s}}}
+$$
+
+Teraz môžeme porovnať oba výrazy pre $V_h$:
+
+$$
+V\cdot\ln\frac{1}{\zeta}=k_{0}\cdot V\cdot\frac{\Delta h}{h_{s}}
+$$
+
+Z toho vyplýva táto rovnica na výpočet korekčného koeficientu $k_{0}$:
+
+$$
+k_{0}=\ln\frac{1}{\zeta}\cdot\frac{h_{\mathrm{s}}}{\Delta h}
+$$
+
+V tejto rovnici je pomer $\frac{h_s}{\Delta h}$. Jeho prevrátenú hodnotu možno vyjadriť takto:
+
+$$
+\frac{\Delta h}{h_{\mathrm{s}}}=\frac{h_{0}-h_{1}}{\frac{1}{2}(h_{0}+h_{1})}=2\cdot\frac{\frac{1}{\zeta}-1}{1+\frac{1}{\zeta}}
+$$
+
+Pomer $\frac{\Delta h}{h_s}$ je teda funkciou $\frac{1}{\zeta}$. Okrem toho platí aj to, že
+
+$$
+\frac{1}{\zeta}=\frac{h_{0}}{h_{1}}=\frac{h_{0}}{h_{0}-\Delta h}=\frac{1}{1-\frac{\Delta h}{h_{0}}}
+$$
+
+Z tohto vzťahu je zrejmé, že pomer $\frac{\Delta h}{h_s}$ ako funkcia $\frac{1}{\zeta}$ je tiež funkciou $\frac{\Delta h}{h_0}$. Pre zvolené pomery $\frac{\Delta h}{h_0}$ je možné z odvodených rovníc vypočítať hodnoty $\frac{1}{\zeta}$ a z nich pomer $\frac{\Delta h}{h_s}$ alebo $\frac{h_s}{\Delta h}$. To tiež umožňuje určiť veľkosť korekčného koeficientu $k_0$. Tieto hodnoty sú uvedené v [tabuľke 23](#tab-23).
+
+Rovnaký postup treba použiť pri výpočte premiestneného objemu pri valcovaní v kalibroch. Na záver môžeme pre výpočet premiestnených objemov a zmien tvaru a rozmerov výkovkov alebo vývalkov uviesť tieto zásady:
+
+::: {#tab-23}
+| $\frac{\Delta h}{h_{s}}$ | 0,10 | 0,20 | 0,30 | 0,40 | 0,50 | 0,60 | 0,70 | 0,80 |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| $\frac{1}{\zeta}$ | 1,111 | 1,250 | 1,429 | 1,667 | 2,000 | 2,500 | 3,333 | 5,000 |
+| $k_{0}$ | 1,000 | 1,000 | 1,008 | 1,020 | 1,038 | 1,068 | 1,116 | 1,206 |
+
+: Tabuľka 23. Hodnoty korekčného koeficientu $k_0$
+:::
+
+Pri kovaní na plochých kovadlách alebo valcovaní na hladkých valcoch sa rozmer šírky produktu vypočíta zo vzťahu $b_{1} = \beta \cdot b_{0}$, ak je známy koeficient šírenia.
+
+Pri kovaní v tvarových kovadlách alebo valcovaní v kalibroch je najprv potrebné určiť veľkosť objemov premiestnených v smeroch dĺžky, šírky a výšky a konečnú plochu prierezu vývalku podľa vzťahu
+
+$$
+U_{1}=\frac{U_{0}}{\lambda}
+$$
+
+V závislosti od tvaru nástrojov a plochy $U_{1}$ je možné vypočítať šírku $b_{1}$ výkovku alebo vývalku a následne absolútne šírenie $\Delta b = b_{1} - b_{0}$.

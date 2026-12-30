@@ -2,42 +2,1169 @@
 
 ## Porovnanie valcovania s kovaním {#sec-9-1}
 
+Pri skúmaní silových a kinematických pomerov deformácie počas valcovania porovnávame tento technologický tvárniaci proces so ubíjaním medzi naklonenými kovadlami. Valcovanie na hladkých valcoch možno prirovnať k ubíjaniu medzi hladkými kovadlami, valcovanie v kalibroch s ubíjaním v tvarových kovadlách. Budeme sa tiež zaoberať niektorými javmi valcovania na hladkých valcoch.
+
+Vzájomná porovnateľnosť vyplýva najmä zo zhody stavu napätosti. V oboch technologických tvárniacich procesoch má tvárnený objem materiálu trojosý stav napätosti s najvyšším tlakovým napätím vo vertikálnom smere, teda v smere tlaku kovadiel a valcov. Na voľných stranách výkovkov a vývalkov môžu vzniknúť ťahové napätia. Vo vnútri tvárneného objemu prevláda trojosová tlaková napätosť.
+
+Rovnakému stavu napätosti zodpovedá aj zhoda kinematických podmienok deformácie oboch metód tvárnenia, najmä pri porovnaní valcovania s predĺžením počas kovania. V tomto prípade voľné konce oboch tvárniacich procesov ovplyvňujú deformáciu v priečnom smere. Istý rozdiel je v tom, že počas valcovania sa tvar a rozmery objemu tvárneného materiálu nemenia, takže ide o ustálený proces deformácie, zatiaľ čo pri ubíjaní sa mení tvar a rozmery tvárneného objemu a proces deformácie je teda neustálený. Tieto rozdiely však podstatne nemenia silové a kinematické vzťahy oboch metód tvárnenia.
+
+Ďalší rozdiel medzi týmito dvoma metódami vyplýva z geometrických podmienok. Tlak šikmých kovadiel na materiál nasleduje rovnaký smer po celej ich dĺžke. Avšak u valcov sa smer tohto tlaku mení pozdĺž dotykového obrysu valcov. To ovplyvňuje normálne rozloženie napätia v povrchovej vrstve materiálu počas valcovania. K rozdielom treba pripočítať aj účinok obvodovej sily valcov, ktorých zložka v smere valcovania sa tiež mení pozdĺž kontúry valcov. Na rozdiel od ubíjania medzi naklonenými plochými kovadlami sa výsledná tangenciálna sila na dotykovej ploche materiálu a valca v rôznych bodoch kontúry valca líši veľkosťou.
+
+Z hľadiska deformačnej kinematiky v povrchových vrstvách a vo vnútri tvárneného objemu sa valcovanie líši od ubíjania tým, že zložka obvodovej rýchlosti valcov v smere valcovania má rôzne veľkosti pozdĺž kontúry valcov. To ovplyvňuje veľkosť a rozloženie relatívnej rýchlosti valcovaného materiálu a valcov na dotykovej ploche. Toto je potom spojené s premenlivým priebehom tangenciálnych napätí v dotykovej vrstve materiálu.
+
+Čo sa týka priebehu deformácie v celom tvárnenom objeme, počas valcovania nie je možné vyvolať stav rovnomernej deformácie. Vplyvom vonkajšieho trenia a voľných koncov vzniká počas valcovania na hladkých valcoch vždy nerovnomerná deformácia. Táto nerovnomernosť deformácie sa ďalej zvyšuje premenlivou výškou tvárneného objemu. Tento efekt je porovnateľný s účinkom naklonených kovadiel a vplyvom ich premenlivej vzdialenosti.
+
 ## Geometrické podmienky valcovania s voľným šírením {#sec-9-2}
 
 ### Pásmo deformácie pri valcovaní {#sec-9-2-1}
 
+Pri ustálenom valcovaní je medzera medzi valcami trvalo vyplnená tvárneným materiálom. Počiatočný polotovar s hrúbkou $h_0$ a šírkou $b_0$ má po vyvalcovaní hrúbku $h_1$ a šírku $b_1$ ([obr. 247](#obr-247)).
+
+::: {#obr-247}
+![Obr. 247. Pásmo deformácie pri valcovaní](../obrazky/obr247.png)
+:::
+
+Objem materiálu od zvislého vstupného prierezu A – A po výstupnú osovú rovinu valcov B – B tvorí pásmo deformácie. Toto pásmo je obmedzené záberovým oblúkom AB, ktorého stredový uhol $\alpha$ sa nazýva uhol záberu. Ak je absolútny úber prevalku pri jednom prechode $\Delta h = h_0 - h_1$ a priemer valcov je D, môžeme vypočítať veľkosť záberového uhla z pomeru:
+
+::: {#rov-9-1}
+$$
+\cos\alpha=\frac{\displaystyle\frac{D}{2}-\frac{\Delta h}{2}}{\displaystyle\frac{D}{2}}=1-\frac{\Delta h}{D}
+\tag{9.1}
+$$
+:::
+
+Rovnicu možno prepísať aj do tvaru
+
+$$
+\frac{\Delta h}{D}=1-\cos\alpha
+$$
+
+v ktorom je výraz $(1-\cos\alpha)$ nahradený výrazom $2\sin^2\frac{\alpha}{2}$. Po výpočte získame nasledujúcu rovnicu na výpočet uhla záberu:
+
+::: {#rov-9-2}
+$$
+\sin\frac{\alpha}{2}=\sqrt{\frac{1}{2}\cdot\frac{\Delta h}{D}}
+\tag{9.2}
+$$
+:::
+
+Pri výpočtoch valcovacích procesov je dôležitá dĺžka deformačného pásu. Ide o priemet záberového oblúka $\widehat{AB}$ na horizontálny smer valcovania. Podľa [obrázka 247](#obr-247) je táto dĺžka:
+
+$$
+l_{\mathrm{d}}=\overline{AB}\cdot\cos\frac{\alpha}{2}
+$$
+
+pričom z trojuholníka nad priemerom valca platí
+
+$$
+\overline{AB}=D\cdot\sin\frac{\alpha}{2}
+$$
+
+Keďže uhol $\alpha$ je zvyčajne malý (napr. na blokovniach, kde má najvyššiu hodnotu, je zvyčajne $\alpha \doteq 20^\circ$), možno položiť $\cos\frac{\alpha}{2} \doteq 1$. Potom vzniká nasledujúca rovnica pre dĺžku pásu deformácie:
+
+::: {#rov-9-3}
+$$
+l_{d}\doteq\sqrt{\frac{\Delta h\cdot D}{2}}=\sqrt{\Delta h\cdot R}
+\tag{9.3}
+$$
+:::
+
+kde R je polomer valca.
+
+Vo zvislom vstupnom priereze $A-A$ má materiál strednú vstupnú rýchlosť $v_0$ a vo výstupnom priereze $B-B$ strednú rýchlosť $v_1 > v_0$, čo je rýchlosť valcovania. Vstupný prierez označme $U_0 = b_0 \cdot h_0$ a výstupný prierez $U_1 = b_1 \cdot h_1$. Podľa zákona stálosti objemu je množstvo materiálu prechádzajúce ľubovoľným zvislým rezom pásma deformácie za jednotku času konštantné:
+
+$$
+U_0\cdot v_0=U_1\cdot v_1
+$$
+
+Z tohto vzťahu vyplýva rovnica pre rýchlosť valcovania:
+
+::: {#rov-9-4}
+$$
+\begin{array}{l}v_{1}=v_{0}\cdot\displaystyle\frac{b_{0}\cdot h_{0}}{b_{1}\cdot h_{1}}=v_{0}\cdot\displaystyle\frac{U_{0}}{U_{1}}=v_{0}\cdot\lambda\\ v_{1}=\lambda\cdot v_{0}\end{array}
+\tag{9.4}
+$$
+:::
+
+kde $\lambda$ je koeficient predĺženia.
+
+Valce majú konštantný počet otáčok, a preto je aj ich obvodová rýchlosť u konštantná. Rýchlosť prúdenia materiálu v pásme deformácie sa však mení. Častice materiálu na povrchu prevalku sa na začiatku záberového oblúka oneskorujú za valcom, zatiaľ čo na konci záberového oblúka valec predbiehajú. To spôsobuje vzájomný sklz materiálu a valcov. Medzi krajnými bodmi A a B záberového oblúka sa teoreticky nachádza bod N, v ktorom sa horizontálna zložka obvodovej rýchlosti valcov a rýchlosť posunu povrchových častíc materiálu zhodujú. Tento bod je určený tzv. neutrálnym alebo tiež kritickým rezom N – N. Zodpovedajúci stredový uhol sa nazýva kritický uhol $\gamma$ alebo tiež uhol neutrálneho rezu.
+
+Neutrálny rez N − N rozdeľuje pásmo deformácie na dve časti s rôznymi kinematickými podmienkami deformácie:
+
+1. Pásmo predstihu, nazývané aj predbiehacie pásmo, medzi neutrálnym rezom N – N a výstupným prierezom B – B s dĺžkou $l_p$. Vyznačuje sa tým, že rýchlosť posunu povrchových vrstiev materiálu sa smerom k výstupnému prierezu B – B zvyšuje na hodnotu väčšiu, ako je horizontálna zložka obvodovej rýchlosti. Pomerný rozdiel týchto rýchlostí vo výstupnom priereze B – B sa nazýva predstih $s_{1}$:
+
+::: {#rov-9-5}
+$$
+s_{1}=\frac{v_{1}-u}{u}
+\tag{9.5}
+$$
+:::
+
+Ak poznáme predstih $s_{1}$, môžeme vypočítať z obvodovej rýchlosti valcov rýchlosť valcovania podľa tejto rovnice:
+
+::: {#rov-9-6}
+$$
+v_{1}=u \cdot (1+s_{1})
+\tag{9.6}
+$$
+:::
+
+2. Oneskorovacie pásmo medzi vstupným prierezom A – A a neutrálnym rezom N – N, v ktorom sa častice materiálu na povrchu prevalku oneskorujú za valcom, teda majú menšiu rýchlosť posunu, ako sú horizontálne zložky obvodovej rýchlosti. Najväčší rozdiel týchto rýchlostí je vo vstupnom priereze A – A. Nazýva sa oneskorenie $s_0$:
+
+::: {#rov-9-7}
+$$
+s_{0}=\frac{u_{\mathrm{x}}-v_{0}}{u_{\mathrm{x}}}=1-\frac{v_{0}}{u\cos\alpha}
+\tag{9.7}
+$$
+:::
+
+Tu je $u_x$ horizontálna zložka obvodovej rýchlosti vo vstupnom priereze A – A:
+
+$$
+u_{\mathrm{x}}=u\cdot\cos\alpha
+$$
+
+Z rovnice [(9.4)](#rov-9-4) vypočítame veľkosť rýchlosti $v_{0}$ vo vstupnom priereze:
+
+$$
+v_{0}=u\cdot\frac{1+s_{1}}{\lambda}
+$$
+
+Pretože za bežných podmienok valcovania je pomer $\frac{1 + s_1}{\lambda}$ výrazne menší ako $\cos\alpha$, je
+
+$$
+v_{0}<u_{\mathrm{x}}
+$$
+
+Neutrálny rez, ktorý teoreticky tvorí hranicu medzi pásmom predstihu a oneskorovacím pásmom, rozdeľuje pásmo deformácie na dve nesúmerné časti. Preto treba kinematické aj silové podmienky prúdenia materiálu počas valcovania skúmať osobitne pre oneskorovacie pásmo a osobitne pre pásmo predstihu.
+
 ### Poloha neutrálneho rezu pásma deformácie {#sec-9-2-2}
+
+Poloha neutrálneho rezu a veľkosť príslušného uhla sa určujú z podmienok rovnováhy síl v dotykovej vrstve tvárneného kovu. V prvom riešení nebudeme uvažovať vplyv šírenia. Podľa [obr. 248](#obr-248) pôsobí v oneskorovacom pásme výsledný tlak valcov $P'$ a proti zmyslu relatívnej rýchlosti výsledná sila trenia $T'$. V pásme predstihu pôsobí výsledný tlak valcov $P''$ a opäť proti zmyslu relatívnej rýchlosti výsledná sila trenia $T''$. Pre neutrálny rez N – N platí podmienka, že výslednica horizontálnych zložiek uvedených vonkajších síl sa rovná nule.
+
+::: {#obr-248}
+![Obr. 248. Poloha neutrálneho rezu pásma deformácie: A – sily v pásme oneskorenia, B – sily v pásme predstihu](../obrazky/obr248.png)
+:::
+
+Horizontálne zložky tlaku valcov v oboch pásmach:
+
+$$
+P_{\mathrm{x}}^{\prime}=P^{\prime}\cdot\sin\varphi=p\cdot b\cdot R(\alpha-\gamma)\cdot\sin\varphi
+$$
+
+$$
+P_{x}^{\prime\prime}=P^{\prime\prime}\cdot\sin\frac{\gamma}{2}=p\cdot b\cdot R\cdot\gamma\cdot\sin\frac{\gamma}{2}
+$$
+
+Podľa tohto spôsobu vyjadrenia tlakov P' a P'' je jasné, že predpokladáme rovnomerné rozdelenie merného tlaku p pozdĺž oblúka záberu.
+
+Horizontálne zložky trecích síl v oboch pásmach:
+
+$$
+\begin{aligned}T^{\prime}_{\mathrm{x}}&=-T^{\prime}\cdot\cos\varphi=-\mu\cdot P^{\prime}\cdot\cos\varphi=-\mu\cdot p\cdot b\cdot R\cdot(\alpha-\gamma)\cdot\cos\varphi\\T^{\prime \prime}_{\mathrm{x}}&=T^{\prime \prime}\cdot\cos\frac{\gamma}{2}=\mu\cdot P^{\prime \prime}\cdot\cos\frac{\gamma}{2}=\mu\cdot p\cdot b\cdot R\cdot\gamma\cdot\cos\frac{\gamma}{2}\end{aligned}
+$$
+
+V týchto rovniciach je R polomer valca, b je šírka prevalku a $\mu$ je koeficient vonkajšieho trenia.
+
+Rovnovážna podmienka sa dá zapísať nasledovne:
+
+$$
+P_{\mathrm{x}}^{\prime}+P_{\mathrm{x}}^{\prime\prime}+T_{\mathrm{x}}^{\prime}+T_{\mathrm{x}}^{\prime\prime}=0
+$$
+
+Po dosadení a skrátení dostaneme tento vzťah:
+
+$$
+\begin{array}{r}{(\alpha-\gamma)\cdot\sin\varphi+\gamma\cdot\sin\frac{\gamma}{2}+\mu\cdot\gamma\cdot\cos\frac{\gamma}{2}-}\\ {-\mu(\alpha-\gamma)\cdot\cos\varphi=0}\end{array}
+$$
+
+Tento výraz možno zjednodušiť ak položíme sin $\varphi \doteq \varphi$; sin $\frac{\gamma}{2} \doteq \frac{\gamma}{2}$; $\cos \varphi \doteq 1$ a $\cos \frac{\gamma}{2} \doteq 1$. Ďalej platí, že $\varphi = \frac{\alpha + \gamma}{2}$:
+
+$$
+\left(\alpha-\gamma\right)\cdot\frac{\alpha+\gamma}{2}+\frac{\gamma^{2}}{2}+\mu\cdot\gamma-\mu(\alpha-\gamma)=0
+$$
+
+Po úprave dostaneme túto rovnicu pre uhol neutrálneho rezu:
+
+$$
+\gamma=\frac{\alpha}{2}\left(1-\frac{\alpha}{2\mu}\right)
+$$
+
+Z rovnice je zrejmé, že veľkosť uhla $\gamma$, a teda poloha neutrálneho rezu, závisí aj od koeficientu vonkajšieho trenia.
+
+Pri malom uhle záberu $\alpha$ môžeme približne položiť $\sin\frac{\alpha}{2} \doteq \frac{\alpha}{2}$, pričom za $\sin\frac{\alpha}{2}$ dosadíme výraz [(9.2)](#rov-9-2):
+
+::: {#rov-9-9}
+$$
+\gamma=\sqrt{\frac{1}{2}\cdot\frac{\Delta h}{D}}\cdot\left(1-\frac{1}{\mu}\sqrt{\frac{1}{2}\cdot\frac{\Delta h}{D}}\right)
+\tag{9.9}
+$$
+:::
+
+Týmto spôsobom sme vyjadrili veľkosť uhla neutrálneho rezu ako funkciu absolútneho úberu $\Delta h$ a priemeru valcov D.
+
+Neutrálny rez pásma deformácie sa podľa spôsobu určenia zhoduje s vertikálnym prierezom, v ktorom sa pri ubíjaní dotyčnicové napätie v povrchovej vrstve rovná nule a mení tam svoje znamienko. Tento jav bol rozobraný v siedmej časti knihy počas výpočtu síl počas tvárnenia. Tiež počas valcovania mení tangenciálne napätie vyvolané v povrchovej vrstve trením svoj zmysel v neutrálnom reze. Aj v tomto ohľade sa teda valcovanie zhoduje s ubíjaním.
 
 ## Nerovnomernosť deformácie pri valcovaní s voľným šírením {#sec-9-3}
 
+Valcový tvar nástroja, a teda oblúková plocha ohraničujúca pásmo deformácie, je charakteristickým znakom valcovania, ktorým sa tento spôsob tvárnenia odlišuje od ubíjania medzi šikmými plochými kovadlami. Prejavuje sa zmenou smeru tlaku valcov v jednotlivých bodoch záberového oblúka. Tieto tlaky, pôsobiace radiálne, ovplyvňujú mechanizmus deformácie.
+
+Treba uvážiť, že horizontálna zložka radiálneho tlaku má v oneskorovacom pásme opačný zmysel ako horizontálna zložka sily trenia, zatiaľ čo v pásme predstihu sa zmysel oboch zložiek zhoduje ([obr. 248](#obr-248)). Preto v oneskorovacom pásme deformačný odpor v horizontálnom smere klesá a deformácia v smere predĺženia rastie, teda klesá deformácia v smere šírenia. V pásme predstihu, kde horizontálne zložky oboch síl pôsobia proti posunu materiálu v horizontálnom smere v rovnakom zmysle, sa odpor proti tejto deformácii zvyšuje. Pozdĺžna deformácia sa zmenšuje a priečna deformácia sa zväčšuje.
+
+Opísané javy ovplyvňujú priebeh deformácie v pásme deformácie. Valcový tvar nástrojov má teda veľmi významný vplyv na proces deformácie a jej nerovnomernosť.
+
 ### Koeficient tvaru nástroja {#sec-9-3-1}
+
+V predchádzajúcej časti bol vplyv tvaru nástroja na deformáciu počas ubíjania vyjadrený tvarovým koeficientom C. Podľa rovnice [(8.61)](#rov-8-61) možno tento koeficient použiť na vyjadrenie zmeny veľkosti deformačného odporu v smere predĺženia. Za predpokladu, že sa radiálny tlak rozdeľuje po dotykovej ploche rovnomerne, je v oneskorovacom pásme deformačný odpor v smere predĺženia určený silou $(T'_x - P'_x)$. Odpor proti deformácii v smere šírenia určuje sila trenia $T'$. Podľa rovnice [(8.61)](#rov-8-61) možno tvarový koeficient nástroja pre oneskorovacie pásmo vyjadriť takto:
+
+::: {#rov-9-10}
+$$
+C^{\prime}=\frac{T_{x}^{\prime}-P_{x}^{\prime}}{T^{\prime}}
+\tag{9.10}
+$$
+:::
+
+Pre jednotlivé sily platia tieto vzťahy:
+
+$$
+\begin{aligned}P_{x}^{\prime}&=P^{\prime}\cdot\sin\varphi=P^{\prime}\cdot\sin\frac{\alpha+\gamma}{2}\\T_{x}^{\prime}&=T^{\prime}\cdot\cos\varphi=\mu\cdot P^{\prime}\cdot\cos\frac{\alpha+\gamma}{2}\\T^{\prime}&=\mu\cdot P^{\prime}\end{aligned}
+$$
+
+Po dosadení dostaneme:
+
+$$
+C^{\prime}=\frac{\mu\cdot P^{\prime}\cdot\cos\frac{\alpha+\gamma}{2}-P^{\prime}\cdot\sin\frac{\alpha+\gamma}{2}}{\mu\cdot P^{\prime}}
+$$
+
+::: {#tab-24}
+| $\mu$ | 0,0025 | 0,005 | 0,010 | 0,015 | 0,020 | 0,030 | 0,040 | 0,050 | 0,060 | 0,070 | 0,080 | 0,090 | 0,100 |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 0,200 | 0,749 | 0,653 | 0,529 | 0,439 | 0,372 | 0,263 | 0,182 | 0,115 | 0,068 | 0,025 |  |  |  |
+| 0,250 | 0,797 | 0,717 | 0,611 | 0,538 | 0,473 | 0,380 | 0,301 | 0,239 | 0,190 | 0,144 | 0,106 | 0,072 | 0,044 |
+| 0,300 | 0,829 | 0,762 | 0,670 | 0,605 | 0,549 | 0,465 | 0,393 | 0,334 | 0,288 | 0,244 | 0,205 | 0,171 | 0,141 |
+| 0,325 | 0,842 | 0,780 | 0,693 | 0,632 | 0,580 | 0,500 | 0,431 | 0,374 | 0,328 | 0,286 | 0,248 | 0,214 | 0,184 |
+| 0,350 | 0,854 | 0,794 | 0,713 | 0,658 | 0,606 | 0,528 | 0,464 | 0,410 | 0,365 | 0,324 | 0,285 | 0,255 | 0,224 |
+| 0,375 | 0,863 | 0,807 | 0,731 | 0,675 | 0,630 | 0,554 | 0,495 | 0,442 | 0,399 | 0,357 | 0,321 | 0,287 | 0,261 |
+| 0,400 | 0,872 | 0,818 | 0,746 | 0,693 | 0,649 | 0,578 | 0,521 | 0,469 | 0,428 | 0,389 | 0,353 | 0,321 | 0,295 |
+
+: Tabuľka 24. Koeficient tvaru nástroja $C$ pri valcovaní (stĺpce podľa pomeru $\Delta h / D$)
+:::
+
+Po výpočte a úprave získame nasledujúcu rovnicu pre tvarový koeficient nástroja pre oneskorovacie pásmo:
+
+::: {#rov-9-11}
+$$
+C^{\prime}=\cos\frac{\alpha+\gamma}{2}-\frac{1}{\mu}\cdot\sin\frac{\alpha+\gamma}{2}
+\tag{9.11}
+$$
+:::
+
+Uhol $\alpha$ je funkciou pomeru $\frac{\Delta h}{D}$, uhol $\gamma$ je funkciou pomeru $\frac{\Delta h}{D}$ a koeficientu trenia $\mu$. Preto podľa tejto rovnice je koeficient $C'$ funkciou pomeru $\frac{\Delta h}{D}$ a koeficientu trenia $\mu$ a mení sa v rozsahu $C' = 0$ až $C' = 1$. Koeficient $C'$ má nulovú hodnotu, ak $\operatorname{tg}\frac{\alpha + \gamma}{2} = \mu = \operatorname{tg}\beta$, kde $\beta$ je uhol trenia. Veľkosť koeficientu $C' = 1$ zodpovedá ubíjaniu medzi plochými paralelnými kovadlami.
+
+Číselné hodnoty koeficientu C' pre rôzne koeficienty trenia $\mu$ a rôzne pomery $\frac{\Delta h}{D}$ sú uvedené v [tabuľke 24](#tab-24).
+
+Tento koeficient možno určiť podobným spôsobom pre pásmo predstihu:
+
+$$
+C^{\prime\prime}=\frac{T_{x}^{\prime\prime}+P_{x}^{\prime\prime}}{T^{\prime\prime}}
+$$
+
+kde platí nasledovné
+
+$$
+P_{x}^{\prime\prime}=P^{\prime\prime}\cdot\sin\frac{\gamma}{2}
+$$
+
+$$
+T_{x}^{\prime\prime}=\mu\cdot P^{\prime\prime}\cdot\cos\frac{\gamma}{2}
+$$
+
+$$
+T^{\prime\prime}=\mu\cdot P^{\prime\prime}
+$$
+
+Dosadením týchto výrazov do danej rovnice, po úprave koeficientu tvaru nástroja v pásme predstihu dostaneme túto rovnicu:
+
+::: {#rov-9-12}
+$$
+C^{\prime\prime}=\cos\frac{\gamma}{2}+\frac{1}{\mu}\cdot\sin\frac{\gamma}{2}
+\tag{9.12}
+$$
+:::
+
+Pretože za reálnych podmienok valcovania je uhol $\gamma$ veľmi malý, je sin $\frac{\gamma}{2} \doteq 0$ a $\cos \frac{\gamma}{2} \doteq 1$. V technických výpočtoch teda môžeme použiť $C'' = 1$, čo zodpovedá ubíjaniu medzi plochými a paralelnými kovadlami.
 
 ### Šírenie pri valcovaní na hladkých valcoch {#sec-9-3-2}
 
+Z už uvedených dôvodov musíme počítať šírenie samostatne pre pásmo oneskorovania a samostatne pre pásmo predstihu počas valcovania. Pre každý z týchto pásiem možno použiť rovnice odvodené od ubíjania na určenie vzťahov medzi deformáciami v priečnom, pozdĺžnom a vertikálnom smere. Podľa rovnice [(8.63)](#rov-8-63) možno potom zapísať nasledujúce výrazy pre vzájomný vzťah deformácií v smere šírenia a v smere úberu výšky prevalku.
+
+a) Pre oneskorovacie pásmo
+
+::: {#rov-9-13}
+$$
+\frac{\log\beta^{\prime}}{\log\frac{1}{\zeta^{\prime}}}=\frac{B^{\prime}}{1+\frac{A^{\prime}}{C^{\prime}}}
+\tag{9.13}
+$$
+:::
+
+b) Pre pásmo predstihu
+
+::: {#rov-9-14}
+$$
+\frac{\log\beta^{\prime\prime}}{\log\frac{1}{\zeta^{\prime\prime}}}=\frac{B^{\prime\prime}}{1+\frac{A^{\prime\prime}}{C^{\prime\prime}}}
+\tag{9.14}
+$$
+:::
+
+V týchto rovniciach
+
+$\beta'$, prípadne $\beta''$ je koeficient šírenia v oneskorovacom pásme, prípadne v pásme predstihu;
+
+$\zeta'$ – pomerné stlačenie prevalku v oneskorovacom pásme, $\frac{1}{\zeta'} = \frac{h_0}{h_n}$ ([obr. 248](#obr-248));
+
+$\zeta''$ – pomerné stlačenie prevalku v pásme predstihu, $\frac{1}{\zeta''} = \frac{h_n}{h_1}$;
+
+B' a B'' – veličina, ktorá zahŕňa vplyv voľných koncov na šírenie podľa rovnice [(8.58)](#rov-8-58), pre oneskorovacie pásmo aj pásmo predstihu;
+
+A' a A'' – veličina, ktorá je pomernou šírkou podľa rovníc [(8.48a)](#rov-8-48a) a [(8.49)](#rov-8-49) pre pásmo oneskorovania aj pre pásmo predstihu;
+
+C' a C'' – tvarové koeficienty nástroja podľa rovníc [(9.11)](#rov-9-11) a [(9.12)](#rov-9-12).
+
 #### Závislosť šírenia od priemeru valcov a úberu hrúbky valcovaného materiálu {#sec-9-3-2-1}
+
+Šírenie pri valcovaní závisí významne od priemeru valcov D a absolútnej veľkosti úberu hrúbky prevalku $\Delta h$. Praktické zistenia ukazujú, že čím väčší je priemer valcov, tým väčšie je šírenie. Rovnaký efekt možno pozorovať pri závislosti šírenia od úberu hrúbky. Šírenie sa zväčšuje so vzrastajúcim úberom hrúbky prevalku.
+
+Pre valcovanie na hladkých valcoch boli odvodené rôzne rovnice vyjadrujúce veľkosť absolútneho šírenia $\Delta b$ v závislosti od priemeru valcov D (alebo ich polomer R) a na úber hrúbky $\Delta h = h_0 - h_1$.
+
+Napríklad rovnica S. N. PETROVA má nasledujúci tvar:
+
+::: {#rov-9-15}
+$$
+\Delta b = k \cdot \frac{\Delta h}{h_{1}} \cdot \sqrt{R \cdot \Delta h}
+\tag{9.15}
+$$
+:::
+
+kde k je číselný koeficient závislý od pomeru počiatočnej šírky $b_{0}$ k hrúbke $h_{0}$ a pomeru $\Delta h : h_1$.
+
+SEDLACZEK a TAFEL uvádzajú túto rovnicu:
+
+$$
+\Delta b = \frac{\Delta h}{6} \cdot \sqrt{\frac{R}{h_0}}
+$$
+
+Rovnicu rovnakého tvaru ako rovnica [(9.15)](#rov-9-15) uvádza aj SIEBEL, kde koeficient má číselné hodnoty od 0,35 do 0,45. S rastúcim priemerom valcov sa zväčšuje aj veľkosť koeficientov C' a C'', čo podľa rovníc [(9.13)](#rov-9-13) a [(9.14)](#rov-9-14) vedie k väčšiemu šíreniu. Najvyššia hodnota C' = 1 (a tiež C'' = 1) zodpovedá plochým paralelným kovadlám. To potvrdzuje poznatok z praxe, že veľký priemer valcov podporuje šírenie, zatiaľ čo malý priemer podporuje predĺženie valcovaného materiálu.
 
 #### Vplyv vonkajšieho trenia na šírenie pri valcovaní {#sec-9-3-2-2}
 
+Názory na vplyv vonkajšieho trenia na veľkosť šírenia, uvádzané v technickej literatúre a založené na výsledkoch skúšok alebo prevádzkových znalostiach, sa líšia. Vplyv vonkajšieho trenia sa kombinuje s inými efektmi, napríklad pri valcovaní za tepla s teplotnými účinkami. Teoreticky možno vplyv koeficientu trenia na šírenie študovať podľa rovnice [(9.13)](#rov-9-13). V tejto rovnici je vplyv koeficientu trenia obsiahnutý vo veličine A', čo je pomerná šírka
+
+$$
+A^{\prime}=\left(\frac{b_{0}}{2l_{0}}\right)^{4\mu}
+$$
+
+V tejto rovnici je $b_{0}$ počiatočná šírka materiálu pred vstupom do valcov. Do tejto rovnice sa vkladá dvojnásobná dĺžka oneskorovacieho pásma $2l_0$, pretože pri horizontálnej projekcii môže byť deformačné pásmo širšie ako dĺžka alebo naopak dlhšie ako šírka. Rovnica totiž bola odvodená pre prípad ubíjania hranola, kde šírka $b_{0}$ je vždy menšia ako dĺžka jeho základne. Aby sa zachovala rovnaká podmienka vzájomného pomeru šírky $b_{0}$ k dĺžke deformačného pásma počas valcovania ako pri ubíjaní hranola, uvažuje sa dvojnásobok dĺžky oneskoreného pásma.
+
+Preto je potrebné skúmať vplyv vonkajšieho trenia pre dva prípady pomeru $\frac{b_{0}}{2l_{0}}$
+
+**1. Pomer $\frac{b_{0}}{2l_{0}}<1$**
+
+Týka sa to úzkeho pásma deformácie, napríklad pri valcovaní ingotov.
+
+V tomto prípade vyšší koeficient trenia vedie k nižšej hodnote pomernej šírky $A'$. Vplyv koeficientu tvaru nástroja sa v tomto prípade príliš nemení. Za inak rovnakých podmienok valcovania sa pomer $\log\beta' : \log\frac{1}{\zeta'}$ zvyšuje. Vyššia hodnota koeficientu trenia podporuje šírenie.
+
+**2. Pomer $\frac{b_{0}}{2l_{0}}>1$**
+
+Ide o prípad širokého pásma deformácie, napríklad pri valcovaní plechu.
+
+V tomto prípade sa veľkosť pomernej šírky $A'$ zvyšuje s vyšším koeficientom trenia. Zároveň sa však v rovnici [(9.13)](#rov-9-13) mení aj veľkosť tvarového koeficientu nástroja $C'$, ktorý podľa rovnice [(9.11)](#rov-9-11) závisí aj od veľkosti $\mu$. Preto pri širokom pásme deformácie sa pomer $\log\beta' : \log\frac{1}{\zeta'}$ môže meniť, zväčšovať alebo zostať konštantný. To znamená, že šírenie môže byť menšie alebo väčšie pri vyššom koeficiente trenia, alebo sa vôbec nemení.
+
 ### Vplyv predstihu a oneskorenia na pozdĺžnu deformáciu pri valcovaní {#sec-9-3-3}
+
+Pozdĺžna deformácia počas valcovania, určená koeficientom predĺženia, je významne ovplyvnená oneskorením a predstihom tvárneného materiálu v deformačnom pásme. Na preskúmanie tohto efektu zvážime valcovanie bez šírenia. Veľkosť oneskorenia a predstihu závisí od rýchlostných pomerov v deformačnom pásme, ktoré sa menia podľa veľkosti úberu hrúbky prevalku a priemeru valcov. Preto najprv určíme vzťah medzi úberom hrúbky v oneskorovacom pásme a v pásme predstihu a celkovým úberom hrúbky $\Delta h$. Ak je podľa [obr. 248](#obr-248) $h_n$ hrúbka prevalku v neutrálnom reze, je úber hrúbky v oneskorovacom pásme $\Delta h' = h_0 - h_n$ a úber hrúbky v pásme predstihu
+
+$$
+\Delta h^{\prime\prime}=h_{n}-h_{1}
+$$
+
+Celkový úber hrúbky
+
+$$
+\Delta h=\Delta h^{\prime}+\Delta h^{\prime\prime}=h_{0}-h_{1}
+$$
+
+Podľa rovnice [(9.2)](#rov-9-2) vyjadrujeme pomery absolútnych úberov k priemeru valcov nasledovne:
+
+$$
+\frac{\Delta h^{\prime}}{D}=2\cdot\sin^{2}\frac{\alpha-\gamma}{2}
+$$
+
+$$
+\frac{\Delta h^{\prime\prime}}{D}=2\,\sin^2\frac{\gamma}{2}
+$$
+
+V druhej z týchto rovníc môžeme s vhodnou aproximáciou namiesto $\sin\frac{\gamma}{2}$ písať veličinu $\frac{\gamma}{2}$. Potom platí nasledovné:
+
+$$
+\frac{\Delta h^{\prime\prime}}{D}=\frac{\gamma^{2}}{2}
+$$
+
+Pre $\gamma$ dosadíme pravú stranu rovnice [(9.9)](#rov-9-9) a získame tak tento vzťah:
+
+$$
+\frac{\Delta h^{\prime\prime}}{D}=\frac{1}{4}\cdot\frac{\Delta h}{D}\left(1-\frac{1}{\mu}\sqrt{\frac{1}{2}\cdot\frac{\Delta h}{D}}\right)^{2}
+$$
+
+Z tohto vzťahu, pre pomer $\Delta h^{\prime\prime}$ a $\Delta h$, vyplýva nasledujúca rovnica:
+
+::: {#rov-9-19}
+$$
+\frac{\Delta h^{\prime\prime}}{\Delta h}=\frac{1}{4}\cdot\left(1-\frac{1}{\mu}\sqrt{\frac{1}{2}\cdot\frac{\Delta h}{D}}\right)^{2}
+\tag{9.19}
+$$
+:::
+
+Použijeme túto rovnicu na výpočet predstihu.
 
 #### Predstih pri valcovaní {#sec-9-3-3-1}
 
+Ak uvažujeme valcovanie bez šírenia, t. j. pri $\beta = 1$, keď je šírka $b_0 = b_1 = b = \mathrm{konst}$, platí pre pásmo predstihu medzi koeficientom predĺženia $\lambda''$ a príslušným koeficientom stlačenia $\zeta''$ v tomto pásme nasledujúci vzťah:
+
+::: {#rov-9-20}
+$$
+\frac{1}{\zeta^{\prime \prime}}=\lambda^{\prime \prime}
+\tag{9.20}
+$$
+:::
+
+Pre ďalšie riešenia použijeme rovnice spojitosti
+
+$$
+b\cdot h_{1}\cdot v_{1}=b\cdot h_{n}\cdot v_{n}
+$$
+
+kde $v_n$ je stredná horizontálna rýchlosť prúdenia materiálu v neutrálnom reze. Môžeme ju považovať za horizontálnu zložku obvodovej rýchlosti valcov. Keďže uhol $\gamma$ je veľmi malý, je $\cos\gamma \doteq 1$ a obvodovú rýchlosť valcov možno priamo dosadiť do danej rovnice kontinuity:
+
+$$
+b\cdot h_{1}\cdot v_{1}=b\cdot h_{n}\cdot u
+$$
+
+Pre predstih potom získame tento výraz z rovnice [(9.5)](#rov-9-5):
+
+::: {#rov-9-21}
+$$
+s_{1}=\frac{v_{1}}{u}-1=\frac{h_{\mathrm{n}}}{h_{1}}-1=\frac{1}{\zeta^{\prime\prime}}-1
+\tag{9.21}
+$$
+:::
+
+Porovnaním s rovnicou [(9.20)](#rov-9-20) vzniká nasledujúci výraz pre predstih:
+
+::: {#rov-9-22}
+$$
+s_{1}=\lambda^{\prime\prime}-1
+\tag{9.22}
+$$
+:::
+
+Je zrejmé, že predstih závisí priamo od veľkosti koeficientu predĺženia $\lambda''$ v pásme predstihu.
+
+Z rovnice [(9.21)](#rov-9-21) vyplýva aj vzťah
+
+$$
+s_{1}=\frac{h_{n}}{h_{1}}-1=\frac{h_{1}+\Delta h^{\prime\prime}}{h_{1}}-1=\frac{\Delta h^{\prime\prime}}{h_{1}}
+$$
+
+a použitím výrazu pre $\Delta h''$ z rovnice [(9.19)](#rov-9-19):
+
+::: {#rov-9-23}
+$$
+s_{1}=\frac{1}{4}\cdot\frac{\Delta h}{h_{1}}\cdot\left(1-\frac{1}{\mu}\sqrt{\frac{1}{2}\cdot\frac{\Delta h}{D}}\right)^{2}
+\tag{9.23}
+$$
+:::
+
+::: {#tab-25}
+| $1/\zeta$ | $\Delta h/h_0$ | 0,010 | 0,020 | 0,030 | 0,040 | 0,050 | 0,060 | 0,070 | 0,080 | 0,090 | 0,100 | 0,110 | 0,120 |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 1,4 | 0,286 | 0,0585 | 0,0446 | 0,0352 | 0,0281 | 0,0224 | 0,0179 | 0,0142 | 0,0111 | 0,0086 | 0,0065 | 0,0048 | 0,0035 |
+| 1,8 | 0,444 | 0,1170 | 0,0892 | 0,0704 | 0,0562 | 0,0448 | 0,0358 | 0,0284 | 0,0222 | 0,0172 | 0,0130 | 0,0096 | 0,0070 |
+| 2,2 | 0,546 | 0,1755 | 0,1338 | 0,1056 | 0,0843 | 0,0672 | 0,0537 | 0,0426 | 0,0333 | 0,0258 | 0,0195 | 0,0144 | 0,0105 |
+
+: Tabuľka 25. Veľkosť predstihu pri koeficiente trenia $\mu=0,3$ (hodnoty $s_1$, stĺpce podľa pomeru $\Delta h / D$)
+:::
+
+Pretože ďalej platí vzťah
+
+$$
+\frac{\Delta h}{h_{1}}=\frac{h_{0}-h_{1}}{h_{1}}=\frac{h_{0}}{h_{1}}-1=\frac{1}{\zeta}-1
+$$
+
+Rovnicu [(9.23)](#rov-9-23) môžeme usporiadať do tohto tvaru:
+
+::: {#rov-9-24}
+$$
+s_{1}=\frac{1}{4}\left(\frac{1}{\zeta}-1\right)\cdot\left(1-\frac{1}{\mu}\sqrt{\frac{1}{2}\cdot\frac{\Delta h}{D}}\right)^{2}
+\tag{9.24}
+$$
+:::
+
+Táto rovnica dokazuje, že veľkosť predstihu závisí od koeficientu stlačenia v celom deformačnom pásme, od pomeru absolútneho úberu k priemeru valcov a od koeficientu trenia. [Tabuľka 25](#tab-25) ukazuje číselné hodnoty predstihu pre rôzne pomery $\frac{\Delta h}{D}$ a koeficienty $\frac{1}{\zeta}$ pri najbežnejšom koeficiente trenia $\mu = 0{,}3$.
+
 #### Oneskorenie pri valcovaní {#sec-9-3-3-2}
+
+Pre oneskorenie materiálu vo vstupnom priereze pásma deformácie platí rovnica [(9.7)](#rov-9-7). Keďže veličina $s_{0}$ má v skutočnosti záporné znamienko, rovnicu [(9.7)](#rov-9-7) možno zapísať aj v tomto tvare:
+
+$$
+s_{0}=\frac{v_{0}}{u\cdot \cos\alpha}-1
+$$
+
+Podľa rovnice kontinuity toku materiálu cez pásmo deformácie platí:
+
+$$
+b \cdot h_{1} \cdot v_{1}=b \cdot h_{0} \cdot v_{0}
+$$
+
+$$
+v_{0}=v_{1}\cdot\frac{h_{1}}{h_{0}}
+$$
+
+Pre $v_{1}$ rýchlosti sme odvodili rovnicu [(9.6)](#rov-9-6), ktorej pravú stranu sme dosadili do vyššie uvedenej rovnice, čím sme získali tento výraz pre $v_{0}$:
+
+$$
+v_{0}=u \cdot (1+s_{1})\cdot\frac{h_{1}}{h_{0}}
+$$
+
+Ak tento výraz dosadíme do upravenej rovnice [(9.7)](#rov-9-7), dostaneme rovnicu pre oneskorenie:
+
+::: {#rov-9-25}
+$$
+s_{0}=\frac{1+s_{1}}{\cos\alpha}\cdot\frac{h_{1}}{h_{0}}-1
+\tag{9.25}
+$$
+:::
+
+Namiesto $\cos\alpha$ použijeme výraz [(9.1)](#rov-9-1) a namiesto pomeru $\frac{h_1}{h_0}$ zapíšeme koeficient stlačenia $\zeta$. Rovnica pre oneskorenie potom bude mať tento tvar:
+
+::: {#rov-9-26}
+$$
+s_{0}=\frac{(1+s_{1})\cdot\zeta}{1-\frac{\Delta h}{D}}-1
+\tag{9.26}
+$$
+:::
+
+Ak dosadíme za $s_1$ výraz na pravej strane rovnice [(9.24)](#rov-9-24), dostaneme nasledujúci vzťah pre oneskorenie:
+
+::: {#rov-9-27}
+$$
+s_{0}=\frac{1+\frac{1}{4}\left(\frac{1}{\zeta}-1\right)\cdot\left(1-\frac{1}{\mu}\sqrt{\frac{1}{2}\cdot\frac{\Delta h}{D}}\right)^{2}}{\frac{1}{\zeta}\left(1-\frac{\Delta h}{D}\right)}-1
+\tag{9.27}
+$$
+:::
+
+Je jasné, že aj oneskorenie závisí od rovnakých faktorov ako predstih.
+
+Rovnicu [(9.27)](#rov-9-27) je možné zjednodušiť. Číselné hodnoty predstihu $s_1$ sú zvyčajne veľmi malé, čo je zrejmé z [tabuľky 25](#tab-25). Ak sa zanedbá, rovnica pre oneskorenie materiálu vstupujúceho do pásma deformácie bude mať nasledujúci tvar:
+
+$$
+s_{0}=\frac{1}{\frac{1}{\zeta}\left(1-\frac{\Delta h}{D}\right)}-1
+$$
+
+Výraz $1-\frac{\Delta h}{D}$ vyjadruje kosínus uhla záberu. Pre ďalšie zjednodušenie možno v rovnici [(9.25)](#rov-9-25) položiť $\cos\alpha\doteq 1$, čo vedie k tomuto výrazu:
+
+$$
+s_{0}=\frac{1}{\frac{1}{\zeta}}-1
+$$
+
+Podľa rovnice [(9.20)](#rov-9-20) namiesto koeficientu stlačenia $\zeta$ možno zapísať koeficient predĺženia $\lambda$, takže rovnica na výpočet absolútnej hodnoty oneskorenia bude mať nasledujúci tvar:
+
+$$
+s_{0}=\frac{\lambda-1}{\lambda}
+$$
 
 ### Priebeh šírenia v pásme deformácie pri valcovaní {#sec-9-3-4}
 
+Veľkosť šírenia počas valcovania určuje ukazovateľ šírenia. Celkový ukazovateľ šírenia, platný pre celú dĺžku deformačného pásma, možno vyjadriť ako pomer
+
+$$
+\frac{\Delta b}{\Delta h} = \frac{b_{1} - b_{0}}{h_{0} - h_{1}}
+$$
+
+Ak však zohľadníme iba určitý úsek dĺžky pásma deformácie $l_{dx}$ ([obr. 249](#obr-249)), ukazovateľ šírenia platný pre tento úsek je určený pomerom $\frac{\Delta b_{x}}{\Delta h_{x}}$.
+
+Priebeh šírenia pozdĺž deformačného pásma je pomerne zložitý. Jeho veľkosť závisí od veľkosti úberu hrúbky, veľkosti bočnej deformácie, ktorá je ovplyvnená oneskorením a predstihom materiálu, vonkajším koeficientom trenia a teplotnými podmienkami deformácie. Z týchto dôvodov sú vzťahy medzi hlavnými zložkami deformácie, teda medzi stlačením, predĺžením a šírením, tiež pomerne zložité. Pri matematickom riešení týchto vzťahov preto zvažujeme niektoré zjednodušujúce predpoklady.
+
+::: {#obr-249}
+![Obr. 249. Tvar pásma deformácie pri valcovaní](../obrazky/obr249.png)
+:::
+
+Jedným z takýchto predpokladov je, že šírenie prebieha tak, že priemet pásma deformácie do horizontálnej roviny je ohraničený priamkami spájajúcimi koncové body začiatočnej šírky $b_0$ s koncovými bodmi šírky $b_1$ ([obr. 249](#obr-249)). Takýto priemet pásma deformácie sa uvažuje napríklad pri výpočte výsledného materiálového tlaku na valce. Tento predpoklad zjednodušuje matematické vzťahy, ale nemá teoretické odôvodnenie.
+
+Uvažujme ľubovoľný zvislý rez pásmom deformácie s výškou $h_x$. Absolútny úber v tomto reze je
+
+$$
+\Delta h_{\mathrm{x}}=2R(1-\cos\alpha_{\mathrm{x}})=4 \cdot R\cdot\sin^{2}\frac{\alpha_{\mathrm{x}}}{2}
+$$
+
+Pri malom uhle $\alpha_{x}$ je $\sin\frac{\alpha_{x}}{2} \doteq \frac{\alpha_{x}}{2}$. Potom získame túto rovnicu pre veľkosť absolútneho úberu:
+
+::: {#rov-9-31}
+$$
+\Delta h_{\mathrm{x}}=R\cdot\alpha_{\mathrm{x}}^{2}
+\tag{9.31}
+$$
+:::
+
+Veľkosť absolútneho úberu sa mení s veľkosťou uhla $\alpha_{x}$, a teda aj s dĺžkou $l_{dx}$ pásma deformácie podľa kvadratickej paraboly. Keďže šírenie závisí od úberu hrúbky prevalku, veľkosť absolútneho šírenia v pásme deformácie sa zvyčajne nevytvára podľa priamky, ale podľa krivky, ako je znázornené prerušovanými čiarami na [obr. 249](#obr-249). Tento priebeh šírenia, a teda aj bočný obrys pásu deformácie, má svoje teoretické odôvodnenie.
+
+Absolútny úber hrúbky prevalku prepočítaný na jednotku dĺžky pásma deformácie, t. j. pomer $\frac{\Delta h_x}{l_{dx}}$, bude pri parabolickom rozdelení úberu väčší na vstupnom úseku pásma ako na výstupnom úseku. Keďže okamžité šírenie závisí od okamžitého úberu hrúbky, šírenie v časti pásma deformácie pri vstupe bude väčšie ako v časti pásma pri výstupe. Avšak aj pri nerovnomernom rozložení deformácie v smere výšky (hrúbky) a šírky možno predpokladať, že ukazovateľ $\frac{\Delta b_x}{\Delta h_x}$ má pozdĺž pásma deformácie konštantnú hodnotu.
+
+Ukazovateľ šírenia vyjadruje určitý výsledný stav deformácie, ale nevyjadruje priebeh deformácií. S ohľadom na variabilitu pomeru $\frac{b}{h}$ okamžitej šírky a výšky prevalku v deformačnom pásme musíme použiť rovnicu [(8.49)](#rov-8-49) na posúdenie priebehu deformácie, ktorá vyjadruje pomer logaritmov koeficientu šírenia a koeficientu stlačenia. Tento pomer závisí od vzájomného vzťahu medzi deformačným odporom v pozdĺžnom a priečnom smere.
+
+Ako už bolo vysvetlené, veľkosť deformačného odporu v smere valcovania sa mení v závislosti od toho, či sa horizontálna zložka sily trenia pridáva alebo odpočítava od horizontálnej zložky výsledného tlaku valca ([obr. 248](#obr-248)). Preto je potrebné tieto účinky skúmať samostatne pre každú časť pásma deformácie.
+
+Podľa rovnice [(8.49)](#rov-8-49) možno zapísať nasledujúce vzťahy:
+
+a) pre oneskorovacie pásmo
+
+$$
+\frac{\log\beta^{\prime}}{\log\frac{1}{\zeta^{\prime}}}=\frac{1}{1+A^{\prime}}
+$$
+
+b) pre pásmo predstihu
+
+$$
+\frac{\log\beta^{\prime \prime}}{\log\frac{1}{\zeta^{\prime \prime}}}=\frac{1}{1+A^{\prime \prime}}
+$$
+
+Pomerná šírka $A'' > A'$, keďže dĺžka pásma predstihu je vždy menšia ako dĺžka oneskorovacieho pásma. Okrem toho má pásmo predstihu väčšiu šírku ako oneskorovacie pásmo. Z týchto dôvodov je
+
+$$
+\frac{\log\beta^{\prime \prime}}{\log\frac{1}{\zeta^{\prime \prime}}}<\frac{\log\beta^{\prime}}{\log\frac{1}{\zeta^{\prime}}}
+$$
+
+Naopak, z pohľadu výsledných vonkajších síl v horizontálnom smere, teda algebraického súčtu zložiek $P_{x}^{\prime}$, $T_{x}^{\prime}$ a $P_{x}^{\prime\prime}$, $T_{x}^{\prime\prime}$ ([obr. 248](#obr-248)), vzniká nasledujúci vzťah:
+
+$$
+\frac{\log\beta^{\prime \prime}}{\log\frac{1}{\zeta^{\prime \prime}}}>\frac{\log\beta^{\prime}}{\log\frac{1}{\zeta^{\prime}}}
+$$
+
+Je zrejmé, že oba vplyvy pôsobiace na veľkosť pomerného šírenia sú protikladné. Preto možno predpokladať, že sa navzájom vyvažujú, a platí aj nasledujúce pravidlo: Pomerný objem posunutý v smere šírenia má konštantnú hodnotu v ľubovoľnom priereze pásma deformácie. Platí teda nasledovné:
+
+$$
+\frac{\log\beta_{x}}{\log\frac{1}{\zeta_{x}}}=\mathrm{konst}
+$$
+
+Na posúdenie priebehu šírenia v pásme deformácie možno použiť nasledujúce predpoklady:
+
+1. Predpoklad lineárneho obrysu horizontálneho priemetu pásma deformácie.
+
+Tento predpoklad nemá teoretické opodstatnenie a je len približný. Vypočítané hodnoty deformácií sa výrazne líšia od experimentálne získaných hodnôt.
+
+2. Predpoklad krivočiareho obrysu horizontálneho priemetu pásma deformácie s podmienkou, že ukazovateľ okamžitého šírenia sa rovná konštante:
+
+$$
+\frac{\Delta b_{\mathrm{x}}}{\Delta h_{\mathrm{x}}}=\mathrm{konst}
+$$
+
+V tomto prípade predpoklad o obryse deformačného pásma zodpovedá realite, ale predpoklad stálosti ukazovateľa okamžitého šírenia platí len pre malý úber hrúbky, kde sa pomer šírky k hrúbke $\frac{b}{h}$ mení len mierne. Pre takéto malé deformácie vypočítané hodnoty dobre zodpovedajú experimentálne získaným hodnotám.
+
+3. Predpoklad krivočiareho obrysu horizontálneho priemetu pásma deformácie s podmienkou, že pomerný objem posunutý priečne k pásmu deformácie má konštantnú veľkosť:
+
+$$
+\frac{\log\beta_{\mathrm{x}}}{\log\frac{1}{\zeta_{\mathrm{x}}}}=\mathrm{konst}
+$$
+
+V tomto prípade výpočet prináša výsledky, ktoré dobre zodpovedajú experimentálne určeným výsledkom pre malé aj veľké deformácie. Tento predpoklad platí aj vtedy, keď sa pomer $\frac{b}{h}$ počas valcovania výrazne mení.
+
+Pri pomernom úbere $\frac{\Delta h}{h_0}$ medzi 30 a 40 % výpočty prinášajú dostatočne presné výsledky podľa druhého a tretieho predpokladu. Pri väčšom pomernom úbere je potrebné použiť tretí predpoklad.
+
 ## Priebeh deformácie v tvárnenom objeme {#sec-9-4}
 
-### Pásmo prilnutia a oblasť utlmenej deformácie {#sec-9-4-1}
+### Pásmo priľnutia a oblasť utlmenej deformácie {#sec-9-4-1}
+
+V predchádzajúcich úvahách sme vychádzali z týchto zjednodušujúcich predpokladov:
+
+1. Neutrálny rez rozdeľuje deformačné pásmo na dve časti s rôznymi deformačnými vzormi, a to oneskorovacie pásmo a pásmo predstihu. V povrchovej vrstve materiálu na dotykovej ploche začína pásmo oneskorovania v dotykovom bode A vstupného prierezu a končí v bode N neutrálneho rezu. V tomto bode začína pásmo predstihu, ktoré končí v bode B výstupného prierezu. Na rozdiel od rozloženia deformácií počas ubíjania, ako bolo diskutované v predchádzajúcej časti knihy, sme tu neuvažovali pásmo priľnutia materiálu.
+
+::: {#obr-250}
+![Obr. 250. Pásmo priľnutia a oblasť utlmenej deformácie pri valcovaní](../obrazky/obr250.png)
+:::
+
+2. Hranicou medzi týmito dvoma pásmami je neutrálny rez, ktorého poloha je určená kritickým uhlom $\gamma$. Pri odvodzovaní rovníc na výpočet tohto uhla sme predpokladali rovnomerné rozdelenie merných radiálnych tlakov pozdĺž oblúka záberu. Tento predpoklad platí iba pre priemerné merné tlaky. Za normálnych okolností sú tlaky rozdelené nerovnomerne podľa vzťahov odvodených na výpočet merných tlakov z približných rovníc rovnováhy napätí (pozri siedmu časť knihy). Takéto rozloženie merných tlakov pozdĺž oblúka záberu ovplyvňuje polohu výsledných tlakov P' a P'' na [obr. 248](#obr-248), a teda veľkosť uhla $\gamma$ a polohu neutrálneho rezu. Tým sa menia aj dĺžky $l_{0}$ a $l_{p}$ pásiem oneskorenia a predstihu.
+
+3. Pri výpočte šírenia prevalku nebol zohľadnený komplexný priebeh tejto deformácie v celom tvárnenom objeme. Šírenie vypočítané z ukazovateľa šírenia alebo z rovnice [(9.31)](#rov-9-31) je v skutočnosti jeho priemerná hodnota po výške prevalku. V závislosti od pomeru počiatočnej hrúbky materiálu k priemeru valcov dochádza k vyklenutiu voľných bočných stien prevalku, alebo pri pomerne vysokom predvalku a malej deformácii dochádza k vyklenutiu vrstiev pod dotykovými plochami. V strede výšky predvalku k vyklenutiu nedochádza.
+
+Na objasnenie deformačného priebehu v celom vzniknutom objeme v páse deformácie je potrebné predovšetkým uvážiť vplyv pásma priľnutia. Toto pásmo zaberá určitú dĺžku záberového oblúka okolo neutrálneho bodu N, podobne ako ubíjanie hranola alebo valca. V priečnom smere pásmo priľnutia tiež zaberá len časť šírky pásma deformácie, rozloženú súmerne podľa pozdĺžnej osi ([obr. 250](#obr-250)).
+
+Ako sa ukázalo pri rozbore podmienok deformácie počas ubíjania, má pásmo priľnutia vplyv aj na deformáciu nad týmto pásmom, čím vzniká oblasť utlmenej deformácie. Podľa [obr. 250](#obr-250) predstavuje túto oblasť objem pásma deformácie nad pásmom priľnutia 1232, ktorému v osi súmernosti zodpovedá časť dĺžky záberového oblúka 13, rozložená okolo neutrálneho bodu N. Oblasť utlmenej deformácie zaberá vo zvislom reze plochu 123, ktorej hĺbka závisí od stupňa deformácie a koeficientu trenia.
+
+Deformácia v smere valcovania prebieha pozdĺž záberového oblúka, takže materiál kĺže po dotykovej ploche valcov na $\widehat{A1}$ a $\widehat{3B}$ oblúkoch. Časť $\widehat{13}$ oblúka je, ako už bolo vysvetlené, pásmo priľnutia.
+
+Podobne existuje pásmo priľnutia aj v priečnom smere. Vo vstupnom priereze je to časť šírky materiálu CF, vo výstupnom priereze časť DE, na ktorých materiál nekĺže po dotykovej ploche valca v priečnom smere, teda v smere osi valca. Plocha $\overline{CDEF}$ v horizontálnom priemete pásma deformácie je teda plochou priľnutia materiálu pri jeho deformácii v priečnom smere. Dvojito šrafovaná plocha $\overline{1'2'3'2'}$ v nej predstavuje časť dotykovej plochy, kde nedochádza k pozdĺžnemu ani k priečnemu sklzu materiálu. Táto plocha potom tvorí základňu oblasti utlmenej deformácie.
 
 ### Priebeh rýchlostí v pásme deformácie {#sec-9-4-2}
 
+Tento zložitý stav deformácie vo tvárnenom objeme vedie k pomerne zložitému priebehu rýchlosti deformácie, najmä rýchlosti v smere valcovania vo zvislých rezoch pásma deformácie. Deformácia je nerovnomerná. Nerovnomernosť deformácie ovplyvňujú aj oba voľné konce prevalku, pričom deformácia sa z pásma deformácie prenáša do oboch voľných koncov.
+
+Na [obr. 251](#obr-251) je znázornený priebeh rýchlostí deformácie v rôznych zvislých rezoch pozdĺž pásma deformácie.
+
+V určitej vzdialenosti pred vstupným prierezom A – A, v reze I – I, má materiál v celom priereze rovnakú vstupnú rýchlosť $v_0$. V blízkosti prierezu A – A sa už deformácia pripravuje a rozdelenie rýchlostí je nerovnomerné. Povrchové vrstvy, unášané valcami, majú väčšiu rýchlosť ako vnútorné vrstvy. V tomto priereze je rýchlosť povrchových vrstiev $v > v_0$ a rýchlosť vnútorných vrstiev $v < v_0$. Účinok záberu valcov teda siaha až do určitej vzdialenosti pred prierez A – A. Nerovnomerné rozdelenie rýchlostí nastáva skôr, než materiál prejde vstupným prierezom A – A.
+
+::: {#obr-251}
+![Obr. 251. Priebeh rýchlostí v pásme deformácie pri valcovaní](../obrazky/obr251.png)
+:::
+
+V reze II – II v oneskorovacom pásme majú povrchové vrstvy materiálu rýchlosť nižšiu, ako je horizontálna zložka obvodovej rýchlosti valcov $u_x$. Smerom k osi valcovania rýchlosti horizontálneho toku častíc materiálu klesajú až na hodnotu $v_c$ v osi valcovania.
+
+Neutrálny rez N — N sa vyznačuje existenciou v ňom (pri rovinnej deformácii v rovine obrázka) jednoosového stavu tlakového napätia vo vertikálnom smere. To je dôsledok predpokladu o rovnováhe síl v tomto vertikálnom reze, ktorý sa použil pri výpočte uhla $\gamma$. Preto v tomto reze existuje stav rovnomernej deformácie. V celom vertikálnom reze má vodorovná rýchlosť pohybu materiálových častíc rovnakej veľkosti, identickej s horizontálnou zložkou obvodovej rýchlosti valcov, $v_{N} = u_{N}$.
+
+V nasledujúcom zvislom reze III – III v pásme predstihu je rýchlosť materiálu väčšia ako horizontálna zložka obvodovej rýchlosti. To platí pre celý zvislý rez III – III, v ktorom budú mať povrchové vrstvy v dôsledku vonkajšieho trenia nižšie rýchlosti ako stredné vrstvy. Podobné rozdelenie rýchlostí je vo výstupnom priereze B – B a v ďalšom reze za osovou rovinou valcov, málo vzdialenom od prierezu B – B. V reze IV – IV, ktorý je už výrazne za výstupným prierezom B – B, bude rýchlosť valcovania $v_1$ rovnaká v celej výške rezu.
+
+::: {#obr-252}
+![Obr. 252. Koeficienty predĺženia v pásme deformácie](../obrazky/obr252.png)
+:::
+
+Opísaný priebeh rýchlosti deformácie v rôznych zvislých rezoch v zásade zodpovedá priebehu rýchlostí pri nerovnomernom ubíjaní valca a hranola, ako je popísané v ôsmej časti knihy. Slúži ako východiskový bod pre úvahy o rozložení tangenciálnych napätí vo zvislých rezoch pásma deformácie.
+
+Opísané rozdelenie rýchlosti tiež zodpovedá priebehu pozdĺžnych deformácií.
+
+Podľa najnovších názorov založených na experimentálnych výsledkoch sa vlákna povrchových vrstiev valcovaného materiálu začínajú predlžovať ešte pred vstupom do geometrického začiatku pásma deformácie. U vlákien ležiacich pozdĺž osi valcovania možno pozorovať skracovanie. Na [obrázku 252](#obr-252) sú zobrazené krivky pomerných predĺžení $\lambda_1$, $\lambda_2$ $\lambda_3$ jednotlivých vlákien 1, 2, 3, čím sa ilustruje priebeh pozdĺžnych deformácií. Kým povrchové vlákna v pásme priľnutia sa nepredlžujú, vnútorné vlákna sú ďalej vystavené pozdĺžnej deformácii, čím sa deformácie za výstupným prierezom vyrovnávajú v celom zvislom reze. [Obrázok 252](#obr-252) tiež ukazuje krivku priemerného koeficientu predĺženia $\lambda$ pre porovnanie.
+
 ## Výpočet tlaku materiálu na valce {#sec-9-5}
+
+Analytické riešenie na výpočet merného tlaku na dotykovú plochu valca a výsledného tlaku materiálu na valec je veľmi zložité a je možné len za určitých zjednodušených predpokladov. Jedna metóda výpočtu merných tlakov je založená na približných diferenciálnych rovniciach rovnováhy napätia v pásme deformácie. Problém sa rieši v jednoduchom prípade valcovania na hladkých valcoch za predpokladu, že pri rovinnej deformácii vzniká dvojosový stav napätosti. Potom stačí na výpočet výsledného tlaku skúmať rozloženie napätia iba pozdĺž záberového oblúka vo zvislom pozdĺžnom reze pásma deformácie.
+
+Stav napätosti v deformačnom pásme závisí predovšetkým od geometrických podmienok valcovania, teda od tvaru a rozmerov deformačného pásu. Je významne ovplyvnený vonkajším trením na dotykovej ploche. Pri tvárnení za tepla dochádza k zmenám teploty materiálu počas valcovania a pri tvárnení za studena sa materiál v pásme deformácie spevňuje.
+
+Ďalej predpokladáme homogénny kov, konštantný koeficient trenia pri záberovom oblúku a plynulý postup valcovania. Budeme riešiť valcovanie za tepla, pri ktorom odpadá vplyv spevnenia na napätie.
 
 ### Diferenciálne rovnice rovnováhy napätí pri valcovaní {#sec-9-5-1}
 
+Keďže dotyčnicové napätia menia v neutrálnom reze svoj zmysel, treba uvažovať podmienky rovnováhy napätí osobitne pre oneskorovacie pásmo a osobitne pre pásmo predstihu. Preto najprv uvažujme prvok tvárneného objemu s hrúbkou $\mathrm{d}x$ v oneskorovacom pásme vo vzdialenosti x od začiatku súradníc O, ktorý leží na priesečníku spojnice osí valcov Y a osi valcovania X ([obr. 253](#obr-253)). Na úsek záberového oblúka, ktorý ohraničuje tento elementárny objem, pôsobí v bode E normálové tlakové napätie, teda radiálny tlak $\sigma_r$, a elementárna sila trenia, ktorú predstavuje dotyčnicové napätie $\tau$. Toto napätie pôsobí proti zmyslu relatívnej rýchlosti materiálu a valca. Ak elementárny objem s hrúbkou $\mathrm{d}x$ izolujeme, treba účinok susedných vrstiev materiálu nahradiť tlakovým napätím, ktorého stredná veľkosť pri výške prvku y je $\sigma_x$ a pri výške $(y + \mathrm{d}y)$ je $(\sigma_x + \mathrm{d}\sigma_x)$.
+
+Na elementárnej ploche s obrysovou dĺžkou $m=\frac{\mathrm{d}x}{\cos\alpha_{x}}$ a šírkou $b=1$ pôsobia napätia $\sigma_{r}$ a $\tau$. Podmienku rovnováhy síl $\Sigma X$ pôsobiacich na skúmaný prvok v horizontálnom smere možno vyjadriť takto:
+
+$$
+\begin{array}{c} \Sigma X=-\sigma_{\mathrm{r}}\ .m\ .\sin\alpha_{\mathrm{x}}+\tau\ .m\ .\cos\alpha_{\mathrm{x}}-\\ -\sigma_{\mathrm{x}}\ .y+\left(\sigma_{\mathrm{x}}+\mathrm{d}\sigma_{\mathrm{x}}\right) \cdot \left(y+\mathrm{d}y\right)=0 \end{array}
+$$
+
+$$
+\begin{array}{c}\Sigma X = -\sigma_r \cdot \frac{\mathrm{d}x}{\cos \alpha_x} \cdot \sin \alpha_x + \tau \cdot \frac{\mathrm{d}x}{\cos \alpha_x} \cdot \cos \alpha_x - \\ - \sigma_x \cdot y + (\sigma_x + \mathrm{d}\sigma_x) \cdot (y + \mathrm{d} y) = 0 \end{array}
+$$
+
+Po vynásobení a úprave, dosadení $\operatorname{tg}\alpha_x = \frac{\mathrm{d}y}{\mathrm{d}x}$ a zanedbaní súčinu nekonečne malých veličín $\mathrm{d}\sigma_x \cdot \mathrm{d}y$ získame túto diferenciálnu rovnicu rovnováhy napätí:
+
+$$
+\frac{\mathrm{d}\sigma_{\mathrm{x}}}{\mathrm{d}x}-\frac{\sigma_{\mathrm{r}}-\sigma_{\mathrm{x}}}{y}\cdot\frac{\mathrm{d}y}{\mathrm{d}x}+\frac{\tau}{y}=0
+$$
+
+::: {#obr-253}
+![Obr. 253. Elementárne sily a napätia v prierezoch pásma deformácie](../obrazky/obr253.png)
+:::
+
+Podobnú rovnovážnu rovnicu možno odvodiť aj pre pásmo predstihu, v ktorom sa mení znamienko elementárnej tangenciálnej sily indukovanej napätím $\tau$. Preto platí nasledujúca spoločná diferenciálna rovnica rovnováhy napätia pre obe pásma:
+
+::: {#rov-9-33}
+$$
+\frac{\mathrm{d}\sigma_{\mathrm{x}}}{\mathrm{d}x}-\frac{\sigma_{\mathrm{r}}-\sigma_{\mathrm{x}}}{y}\cdot\frac{\mathrm{d}y}{\mathrm{d}x}\pm\frac{\tau}{y}=0
+\tag{9.33}
+$$
+:::
+
+Na vyriešenie tejto diferenciálnej rovnice je potrebné poznať vzájomný vzťah medzi napätiami $\sigma_{r}$ a $\sigma_{x}$ a rozloženie dotyčnicového napätia pozdĺž záberového oblúka alebo pozdĺž dĺžky pásma deformácie.
+
 ### Výpočet napätí a merného tlaku v pásme deformácie {#sec-9-5-2}
+
+Pri valcovaní za tepla môže pásmo priľnutia zaberať len časť záberového oblúka okolo neutrálneho rezu a v okrajových častiach materiál kĺže po povrchu valca alebo pásmo priľnutia pokrýva celú dĺžku záberového oblúka. Celá dĺžka záberového oblúka je obsadená pásmom priľnutia pri užších, ale pomerne vysokých prevalkoch a pri dostatočne vysokých teplotách valcovania.
+
+Ako príklad teoretického výpočtu tlaku materiálu na valce bude ďalej diskutovaný prípad valcovania na hladkých valcoch, kde pásmo priľnutia pokrýva celú dĺžku záberového oblúka.
 
 #### Priebeh napätí na záberovom oblúku {#sec-9-5-2-1}
 
+V dôsledku priľnavosti sa častice materiálu na dotykovej ploche pohybujú rovnakou rýchlosťou ako obvodová rýchlosť valcov. Vo zvislých rezoch pásu deformácie sa rýchlosť horizontálneho prúdenia materiálu v rôznych vzdialenostiach od osi valcovania mení veľkosťou. Je rozložená nerovnomerne, ako je schematicky znázornené na [obr. 251](#obr-251). To vedie k vzniku horizontálnych šmykových napätí medzi jednotlivými vrstvami materiálu. Podľa hydrodynamickej podobnosti tohto prúdenia s prúdením viskóznych kvapalín je dotyčné napätie úmerné gradientu rýchlosti a koeficientu dynamickej viskozity.
+
+Môžeme predpokladať, že rýchlosti v ľubovoľnom zvislom reze pásma deformácie majú parabolický profil. Z kontinuity toku materiálu cez jednotlivé vertikálne rezy deformácie vyplýva, že plochy vyplnené na [obr. 251](#obr-251) vektormi rýchlosti sú rovnako veľké:
+
+$$
+U_{\mathrm{I}}=U_{\mathrm{A}}=U_{\mathrm{II}}=U_{\mathrm{N}}=U_{\mathrm{III}}=U_{\mathrm{B}}=U_{\mathrm{IV}}=\mathrm{konst}
+$$
+
+Plocha v ľubovoľnom reze II — II vo vzdialenosti x od počiatku súradníc má nasledujúcu veľkosť:
+
+$$
+U_{\mathrm{x}}=v_{\mathrm{c}}\cdot2y_{\mathrm{II}}+\frac{1}{3}\left(v_{\mathrm{k}}-v_{\mathrm{c}}\right)\cdot2y_{\mathrm{II}}=\frac{2\cdot y_{\mathrm{II}}}{3}\left(v_{\mathrm{k}}+2v_{\mathrm{c}}\right)
+$$
+
+Rýchlosť $v_{k}$ častice materiálu v kontakte s povrchom valca sa rovná horizontálnej zložke jeho obvodovej rýchlosti:
+
+$$
+v_{\mathrm{k}}=u\cdot \cos\alpha_{\mathrm{x}}
+$$
+
+V neutrálnom reze je rýchlosť po celej jeho výške rovnaká
+
+$$
+v_{\mathrm{n}}=u\cdot\cos\gamma
+$$
+
+a zodpovedajúca plocha
+
+$$
+U_{\mathrm{N}}=v_{\mathrm{n}}.2y_{\mathrm{N}}=2y_{\mathrm{N}} \cdot u \cdot \cos\gamma
+$$
+
+Z porovnania výrazov
+
+$$
+\frac{2y_{\Pi}}{3}(u\cdot\cos\alpha_{\mathrm{x}}+2\cdot v_{\mathrm{c}})=2\cdot y_{\mathrm{N}}\cdot u\cdot\cos\gamma
+$$
+
+vyplýva nasledujúca rovnica pre rýchlosť $v_{c}$ v osi valcovania:
+
+::: {#rov-9-34}
+$$
+v_{\mathrm{c}}=\frac{u}{2}\left(3\cdot\frac{y_{\mathrm{N}}}{y_{\mathrm{II}}}\cdot\cos\gamma-\cos\alpha_{\mathrm{x}}\right)
+\tag{9.34}
+$$
+:::
+
+V oneskorovacom pásme $l_{0}$ je pomer $\frac{y_{N}}{y_{II}}$ menší ako jedna. Preto od vstupného prierezu A – A po neutrálny rez N – N bude rýchlosť $v_{c}$ menšia ako rýchlosť $v_{n}$ v neutrálnom reze. V pásme predstihu $l_{p}$ je pomer $\frac{y_{N}}{y_{III}}$ väčší ako jedna, takže od neutrálneho rezu N – N po výstupný prierez B – B je rýchlosť $v_{c}$ väčšia ako rýchlosť $v_{n}$.
+
+**Tangenciálne napätia**
+
+::: {#obr-254}
+![Obr. 254. Priebeh napätí na záberovom oblúku](../obrazky/obr254.png)
+:::
+
+Dotyčné napätie v ľubovoľnom zvislom reze II — II vo vzdialenosti y od osi X bude mať nasledujúcu veľkosť:
+
+$$
+\tau_{x}=\eta\cdot\frac{dv_{x}}{dy}
+$$
+
+V tomto vzťahu je $\eta$ dynamická viskozita a $\frac{dv_{x}}{dy}$ zodpovedajúci gradient rýchlosti.
+
+V parabolickom rozdelení rýchlosti je rýchlosť $v_{x}$ vo vzdialenosti y od osi X:
+
+$$
+\begin{array}{l}v_{\mathrm{x}}=v_{\mathrm{c}}+(u\cdot\cos\alpha_{\mathrm{x}}-\\ -v_{\mathrm{c}})\cdot\left(\frac{y}{y_{\mathrm{II}}}\right)^{2}\end{array}
+$$
+
+Gradient rýchlosti
+
+$$
+\frac{\mathrm{d}v_{\mathrm{x}}}{\mathrm{d}y}=(u\cdot\cos\alpha_{\mathrm{x}}-v_{\mathrm{c}})\cdot\frac{2y}{y_{\mathrm{II}}^{2}}
+$$
+
+Rovnica na určenie tangenciálneho napätia má potom nasledujúci tvar:
+
+$$
+\tau=2\eta\cdot\frac{u\cdot\cos\alpha_{\mathrm{x}}-v_{\mathrm{c}}}{y_{\mathrm{II}}^{2}}\cdot y
+$$
+
+Z tejto rovnice je zrejmé, že pri parabolickom rozdelení rýchlosti vo vertikálnom smere pásu deformácie sú dotyčné napätia rozložené pozdĺž priamky. Pri $y=0$, t. j. pozdĺž osi $X$, $\tau=0$; pri $y=y_{II}$, t. j. v dotykových bodoch materiálu a valcov,
+
+::: {#rov-9-35}
+$$
+\tau=\tau_{\mathrm{K}}=2\eta\cdot\frac{u\cdot\cos\alpha_{\mathrm{X}}-v_{\mathrm{C}}}{y_{\mathrm{II}}}
+\tag{9.35}
+$$
+:::
+
+V neutrálnom reze v bode N je $v_{c} = u \cdot \cos \gamma$ a zodpovedajúce napätie
+
+$$
+\tau_{\mathrm{K_{N}}}=2\eta\cdot\frac{u\cdot\cos\gamma-u\cos\gamma}{y_{N}}=0
+$$
+
+To dokazuje, že v celom vertikálnom neutrálnom reze je dotyčné napätie rovné nule.
+
+Treba tiež určiť, podľa akého zákona sú dotyčnicové napätia $\tau_{K}$ rozdelené pozdĺž záberového oblúka $\widehat{AB}$, a teda pozdĺž dĺžky pásma deformácie $l_{d}$. Všeobecne označme poradnicu ľubovoľného bodu na obryse pásma deformácie $y_{k}$. V bode $A$ je $y_{k} = \frac{h_{0}}{2}$, v bode $N$ je $y_{k} = y_{N}$ a v bode $B$ je $y_{k} = \frac{h_{1}}{2}$. Z rovníc [(9.35)](#rov-9-35) a [(9.34)](#rov-9-34) vyplýva tento výraz pre napätie $\tau_{K}$ v ľubovoľnom bode dotykovej vrstvy materiálu:
+
+::: {#rov-9-36}
+$$
+\tau_{\mathrm{K}}=3\cdot\eta\cdot u\cdot\frac{\cos\alpha_{\mathrm{x}}-\frac{y_{\mathrm{N}}}{y_{\mathrm{K}}}\cdot\cos\gamma}{y_{\mathrm{K}}}
+\tag{9.36}
+$$
+:::
+
+V tejto rovnici možno poradnicu $y_k$ vyjadriť ako funkciu súradnice x:
+
+$$
+y_{k}=\frac{h_{1}}{2}+\Delta y
+$$
+
+pričom
+
+$$
+\frac{\Delta y}{x}=\operatorname{tg}\frac{\alpha_x}{2}\doteq\frac{\alpha_x}{2}
+$$
+
+$$
+\Delta y=x\cdot\frac{\alpha_x}{2}
+$$
+
+Ak tieto vzťahy dosadíme do výrazu [(9.36)](#rov-9-36), dostaneme rovnicu pre $\tau_{K}$ v ľubovoľnom bode na obryse deformačného pásma:
+
+$$
+\tau_{\mathrm{K}}=6\cdot\eta\cdot u\cdot\left[\frac{2\cdot\cos\alpha_{\mathrm{x}}}{h_{1}+x\cdot\alpha_{\mathrm{x}}}-\frac{4\cdot y_{\mathrm{N}}\cdot\cos\gamma}{(h_{1}+x\cdot\alpha_{\mathrm{x}})^{2}}\right]
+$$
+
+Podľa tejto rovnice je napätie $\tau_{K}$ rozložené pozdĺž dĺžky pásma deformácie podľa krivky, ktorá má tvar kosínusoidy. S vhodnou aproximáciou možno toto rozloženie tangenciálneho napätia na povrchu materiálu nahradiť lineárnym rozdelením, ako je znázornené prerušovanými čiarami na [obr. 254](#obr-254). Napätie $\tau_{K}$ môže dosiahnuť maximálnu hodnotu $\tau_{K} = \frac{k}{2}$, ak k je konštanta plasticity. Pri tomto zjednodušenom rozdelení napätia $\tau_{K}$ leží neutrálny rez v strede dĺžky pásma deformácie. Pre napätie $\tau_{K}$ platí nasledujúci vzťah:
+
+::: {#rov-9-37}
+$$
+\tau_{\mathrm{K}}=\mp\frac{k}{2}\left(1-\frac{2 \cdot x}{l_{\mathrm{d}}}\right)
+\tag{9.37}
+$$
+:::
+
+Takéto tangenciálne rozloženie napätia sa zhoduje s priebehom týchto napätí v pásme priľnutia počas ubíjania.
+
+**Normálové napätia**
+
+Pre prípad rovinnej deformácie s dvojosovou napätosťou, ktoré možno aplikovať na skúmaný valcovací proces, bola odvodená nasledujúca podmienka plasticity (pozri tretiu časť knihy):
+
+$$
+(\sigma_{\mathrm{x}} - \sigma_{\mathrm{y}})^{2} + 4\tau_{\mathrm{xy}}^{2} = k^{2}
+$$
+
+Šmykové napätie $\tau_{xy} \equiv \tau$ môže nanajvýš dosiahnuť medzu klzu v šmyku $\tau_K$.
+
+Pri jednoduchom šmyku je $|\sigma_x| = |\sigma_y|$ a $\tau_K = \frac{k}{2}$. Konštanta plasticity k sa rovná $\sigma_K$, ak prijmeme hypotézu stálosti najväčších šmykových napätí, alebo $\frac{2}{\sqrt{3}} \cdot \sigma_K = 1{,}155 \cdot \sigma_K$, ak prijmeme hypotézu stálosti intenzity napätia.
+
+Normálové, t. j. radiálne napätie v začiatočnom bode A a na konci oblúka záberu sa určuje na základe tejto úvahy: Oba body predstavujú koniec pásiem priľnutia. Pre hranicu medzi pásmami priľnutia a sklzovými pásmi podobne ako pri ubíjaní platí nasledujúci vzťah medzi normálnym a tangenciálnym napätím:
+
+$$
+\tau_{\mathrm{K}}=\mu\cdot\sigma_{\mathrm{r}}
+$$
+
+kde koeficient trenia môže teoreticky mať najväčšiu číselnú hodnotu $\mu = 0{,}5$ (pozri siedmu časť knihy). V tomto prípade budú radiálne napätia v bodoch A a B rovnakú veľkosť
+
+$$
+\sigma_{\mathrm{rA}}\doteq\sigma_{\mathrm{rB}}\doteq\frac{\tau_{\mathrm{K}}}{0{,}5}=2\tau_{\mathrm{K}}=k
+$$
+
+V skutočnosti bude normálové, teda radiálne napätie v bode B vždy menšie ako v bode A, $\sigma_{rB} < \sigma_{rA}$.
+
+Napätie $\sigma_{y}$ je zvislá zložka radiálneho napätia, $\sigma_{y} = \sigma_{r} \cdot \cos\alpha_x$. Keďže $\alpha_{x\,max} = \alpha$ je malý uhol, ktorého kosínus sa od jednotky líši len málo, možno radiálne napätia $\sigma_{r}$ priamo považovať za zvislé zložky $\sigma_{y}$. Rovnicu plasticity potom možno prepísať do tohto tvaru:
+
+$$
+(\sigma_{\mathrm{r}}-\sigma_{\mathrm{x}})^{2}+4\tau_{\mathrm{K}}^{2}=k^{2}
+$$
+
+Z tejto rovnice vyplýva nasledujúci vzťah pre normálne napätia:
+
+$$
+\sigma_{\mathrm{r}}-\sigma_{\mathrm{x}}=k\cdot\sqrt{1-\left(\frac{2\tau_{\mathrm{K}}}{k}\right)^{2}}=k\cdot\psi_{\mathrm{x}}
+$$
+
+Výraz
+
+$$
+\psi_{\mathrm{x}}=\sqrt{1-\left(\frac{2\tau_{\mathrm{K}}}{k}\right)^{2}}
+$$
+
+má variabilnú hodnotu pozdĺž dĺžky pásu deformácie, pretože závisí od $\tau_{K}$ napätia. V neutrálnom reze, kde $\tau_{K}=0$, je $\psi_{x}=1$. Vo vstupnom priereze v bode $A$, kde $\tau_{K}\doteq\frac{k}{2}$, je $\psi_{x}=0$. Tiež vo výstupnom priereze v bode $B$ je $\psi_{x}=0$. Horizontálna zložka napätia $\sigma_{x}$ má v ľubovoľnom bode oblúka záberu veľkosť
+
+$$
+\sigma_{\mathrm{kx}}=\sigma_{\mathrm{r}}-k\cdot \psi_{\mathrm{x}}
+$$
+
+a na osi X v ľubovoľnom zvislom reze
+
+$$
+\sigma_{\mathrm{cx}}=\sigma_{\mathrm{r}}-k
+$$
+
+Priemerná veľkosť napätia $\sigma_{x}$ v ľubovoľnom zvislom reze pásma deformácie, uvažovaná pri odvodení diferenciálnej rovnice rovnováhy sa dá aproximovať aritmetickým priemerom medzi $\sigma_{kx}$ a $\sigma_{cx}$:
+
+::: {#rov-9-39}
+$$
+\sigma_{\mathrm{x}}\doteq\frac{\sigma_{\mathrm{kx}}+\sigma_{\mathrm{cx}}}{2}=\sigma_{\mathrm{r}}-\frac{k}{2}(1+\psi_{\mathrm{x}})
+\tag{9.39}
+$$
+:::
+
+Prvá derivácia tohto napätia vzhľadom na x-súradnicu:
+
+$$
+\frac{\mathrm{d}\sigma_{\mathrm{x}}}{\mathrm{d}x}=\frac{\mathrm{d}\sigma_{\mathrm{r}}}{\mathrm{d}x}-\frac{k}{2}\cdot\frac{\mathrm{d}}{\mathrm{d}x}\left(\psi_{\mathrm{x}}\right)
+$$
+
+Dosadíme oba výrazy do rovnice [(9.33)](#rov-9-33). Po úprave získame tento tvar diferenciálnej rovnice rovnováhy napätia $\sigma_{r}$ na oblúku záberu ako diferenciálnu rovnicu merných tlakov:
+
+$$
+\frac{\mathrm{d}\sigma_{\mathrm{r}}}{\mathrm{d}x}-\frac{k}{2}\cdot\frac{\mathrm{d}}{\mathrm{d}x}\left(\psi_{\mathrm{x}}\right)-\frac{k}{2}\left(1+\psi_{\mathrm{x}}\right)\cdot\frac{\mathrm{d}y}{y_{\mathrm{k}}\cdot\mathrm{d}x}\pm\frac{\tau_{\mathrm{K}}}{y_{\mathrm{k}}}=0
+$$
+
+Integráciou tejto rovnice vypočítame radiálne napätie, teda merný tlak v ľubovoľnom bode oblúka záberu:
+
+::: {#rov-9-41}
+$$
+\sigma_{\mathrm{rx}}=\frac{k}{2}\left[\psi_{\mathrm{x}}+\int(1+\psi_{\mathrm{x}})\cdot\frac{\mathrm{d}y}{y_{\mathrm{k}}}\right]\pm\int\tau_{\mathrm{K}}\cdot\frac{\mathrm{d}x}{y_{\mathrm{k}}}+C
+\tag{9.41}
+$$
+:::
+
+[Obrázok 254](#obr-254) ukazuje priebeh normálnych napätí $\sigma_{cx}, \sigma_{x}, \sigma_{kx}$ a $\sigma_{rx}$ pre prípad $\sigma_{rB} < \sigma_{rA}$.
+
+Vo vstupnom a výstupnom priereze, kde sa radiálne napätia rovnajú konštante plasticity, je napätie $\sigma_{cx} = \sigma_{cA} = \sigma_{cB} = 0$. Najvyššiu hodnotu má v neutrálnom reze. Napätie $\sigma_{kx}$ má vo vstupnom priereze veľkosť $\sigma_{kA} = \sigma_{rA}$, pretože $\psi_{x} = 0$. Z rovnakého dôvodu je vo výstupnom priereze $\sigma_{kB} = \sigma_{rB}$. Najmenšiu veľkosť má v neutrálnom reze, kde $\psi_{x} = 1$.
+
+Napätie $\sigma_{x}$ podľa rovnice [(9.39)](#rov-9-39) vo vstupnom priereze má veľkosť
+
+$$
+\sigma_{\mathrm{Ax}}=\sigma_{\mathrm{rA}}-\frac{k}{2}=k-\frac{k}{2}=\frac{k}{2}
+$$
+
+a vo výstupnom priereze
+
+$$
+\sigma_{\mathrm{Bx}}=\sigma_{\mathrm{rB}}-\frac{k}{2}=k-\frac{k}{2}=\frac{k}{2}
+$$
+
+Najväčšia veľkosť je v neutrálnom reze, konkrétne
+
+$$
+\sigma_{\mathrm{Nx}}=\sigma_{\mathrm{rN}}-\frac{k}{2}(1+1)=\sigma_{\mathrm{rN}}-k=\sigma_{\mathrm{cN}}
+$$
+
+Napätie $\sigma_{rx}$ sa mení podľa krivky, pričom maximum je určené rovnicou [(9.41)](#rov-9-41) pri podmienke $\frac{d\sigma_{rx}}{dx} = 0$ a tiež $\frac{d\sigma_{x}}{dx} = 0$. Maximum však neleží v neutrálnom reze. Vo vstupnom priereze je $\sigma_{rx} = \sigma_{rA} = \sigma_{kA}$, vo výstupnom priereze $\sigma_{rx} = \sigma_{rB} = \sigma_{kB}$.
+
+Pri zohľadnení lineárneho rozdelenia napätia $\tau_{K}$ podľa rovnice [(9.37)](#rov-9-37) bude rovnica [(9.41)](#rov-9-41) mať nasledujúci tvar:
+
+::: {#rov-9-41a}
+$$
+\sigma_{\mathrm{rx}}=\frac{k}{2}\left[\psi_{\mathrm{x}}+\int(1+\psi_{\mathrm{x}})\cdot\frac{\mathrm{d}y}{y_{\mathrm{k}}}\mp\int\left(1-\frac{2x}{l_{\mathrm{d}}}\right)\cdot\frac{\mathrm{d}x}{y_{\mathrm{k}}}\right]+C
+\tag{9.41a}
+$$
+:::
+
+Aj tento výraz treba integrovať. A. A. KOROLJOV zavádza na uľahčenie integrácie tieto zjednodušenia:
+
+$$
+\begin{array}{l}\psi_{\mathrm{x}}=\sqrt{1-\left(\frac{2\tau_{\mathrm{K}}}{k}\right)^{2}}\doteq\frac{4}{l_{\mathrm{d}}^{2}}\cdot x\,.(l_{\mathrm{d}}-x)\\ y_{\mathrm{k}}=\frac{h_{1}}{2}+\frac{x}{2}\cdot\mathrm{d}x\doteq\frac{h_{1}}{2}+\frac{\Delta h}{2}\cdot\frac{x}{l_{\mathrm{d}}}\doteq h_{1}+\frac{x^{2}}{R}\end{array}
+$$
+
+Po dosadení týchto vzťahov do rovnice [(9.41a)](#rov-9-41a) je možné zapísať nasledujúci výraz pre jeho integrál:
+
+::: {#rov-9-41b}
+$$
+\sigma_{\mathrm{rx}}=\frac{k}{2}\left[\psi_{\mathrm{x}}+A\cdot\ln y_{\mathrm{k}}-B \cdot y_{\mathrm{k}}\right]+C
+\tag{9.41b}
+$$
+:::
+
+kde $y_{k}$ sú poradnice bodov oblúka záberu a A, B a C sú konštanty. Pre tieto konštanty uvádza A. A. KOROLJOV vzťahy, ktoré možno upraviť do tohto tvaru:
+
+$$
+\begin{array}{l}A=\frac{2+\alpha}{\alpha}+\frac{2\left(2-\alpha\right)}{\alpha}\cdot\left(\frac{h_{0}}{\Delta h}-1\right)\\B=\frac{2-\alpha}{\alpha}\cdot\frac{4}{\Delta h}\end{array}
+$$
+
+Konštanta C sa vypočíta z okrajových podmienok. Vo vstupnom priereze pri $y_k = \frac{h_0}{2}$ je merný tlak $\sigma_{rx} = \sigma_{kA}$ a $C = C_0$ pri $\psi_x = 0$. Vo výstupnom priereze pri $y_k = \frac{h_1}{2}$ je merný tlak $\sigma_{rx} = \sigma_{kB}$ a $C = C_1$ pri $\psi_x = 0$. Ak tieto vzťahy dosadíme do rovnice [(9.41b)](#rov-9-41b), dostaneme výrazy pre $C_0$ a $C_1$:
+
+$$
+\begin{array}{l}C_{0}=\sigma_{\mathrm{kA}}-\frac{k}{2}\left(A\cdot\ln\frac{h_{0}}{2}-B\cdot\frac{h_{0}}{2}\right)\\ \\ C_{1}=\sigma_{\mathrm{kB}}-\frac{k}{2}\left(A\cdot\ln\frac{h_{1}}{2}-B\cdot\frac{h_{1}}{2}\right)\end{array}
+$$
+
+Rovnica pre $\sigma_{rx}$ má teraz tento konečný tvar:
+
+::: {#rov-9-42}
+$$
+\begin{aligned}\sigma_{\mathrm{rx}}&=\sigma_{\mathrm{kA}}+\frac{k}{2}\left[\psi_{\mathrm{x}}-A \cdot \ln\frac{h_{0}}{2y_{\mathrm{k}}}+B\left(\frac{h_{0}}{2}-y_{\mathrm{k}}\right)\right]\\ \sigma_{\mathrm{rx}}&=\sigma_{\mathrm{kB}}+\frac{k}{2}\left[\psi_{\mathrm{x}}+A \cdot \ln\frac{2y_{\mathrm{k}}}{h_{1}}-B\left(y_{\mathrm{k}}-\frac{h_{1}}{2}\right)\right]\end{aligned}
+\tag{9.42}
+$$
+:::
+
+Ak do týchto rovníc dosadíme za $y_k$ poradnicu neutrálneho bodu $y_N$, dostaneme z oboch rovníc hodnoty radiálneho napätia $\sigma_{rN}$ v tomto bode. Z porovnania pravých strán oboch rovníc vyplýva nasledujúci vzťah:
+
+$$
+\frac{\sigma_{\mathrm{kA}}-\sigma_{\mathrm{kB}}}{k}=\frac{A}{2}\cdot\ln\frac{1}{1-\frac{\Delta h}{h_{0}}}-\frac{2-\alpha}{\alpha}
+$$
+
+Rozvinutím tohto výrazu do radu dostaneme pri $\frac{\Delta h}{h_0} \cdot \frac{1}{\alpha} \doteq 0{,}4$ nasledujúcu rovnicu:
+
+$$
+\frac{\sigma_{\mathrm{kA}}-\sigma_{\mathrm{kB}}}{k}=\frac{\Delta h}{h_{0}}\left[1+\frac{1}{2}\cdot\frac{\Delta h}{h_{0}}\left(\frac{3}{\alpha}-\frac{1}{2}\right)\right]\doteq1{,}5\cdot\frac{\Delta h}{h_{0}}
+$$
+
+Pre strednú hodnotu pomernej zmeny hrúbky prevalku $\frac{\Delta h}{h_{0}} \doteq 0{,}2$ vychádza $\sigma_{kA} = \sigma_{kB} + 0{,}3 \cdot k$. To znamená, že radiálne napätie, ktoré predstavuje merný tlak na záberový oblúk, je vo vstupnom priereze pásma deformácie o $0{,}3 \cdot k$ väčšie ako vo výstupnom priereze. Je to dôsledok väčšieho vplyvu tangenciálnych napätí vo vstupnom priereze.
+
 #### Výpočet stredného merného tlaku {#sec-9-5-2-2}
+
+Výsledný tlak materiálu na valce je súčtom elementárnych zvislých tlakov, t. j. tlakov pôsobiacich v smere osi Y, vyvolaných radiálnymi a tangenciálnymi napätiami. Vo zvislom smere pôsobia na valec zložky radiálneho napätia $\sigma_r \cdot \cos \alpha_x$ a zložky dotyčnicového napätia $\tau_K \cdot \sin \alpha_x$. Tieto zložky napätia pôsobia na prvok oblúka $m = \frac{\mathrm{d}x}{\cos \alpha_x}$. Celkový zvislý tlak materiálu na valce pri šírke b je
+
+$$
+P=b\cdot\left[\int\limits_{0}^{l_{\mathrm{d}}}\sigma_{\mathrm{rx}}\cdot\frac{\mathrm{d}x}{\cos\alpha_{\mathrm{x}}}\cdot\cos\alpha_{\mathrm{x}}\mp\int\limits_{0}^{l_{\mathrm{d}}}\tau_{\mathrm{k}}\cdot\frac{\mathrm{d}x}{\cos\alpha_{\mathrm{x}}}\cdot\sin\alpha_{\mathrm{x}}\right]
+$$
+
+Po úprave:
+
+$$
+\begin{aligned}&\boldsymbol{P}=\boldsymbol{b}\cdot\left[\begin{array}{c}\int\limits_{0}^{l_{\mathrm{d}}}\sigma_{\mathrm{rx}}\text{.}\mathrm{d}x\mp\int\limits_{0}^{l_{\mathrm{d}}}\tau_{\mathrm{K}}\text{.}\mathrm{tg}\alpha_{\mathrm{x}}\text{.}\mathrm{d}x\end{array}\right]\\&\boldsymbol{P}\doteq\boldsymbol{b}\cdot\int\limits_{0}^{l_{\mathrm{d}}}\sigma_{\mathrm{rx}}\text{.}\mathrm{d}x\\ \end{aligned}
+$$
+
+Stredný merný tlak na záberový oblúk sa určuje pomerom celkového vertikálneho tlaku P k horizontálnemu priemetu dotykovej plochy $U = b \cdot l_{d}$:
+
+$$
+p=\frac{P}{b\cdot l_{\mathrm{d}}}=\frac{1}{l_{\mathrm{d}}}\int\limits_{0}^{l_{\mathrm{d}}}\sigma_{\mathrm{rx}}\cdot\mathrm{d}x
+$$
+
+Na dokončenie tohto integrálu musíme poznať priebeh radiálneho napätia $\sigma_{rx}$ pozdĺž oblúka záberu. Tento priebeh vyjadrujú rovnice [(9.42)](#rov-9-42). Napríklad, ak použijeme druhú z týchto rovníc, vzniká tento vzťah pre stredný merný tlak:
+
+$$
+p=\frac{1}{l_{\mathrm{d}}}\int\limits_{0}^{l_{\mathrm{d}}}\left\{\sigma_{\mathrm{kB}}+\frac{k}{2}\left[\psi_{\mathrm{x}}+A\cdot\ln\frac{2y_{\mathrm{k}}}{h_{1}}-B\left(y_{\mathrm{k}}-\frac{h_{1}}{2}\right)\right]\right\}\mathrm{d}x
+$$
+
+Pri riešení tohto integrálu treba logaritmus rozvinúť do radu a vo výrazoch obsahujúcich premennú $y_{k}$ zameniť $\mathrm{d}y$ za $\mathrm{d}x \cdot \operatorname{tg} \alpha_{x}$. A. A. KOROLJOV uvádza riešenie tohto integrálu pre hranice $y_{k} = \frac{h_{1}}{2}$ až $y_{k} = \frac{h_{0}}{2}$, ktoré možno zapísať aj v tomto tvare:
+
+::: {#rov-9-45}
+$$
+p=\sigma_{\mathrm{kB}}+\frac{k}{2}\left[\frac{2}{3}+\frac{2-\alpha}{\alpha}-A\left(1-\frac{h_{0}-\Delta h}{\Delta h}\cdot\ln\frac{h_{0}}{h_{0}-\Delta h}\right)\right]
+\tag{9.45}
+$$
+:::
+
+Túto rovnicu možno zjednodušiť, ak logaritmus rozvinieme do radu a namiesto člena $\frac{h_0 - \Delta h}{\Delta h} \cdot \ln\frac{h_0}{h_0 - \Delta h}$ použijeme iba výraz $\left(1 - \frac{1}{2} \cdot \frac{\Delta h}{h_0}\right)$:
+
+::: {#rov-9-45a}
+$$
+p=\sigma_{\mathrm{kB}}+\frac{k}{2}\left(\frac{2}{3}+\frac{2-\alpha}{\alpha}-A\cdot\frac{\Delta h}{2h_{0}}\right)
+\tag{9.45a}
+$$
+:::
+
+Do tejto rovnice sa dosadí odvodený výraz pre A, pričom $\frac{1}{\alpha} \cdot \frac{\Delta h}{h_0} \doteq \frac{l_d}{\Delta h} \cdot \frac{\Delta h}{h_0} = \frac{l_d}{h_0}$:
+
+::: {#rov-9-45b}
+$$
+p=\sigma_{\mathrm{kB}}+\frac{k}{2}\left[\frac{2}{3}\left(1-\frac{9}{4}\cdot\frac{\Delta h}{h_{0}}\right)+\frac{l_{\mathrm{d}}}{h_{0}}\right]
+\tag{9.45b}
+$$
+:::
+
+Pre stredné hodnoty $\frac{\Delta h}{h_0} \doteq 0{,}2$ a $\alpha \doteq 0{,}2$ až $0{,}4$ je $\frac{1}{\alpha} \cdot \frac{\Delta h}{h_0} = 0{,}5$ až $1$. Za predpokladu, že napätie $\sigma_{kB}$ sa približne rovná konštante plasticity k, platí pre stredný merný tlak nasledujúci vzťah:
+
+$$
+p\doteq(1{,}5\ \text{až}\ 1{,}7)\cdot k
+$$
+
+Uvedený postup odvodenia rovníc na výpočet stredného merného tlaku ukazuje značnú zložitosť úlohy, ktorej riešenie je možné len s mnohými zjednodušujúcimi predpokladmi a s rôznymi matematickými zjednodušeniami. Napriek tomu možno odvodené rovnice, najmä rovnicu [(9.45b)](#rov-9-45b), použiť ako základ na posúdenie vplyvov, ktoré sú rozhodujúce pre stredný merný tlak na dotykovej ploche materiálu a valcov:
+
+1. Keď je $\frac{\Delta h}{h_0} = \frac{h_0 - h_1}{h_0} = \mathrm{konst}$, stredný merný tlak rastie so zväčšujúcim sa pomerom $\frac{l_d}{h_0}$ dĺžky pásma deformácie k začiatočnej hrúbke prevalku. Stredný merný tlak je teda tým väčší, čím väčšia je pomerná dĺžka pásma deformácie.
+
+Pri $\frac{\Delta h}{h_{0}} = \mathrm{konst}$ sa môže pomer $\frac{l_{d}}{h_{0}}$ zväčšiť predovšetkým zväčšením dĺžky pásma deformácie. To je možné buď zmenou priemeru valcov, alebo zmenou rozmerov východiskového materiálu. Tieto geometrické podmienky vedú k zvýšeniu stredného merného tlaku, a teda aj tlaku P materiálu na valec.
+
+2. Keď je $\frac{l_d}{h_0} = \frac{1}{\alpha} \cdot \frac{\Delta h}{h_0} = \mathrm{konst}$, stredný merný tlak sa zvyšuje s klesajúcou hodnotou pomerného úberu $\frac{\Delta h}{h_0}$. Aby pomer $\frac{l_d}{h_0}$ zostal konštantný, musí sa zároveň zmenšiť aj uhol záberu $\alpha$, čo je možné len zväčšením priemeru valcov.
+
+::: {#obr-255}
+![Obr. 255. Pôsobisko výsledného tlaku materiálu na valec](../obrazky/obr255.png)
+:::
+
+Aj tieto geometrické podmienky teda vedú k zvýšeniu merného tlaku.
+
+Z týchto záverov a z tvaru odvodených rovníc je zrejmé, že veľkosť merného tlaku na dotykovú plochu materiálu a valcov závisí od tvaru a rozmerov pásma deformácie, predovšetkým od jeho dĺžky $l_d$. Táto dĺžka ovplyvňuje aj polohu výsledného tlaku materiálu P na valec, teda rameno a, na ktorom výsledný tlak P pôsobí, a tým aj veľkosť jeho momentu $M_v = P \cdot a$ ([obr. 255](#obr-255)).
+
+Podobné závery platia v podstate aj pre zložitejšie prípady valcovania na hladkých valcoch, pri ktorých pásmo priľnutia zaberá len časť záberového oblúka okolo neutrálneho rezu a v okrajových častiach záberového oblúka materiál kĺže po valcoch.

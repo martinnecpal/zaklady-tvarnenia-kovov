@@ -1,71 +1,948 @@
 # Tvárniteľnosť kovov a zliatin {#sec-5}
 
+Schopnosť kovových telies trvalo meniť svoj tvar a rozmery podľa požiadaviek technologických tvárniacich procesov závisí predovšetkým od plastických vlastností kovov. Tieto vlastnosti sa menia podľa chemického zloženia a fyzikálneho stavu kovov, ale sú tiež ovplyvnené vonkajšími podmienkami tvárnenia, ako sú tvar, rozmery a konštrukcia nástrojov a vonkajšie trenie.
+
+Ako už bolo spomenuté, plasticitu treba chápať ako konečný fyzikálny stav látky, teda ako podmienenú vlastnosť závislú od mnohých faktorov, ale predovšetkým od teploty, rýchlosti deformácie a stavu napätosti. Základnou podmienkou je, že súdržnosť tvárneného materiálu nie je narušená zmenami tvaru a rozmerov. Preto je najprv potrebné preskúmať podmienky plastického a krehkého porušenia súdržnosti. Krehké trhliny a lomy naznačujú nedostatočnú deformačnú schopnosť materiálu pre technologické tvárnenie. Trhliny vykazujúce známky plastických deformácií dokazujú, že schopnosť vykonávať plastické deformácie bola vyčerpaná.
+
+Počas technologických tvárniacich procesov je potrebné skúmať aj ich silové a energetické podmienky. Veľkosť tvárniacich síl a spotreba energie závisia od deformačného odporu tvárneného kovu. Preto je potrebné skúmať nielen plasticitu kovov za rôznych podmienok tvárnenia, ale aj veľkosť deformačného odporu.
+
 ## Objasnenie základných pojmov {#sec-5-1}
 
 ### Deformačná schopnosť, plasticita, tvárniteľnosť {#sec-5-1-1}
 
+Na objasnenie otázok tvárniteľnosti kovov ako kritéria ich vhodnosti na tvárnenie rôznymi technologickými procesmi je potrebné definovať pojmy deformačná schopnosť, plasticita a tvárniteľnosť. Medzi nimi je deformačná schopnosť všeobecným pojmom, plasticita má špecifický fyzikálny význam a tvárniteľnosť má špecifický technologický význam.
+
+**Deformačná schopnosť**
+
+Deformačnú schopnosť tuhých telies možno definovať ako zmena tvaru a rozmerov telesa pod vplyvom vonkajších síl. V podstate ide o definíciu skutočných telies na rozdiel od konceptu „dokonale tuhého telesa“, ktorý mechanika považuje za ideálne tuhé teleso. Deformačná schopnosť sa vzťahuje na celkové, teda elastické a plastické deformácie. Preto je podľa všeobecného pojmu deformačnej schopnosti potrebné rozlišovať elastickú deformačnú schopnosť, plasticitu a technologickú tvárniteľnosť.
+
+V súvislosti s tým je potrebné objasniť viskozitu pevného telesa z hľadiska tvárniteľnosti kovu. Už bolo vysvetlené, že viskozita pevného telesa, ktorá sa prejavuje aj zmenou tvaru telesa, sa vyznačuje tým, že počas tejto zmeny tvaru nedochádza k žiadnym štrukturálnym zmenám. Viskózne tečenie tuhej látky nastáva, keď je látka vo viskóznom stave. Na objasnenie tohto pojmu a javu môžeme hovoriť aj o deformačnej viskozite pevných látok. Je teda jedným z prejavov deformačnej schopnosti. Pre technologické tvárnenie je dôležitý jeho užší význam, ktorý je obsahom teórie viskóznej plasticity.
+
+**Pružná deformačná schopnosť**
+
+Táto deformačná schopnosť sa týka iba elastických, t. j. vratných deformácií. Pre kváziizotropné kovové látky sú jej charakteristikami modul pružnosti v ťahu alebo tlaku $E$, v šmyku $G$ a Poissonova konštanta $m$.
+
+Pri výpočtoch strojových častí a konštrukcií zvažujeme elastickú deformačnú schopnosť. Mechanické vlastnosti zodpovedajúce daným podmienkam napätosti považujeme za rozhodujúce kritérium pri normálnych, zvýšených alebo veľmi nízkych teplotách.
+
+**Plasticita**
+
+Táto deformačná schopnosť sa týka plastických, teda nevratných deformácií. Ak ju považujeme za vlastnosť pevnej látky, možno ju definovať ako schopnosť trvalo meniť tvar telesa pod vplyvom vonkajších síl. Tieto zmeny tvaru sprevádzajú štrukturálne zmeny, ktoré odlišujú plasticitu od deformačnej viskozity. V dôsledku plastickej deformácie vznikajú poruchy v kryštalografickej mriežke jednotlivých zŕn polykryštalického materiálu.
+
+Teleso schopné meniť svoj tvar a rozmery týmto spôsobom možno nazvať plastickým telesom. Fyzikálny stav, v ktorom možno vyvolať takúto trvalú deformáciu, je plastický stav látky.
+
+Jej charakteristikami sú konštanty plasticity alebo rôzne ukazovatele plasticity. V užšom zmysle sa plasticita uplatňuje pri výpočtoch pevnosti, kde sa zohľadňuje pružno-plastický stav telesa. Pri tvárniacich procesoch je plasticita predpokladom pre požadované zmeny tvaru.
+
+Proti plasticite stojí krehkosť, ktorú možno definovať ako vlastnosť látky charakterizovanú tým, že jej súdržnosť je narušená vonkajšími silami bez predchádzajúcich významných trvalých deformácií. Fyzikálny stav látky, ktorá sa takto správa pri mechanickom namáhaní, možno nazvať krehkým stavom pevnej látky.
+
+Keď hovoríme o plasticite a krehkosti, musíme si uvedomiť, že ide o podmienené vlastnosti, ktoré závisia predovšetkým od teploty a napätia, ale aj od rýchlosti deformácie. Tieto faktory vytvárajú podmienky, aby látka bola fyzicky krehká alebo plastická.
+
+**Technologická tvárniteľnosť**
+
+Technologická tvárniteľnosť látky sa musí chápať ako schopnosť podstúpiť veľké plastické deformácie bez narušenia súdržnosti. V technickej praxi je tvárniteľnosť kovov spojená s ich použiteľnosťou na spracovanie technologickými tvárniacimi procesmi. Preto je presnejšie nehovoriť všeobecne o tvárniteľnosti kovov, ktorá sa potom chápe ako plasticita, ale o technologickej tvárniteľnosti. Technologická tvárniteľnosť sa podľa danej definície musí chápať ako požiadavka, aby kov za určitých podmienok tvárniaceho procesu mal také plastické vlastnosti, aby odolal zmenám tvaru a rozmerov spôsobeným špecifickými podmienkami technologického tvárniaceho procesu bez narušenia súdržnosti.
+
+Súčasné poznatky ukazujú, že špecifické podmienky rôznych tvárniacich procesov možno vyjadriť ako závislosti plasticity (tvárniteľnosti) od stavu napätosti, vždy za určitých rýchlostných a teplotných podmienok deformácie. Štruktúra skúmaného kovu má na to významný vplyv. Avšak zatiaľ neboli vyvinuté komplexné skúšobné metódy, pri ktorých by boli účinky stavu napätosti merateľné tak presne, aby čo najpresnejšie vyjadrovali špecifické deformačné podmienky rôznych tvárniacich procesov.
+
+Na druhej strane je možné posúdiť všeobecnú tvárniteľnosť a technologickú tvárniteľnosť kovu z výsledkov mechanických skúšok, ako sú ťahové alebo torzné skúšky, alebo z ubíjacích skúšok s homogénnym priebehom deformácie, ako aj z výsledkov rázových skúšok. Ide najmä o určenie optimálnych plastických vlastností pre určitý teplotný rozsah pre rôzne spôsoby tvárnenia za tepla. Preto je dôležitým kritériom aj vzhľad lomových povrchov za určitých extrémnych podmienok plastickej deformácie.
+
+Technologická tvárniteľnosť súvisí aj s skúmaním štrukturálneho stavu a, čo je najdôležitejšie, s veľkosťou deformačného odporu za daných podmienok tvárnenia.
+
 ### Vzhľad lomových plôch {#sec-5-1-2}
+
+Na posúdenie vzhľadu lomových plôch treba pri mnohých skúškach vytvárať také podmienky napätosti, aby sa porušila súdržnosť skúšobnej vzorky. Zvlášť potrebné je to pri skúškach pri vyšších teplotách, keď môže zúženie pri ťahových skúškach dosiahnuť až 100 %. Plastické vlastnosti kovov sa potom skúmajú napríklad ťahovými skúškami na skúšobných tyčiach s vrubom. Podobný význam majú vrubové rázové skúšky pri skúmaní plasticity pri dynamických vonkajších silách.
+
+Kovové teleso sa poruší buď len v časti deformovaného objemu, a potom hovoríme o trhlinách, alebo v celom priereze takéhoto objemu, a potom hovoríme o lomoch. Povrchy, kde k takémuto porušeniu došlo (lomové plochy), majú buď znaky krehkého, plastického alebo viskózneho lomu. V technologických tvárniacich procesoch a príslušných technologických testoch tvárniteľnosti sú to znaky krehkého a plastického porušenia súdržnosti. Vzhľad lomových povrchov je dôležitým kritériom plasticity kovov, ale sám o sebe nie je postačujúci ako ukazovateľ technologickej tvárniteľnosti. Avšak z vzhľadu lomových povrchov je veľmi ľahké rozpoznať, ktoré plastické deformácie nastali za daných deformačných podmienok a pri určitom stave štruktúry kovu.
+
+O plastickom lome hovoríme, keď porušeniu kohézie predchádza dostatočne veľká plastická deformácia. Charakteristickým znakom lomovej plochy je, že prechádza vnútrom kryštálov. Lomové plochy sa často javia naklonené pod uhlom približne 45° voči smeru normálnych napätí, napríklad na zlomenej skúšobnej tyči počas ťahovej skúšky. To je dôkaz, že deformácia nastala v smere najväčších šmykových napätí.
+
+Pri krehkých trhlinách dochádza k porušeniu súdržnosti bez zjavných známok trvalých deformácií. Trhlinové plochy zvyčajne prebiehajú pozdĺž hraníc jednotlivých zŕn a preto majú výrazný zrnitý vzhľad. Avšak ťahové napätia často porušujú súdržnosť aj vnútri kryštálov bez predchádzajúcej deformácie zŕn. Trhlinové plochy sú približne kolmé na smer vonkajšej sily, t. j. kolmé na smer normálnych ťahových napätí. Takéto narušenie súdržnosti jednotlivých kryštálov nastáva v bodoch koncentrácie napätia.
+
+Najčastejší prípad vyčerpania plasticity a porušenia súdržnosti sa prejavuje ako zmiešaný lom. Povrch lomu má znaky plastickej deformácie aj znaky krehkého porušenia. Krehké porušenie súdržnosti zvyčajne nastáva až po prekročení určitej veľkosti plastickej deformácie. Na časti lomovej plochy sú znaky intrakryštalických plastických deformácií. Na zvyšku plochy došlo ku koncentrácii napätia a súdržnosť sa porušila normálovými napätiami. V takýchto prípadoch treba zistiť, aká časť celkovej plochy lomu má znaky plastickej deformácie a aká časť má znaky krehkého porušenia.
+
+Avšak vzhľad povrchu lomu, ktorý vykazuje známky plastických a krehkých trhlín, je ukazovateľom závislým od veľkosti celkovej prierezovej plochy tvárneného telesa. To súvisí s nerovnomernosťou napätia a deformácie. Pre tvárnené telesá, vývalky a výkovky bude deformačná nehomogenita vždy vyššia ako v skúšobnej vzorke. Je podporovaná chemickou a štrukturálnou nehomogenitou a komplexnými stavmi napätosti. Preto sú počas samotných technologických tvárniacich procesov kovy náchylnejšie na predčasné vyčerpanie plasticity a krehké porušenie súdržnosti ako v malej skúšobnej vzorke. Tendencia k krehkým trhlinám alebo prevažujúcemu podielu krehkých trhlín rastie s veľkosťou tvárneného telesa.
+
+Trhlinové plochy testovacích vzoriek sa hodnotia koeficientom lomu. Môže sa tiež nazývať koeficient krehkosti. Určuje sa pomerom veľkosti povrchu vykazujúceho známky krehkého porušenia súdržnosti k celkovej lomovej ploche testovacej vzorky:
+
+::: {#rov-5-1}
+$$
+\omega=\frac{U_{\mathrm{c}}-U_{\mathrm{pl}}}{U_{\mathrm{c}}}
+\tag{5.1}
+$$
+:::
+
+kde $\omega$ je koeficient plochy lomu (koeficient krehkosti);
+
+$U_{c}$ – celková plocha zlomu;
+
+$U_{pl}$ – lomový povrch s plastickou deformáciou.
+
+Typicky sa približne určuje pomer veľkosti plochy $U_{pl}$ k celkovej ploche $U_{c}$. Ak tento podiel označíme $\varrho$, koeficient je $\omega = 1 - \varrho$.
+
+Podľa spôsobu, akým je vyjadrený koeficient lomu (koeficient krehkosti), sa jeho veľkosť môže pohybovať od 0 do 1.
+
+Plastické vlastnosti kovov a ich technologickú tvárniteľnosť možno odvodiť z kritérií založených na hodnotení niekoľkých jednoduchých ukazovateľov súvisiacich s plasticitou. Podľa súčasných metód štúdia technologickej tvárniteľnosti zatiaľ nebola vyvinutá objektívna metóda určenia plastických vlastností, ktorá by správne hodnotila vhodnosť kovu na spracovanie rôznymi tvárniacimi procesmi. Teoretické objasnenie niektorých otázok poskytuje teória priemernej plasticity. Hoci je jej použitie v experimentálnych štúdiách tvárniteľnosti za rôznych deformačných podmienok stále náročné, táto teória umožňuje hlbšie pochopenie plasticity kovov vo vzťahu k faktorom, ktoré ju ovplyvňujú.
+
+Niektoré z týchto faktorov možno zvoliť ako nezávislé premenné. Sú to teplota a rýchlosť deformácie. Vplyv vonkajšieho trenia možno vylúčiť vhodne zvolenými a vykonanými testovacími metódami. Potom možno študovať závislosť plasticity kovu alebo zliatiny od určitého chemického zloženia a štrukturálneho stavu od napätia. Stav napätosti potom približuje mechanické podmienky plastickej deformácie počas skúšok podmienkam tvárnenia v príslušných technologických tvárniacich procesoch.
 
 ## Teória priemernej plasticity {#sec-5-2}
 
 ### Diagram pomerných hlavných napätí {#sec-5-2-1}
 
+V kapitole „Tenzorový výraz stavu deformácie“ druhej časti knihy bolo uvedené, že schéma hlavných napätí, v ktorej prevláda vplyv tlakových napätí, má priaznivý vplyv na plastické vlastnosti. Na posúdenie tohto vplyvu sa použil ukazovateľ vplyvu tlakových napätí, ktorý sa určuje zo vzťahu:
+
+::: {#obr-116}
+![Obr. 116. Diagram pomerných hlavných napätí](../obrazky/obr116.png)
+:::
+
+::: {#rov-5-2}
+$$
+\alpha_{\sigma}=\frac{\sigma_{1}+\sigma_{2}+\sigma_{3}}{3|\sigma_{\max}|}=\frac{\sigma_{8}}{|\sigma_{\max}|}
+\tag{5.2}
+$$
+:::
+
+Je to teda v podstate ukazovateľ, ktorý vyjadruje vplyv oktaedrického normálového napätia. Toto napätie sa porovnáva s najvyššou hodnotou zo všetkých hlavných napätí $\sigma_{1}$, $\sigma_{2}$, $\sigma_{3}$.
+
+Veličina $\alpha_{\sigma}$ v rovnici [(5.2)](#rov-5-2) je bezrozmerná veličina. Keďže vyjadruje pomer oktaedrického normálového napätia k najväčšiemu hlavnému normálnemu napätiu, ide o pomerné oktaédrické normálové napätie. Toto pomerné oktaédrické normálové napätie, identické s ukazovateľom vplyvu tlakových napätí, je veľmi dôležité pre objasnenie vplyvu stavu napätosti na plasticitu.
+
+V súvislosti s diagramami stavu napätosti (pozri druhú časť knihy) bol ukazovateľ stavu napätosti $\nu_{\sigma}$ odvodený ako bezrozmerná veličina používaná na charakterizáciu stavu napätosti ([obr. 20](#obr-20)).
+
+Stav napätosti, vyjadrený pomernými hlavnými normálnymi napätiami, možno zapísať v tomto tvare:
+
+::: {#rov-5-3}
+$$
+(T_{\sigma})_{a}\equiv\left\|\begin{array}{ccc}{{\displaystyle\frac{\sigma_{1}}{|\sigma_{\mathrm{max}}|}}}&{{0}}&{{0}}\\ {{0}}&{{\displaystyle\frac{\sigma_{2}}{|\sigma_{\mathrm{max}}|}}}&{{0}}\\ {{0}}&{{0}}&{{\displaystyle\frac{\sigma_{3}}{|\sigma_{\mathrm{max}}|}}}\end{array}\right\|
+\tag{5.3}
+$$
+:::
+
+Tento výraz je tenzor pomerných hlavných normálových napätí. Môže sa použiť ako ukazovateľ vplyvu stavu napätosti na plasticitu. Je totožný s ukazovateľom vplyvu tlakových napätí $\alpha_{\sigma}$ podľa rovnice [(5.2)](#rov-5-2).
+
+Vzájomný vzťah dvoch pomerných veličín $\nu_{\sigma}$ a $\alpha_{\sigma}$ možno znázorniť plošným diagramom, ktorý pripomína diagram stavu napätosti na [obr. 20](#obr-20). Horizontálna súradnicová os je opäť os $\nu_{\sigma}$, ktorá sa pohybuje od +1 do -1, ale vertikálna os je os pomerného oktaedrického napätia $\alpha_{\sigma}$ podľa rovnice [(5.2)](#rov-5-2), teda tenzora pomerných normálových napätí [(5.3)](#rov-5-3). Keďže $\alpha_{\sigma}$ je tiež pomerná veličina, môže sa meniť podľa rovnice [(5.2)](#rov-5-2) v rozsahu od +1 do -1.
+
+Takýto diagram pomerných veličín $\nu_{\sigma}$, $\alpha_{\sigma}$ je zobrazený na [obr. 116](#obr-116). Nazývame ho diagram pomerných hlavných napätí. Je to špeciálny prípad diagramov stavov napätosti pre pomerné hodnoty napätia. Je ohraničený súradnicami $\nu_{\sigma}=+1$ a $-1$, $\alpha_{\sigma}=+1$ a $-1$. Body A, B, A', B' určujú špeciálne prípady napätia: Bod A určuje stav jednoosového ťahu, t. j. $S(+, 0, 0)$, a vzhľadom naň podľa stredu O súmerný bod $A'$ stav jednoosového tlaku, t. j. $S(-, 0, 0)$. Bod B určuje stav dvojosového, t. j. rovinného ťahu $S(+, +, 0)$, a vzhľadom naň podľa stredu O súmerný bod $B'$ stav dvojosového, t. j. rovinného tlaku $S(-, -, 0)$. Stred O samotného diagramu určuje stav jednoduchého šmyku. Priamky spájajúce body $AA'$ a $BB'$ rozdeľujú celý povrch diagramu na štyri polia s priestorovými napätími: pole I, stav napätosti $S(+, +, +)$; pole II, stav napätosti $S(+, +, -)$; pole III, stav napätosti $S(-, -, +)$; pole IV, stav napätosti $S(-, -, -)$.
+
+Týmto spôsobom tento plošný diagram zachytáva všetky možné prípady a kombinácie stavov napätosti, ktoré sa môžu vyskytnúť v tvárnenom telese, a môže byť použitý na štúdium vlastností, ktoré závisia aj od stavov napätosti, ako je deformačný odpor a plasticita (a teda technologická tvárniteľnosť).
+
 ### Jednoduchá a priemerná plasticita {#sec-5-2-2}
+
+V súvislosti so zmenou stavov napätosti možno plasticitu zahŕňajúcu iba vplyv jedného jasne definovaného stavu napätosti odlíšiť od plasticity zahŕňajúcej vplyv rôznych stavov napätosti. Na ďalšie vysvetlenie tejto myšlienky klasifikácie plasticity slúži diagram pomerných hlavných napätí na [obr. 116](#obr-116).
+
+Akýkoľvek špecifický stav napätosti je daný zložkami hlavných normálových napätí $\sigma_{1}$, $\sigma_{2}$, $\sigma_{3}$ alebo jedným oktaedrickým normálovým napätím $\sigma_{8}$. Aby sme však mohli porovnať rôzne stavy napätosti s rôznymi zložkami $\sigma_{1}$, $\sigma_{2}$, $\sigma_{3}$ alebo s rôznymi veľkosťami oktaédrických napätí, teda vyhodnotiť tieto stavy z hľadiska ich kvalitatívnych účinkov na deformačný odpor a plasticitu, musíme porovnať pomerné veličiny napätia. Takéto pomerné veličiny napätia a teda aj stavy napätosti sú určené bodmi v plošnom diagrame $\overline{EFF'E'}$ na [obr. 116](#obr-116). Každému bodu tohto diagramu priradíme poradnicu kolmú na danú plochu, s veľkosťou, ktorá na určitej mierke vyjadruje veľkosť deformačného odporu alebo veľkosť vhodne určeného ukazovateľa plasticity. Koncové body všetkých poradníc vytvárajú priestorovú plochu buď deformačného odporu, alebo plasticity pre všetky možné kombinácie stavov napätosti.
+
+Takto vytvorený priestorový diagram môže slúžiť ako východiskový bod pre štúdium závislosti deformačného odporu a plasticity od rôznych stavov napätosti, a teda od rôznych podmienok tvárniaceho procesu. Tu možno hľadať základ objektívnej metódy štúdia technologickej tvárniteľnosti.
+
+Na základe daného priestorového diagramu nad plochou $\overline{EFF'E'}$ môžeme rozlíšiť:
+
+a) jednoduchú plasticitu, určenú veľkosťou jednej kolmej poradnice v určitom bode plochy diagramu;
+
+b) celkovú plasticitu, určenú priestorovou plochou, ktorá je geometrickým miestom koncových bodov všetkých poradníc jednoduchej plasticity;
+
+c) priemernú plasticitu, určenú priemernou výškou jednotlivých poradníc plasticity.
+
+Podobné závery platia aj pre deformačný odpor vo vzťahu k napätiu.
+
+**a) Jednoduchá plasticita**
+
+Podľa predchádzajúceho konceptu jednoduchá plasticita pri danej teplote a rýchlosti deformácie vyjadruje plastický stav pri jedinom stave napätosti. Tento plastický stav sa vzťahuje na určité chemické zloženie a špecifický štrukturálny stav skúmaného kovu. Stav napätosti je jednoznačne určený pomernými veličinami ukazovateľa stavu napätosti $\nu_{\sigma}$ a pomerným oktaedrickým normálovým napätím $\alpha_{\sigma}$. Podľa toho jednoduchá plasticita určuje plastický stav materiálu v jednom bode tvárneného objemu alebo v niekoľkých bodoch s rovnakými hodnotami $\nu_{\sigma}$ a $\alpha_{\sigma}$.
+
+Podľa [obrázka 116](#obr-116) si možno predstaviť bod na plošnom diagrame ako elementárnu plochu $(\mathrm{d}\nu_{\sigma} \cdot \mathrm{d}\alpha_{\sigma})$. Tejto ploche priraďujeme určitú hodnotu jednoduchej plasticity, ktorú označujeme $\delta^{I}$. Jednoduchá plasticita je teda funkciou oboch pomerných veličín:
+
+::: {#rov-5-4}
+$$
+\delta^{\mathrm{I}}=f(\nu_{\sigma}, \alpha_{\sigma})
+\tag{5.4}
+$$
+:::
+
+Podľa rôznych stavov napätosti na diagrame na [obr. 116](#obr-116) jednoduchá plasticita zodpovedá jednoosovým, dvojosovým alebo trojosovým stavom napätosti. V bode A to bude plasticita pri jednoduchom homogénnom ťahu, v bode A' plasticita pri homogénnom tlaku.
+
+V bode O to bude plasticita pri jednoduchom šmyku, teda stav napätosti, ktorý možno vyvolať počas torznej skúšky, ak sa axiálne napätie v testovacej vzorke vylúči.
+
+**b) Celková plasticita**
+
+Celková plasticita vyjadruje plastické vlastnosti materiálu pri určitej teplote a rýchlosti deformácie vo všetkých možných prípadoch stavu napätosti. Tento plastický stav opäť súvisí s určitým chemickým zložením materiálu a jeho špecifickým štrukturálnym stavom. Je to súčet všetkých jednoduchých plasticít. Priestorová plocha, ktorá ho reprezentuje a ktorá je geometrickým miestom koncových bodov jednoduchých plasticít, ohraničuje priestorový útvar, ktorej veľkosť určuje hodnotu celkovej plasticity. Keďže súradnice $\nu_{\sigma}$ a $\alpha_{\sigma}$ sú nezávisle premenné, objem príslušného priestorového útvaru sa vypočíta z dvojitého integrálu:
+
+$$
+V_{\mathrm{p}}=\int\limits_{\alpha_{\sigma}=-1}^{\alpha_{\sigma}=+1}\int\limits_{\nu_{\sigma}=-1}^{\nu_{\sigma}=+1}\delta^{\mathrm{I}}\cdot\mathrm{d}\nu_{\sigma}\cdot\mathrm{d}\alpha_{\sigma}
+$$
+
+Tento integrál by bol riešiteľný, keby sme poznali funkčnú závislosť $\delta^{I}$ od $\nu_{\sigma}$ a $\alpha_{\sigma}$.
+
+Táto predstava celkovej plasticity je len teoretická, ale umožňuje správne pochopenie priemernej plasticity, ktorá je teoretickým ukazovateľom tvárniteľnosti pre rôzne tvárniace procesy.
+
+**c) Priemerná plasticita**
+
+Podľa geometrickej predstavy priemerná plasticita charakterizuje priemernú hodnotu poradníc plochy celkovej plasticity. Je to priemerná výška nad plochou $EFF'E'$, ktorej hranice majú súradnice $\nu_{\sigma}=\pm1$ a $\alpha_{\sigma}=\pm1$, a preto má veľkosť rovnajúcu sa 4. Priemernú plasticitu $\Pi$ potom môžeme vypočítať z rovnice:
+
+::: {#rov-5-5}
+$$
+\Pi=\frac{V_{\mathrm{p}}}{4}
+\tag{5.5}
+$$
+:::
+
+Priemerná plasticita vyjadrená týmto spôsobom charakterizuje, pri danej teplote a rýchlosti deformácie, priemerné plastické vlastnosti materiálu v celom tvárnenom objeme pri rôznych stavoch napätosti.
+
+Nie je závislá od okamžitého stavu napätosti a môže slúžiť ako teoretický základ pre technologickú tvárniteľnosť.
 
 ### Priemerná približná plasticita {#sec-5-2-3}
 
+Pri určovaní priemernej približnej hodnoty plasticity postupujeme nasledovne: Namiesto určenia priestorovej plochy veličiny $\delta^{I}$, ktorá ohraničuje útvar s objemom $V_{p}$, určujeme len niektoré hodnoty jednoduchej plasticity $\delta^{I}$ v niektorých významných bodoch diagramu pomerných hlavných napätí. Priemerná plasticita sa potom vypočíta ako aritmetický priemer týchto vybraných veličín $\delta^{I}$. Presnosť riešenia bude závisieť od správneho výberu vybraných bodov v diagrame plochy na [obr. 116](#obr-116) a od správnosti určenia hodnôt $\delta^{I}$ v týchto bodoch.
+
+Pre rôzne prípady priestorových stavov napätosti je v diagrame vymedzený veľmi široký rozsah. Keďže určenie zložiek hlavných napätí $\sigma_{1},\sigma_{2},\sigma_{3}$ je vo všeobecnosti pomerne ťažké, je ťažké aj presne vyznačiť body, v ktorých by bolo treba určiť hodnoty $\delta^{I}$. Preto bude vhodné vybrať v diagrame body, ktoré sa týkajú čo najužšej oblasti určitej napätosti. Potom bude určenie priemernej približnej plasticity pomerne presné. Celkom jednoznačne je stav napätosti určený v niektorých vybraných bodoch, a to $A$, $A'$, $B$, $B'$ a $O$. S dostatočnou presnosťou možno stavy napätosti určiť aj pozdĺž zvislej osi, teda pre $\nu_{\sigma}=0$, a na oboch krajných zvislých priamkach pre $\nu_{\sigma}=+1$ a $-1$. Stavy napätosti v týchto vybraných bodoch alebo na týchto vybraných priamkach možno dobre reprodukovať laboratórnymi skúškami.
+
+Napríklad napätosť v bode O možno reprodukovať jednoduchou torziou. Napätosť v bode A možno reprodukovať prvou fázou jednoduchého ťahového testu, keď ešte existuje homogénne napätie a deformácia. Napätosť v bode A' možno vyvolať osobitne upravenou ubíjacou skúškou, pri ktorej sa neuplatňuje vonkajšie trenie a v skúšobnom valci sa indukuje homogénne napätie a deformácia. Na reprodukciu zložitejších, zvyčajne trojosových stavov napätosti je možné použiť aj ťahové alebo tlakové skúšky. Skúšobná tyč alebo valček však má buď priečny výčnelok alebo zárez.
+
+Z popísaných teoretických úvah vyplývajú nasledujúce závery pre výber vhodných testov na skúmanie plastických vlastností:
+
+1. Požiadavka na jednoznačné určenie stavu napätosti je splnená ťahovou skúškou a tlakovou skúškou bez vplyvu vonkajšieho trenia, ale iba v štádiu skúšky, keď v skúšobnej vzorke existuje homogénny stav napätosti.
+
+V diagrame pomerných hlavných napätí je to bod A so súradnicami $\nu_{\sigma} = -1$ a $\alpha_{\sigma} = + \frac{1}{3}$ a bod A' so súradnicami $\nu_{\sigma} = +1$ a $\alpha_{\sigma} = -\frac{1}{3}$. Ide o body jednoosového napätia v ťahu a tlaku.
+
+2. Požiadavka na jednoznačné určenie stavu napätosti je tiež splnená jednoduchým torzným testom.
+
+Na diagrame je to bod O, ktorý je začiatkom súradníc $\nu_{\sigma}$ a $\alpha_{\sigma}$.
+
 #### Vplyv oktaedrického napätia {#sec-5-2-3-1}
+
+Podľa rovnice [(5.2)](#rov-5-2) a tenzora [(5.3)](#rov-5-3) ovplyvňuje normálové oktaedrické napätie $\sigma_{8}$ plasticitu kovov. Toto napätie bude mať priaznivý vplyv, ak ide o tlakové napätie, a nepriaznivý vplyv, ak je ťahové. Preto pri vývoji metodológie testov plasticity sa S. I. GUBKIN snažil vylúčiť vplyv oktaedrického napätia a ako mieru plasticity zvolil medzné pomerné deformácie pri nulovom normálovom oktaedrickom napätí. Táto podmienka je splnená iba jednoduchým torzným testom, kde $\sigma_{2} = 0$; $|\sigma_{1}| = |\sigma_{3}|$; $\sigma_{1} > 0$, $\sigma_{3} < 0$. Oktaedrické normálové napätie je potom
+
+$$
+\sigma_{8}=\frac{\sigma_{1}+\sigma_{2}+\sigma_{3}}{3}=\frac{\sigma_{1}+\sigma_{3}}{3}=\frac{\sigma_{1}-\sigma_{1}}{3}=0
+$$
+
+Jednoduchý šmyk však neposkytuje správny obraz o tom, ako rôzne stavy napätosti ovplyvňujú plasticitu. Preto pri skúmaní vplyvu napätia je možné postupovať nasledovne: Použitím vhodného testu nájdeme medznú pomernú deformáciu až po vznik prvých trhlín pod všeobecným triaxiálnym napätím, čo dáva určitú veľkosť kladného oktaedrického normálového napätia. Potom použijeme ďalšie testy, pri ktorých sa indukuje stav napätosti tak, že oktaedrické normálne napätie je rovnaké ako v prvom prípade, ale má opačné znamienko. Ide teda o negatívne oktaedrické normálové napätie, pri ktorom opäť určujeme medznú pomernú deformáciu ako mieru plasticity.
+
+Týmto spôsobom sa určujú dva údaje o medzných pomerných deformáciách, ktoré predstavujú jednoduché ukazovatele plasticity. Výsledný ukazovateľ priemernej plasticity, odvodený z oboch jednoduchých ukazovateľov, spĺňa podmienku, že výsledné oktaedrické normálové napätie platné pre výsledný ukazovateľ je nulové.
+
+Na základe týchto poznatkov možno vyvodiť nasledujúci záver pri výbere vhodných testov na skúmanie plasticity:
+
+Na skúmanie plasticity možno použiť aj ťahové a kompresné skúšky, keď chceme určiť plasticitu pri trojosovej napätosti, kde je oktaedrické normálové napätie odlišné od nuly. Takéto testy poskytujú oveľa presnejší obraz o vplyve rôznych stavov napätosti na plasticitu. Podmienkou pre metodiku testovania je, že počas modifikovanej ťahovej skúšky a modifikovanej skúšky tlaku sa získajú rovnaké normálne oktaedrické napätia, ale s opačným znamienkom. Súčet oboch oktaedrických napätí je potom nula, takže táto metóda skúmania plasticity spĺňa podmienku nulového oktaedrického normálového napätia.
+
+Úprava skúšobnej tyče pre ťahovú skúšku a valčeka pre kompresnú skúšku spočíva v tom, že majú buď ostré priečne výčnelky, alebo ostré priečne zárezy. Vhodným nastavením zárezu alebo výčnelku možno dosiahnuť stav napätosti, ktorý splní podmienku nulovej hodnoty v súčte oboch oktaedrických napätí.
 
 #### Priemerná približná plasticita {#sec-5-2-3-2}
 
+Na určenie priemernej hodnoty približnej plasticity môžeme predpokladať, že hodnoty vypočítané ako aritmetický priemer jednoduchých plasticít presne reprezentujú realitu:
+
+::: {#rov-5-6}
+$$
+\Pi=\frac{\delta_{1}^{\mathrm{I}}+\delta_{2}^{\mathrm{I}}+\delta_{3}^{\mathrm{I}}\ldots+\delta_{\mathrm{n}}^{\mathrm{I}}}{n}
+\tag{5.6}
+$$
+:::
+
+V tejto rovnici zahŕňajú $\delta_{1}^{I}$, $\delta_{2}^{I}$ a pod. jednotlivé jednoduché plasticity nájdené v rôznych skúšobných metódach. Môžu to byť napríklad ukazovatele plastických vlastností určené jednoduchým ťahovým testovaním, jednoduchým tlakovým testom (bez vonkajšieho trenia), rovnakými testami, ale na vzorkách so zárezmi alebo výčnelkami, torzným testovaním a podobne.
+
+Je však dôležité, aby sa ako dodatočné kritérium plasticity zohľadnil vzhľad povrchu lomu, hodnotený podľa koeficientu krehkosti.
+
+V mnohých prípadoch samotné skúšky jednoduchým ťahom a jednoduchým tlakom poskytujú dobré a pomerne spoľahlivé výsledky na posúdenie plasticity a technologickej tvárniteľnosti. Teoreticky ide o metódu určenia priemernej plasticity iba z veľkosti dvoch poradníc $\delta^{I}$ v dvoch bodoch na priamke $AA'$ v diagrame na [obr. 116](#obr-116), súmerne umiestnených vzhľadom na začiatok súradníc O. V takýchto bodoch je trojosový stav napätosti.
+
+V niektorom bode medzi bodmi A a O triaxiálny stav napätosti dáva kladné, t. j. ťahové pomerné oktaedrické napätie:
+
+$$
+\alpha_{\sigma t}=\frac{\sigma_{1}+\sigma_{2}+\sigma_{3}}{3|\sigma_{\max}|}=\frac{\sigma_{8}}{|\sigma_{\max}|}>0.
+$$
+
+Tento stav napätosti je indukovaný v testovacej tyči počas ťahovej skúšky; keď dôjde k lokálnemu zúženiu, začína sa vytvárať „krk“.
+
+V medzibode medzi bodmi $A'$ a O triaxiálny stav napätosti spôsobuje záporné, t. j. tlakové pomerné oktaedrické napätie
+
+$$
+\alpha_{\sigma t1}=\frac{\sigma_{1}+\sigma_{2}+\sigma_{3}}{3\mid\sigma_{\max}\mid}=\frac{\sigma_{8}}{\mid\sigma_{\max}\mid}<0
+$$
+
+Takýto stav napätosti sa v skúšobnom valci vyvoláva počas tlakovej skúšky, keď sa aplikuje vonkajšie trenie a vo valci je triaxiálny stav napätosti.
+
+Ak sú obe pomerné oktaedrické napätia rovnako veľké, $\lvert\alpha_{\sigma t}\rvert = \lvert\alpha_{\sigma t1}\rvert$, ich súčet je nulový, lebo majú opačné znamienka. Tým je splnená teoretická podmienka, že za mieru plasticity možno zvoliť pomernú deformáciu pri nulovom oktaedrickom napätí.
+
+Preto je v tomto prípade možné určiť priemernú približnú plasticitu ako aritmetický priemer jednoduchej plasticity pri jednoduchom ťahu a tlaku:
+
+$$
+\varPi_{\mathrm{s}}=\frac{\delta_{\mathrm{t}}^{\mathrm{I}}+\delta_{\mathrm{t1}}^{\mathrm{I}}}{2}
+$$
+
+kde $\delta_{t}^{I}$ je jednoduchá plasticita určená ťahovou skúškou (pri trojosovej napätosti);
+
+$\delta_{t1}^{I}$ – jednoduchá plasticita určená tlakovou skúškou (pri trojosovej napätosti).
+
+Otázka znie, ktorá z charakteristických hodnôt ťahových a tlakových skúšok by mala byť zvolená ako miera jednoduchej plasticity. Výsledky skúšok ukazujú, že pri ťahovom skúšaní ide o pomerné zúženie pri prasknutí skúšobnej tyče. Pri tlakovej skúške je to pomerné stlačenie v okamihu, keď sa na povrchu skúšobného valca objavia prvé trhliny.
+
+Nevýhodou jednoduchých ťahových skúšok s hladkými skúšobnými tyčami je, že pri vysokej plasticite, napríklad v mäkkých oceliach pri vysokých teplotách, je pomerné zúženie také veľké, že jeho hodnota dosahuje 100 %. V tomto prípade už nie je úplne presné ako kritérium jednoduchej plasticity. Okrem toho nie je možné posúdiť vzhľad povrchu lomu a použitie tohto vzhľadu ako pomocného kritéria. Podobne sa pri tlakových skúškach veľmi plastického materiálu neobjavia na skúšobnej vzorke trhliny ani pri značne veľkom ubití. Ani v tomto prípade nie je možné spoľahlivo určiť jednoduchú plasticitu podmienenú deformáciou až do porušenia súdržnosti. Pri ťahových skúškach možno plasticitu posúdiť aj podľa veľkosti pomerného predĺženia až po prasknutie skúšobnej tyče, ale pri tlakovej skúške nemožno zvoliť iný ukazovateľ jednoduchej plasticity než pomernú zmenu výšky. Preto sú ťahové a tlakové skúšky na vzorkách s priečnym výčnelkom alebo priečnym zárezom účinnejšie pri skúmaní plasticity.
+
 #### Vplyv rýchlosti deformácie {#sec-5-2-3-3}
+
+Priemerná plasticita sa mení nielen s teplotou a stavom napätosti, ale aj s rýchlosťou deformácie. Pri valcovaní nie je rýchlosť deformácie úmerná rýchlosti valcovania, ale závisí od miery úberu hrúbky prevalku. Pri lisovaní táto rýchlosť zodpovedá rýchlosti deformačného procesu. Podľa výsledkov testov sa vplyv rýchlosti deformácie na plasticitu kovu prejavuje až pri výrazne vysokých rýchlostiach, ako je to pri kovaní kladivom.
+
+Preto je užitočné študovať plasticitu pri veľmi nízkych rýchlostiach deformácie, ale aj pri vysokých rýchlostiach, čo je bežné pri kovaní a valcovaní. Nízke rýchlosti sa dosahujú na bežných ťahových skúšobných strojoch. Zvyčajne je to 25 až 75 mm/min. Vplyv vyšších rýchlostí až do 2 až 4 m/s, ktoré zodpovedajú častým prípadom valcovania, možno skúmať na špeciálne upravených trhacích strojoch s vyššou rýchlosťou pohyblivej upínacej čeľuste.
+
+Vplyv nárazových účinkov vonkajších síl na plasticitu možno určiť vrubovými skúškami húževnatosti. Samotná hodnota vrubovej húževnatosti, vypočítané z nárazovej práce, nie je dostatočne presnou charakteristikou plasticity. Veľkosť nárazovej práce je tiež ovplyvnená napätím počas ohybu skúšobnej vzorky pred jej prelomením. Preto vrubová húževnatosť nezávisí výlučne od vlastných plastických vlastností materiálu. Vysoký odpor a malá plastická deformácia môžu viesť k rovnakému množstvu nárazovej práce ako nízky odpor a veľká plastická deformácia.
+
+Preto vrubová húževnatosť nemôže byť použitá samostatne ako kritérium plasticity. Je však vhodným doplnkovým kritériom pri hodnotení správania materiálu pod nárazovými silami a pri hodnotení vzhľadu lomových plôch.
 
 ## Hodnotenie technologickej tvárniteľnosti {#sec-5-3}
 
+Technologickú tvárniteľnosť sme definovali ako schopnosť podstúpiť veľké, trvalé zmeny tvaru a rozmerov bez narušenia súdržnosti počas technologických tvárniacich procesov. Preto je potrebné,
+
+a) aby kov svojím chemickým zložením a štrukturálnym stavom mal predpoklady na veľké plastické deformácie;
+
+b) aby sa tieto veľké plastické deformácie uskutočnili za špecifických podmienok konkrétneho tvárniaceho procesu, určených najmä teplotou, rýchlosťou tvárnenia a stavom napätosti;
+
+c) aby bola k dispozícii energia potrebná na vyvolanie požadovaných zmien tvaru a rozmerov.
+
+Preto by sa metodika testovania technologickej tvárniteľnosti mala zamerať na uvedené požiadavky a najmä preskúmať:
+
+a) plastické vlastnosti pri rôznych stavoch napätosti a rýchlostiach deformácie a hľadať rozsah tvárniacich teplôt, pri ktorých má kov uspokojivú plasticitu;
+
+b) deformačný odpor pri rôznych stavoch napätosti a rôznych rýchlostiach deformácie a určiť rozsah tvárniacich teplôt, pri ktorých má kov najnižší deformačný odpor.
+
+Štúdium technologickej tvárniteľnosti sa preto zameriava predovšetkým na určenie vhodných teplôt tvárnenia pre určité technologické tvárniace procesy. Určenie plastických vlastností a deformačného odporu je hlavným zameraním rôznych metód štúdia technologickej tvárniteľnosti. V mnohých prípadoch je však potrebné sledovať aj štrukturálne zmeny počas tvárnenia a zmeny spôsobené difúznymi procesmi.
+
+Zo všetkých týchto dôvodov je zrejmé, že metodika skúmania technologickej tvárniteľnosti kovov a zliatin je pomerne zložitá, najmä preto, že je veľmi ťažké objektívne hodnotiť plasticitu kovov za rôznych podmienok trvalých deformácií. V technickej praxi sa preto plasticita a technologická tvárniteľnosť v súčasnosti hodnotia na základe výsledkov ťahových a torzných skúšok, pechovacích skúšok, rázových skúšok a rôznych prispôsobených technologických skúšok, ktoré napodobňujú samotné tvárniace procesy. Metódy skúmania a hodnotenia technologickej tvárniteľnosti nie sú jednotné. Istým zjednocujúcim východiskom je teória priemernej plasticity.
+
 ### Zásady metodiky skúmania technologickej tvárniteľnosti {#sec-5-3-1}
+
+Technologické tvárniace procesy sa vyznačujú triaxiálnym napätím a zvyčajne aj triaxiálnym deformačným stavom. Metódy skúmania plasticity musia byť prispôsobené týmto podmienkam tvárniaceho procesu.
+
+Testy, ktoré napodobňujú samotné tvárniace procesy, napr. valcovanie, ubíjanie, razenie a ohybové skúšky, majú len obmedzenú platnosť pre uvažované metódy tvárnenia. Ich výsledky sú ovplyvnené stavmi napätosti. Navyše, aplikácia týchto výsledkov na iné rozmery a tvary tvárneného materiálu je ovplyvnená skutočnosťou, že zmenené geometrické proporcie, rôzne tvary a rozmery výrobkov ovplyvňujú napätie a tým aj plasticitu. Ide teda len o porovnávacie skúšky.
+
+Preto rôzne aplikované technologické testy nie sú vhodné ako základ pre objektívnu metodológiu skúmania plastických vlastností materiálu za rôznych podmienok tvárnenia. Sú použiteľné iba ako dielenské skúšky určené na overenie, ako sa materiál pravdepodobne bude správať pri určitej metóde tvárnenia.
+
+Štúdium technologickej tvárniteľnosti sa zaoberá najmä procesmi tvárnenia za tepla. Pri vysokých teplotách majú kovy nízku pevnosť. Preto treba voliť také spôsoby tvárnenia za tepla, pri ktorých prevládajú tlakové napätia. Schéma napätosti s prevažne ťahovými napätiami vedie k porušeniu materiálu. Naopak, účinok tlakových napätí sa pri vysokej plasticite kovov pri vysokých teplotách prejavuje veľkými trvalými deformáciami bez vzniku trhlín. Z týchto dôvodov treba pri skúmaní plasticity používať také laboratórne skúšky s prevládajúcimi ťahovými napätiami, pri ktorých má kov zníženú plasticitu.
+
+Cieľom štúdia technologickej tvárniteľnosti v procesoch tvárnenia za tepla bude určiť rozsah teplôt tvárnenia, pri ktorých je možné dosiahnuť najväčšie trvalé zmeny tvaru a rozmerov bez narušenia súdržnosti materiálu. Veľkosť trvalých deformácií je zvyčajne určená stupňom deformácie pri jednej pracovnej operácii. Ide o úber prierezu pri každom prechode valcami počas valcovania alebo stlačenie pri jednom náraze počas kovania. Keďže rekryštalizácia prebieha súčasne počas tvárnenia za tepla, ďalšie pracovné operácie môžu prebiehať aj za vhodných podmienok plasticity, ak je technologický tvárniaci proces v rozsahu optimálnych teplôt tvárnenia.
+
+Počas tvárnenia za studena majú kovy oveľa vyššiu pevnosť a preto dokážu odolať značným ťahovým napätiam, kým sa nenaruší ich súdržnosť. Preto je v týchto tvárniacich procesoch možné povoliť metódy, kde schéma hlavných napätí zahŕňa stavy s vysokými alebo dokonca prevládajúcimi ťahovými napätiami. Avšak tvárnenie za studena kov tvrdne, čo zhoršuje jeho plastické vlastnosti. To obmedzuje stupeň deformácie v jednej pracovnej operácii alebo počet operácií na dosiahnutie požadovanej zmeny tvaru a rozmerov. Pre ďalšie spracovanie musí byť kov žíhaný.
+
+Z týchto dôvodov sa pri skúmaní technologickej tvárniteľnosti za studena určuje maximálny stupeň deformácie, pri ktorom sa materiál ešte netrhá.
+
+Maximálny možný stupeň deformácie, závislý od meniaceho sa stavu napätosti v rôznych bodoch na povrchu tvárneného kovu (v niektorých metódach tvárnenia, napr. počas ťahania aj vo vnútri výrobku), závisí od stavu napätosti, ktorý zase závisí od deformačných podmienok jednotlivých technologických tvárniacich procesov. Preto maximálny stupeň deformácie možno určiť iba technologickými testami, ktoré napodobňujú priebeh technologických tvárniacich procesov.
+
+Z týchto dôvodov sa výskum technologickej tvárniteľnosti primárne zaoberá tvárniteľnosťou pri vyšších teplotách, ktoré sa pre rôzne kovy a zliatiny považujú za teploty pre tvárnenie za tepla. Technologická tvárniteľnosť v rozsahu optimálnych tvárniacich teplôt sa hodnotí podľa ukazovateľov plasticity a tiež podľa deformačného odporu materiálu pri týchto teplotách. Kompletný ukazovateľ technologickej tvárniteľnosti preto zahŕňa ukazovateľ plasticity aj ukazovateľ deformačného odporu.
 
 ### Ukazovatele technologickej tvárniteľnosti {#sec-5-3-2}
 
+Ukazovatele, ktorými hodnotíme plastické vlastnosti kovov pri rôznych teplotách a rýchlostiach deformácie, možno určiť na základe výsledkov laboratórnych a aplikovaných technologických testov. Kritériom plasticity môžu byť hodnoty súvisiace s plastickými vlastnosťami, ako je ťažnosť a zúženie pri ťahovej skúške, počet skrútení pri krútení a pod. Podľa metód určovania ukazovateľov plastických vlastností ich možno rozdeliť do troch skupín:
+
+1. Porovnávacie ukazovatele plasticity, stanovené na základe skúšok prispôsobených skutočným podmienkam tvárniaceho procesu.
+
+2. Jednoduché ukazovatele plasticity určené na základe základných mechanických testov.
+
+3. Zložité ukazovatele plasticity, určené za laboratórnych podmienok, ale s prihliadnutím nielen na stupeň deformácie, ale aj na vzhľad povrchu lomu.
+
+Vo všetkých prípadoch ide o výsledky viacerých testov naprieč širokým spektrom rôznych deformačných podmienok až po extrémne prípady porušenia súdržnosti skúmaného kovu.
+
 #### Porovnávacie ukazovatele plasticity {#sec-5-3-2-1}
+
+Plastické vlastnosti kovov je možné skúmať testovacími metódami, ktoré najpresnejšie reprodukujú skutočné pomery počas technologického tvárnenia. Toto vychádza z myšlienky, že tieto pomery je možné určiť testami simulujúcimi prevádzkové podmienky tvárnenia. V mnohých prípadoch sa takéto testy vykonávajú priamo na výrobných zariadeniach. Tieto testy zahŕňajú napríklad kovacie testy, testy tvárnenia a razenia, valcovacie testy, ohybové testy a ďalšie.
+
+Výhodou testov na experimentálnych alebo priamo na výrobných zariadeniach je, že pokrývajú všetky faktory ovplyvňujúce plasticitu kovu za daných skúšobných podmienok, zatiaľ čo technologické testy zahŕňajú len niektoré z týchto vplyvov. Pri prevádzkových skúškach je možné určiť skutočný deformačný odpor, ale keďže všetky vplyvy pôsobia súčasne, nie je možné analyzovať výsledky testov a určiť vplyv jednotlivých faktorov samostatne. To je možné len pri väčšom počte opakovaných testov, keď sa jeden faktor postupne mení v sérii testov.
+
+Prevádzkové testy a dielenské technologické testy sú vhodné ako overovacie testy a ich výsledky sú len orientačné pre tvárnenie inými metódami alebo na inom zariadení.
+
+Ukazovatele plasticity odvodené z týchto testov sú použiteľné na porovnávanie identických alebo podobných technologických podmienok tvárnenia.
+
+Samotné testy sú však vhodné na skúmanie iných problémov pri tvárnení materiálu, napríklad na určenie toku materiálu v kalibroch alebo zápustkách. Aj pri použití týchto testov je však dôležité mať na pamäti, že deformačný priebeh v tvárnenom objeme závisí od stavu napätosti. Preto sa priebeh deformácie mení v závislosti od geometrických podmienok tvárniaceho procesu a štrukturálneho stavu materiálu.
 
 #### Jednoduché ukazovatele plasticity {#sec-5-3-2-2}
 
+Teoretická podstata ukazovateľov jednoduchej plasticity, ktoré možno nazývať aj jednoduchými ukazovateľmi, bola objasnená v predchádzajúcej kapitole. Treba zdôrazniť, že ide o ukazovatele, ktoré v závislosti od metódy stanovovania môžu poskytnúť objektívnu predstavu o plastických vlastnostiach kovov. Umožňujú zovšeobecniť experimentálne získané výsledky o plasticite za rôznych podmienok tvárnenia. Sú použiteľné v rôznych technologických tvárniacich procesoch. Určitou nevýhodou je, že zachytávajú len obmedzený vplyv určitých stavov napätosti.
+
+Výhodou týchto ukazovateľov je, že ich možno odvodiť na základe výsledkov testov vykonaných v laboratórnych podmienkach, čo umožňuje presné meranie rôznych hodnôt nevyhnutné na posúdenie správania kovu pri rôznych podmienkach tvárnenia, najmä pri rôznych teplotách a rýchlostiach deformácie.
+
+Na určenie takýchto ukazovateľov sa používajú ťahové, tlakové, torzné a ohybové skúšky. Tieto skúšky sa vykonávajú aj pri veľmi vysokých teplotách (napríklad pre ocele do 1 300 °C alebo 1 350 °C) a pri nízkych až veľmi vysokých rýchlostiach deformácie. Tieto základné laboratórne testy umožňujú najmä určiť vplyv fyzikálnych činiteľov na plastické vlastnosti kovu pri rôznych teplotách a rýchlostiach deformácie a do určitej miery aj vplyv stavu napätosti.
+
 #### Zložité ukazovatele plasticity {#sec-5-3-2-3}
+
+Jediný ukazovateľ plasticity určený jedným typom skúšky nemôže poskytnúť komplexný obraz o tom, ako sa plastické vlastnosti kovov menia v závislosti od stavu napätosti. Rôzne stavy napätosti vedú k rôznym stavom deformácie vo tvárnenom objeme. Nehomogenita deformácie potom zhoršuje plastické vlastnosti materiálu. Tento efekt je veľmi výrazný, keď má materiál sklon ku krehkosti. Naopak, kovy náchylné na krehké praskanie vytvárajú ďalšie priaznivé podmienky pre nerovnomernú deformáciu, čím zhoršujú ich schopnosť podstúpiť veľké plastické deformácie.
+
+Komplexné podmienky napätosti a ich vplyv na plasticitu sa vyjadrujú pomocou komplexných ukazovateľov plasticity. V podstate ide o klasifikáciu kovov podľa súčtu rôznych jednoduchých ukazovateľov plasticity, doplnenú o vzhľad lomových plôch. Presnosť takejto klasifikácie plasticity podľa komplexných ukazovateľov závisí od toho, ako hodnotíme vplyv jednotlivých jednoduchých ukazovateľov v ich súčte a od miery dôležitosti, ktorú prikladáme jednotlivým skúškam.
+
+Jednou z metód určovania zložitých ukazovateľov plasticity je metóda hodnotenia plasticity na základe priemerných ukazovateľov plasticity.
+
+Metóda štúdia plasticity pomocou zložitých ukazovateľov zahŕňa rôzne vplyvy. Preto najlepšie približuje skutočné podmienky technologických tvárniacich procesov ako objektívnu metódu. Môžeme ju teda nazvať metódou štúdia technologickej tvárniteľnosti.
 
 ### Skúšky plasticity {#sec-5-3-3}
 
+Najčastejšie používané testy na hodnotenie technologickej tvárniteľnosti sú základné mechanické skúšky, konkrétne ťahové, tlakové, torzné a ohybové skúšky pri vyšších teplotách. Ich hlavnou nevýhodou je, že samy o sebe nedokážu vyjadriť vplyv zložitých napäťových stavov. Celkovo však ich výsledky môžu poskytnúť presný obraz o plastických vlastnostiach materiálov pri rôznych teplotách a rýchlostiach deformácie a slúžiť ako objektívne vodidlo pri hodnotení technologickej tvárniteľnosti.
+
 #### Skúška ťahom {#sec-5-3-3-1}
+
+Prvá fáza tohto testu poskytuje základné údaje o tom, ako sa kov správa pri napätí určenom jednoosovým ťahom. V druhej fáze ťahového testu, pri lokálnom zúžení, môžeme pozorovať správanie materiálu pri priestorovej napätosti, ktorá sa vyjadruje ako trojosový ťah. Touto skúškou sa určuje pevnosť, celkové predĺženie a zúženie. Niekedy sa v prvej fáze skúšky určuje aj rovnomerné predĺženie. Keďže ide o skúšky za tepla, určenie medze klzu nie je veľmi presné. Ťahové skúšky možno robiť aj pri vyšších rýchlostiach deformácie ako tzv. rázové ťahové skúšky.
+
+Keďže zúženie vo väčšine ocelí pri vysokých teplotách je také veľké, že dosahuje 100 %, už nie je spoľahlivým kritériom na posúdenie plasticity. Preto sa plasticita hodnotí podľa celkového predĺženia, ktoré potom slúži ako jednoduchý ukazovateľ plasticity.
+
+Aby sa ako jednoduchý ukazovateľ plasticity dalo používať aj zúženie, skúšobné tyče sa upravujú buď ostrými priečnymi výčnelkami, alebo ostrými priečnymi zárezmi. Zúženie je potom menšie a pri rôznych oceliach sa líši aj pri vysokých teplotách.
+
+Ak sa majú študovať aj javy spevnenia, na tento účel sú vhodné diagramy skutočných napätí ako funkcie zúženia (pozri napr. obr. 112).
 
 #### Skúška krútením {#sec-5-3-3-2}
 
+Skúška krútením za tepla je jednou z najčastejšie používaných skúšok plastických vlastností kovov. Často sa technologická tvárniteľnosť hodnotí výlučne na základe výsledkov tohto testu. Plastické vlastnosti sa hodnotia na základe počtu skrútení skúšobnej tyče, zatiaľ čo mechanické vlastnosti možno odvodiť z veľkosti krútiaceho momentu a z neho vypočítaných šmykových napätí. Avšak počas bežných torzných skúšok viacnásobné skrútenie skúšobnej tyče vytvára výrazne veľké ťahové napätie, ktoré ovplyvňuje stav napätosti. Prevádza rovinný stav jednoduchého šmyku na priestorový stav. Podľa pokusov anglických autorov sa ťahové zložky napätia zistili pri skúškach krútením ocelí pri teplotách 950 až 1 350 °C a pri 25 až 400 otáčkach za minútu.
+
+Výsledky torzných skúšok výrazne ovplyvňuje tvar a rozmery skúšobnej tyče a počet otáčok. S priemerom skúšobnej tyče sa mení počet skrútení do porušenia súdržnosti. Čím menší je priemer, tým väčší je počet skrútení. Používajú sa tyče s priemermi od 6 do 15,9 mm, najčastejšie 10 mm. Ak má skúšobná tyč rovnaký priemer po celej dĺžke, treba počítať s nerovnomerným rozložením teploty pozdĺž tyče. To ovplyvňuje výsledky skúšky, preto sa častejšie používajú osadené tyče. Ich určitou nevýhodou je koncentrácia napätia v mieste osadenia.
+
+Torzné skúšky sa používajú na skúmanie plastických vlastností ocelí v teplotnom rozsahu od 800 do 1 350 °C. Zvyčajne sa skúšobná tyč krúti pri malom počte otáčok, napr. 50/min, ale testy s 2 800 otáčkami za minútu už boli vykonané.
+
+Výsledky torzných skúšok a odvodené závery o technologickej tvárniteľnosti materiálu ukazujú, že tieto testy poskytujú veľmi spoľahlivý obraz o plastických vlastnostiach materiálu za rôznych podmienok tvárnenia. Ďalšou výhodou je, že umožňujú štúdium javov rekryštalizácie a tým aj vplyvu podmienok tvárnenia na vzhľad štruktúry. Podľa výsledkov testov vykonaných v Japonsku je tento test vhodný nielen pre uhlíkové, ale aj pre vysokolegované austenitické ocele.
+
+Porušenie súdržnosti skúšobnej tyče pri torznej skúške spôsobujú šmykové napätia. Preto táto skúška nevyjadruje účinok ťahových a tlakových napätí, aké sú bežné v technologických tvárniacich procesoch. To je určitá nevýhoda týchto skúšok.
+
 #### Skúška tlakom {#sec-5-3-3-3}
+
+Skúška tlaku je veľmi bežná ako skúška ubíjania. Zahŕňa vplyv priestorového napätia, ktoré sa mení počas ubíjania. Premenlivý stav napätosti súvisí s nerovnomernosťou deformácie v ubíjanom skúšobnom valci. Nerovnomernosť deformácie je spôsobená pôsobením vonkajšieho trenia na čelných plochách valca a je týmto trením výrazne ovplyvnená. Ovplyvňuje ju aj pomer priemeru k výške valca. Z uvedených dôvodov ubíjanie nie je vhodným testom na objektívne hodnotenie plasticity materiálu. Môže však byť použité ako porovnávacia dielenská technologická skúška s obmedzenou platnosťou dosiahnutých výsledkov.
+
+Boli však vyvinuté kompresné skúšky, pri ktorých bol vplyv vonkajšieho trenia eliminovaný vhodným spracovaním koncových plôch. Vhodnou úpravou je, keď sú koncové plochy podopreté platňami z veľmi plastického kovu. Ak sa odstráni účinok vonkajšieho trenia, vo valci sa vyvoláva iba homogénna deformácia, ktorá zodpovedá napätiu uniaxiálneho tlaku. Tento test potom môže efektívne skúmať vplyv teploty a rýchlosti deformácie na plasticitu pri jednoosovom tlaku.
+
+Pri tlakových skúškach pri vyšších teplotách je niekedy ťažké vyvolať také napätia, že na ubíjanej vzorke vzniknú trhliny a tým určiť hraničný prípad deformácie. Preto sa testujú aj valce s obvodovými zárezmi. V týchto prípadoch sa však potom vytvára trojosový stav napätosti.
+
+Inokedy sa používajú testy ubíjania na určenie stupňa deformácie, vyjadreného ako pomerné ubíjanie v závislosti od veľkosti nárazovej energie. Týmto spôsobom sa hodnotí deformačný odpor aj skutočná tvárniteľnosť.
 
 #### Skúška ohybom {#sec-5-3-3-4}
 
+Na skúmanie plastických vlastností kovov sa používajú statické ohybové skúšky s pokojným pôsobením sily a dynamické ohybové skúšky s nárazovou silou. Obzvlášť často sa používajú vrubové rázové skúšky. Pri oboch typoch skúšok sa plastické vlastnosti odvodzujú z veľkosti uhla ohybu až po vznik trhliny.
+
+Uvedené skúšky nie sú spoľahlivým kritériom plasticity, pretože mechanická práca vynaložená na deformáciu závisí od veľkosti ohybu aj od veľkosti sily. Pri vrubových rázových skúškach, pri ktorých sa napätie pri dynamickej sile sústreďuje okolo vrubu, má na ich výsledok významný vplyv štrukturálny stav. Preto sú tieto skúšky vhodné na posúdenie vzhľadu povrchu lomu ako pomocného kritéria plasticity.
+
 ### Vyhodnocovanie plasticity podľa skúšok ťahom alebo tlakom {#sec-5-3-4}
+
+Skúšky ťahom alebo tlakom sú veľmi vhodné na skúmanie plastických vlastností kovu a z ich výsledkov možno vyvodiť pomerne spoľahlivé závery o technologickej tvárniteľnosti. Týka sa to najmä rôznych typov uhlíkových ocelí. Na posúdenie tvárniteľnosti však nestačí len jeden ukazovateľ plasticity; musia sa použiť metódy odvodené z teórie priemernej plasticity. Okrem ťahových a tlakových skúšok možno na posúdenie technologických vlastností použiť aj výsledky iných testov, napríklad krútenia.
 
 #### Jednoduchý ukazovateľ tvárniteľnosti podľa skúšky ťahom alebo tlakom {#sec-5-3-4-1}
 
+Technologickú tvárniteľnosť kovov za určitých teplotných a rýchlostných podmienok deformácie možno posúdiť podľa veľkosti pomerného predĺženia, zúženia alebo stlačenia a podľa vzhľadu povrchu lomu. Plastické vlastnosti sa v tomto prípade vyjadrujú jednoduchým ukazovateľom plasticity $\delta^{I}$, ktorým môže byť buď pomerné predĺženie, zúženie, alebo pomerné stlačenie. Tieto vlastnosti ďalej vyjadruje koeficient vzhľadu povrchu lomu, ktorý sme nazvali koeficient krehkosti $\omega$.
+
+Jednoduchý ukazovateľ technologickej tvárniteľnosti možno určiť ako násobok jednoduchého ukazovateľa plasticity. Ak označíme jednoduchý ukazovateľ technologickej tvárniteľnosti $d^{I}$ (analogicky k jednoduchému ukazovateľu plasticity $\delta^{I}$), môžeme napísať tento vzťah:
+
+::: {#rov-5-8}
+$$
+d^{\mathrm{I}}=A\cdot\delta^{\mathrm{I}}
+\tag{5.8}
+$$
+:::
+
+Veličina A v tomto vzťahu vyjadruje vplyv stupňa deformácie a vzhľadu povrchu lomu.
+
+Je preto funkciou ukazovateľa $\delta^{I}$ a koeficientu $\omega$:
+
+$$
+A=\varphi(\delta^{\mathrm{I}}, \omega)
+$$
+
+Táto funkcia sa dá zapísať v tomto jednoduchom tvare:
+
+::: {#rov-5-9}
+$$
+A=1+\omega-\frac{\omega}{\delta^{\mathrm{I}}}
+\tag{5.9}
+$$
+:::
+
+Z rovníc [(5.8)](#rov-5-8) a [(5.9)](#rov-5-9) vyplýva pre jednoduchý ukazovateľ technologickej tvárniteľnosti nasledujúci výraz:
+
+::: {#rov-5-10}
+$$
+d^{\mathrm{I}}=\delta^{\mathrm{I}}+\omega\left(\delta^{\mathrm{I}}-1\right)
+\tag{5.10}
+$$
+:::
+
+Ak je ukazovateľom $\delta^{I}$ napríklad pomerné zúženie pri ťahovej skúške
+
+$$
+\delta^{\mathrm{I}}=q=\frac{U_{0}-U_{1}}{U_{0}}
+$$
+
+kde $U_{0}$ je začiatočná plocha prierezu a $U_{1}$ plocha prierezu pri pretrhnutí, môže mať tento ukazovateľ veľkosť $\delta^{I} = 0$ až $1$. Pri $\delta^{I} = q = 0$ bude mať celá plocha prierezu znaky krehkého lomu. Koeficient krehkosti podľa rovnice [(5.1)](#rov-5-1) bude mať hodnotu
+
+$$
+\omega=\frac{U_{\mathrm{c}}-U_{\mathrm{pl}}}{U_{\mathrm{c}}}=\frac{U_{\mathrm{c}}-0}{U_{\mathrm{c}}}=1
+$$
+
+Potom má jednoduchý ukazovateľ technologickej tvárniteľnosti podľa rovnice [(5.10)](#rov-5-10) nasledujúcu veľkosť:
+
+$$
+d^{\mathrm{I}}=0+1(0-1)=-1
+$$
+
+V druhom extrémnom prípade, keď počas ťahovej skúšky dôjde k 100 % zúženiu, t. j. $q = \delta^{I} = 1$, koeficient krehkosti bude $\omega = 0$ a jednoduchý ukazovateľ tvárniteľnosti
+
+$$
+d^{\mathrm{I}}=1+0\left(1-1\right)=1
+$$
+
+Z tejto analýzy, ktorá môže byť vykonaná aj pre pomerné predĺženie alebo stlačenie, je zrejmé, že jednoduchý ukazovateľ technologickej tvárniteľnosti sa môže meniť od $d^{I} = +1$ po $d^{I} = -1$. Kladná hodnota znamená dobrú plasticitu, záporná slabé plastické vlastnosti.
+
+Koeficient vzhľadu lomu $\omega$ závisí podľa rovnice [(5.1)](#rov-5-1) od veľkosti plastickej deformácie. Je teda funkciou veličiny $\delta^{I}$. Podľa výsledkov experimentov možno tento funkčný vzťah vyjadriť kvadratickou rovnicou:
+
+$$
+\omega=(1-\delta^{\mathrm{I}})^{2}
+$$
+
+Ak tento vzťah dosadíme do rovnice [(5.10)](#rov-5-10), dostaneme nasledujúci výraz pre jednoduchý ukazovateľ technologickej tvárniteľnosti:
+
+$$
+d^{\mathrm{I}}=\delta^{\mathrm{I}}-(1-\delta^{\mathrm{I}})^{3}
+$$
+
+Čo sa týka číselnej hodnoty koeficientu krehkosti $\omega$, možno sa riadiť nasledujúcimi princípmi:
+
+Ak má povrch lomu taký vzhľad, že na prevažne krehkej lomovej ploche sa objavujú aj stopy plastického porušenia súdržnosti, možno uvažovať $\omega = 0{,}75$. Naopak, ak má povrch lomu taký vzhľad, že plastické deformácie prevažujú a krehký povrch lomu tvorí len malú časť, používa sa koeficient $\omega = 0{,}25$. Pre zmiešaný povrch lomu je $\omega = 0{,}50$.
+
 #### Priemerný ukazovateľ technologickej tvárniteľnosti {#sec-5-3-4-2}
+
+Podľa princípov diskutovaných v teórii priemernej plasticity je na základe výsledkov ťahových a tlakových skúšok možné stanoviť technologické kritérium tvárniteľnosti, ktoré by najpresnejšie vyhodnotilo vhodnosť kovu na tvárnenie za daných teplotných a rýchlostných podmienok deformácie. Takéto kritérium, ktoré vyjadruje vplyv rôznych stavov napätosti aj vplyv povrchu lomu a zahŕňa vplyv štrukturálneho stavu, je ukazovateľ priemernej technologickej tvárniteľnosti. Analogicky k rovnici [(5.6)](#rov-5-6) možno tento vzťah použiť na určenie tohto ukazovateľa
+
+::: {#rov-5-7}
+$$
+D=\frac{d_{1}^{\mathrm{I}}+d_{2}^{\mathrm{I}}+d_{3}^{\mathrm{I}}+\ldots+d_{n}^{\mathrm{I}}}{n}
+\tag{5.7}
+$$
+:::
+
+kde D je priemerný ukazovateľ technologickej tvárniteľnosti ako aritmetický priemer n jednoduchých ukazovateľov;
+
+$d_{1}^{I}, d_{2}^{I}, d_{3}^{I}$ atď. – jednotlivé jednoduché ukazovatele.
+
+Na počiatočné posúdenie technologických vlastností materiálu postačujú výsledky dvoch skúšok: ťahovej a tlakovej skúšky. Predpokladá sa, že výsledné oktaedrické napätie z oboch skúšok bude nulové.
+
+Keďže jednoduché ukazovatele technologickej tvárniteľnosti majú veľkosti od +1 do −1, aj priemerný ukazovateľ technologickej tvárniteľnosti môže mať veľkosť $D = +1$ až $D = -1$. Z toho možno vyvodiť nasledujúci záver:
+
+a) Ak sú hodnoty priemerného ukazovateľa technologickej tvárniteľnosti kladné, kovy sú vhodné na spracovanie rôznymi tvárniacimi procesmi. Technologické vlastnosti budú lepšie za podmienok teplotnej a rýchlostnej deformácie, pri ktorých bol koeficient technologickej tvárniteľnosti určený, čím vyššia je táto kladná číselná hodnota.
+
+b) Ak sú hodnoty priemerného ukazovateľa technologickej tvárniteľnosti záporné, kovy nie sú vhodné na spracovanie tvárnením za podmienok rýchlosti a teploty, pri ktorých bol koeficient určený. Čím vyššia je záporná hodnota tohto koeficientu, tým horšie budú technologické (plastické) vlastnosti testovaného kovu.
+
+Napríklad meď sa skúšala pri normálnej izbovej teplote jednoduchým ťahom a tlakom, krútením a ťahom a tlakom na skúšobných vzorkách s priečnymi obvodovými zárezmi. Rýchlosť zaťaženia bola 3 m/s. Zistilo sa päť jednoduchých ukazovateľov technologickej tvárniteľnosti: 0,70; 1,0; 0,475; 1,0 a 0,88, z toho pri jednoduchom ťahu 0,70 a pri jednoduchom tlaku 1,0.
+
+Z nich vychádza tento priemerný ukazovateľ technologickej tvárniteľnosti:
+
+$$
+D=\frac{0{,}70+1{,}0+0{,}475+1{,}0+0{,}88}{5}=+0{,}812
+$$
+
+Podľa pomerne veľkej kladnej hodnoty ukazovateľa je meď za daných podmienok tvárnenia veľmi dobre spracovateľná tvárniacimi procesmi.
+
+Druhý príklad sa týka bronzu so 4 % Zn a 2 % Sn. Táto zliatina sa skúšala tiež za studena pri rýchlosti zaťaženia 3 m/s. V tomto prípade sa skúšalo iba ťahom a tlakom, a to na hladkých skúšobných vzorkách aj na vzorkách s priečnymi ostrými zárezmi. Na základe jednotlivých skúšok sa určili tieto jednoduché ukazovatele technologickej tvárniteľnosti: pri jednoduchom ťahu −0,97, pri jednoduchom tlaku +0,40, pri ťahu na vzorkách so zárezmi −0,99 a pri tlaku na vzorkách so zárezmi +0,60.
+
+Z nich vychádza tento priemerný ukazovateľ technologickej tvárniteľnosti:
+
+$$
+D=\frac{-0{,}97+0{,}40-0{,}99+0{,}60}{4}=-0{,}24
+$$
+
+Podľa tohto záporného ukazovateľa nie je skúšaný bronz za uvažovaných podmienok tvárniaceho procesu vhodný na spracovanie tvárnením.
+
+Ak na určenie ukazovateľa technologickej tvárniteľnosti použijeme zjednodušeným spôsobom iba výsledky jednoduchej ťahovej a tlakovej skúšky, dostaneme pre uvedené príklady tieto hodnoty.
+
+Pre meď je $d_{1}^{I} = +0{,}70$, $d_{2}^{I} = 1{,}0$ a priemerný ukazovateľ
+
+$$
+D_{\mathrm{s}}=\frac{+0{,}70+1{,}0}{2}=0{,}85.
+$$
+
+Pre bronz je $d_{1}^{I} = -0{,}97$, $d_{2}^{I} = +0{,}40$ a priemerný ukazovateľ
+
+$$
+D_{s}=\frac{-0{,}97+0{,}4}{2}=-0{,}285.
+$$
+
+Z týchto príkladov je zrejmé, že priemerný ukazovateľ technologickej tvárniteľnosti určený na základe jednoduchej ťahovej a tlakovej skúšky má kvalitatívne rovnakú hodnotu, t. j. rovnaké znamienko ako ukazovateľ určený na základe výsledkov väčšieho počtu druhov skúšok. Rozdiel je iba v číselnej hodnote týchto ukazovateľov.
 
 ## Diagramy plasticity a deformačného odporu {#sec-5-4}
 
+Pri určovaní optimálnych podmienok pre technologické tvárniace procesy je potrebné zohľadniť plasticitu a deformačný odpor. Pre prehľadnosť sú diagramy plasticity a diagramy deformačného odporu zostavené podľa vhodne zvolených ukazovateľov v závislosti od teploty. Optimálnou podmienkou tvárnenia je teplotný rozsah, v ktorom sú prítomné najlepšie ukazovatele plasticity pri najnižšom deformačnom odpore.
+
+V diagramoch plasticity prezentujeme buď iba jednoduché ukazovatele plasticity, alebo priemerné technologické ukazovatele tvárniteľnosti, prípadne priemerné ukazovatele plasticity. Podľa toho získavame rôzne diagramy plasticity. Niekedy sa technologická tvárniteľnosť hodnotí podľa všetkých typov diagramov, inokedy len podľa niektorých z nich. Posudzovanie technologických vlastností kovov iba podľa jednoduchého ukazovateľa plasticity alebo technologickej tvárniteľnosti môže často viesť k nesprávnym záverom o vhodnosti kovu na tvárniace procesy. Pri posudzovaní nemožno prehliadnuť ani vzhľad lomových plôch.
+
+Podľa diagramu plasticity a deformačného odporu sa určuje teplotný rozsah najlepšej plasticity, prípustný stupeň deformácie pre jednu technologickú operáciu a počet týchto operácií bez dodatočného ohrevu materiálu. Tu je potrebné venovať osobitnú pozornosť diagramom deformačného odporu.
+
 ### Diagramy jednoduchých ukazovateľov plasticity {#sec-5-4-1}
+
+Tieto diagramy sú usporiadané podľa výsledkov ťahových a tlakových skúšok. Jednoduché ukazovatele plasticity sa považujú za pomerné zúženie, pomerné predĺženie a pomerné stlačenie, až kým sa na povrchu skúšobnej vzorky neobjavia trhliny. Tieto veličiny sú zobrazené na diagrame podľa teploty.
+
+Príklad takéhoto diagramu platného pre mosadz je zobrazený na [obr. 117](#obr-117). Zobrazuje hodnoty pomerného zúženia q a stlačenia $\varepsilon$, určené pri dynamickom namáhaní. Diagram ukazuje rozdielny priebeh oboch veličín v teplotnom rozsahu 600 až 700 °C. Hodnota zúženia v tomto teplotnom rozsahu klesá, zatiaľ čo hodnota stlačenia sa zvyšuje. Z toho je zrejmé, že jednoduchý ukazovateľ plasticity sám o sebe neposkytuje správny obraz o plastických vlastnostiach mosadze pri týchto teplotách. Pri teplotách nad 800 °C sa pozoruje zhoda oboch ukazovateľov, ktorých hodnoty sa približujú jednej. Mosadz môže byť dobre kovaná, valcovaná a veľmi dobre ťahaná.
+
+::: {#obr-117}
+![Obr. 117. Diagram jednoduchých ukazovateľov plasticity mosadze](../obrazky/obr117.png)
+:::
+
+::: {#obr-118}
+![Obr. 118. Diagram jednoduchých ukazovateľov plasticity medi](../obrazky/obr118.png)
+:::
+
+::: {#obr-119}
+![Obr. 119. Diagram priemernej plasticity pre určité $\nu_\sigma$](../obrazky/obr119.png)
+:::
+
+::: {#obr-120}
+![Obr. 120. Diagram priemernej plasticity v závislosti od teploty](../obrazky/obr120.png)
+:::
+
+::: {#obr-121}
+![Obr. 121. Diagram ukazovateľov technologickej tvárniteľnosti medi a zinku](../obrazky/obr121.png)
+:::
+
+Podobný diagram použiteľný pre meď je zobrazený na [obr. 118](#obr-118). Tu sa dva jednoduché ukazovatele zhodujú vo veľmi širokom teplotnom rozsahu (tu zobrazenom ako pomerné teploty vzhľadom na teplotu tavenia). Pomerné stlačenie má veľkosť $\varepsilon = 1$ a pomerné zúženie sa zvyšuje z $q = 0{,}75$ na $q = 0{,}9$. Z tohto diagramu je zrejmé, že meď je veľmi dobre tvárniteľná rôznymi metódami tvárnenia v širokom teplotnom rozsahu.
 
 ### Diagramy technologickej tvárniteľnosti {#sec-5-4-2}
 
+Ide o diagramy priemerných ukazovateľov technologickej tvárniteľnosti, ako sa menia s teplotou. Teoreticky by bolo možné odvodiť hodnoty priemernej plasticity v takýchto diagramoch, vypočítaných z rovnice [(5.5)](#rov-5-5). Boli by to funkčné diagramy
+
+$$
+\Pi=f(\alpha_{\sigma})
+$$
+
+pri určitej konštantnej hodnote ukazovateľa stavu napätosti $\nu_{\sigma}$. Schematické znázornenie takéhoto diagramu je zobrazené na [obr. 119](#obr-119). Diagram by sa vždy vzťahoval na určitú teplotu a rýchlosť deformácie.
+
+Príkladom takéhoto diagramu je ten na [obr. 120](#obr-120). Platí pre mosadz a zobrazuje priebeh priemernej plasticity ako pomernú hodnotu v závislosti od teploty.
+
+Technicky uskutočniteľným spôsobom hodnotenia plastických vlastností kovov pri rôznych teplotách je skúmanie týchto vlastností pomocou diagramov technologických ukazovateľov tvárniteľnosti. Príkladom takéhoto diagramu je [obr. 121](#obr-121). Diagram na tomto obrázku platí pre zinok a meď. Zobrazené výsledky boli získané skúškami ťahom a tlakom pri rýchlosti pôsobenia vonkajšej sily 3 m/s. Teploty sú tu zobrazené ako pomerné.
+
+::: {#obr-122}
+![Obr. 122. Diagram ukazovateľov technologickej tvárniteľnosti dvoch druhov mosadze: I – mosadz so Si, II – mosadz s Pb a Fe](../obrazky/obr122.png)
+:::
+
+Podobný diagram je zobrazený na [obr. 122](#obr-122). Zobrazuje hodnoty ukazovateľov technologickej tvárniteľnosti dvoch typov mosadze s rôznym chemickým zložením. Mosadz I s prísadami má pri nízkych teplotách zlé plastické vlastnosti, zatiaľ čo mosadz II s prísadami olova a železa má pri vysokých teplotách zlé plastické vlastnosti.
+
+Na overenie zistení a záverov z diagramov ukazovateľov technologickej tvárniteľnosti sa odporúča opätovne preskúmať plastické vlastnosti kovov pri uvažovaných teplotách pomocou technologických skúšok, ako sú valcovacie skúšky. To poskytuje základ na zdokonalenie metodiky hodnotenia technologických vlastností podľa ukazovateľov plasticity a technologickej tvárniteľnosti určených laboratórnymi skúškami.
+
+::: {#obr-123}
+![Obr. 123. Závislosť medze pevnosti od teploty pri troch druhoch ocelí](../obrazky/obr123.png)
+:::
+
+Pre úplné posúdenie technologickej tvárniteľnosti je tiež potrebné hľadať teplotný rozsah s malým deformačným odporom tvárneného kovu. Teoreticky by bolo možné študovať závislosť deformačného odporu od rôznych stavov napätosti pomocou rovnakých priestorových diagramov ako plasticita. Riešenie týchto teoretických vzťahov je však len ťažko možné, a preto sa veľkosť deformačného odporu určuje ako pevnosť, tvrdosť alebo ako merná deformačná práca.
+
+::: {#obr-124}
+![Obr. 124. Diagram jednoduchých ukazovateľov technologickej tvárniteľnosti ocele I](../obrazky/obr124.png)
+:::
+
+::: {#obr-125}
+![Obr. 125. Diagram jednoduchých ukazovateľov technologickej tvárniteľnosti ocele II](../obrazky/obr125.png)
+:::
+
+::: {#obr-126}
+![Obr. 126. Diagram jednoduchých ukazovateľov technologickej tvárniteľnosti ocele III](../obrazky/obr126.png)
+:::
+
+Diagramy deformačného odporu, v ktorých je vynesená pevnosť materiálu, sa zostrojujú podľa výsledkov ťahových skúšok, ktoré sa robia pri skúmaní technologickej tvárniteľnosti. Výhodou tejto skúšky je, že vylučuje vplyv vonkajšieho trenia. Hodnoty pevnosti materiálu vyjadrujú jeho prirodzený odpor v závislosti od teploty. Nie je to deformačný odpor pri trojosovej, t. j. všeobecnej napätosti, aká sa uvažuje v technologických tvárniacich procesoch.
+
+Mernú deformačnú prácu možno vypočítať ako súčin stredného merného tlaku a skutočného stlačenia. Skutočné stlačenie je prirodzený logaritmus pomerného stlačenia.
+
+Namiesto pevnosti sa Brinellova tvrdosť niekedy meria aj pri rôznych teplotách.
+
+Veľkosť deformačného odporu možno tiež vyjadriť ako mernú deformačnú prácu. Je to energetický spôsob vyjadrenia deformačného odporu. Nameraná deformačná práca sa prevádza na jednotku tvárneného objemu. Používa sa napríklad pri dynamických tlakových skúškach, pri ktorých má vektor vonkajšej sily smer stlačenia.
+
+K diagramom mernej deformačnej práce, a teda aj k diagramom deformačného odporu, patria aj diagramy vrubovej húževnatosti. Tieto diagramy v skutočnosti znázorňujú závislosť deformačného odporu pri ohybe od teploty. Ako už bolo spomenuté, zahŕňajú vplyv veľkosti sily aj veľkosti deformácie, a preto nemôžu presne zobraziť deformačný odpor.
+
+[Obrázok 123](#obr-123) ukazuje ako príklad diagramu deformačného odporu diagram závislosti medze pevnosti od teploty pre tri typy ocelí: I je oceľ s 0,19 % C, 0,51 % Mn, 0,28 % Si; II je oceľ s 0,32 % C, 0,63 % Mn, 0,29 % Si; III je oceľ s 0,45 % C, 0,67 % Mn, 0,21 % Si. Charakteristickým znakom tohto diagramu je, že pri vysokých teplotách majú všetky tri ocele rovnakú pevnosť.
+
+Technologická tvárniteľnosť týchto ocelí bola skúmaná pomocou dvoch skúšobných metód: ťahových a tlakových skúšok pri statickom a dynamickom zaťažení. Ukazovateľ technologickej tvárniteľnosti bol vypočítaný z rovnice [(5.7)](#rov-5-7).
+
+[Obrázky 124](#obr-124), 125 a 126 zobrazujú priebeh pomerného stlačenia $\varepsilon$ a pomerného zúženia q v závislosti od teploty. Plné čiary platia pre dynamické skúšky, prerušované čiary pre statické skúšky. [Obrázok 127](#obr-127) zobrazuje diagram ukazovateľa technologickej tvárniteľnosti. Platí pre dynamické skúšky.
+
+Plasticita všetkých troch typov ocelí sa veľmi mierne líši v teplotnom rozsahu od 900 do 1 200 °C. [Obr. 127](#obr-127) ukazuje, že optimálne teploty pri dynamickom tvárnení, teda pri kovaní, sú v rozmedzí od 1 000 do 1 200 °C. Pri statickom tvárnení, ako je zrejmé z iných diagramov, siaha tento teplotný rozsah až do 900 °C.
+
+::: {#obr-127}
+![Obr. 127. Diagram priemerného ukazovateľa technologickej tvárniteľnosti ocelí I, II, III](../obrazky/obr127.png)
+:::
+
 ## Vplyv hydrostatického tlaku na mechanické a plastické vlastnosti kovov {#sec-5-5}
+
+Priaznivý vplyv vysokého celkového tlaku na plastické vlastnosti materiálov, ktoré sú za normálnych podmienok úplne krehké, je známy už dlho. Príkladom sú Karmánove experimenty s mramorom a vápencom. Mramorové a vápencové kocky, ktoré boli vystavené všestrannému tlaku niekoľkých tisíc kp/cm², sa správali ako plastické materiály.
+
+Z technickej praxe je známe využitie všestranného vysokého tlaku pri výrobe rúrok a zložitých profilov z rôznych neželezných kovov a zliatin pretláčaním. V poslednom čase sa táto technológia úspešne zvládla aj pri oceliach, najmä ťažko tvárniteľných. Treba poukázať na rozsiahlu prácu Bridgmana venovanú vplyvu vysokého hydrostatického tlaku na plastické vlastnosti kovov.
+
+Štúdium vplyvu vysokého hydrostatického tlaku sa robí dvoma spôsobmi:
+
+a) skúma sa vplyv vysokého oktaedrického napätia pri vhodných stavoch napätosti spôsobených mechanickými vonkajšími silami;
+
+b) skúma sa vplyv skutočného hydrostatického tlaku kvapalín obklopujúcich tvárnený materiál.
+
+::: {#tab-8}
+| Materiál | Tepelné spracovanie | Pevnosť, normálny tlak [kp/mm²] | Pevnosť, radiálny tlak 22 kp/mm² [kp/mm²] | Kontrakcia, normálny tlak [%] | Kontrakcia, radiálny tlak 22 kp/mm² [%] |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| Meď | žíhaná pri 600 °C | 21,3 | 22,1 | 71,5 | 84,3 |
+| Berýliový bronz | zakalený z 800 °C do vody | 48,0 | 58,3 | 43,8 | 50,6 |
+| Horčík | žíhaný 360 °C | 22,3 | 25,9 | 7,5 | 21,4 |
+| Horčíková zliatina (3,6 % Al, 0,5 % Zn) | bez tepelného spracovania | 23,9 | 33,8 | 32,0 | 28,0 |
+| Hliníková zliatina (Cu, Mg, Zn) | zakalená zo 470 °C do vody | 39,0 | 47,0 | 17,2 | 23,9 |
+| Hliníková zliatina, liata | zakalená z 525 °C, umelé starnutie | 16,9 | 20,7 | 1,9 | 6,3 |
+
+: Tabuľka 8. Vplyv hydrostatického tlaku na mechanické vlastnosti rôznych kovov a zliatin
+:::
+
+Z hľadiska mechanického efektu oba prípady zahŕňajú vplyv priestorového stavu napätosti charakterizovaného vysokými tlakovými napätiami.
+
+Priaznivý účinok tlakového oktaedrického napätia sa pozoruje u kryštalických látok. To súvisí s elimináciou rôznych defektov v kryštalickej mriežke. V amorfných látkach s dezorganizovanými molekulami sa plastické vlastnosti zhoršujú pri vysokom všeobecnom tlaku. Napríklad je známe, že parafín, ktorý sa ľahko tvárni pri normálnom atmosférickom tlaku, veľmi neochotne vyplní dutiny formy pri vystavení vysokému všeobecnému tlaku.
+
+Pre kovy sa zistilo, že pri všestrannom radiálnom tlaku 500 kp/mm² pôsobiacom na valcovú skúšobnú tyč sa deformačný odpor zvýšil na dvojnásobok bežných hodnôt tlaku pri nulovom hydrostatickom tlaku. Zároveň sa zvýšila hodnota zúženia ako miera plasticity. Výsledky experimentov vykonaných S. I. RETNEROM s rôznymi zliatinami sú uvedené v [tabuľke 8](#tab-8). Tieto experimenty používali pomerne nízky hydrostatický tlak 22 kp/mm².
 
 ### Zmena deformačného odporu s hydrostatickým tlakom {#sec-5-5-1}
 
+Keď je kov vystavený hydrostatickému tlaku, tento tlak zvyšuje odpor proti posunu na sklzových rovinách kryštálových zŕn. Tento odpor proti posunu je priamo úmerný hydrostatickému tlaku. A. REITO odvodil pre veľkosť šmykového napätia pri všestrannom hydrostatickom tlaku nasledujúci vzťah:
+
+::: {#rov-5-14}
+$$
+\tau_{\mathrm{h}}=\tau_{\mathrm{K}}+\nu \cdot p
+\tag{5.14}
+$$
+:::
+
+kde $\tau_{h}$ je hraničné šmykové napätie na hranici plastického stavu, ktoré vyjadruje deformačný odpor pri pôsobení hydrostatického tlaku na kov;
+
+$\tau_{K}$ – medza klzu v šmyku za normálnych podmienok jednoduchého šmyku;
+
+p – hydrostatický tlak;
+
+$\nu$ – bezrozmerný koeficient vyjadrujúci sklon kovu zvyšovať deformačný odpor pri šmyku pri aplikovaní hydrostatického tlaku.
+
+Rovnica [(5.14)](#rov-5-14) sa podobá rovnici na vyjadrenie veľkosti deformačného odporu vzhľadom na vplyv vonkajšieho trenia a priestorový stav napätosti. Veličina $\tau_{K}$ charakterizuje vlastné prirodzené fyzikálne vlastnosti kovu a druhý člen $(\nu \cdot p)$ zvýšený odpor proti posunu na sklzových plochách. Má podobný význam ako odpor trenia v mechanike, vypočítaný zo súčinu bezrozmerného koeficientu trenia a normálneho tlaku.
+
+Hydrostatický tlak mení stav napätosti a tým aj intenzitu napätia. Preto sa počas tvárnenia za studena mení aj množstvo spevnenia tvárneného kovu. Elementárne spevnenie možno vyjadriť ako zvýšenie intenzity napätia $\mathrm{d}S_{\sigma}$ vzhľadom na určitý nárast hydrostatického tlaku $\mathrm{d}p$. Potom môžeme napísať rovnicu:
+
+$$
+\frac{\mathrm{d}S_{\sigma}}{\mathrm{d}p}=\zeta\cdot S_{\sigma}
+$$
+
+kde $\zeta$ je koeficient, ktorý je konštantnou veličinou za určitých deformačných podmienok, najmä pri určitej rýchlosti deformácie.
+
+Z daného matematického vzťahu je možné odvodiť túto rovnicu pre veľkosť intenzity napätia ako funkcie hydrostatického tlaku:
+
+::: {#rov-5-15}
+$$
+S_{\sigma}=C \cdot e^{\zeta\cdot p}
+\tag{5.15}
+$$
+:::
+
+Závislosť intenzity napätia od hydrostatického tlaku je teda vyjadrená exponenciálnou rovnicou, ktorej platnosť by bolo potrebné experimentálne overiť.
+
+Rovnica [(5.15)](#rov-5-15) sa vzťahuje ako na intenzitu napätia pri prechode medzi elastickým a plastickým stavom, tak aj na intenzitu pri veľkých plastických deformáciách. V takom prípade by intenzita napätia mala byť trvalo dostatočne vysoká, aby neustále prekonávala deformačný odpor. Vychádzajúc z viskóznej hypotézy plastickej deformácie, musí existovať nejaký vzťah k odporu vnútorného trenia. Odpor vnútorného trenia vo viskóznych kvapalinách závisí od tlaku. Táto závislosť sa dá vyjadriť nasledujúcim exponenciálnym vzťahom:
+
+::: {#rov-5-16}
+$$
+\eta=\eta_{0} \cdot e^{a \cdot p}
+\tag{5.16}
+$$
+:::
+
+kde $\eta$ je dynamická viskozita, t. j. koeficient vnútorného trenia pri tlaku p;
+
+$\eta_0$ – dynamická viskozita pri normálnom tlaku;
+
+$\alpha$ – koeficient závislý od molekulovej hmotnosti viskóznej kvapaliny;
+
+p – merný tlak, ktorému je viskózna kvapalina vystavená.
+
+Porovnaním rovníc [(5.15)](#rov-5-15) a [(5.16)](#rov-5-16) zistíme, že ide o rovnice rovnakého tvaru. To potvrdzuje správnosť teoretického základu rovnice [(5.15)](#rov-5-15).
+
+::: {#tab-9}
+| Kov | Pevnosť v šmyku pri hydrostatickom tlaku 25 000 kp/cm² [kp/mm²] | Pevnosť v šmyku pri hydrostatickom tlaku 50 000 kp/cm² [kp/mm²] | Polovica pevnosti v ťahu pri tlaku 1 kp/cm² [kp/mm²] |
+|:---|:---:|:---:|:---:|
+| Hliník | 18 | 31 | 3 |
+| Olovo | 3,7 | 6,8 | 0,9 |
+| Kadmium | 11 | 19 | 3,2 |
+| Kobalt | 32 | 63 | 12,3 |
+| Železo | 66 | 120 | 12,3 |
+| Zlato | 24 | 45 | 7 |
+| Meď | 30 | 49 | 10,5 |
+| Nikel | 40 | 87 | 25 |
+| Striebro | 26 | 47 | 6,5 |
+| Zinok | 10 | 18 | 8,8 |
+| Cín | 5,1 | 7,7 | 1,3 |
+
+: Tabuľka 9. Veľkosť šmykových napätí pri rôznych hydrostatických tlakoch
+:::
+
+Veľkosť šmykového napätia pri plastickej deformácii rastie s veľkosťou hydrostatického tlaku. To jasne dokazujú údaje v [tabuľke 9](#tab-9), ktorá obsahuje hodnoty experimentálne stanovené Bridgmanom pre rôzne chemicky čisté kovy. Údaje platia pre hydrostatické tlaky 25 000 kp/cm² a 50 kp/cm². Pre porovnanie tretí stĺpec ukazuje polovičné hodnoty pevnosti v ťahu pri normálnom atmosférickom tlaku, ktoré predstavujú najvyššie možné šmykové napätie. Sú teda porovnateľné s údajmi o šmykovom napätí v predchádzajúcich dvoch stĺpcoch.
+
 ### Závislosť plastických vlastností od hydrostatického tlaku {#sec-5-5-2}
+
+Vysoký hydrostatický tlak nielenže zvyšuje plasticitu kovov až do porušenia súdržnosti, ale mení aj vzhľad lomových plôch. Pri výrazne vysokom hydrostatickom tlaku má lom skúšobnej tyče pri ťahových skúškach výrazný charakter vysoko plastického až viskózneho materiálu. To dokazujú veľké hodnoty zúženia, presahujúce 90 %.
+
+Uvažujme veľkosť deformácie ako prirodzený logaritmus pomeru začiatočného prierezu skúšobnej tyče $U_{0}$ a prierezu po pretrhnutí $U_{z}$:
+
+::: {#rov-5-17}
+$$
+q=\ln\frac{U_{0}}{U_{z}}
+\tag{5.17}
+$$
+:::
+
+Skúšky s rôznymi oceľami ukázali až do hydrostatického tlaku 30 000 kp/cm² lineárny vzťah medzi pomernou plastickou zmenou prierezu a hydrostatickým tlakom. Pri chemicky čistom železe sa pri atmosférickom tlaku zistila pomerná deformácia q približne 1,5 a pri hydrostatickom tlaku 5 000 kp/cm² hodnota 3,2. Oceľ s obsahom uhlíka 0,34 % mala pri atmosférickom tlaku $q = 0{,}9$ a pri hydrostatickom tlaku 15 000 kp/cm² $q = 4{,}1$, čo znamená približne štvornásobné zvýšenie plasticity. Eutektoidná oceľ s obsahom uhlíka 0,90 % mala pri atmosférickom tlaku $q = 0{,}2$ a pri hydrostatickom tlaku 30 000 kp/cm² $q = 3{,}4$. To predstavuje sedemnásťnásobné zvýšenie plasticity. Lineárna závislosť pomernej deformácie q od hydrostatického tlaku sa zistila aj pri legovaných oceliach.
+
+Podobne sa skúmalo správanie mosadze pri vysokom hydrostatickom tlaku. Tu sa lineárna závislosť od hydrostatického tlaku zistila len do tlaku približne 3 000 kp/cm². Pri vyšších tlakoch sa hodnota q zvyšovala pomalšie a pri tlakoch nad 8 000 kp/cm² sa plastická deformácia už vôbec nezvyšovala. Výsledky týchto pokusov sú graficky znázornené na [obr. 128](#obr-128).
+
+Pre uhlíkové konštrukčné ocele s obsahom uhlíka 0,40 až 0,50 % sa zistilo, že lineárny vzťah medzi množstvom q a hydrostatickým tlakom platí približne do 13 000 kp/cm². Pri vyšších tlakoch ide o krivkovú závislosť len s miernym zlepšením plasticity ([obr. 129](#obr-129)).
+
+Z výsledkov experimentov s mosadzou a oceľou je zrejmé, že predtým uvedený predpoklad, že lineárna závislosť možno očakávať až do hydrostatického tlaku 30 000 kp/cm², neplatí všeobecne. Lineárna závislosť veľkosti plastickej deformácie vyjadrená prirodzeným logaritmom pomeru prierezov platí len do určitej hranice hydrostatického tlaku $p_k$. Táto hodnota sa líši medzi rôznymi kovmi. S ďalším zvýšením hydrostatického tlaku ide o krivkovú závislosť s pomalým nárastom plastickej deformácie.
+
+::: {#obr-128}
+![Obr. 128. Závislosť plastických vlastností mosadze od hydrostatického tlaku](../obrazky/obr128.png)
+:::
+
+::: {#obr-129}
+![Obr. 129. Závislosť plastických vlastností uhlíkovej ocele od hydrostatického tlaku](../obrazky/obr129.png)
+:::
+
+Vplyv vysokých hydrostatických tlakov na zmeny stavov napätosti a na zmeny plastických vlastností kovov sa prejavuje v dvoch prípadoch:
+
+**a) Zlepšené plastické vlastnosti kovov, ktoré sú za normálnych podmienok krehké**
+
+V týchto kovoch sa súdržnosť pri normálnom tlaku poruší ťahovými napätiami predtým, než príslušné tangenciálne napätia spôsobia posun na sklzových rovinách, t. j. plastickú deformáciu. Tu je dôležitý pomer najväčšieho tangenciálneho napätia $\tau_{\text{max}}$, ktoré spôsobuje trvalý sklz, k normálnemu ťahovému napätiu $\sigma_{\text{max}}$, ktoré spôsobuje narušenie súdržnosti.
+
+Pre krehké kovy sa priaznivý účinok hydrostatického tlaku uplatňuje zvýšením pomeru medzi maximálnym šmykovým a maximálnym ťahovým napätím. To postupne vedie k prevahe tangenciálneho napätia $\tau_{\max}$ a vytvára priaznivejšie podmienky pre transláciu.
+
+**b) Zlepšenie plastických vlastností bežne plastických kovov**
+
+V tomto prípade sa priaznivý účinok hydrostatického tlaku prejavuje znížením vplyvu ťahových napätí v schémach napätosti a vplyv tlakových napätí prevláda veľmi výrazne. To obmedzuje možnosť vzniku trhlín spôsobených nielen ťahovými napätiami, ale aj šmykom. To vytvára priaznivé podmienky pre veľké plastické deformácie.
+
+V oboch prípadoch hydrostatický tlak potláča tvorbu defektov vo vnútri kryštalických zŕn, ktoré vedú k úbytku plasticity. Tento efekt bude tým väčší, čím vyšší je hydrostatický tlak. Preto plasticita kovov rastie so zvyšujúcim sa hydrostatickým tlakom. Až do limitu hydrostatického tlaku $p_{k}$ je závislosť plasticity od hydrostatického tlaku lineárna; pri veľmi vysokých hydrostatických tlakoch je závislosť krivková, pričom zodpovedajúca krivka smeruje k osi hydrostatického tlaku.
+
+::: {#obr-130}
+![Obr. 130. Zmena plastických a mechanických vlastností sivej liatiny podľa oktaedrického napätia: 1 – skúšobná tyč bez bočného tlaku, 2 – skúšobná tyč s bočným tlakom](../obrazky/obr130.png)
+:::
+
+Rovnaký účinok ako hydrostatický tlak vyvolaný kvapalinami má aj oktaedrický tlak, teda všestranný tlak vyvolaný mechanickými vonkajšími silami. Tento priaznivý efekt sa používa v technickej praxi pri vytláčaní kovov. Tento efekt sa však dá študovať aj inak, testovaním krútením. Ak je skúšobná tyč vystavená vysokému tlaku počas krútenia, môže dosiahnuť oveľa väčší torzný uhol ako tyč bez zaťaženia týmto spôsobom. Výsledky torzných testov na sivých liatinových tyčiach sú zobrazené na [obr. 130](#obr-130). Krivka 1 označuje skúšobnú tyč, ktorá nebola zaťažená v osovom smere, krivka 2 tyč vystavenú vysokému axiálnemu tlaku. Tento diagram tiež slúži ako dôkaz zlepšených mechanických vlastností, keď sa na skúšobnú vzorku aplikuje dostatočne vysoký oktaedrický tlak. Krútiaci moment na krivke 2 dosahuje výrazne vyššiu hodnotu.
 
 ## Činitele ovplyvňujúce technologickú tvárniteľnosť kovov {#sec-5-6}
 
+Moderný technologický rozvoj si vyžaduje používanie čoraz väčšieho počtu rôznych typov legovaných ocelí a zliatin s vysokými mechanickými vlastnosťami. Tieto kovy sú väčšinou ťažko tvárniteľné.
+
+Hlavné smery a prostriedky na zvýšenie plasticity kovov sú najmä tieto:
+
+– vhodné chemické zloženie kovov a zliatin,
+
+– vhodná a rovnomerná štruktúra,
+
+– optimálne teplotné a rýchlostné podmienky deformácie,
+
+– správne zloženie atmosféry ohrievacej pece,
+
+– vyvolanie čo najrovnomernejšej deformácie,
+
+– použitie vhodných stavov napätosti.
+
 ### Chemické zloženie a štruktúra {#sec-5-6-1}
+
+Najlepšie plastické vlastnosti sa nachádzajú v chemicky čistých kovoch. Avšak vzhľadom na požadované mechanické, fyzikálne a chemické vlastnosti je potrebné použiť rôzne kovové zliatiny, ktoré majú väčšinou horšie plastické vlastnosti. Je potrebné odstrániť nečistoty, ktoré nie sú potrebné na dosiahnutie určitých mechanických a iných vlastností zliatiny a zhoršujú jej tvárniteľnosť. Ale aj pri prvkoch potrebných na zlepšenie vlastností zliatiny musí byť množstvo obmedzené, aby sa nezhoršila tvárniteľnosť kovu.
+
+Napríklad plastické vlastnosti medi, ktorá je veľmi tvárnym kovom, sa zhoršujú kyslíkom. Kyslík tvorí oxidy, ktoré sa vylučujú ako heterogenity a potom znižujú jej plasticitu pri prevládajúcimi ťahovými napätiami. Meď, ktorá obsahuje vyššie množstvo kyslíka, sa ťažšie spracováva tvárnením.
+
+V iných prípadoch nečistoty zhoršujú plastické vlastnosti kovov len v určitom rozsahu teplôt. V takýchto prípadoch musí tvárnenie prebiehať v užšom teplotnom rozsahu, keď sa tento nepriaznivý vplyv ešte neprejaví. Tieto vplyvy sa určujú z diagramov plasticity. Napríklad mosadz s nízkym obsahom olova (až 0,02 %) má dobrú tvárniteľnosť aj nad 700 °C. Ak však obsah olova stúpne na 0,09 %, tvárniteľnosť sa už pri 800 °C výrazne zhoršuje.
+
+Prítomnosť dvoch alebo viacerých fáz v štruktúre má obzvlášť škodlivý vplyv na tvárniteľnosť kovu. Najlepšie plastické vlastnosti sa nachádzajú v jednofázových štruktúrach. Preto musí byť tvárnenie vykonané v teplotnom rozsahu jednej fázy. Ak je v štruktúre v dôsledku chemického zloženia prítomná ďalšia fáza, množstvo tejto druhej fázy by sa malo znížiť na najmenšiu mieru. Tento jav sa vyskytuje v niektorých typoch legovaných chrómových ocelí, ktoré obsahujú ďalšie legujúce prísady. V týchto oceliach má štruktúra gama fázy často aj určitý podiel delta feritovej fázy, čo zhoršuje ich tvárniteľnosť. Preto je potrebné, aby tieto ocele nemali v austenitickej štruktúre viac ako 5 až 7 % delta feritu, ak sa majú valcovať šikmým valcovaním na bezšvové rúrky. Pre iné metódy valcovania a kovania je povolený vyšší obsah delta feritu 12 až 15 %.
+
+Tvárniteľnosť ovplyvňuje aj rovnomernosť štruktúry. Vo všeobecnosti má homogénna štruktúra, hodnotená podľa veľkosti a tvaru zŕn, lepšie plastické vlastnosti ako štruktúra so zrnami rôznych veľkostí. K homogenite však patrí aj rovnomernosť chemického zloženia a množstvo a spôsob rozloženia rôznych inklúzií. Inklúzie a chemická heterogenita majú nepriaznivý vplyv na stav napätosti pri tvárnení. V dôsledku nerovnomernej napätosti môžu spôsobiť hromadenie vnútorných napätí, čím sa zhoršujú plastické vlastnosti kovov a zliatin. Na zlepšenie plastických vlastností sa kovy s takouto štruktúrou niekedy homogenizujú žíhaním. Homogenizáciou sa podľa praktických poznatkov môže tvárniteľnosť výrazne zlepšiť, až o 70 až 80 %.
+
+Inklúzie a fázové zložky s nízkymi teplotami tavenia majú nepriaznivý vplyv na tvárniteľnosť kovov za tepla. Zvyčajne ide o inklúzie a fázové zložky, ktoré tvoria eutektikum v kove. Toto eutektikum je obzvlášť nebezpečné, ak sa vylučuje prevažne pozdĺž hraníc zŕn.
 
 ### Teplotné a rýchlostné podmienky tvárniacich procesov {#sec-5-6-2}
 
+Tieto podmienky sa zisťujú z diagramov plasticity. Úlohou je určiť správny rozsah tvárniacich teplôt. Začiatočné tvárniace teploty sú zvyčajne v rozmedzí $0{,}85$ až $0{,}95 \cdot T_{t}$. Tvárnenie za tepla by sa s ohľadom na rekryštalizáciu malo skončiť pri teplote $0{,}7 \cdot T_{t}$. Pre mnohé kovy a zliatiny je však rozsah tvárniacich teplôt užší a tvárnenie za tepla sa musí skončiť pri teplote vyššej ako $0{,}7 \cdot T_{t}$. Pri voľbe rozsahu tvárniacich teplôt treba rešpektovať aj požiadavku, aby tvárniaci proces prebiehal iba v oblasti jednej fázy.
+
+Voľba tvárniacej teploty a rozsah tvárniacich teplôt musí byť tiež hodnotený z hľadiska mechanických vlastností výrobkov a veľkosti zŕn. Rozlišujeme:
+
+**a) Výrobky bez zvláštnych nárokov na mechanické vlastnosti a na veľkosť zrna**
+
+V tomto prípade vychádzame iba z diagramov tvárniteľnosti a neprihliadame na diagramy rekryštalizácie a veľkosť zŕn vytvorenú rekryštalizáciou. Tvárnenie prebieha v rámci intervalu teplôt, ktorý je optimálny podľa diagramov plasticity a deformačného odporu.
+
+**b) Výrobky s malými nárokmi na mechanické vlastnosti a s vysokými nárokmi na veľkosť zŕn**
+
+V takom prípade je správne pri výbere intervalu teplôt tvárnenia postupovať podľa diagramov rekryštalizácie a vybrať tie teploty, ktoré poskytujú najrovnomernejšiu rekryštalizovanú štruktúru. Diagramy tvárniteľnosti, teda diagramy plastických vlastností a deformačného odporu, sa tu musia podriadiť kritériu rekryštalizačných teplôt.
+
+**c) Výrobky s vysokými nárokmi na mechanické vlastnosti aj na veľkosť zrna**
+
+V tomto prípade je pri určovaní vhodných tvárniacich teplôt potrebné zohľadniť diagramy plasticity a deformačného odporu, diagramy rekryštalizácie a tiež nerovnomernosť deformácie, ktorá ovplyvňuje homogenitu tvárnenej kovovej štruktúry. Nízkym konečným teplotám tvárnenia sa treba vyhnúť, ak hrozí, že nerovnomerná deformácia môže spôsobiť tvárnenie s kritickým stupňom deformácie v niektorých častiach tvárneného objemu.
+
 ### Rovnomernosť deformácie, vplyv vonkajšieho trenia a vplyv stavu napätosti {#sec-5-6-3}
 
+Rovnomernosť deformácie má významný vplyv na celkovú plasticitu tvárneného kovu. Ak sa odstráni lokálne hromadenie deformácií, plasticita sa výrazne zvýši v celom tvárnenom objeme. Súvisí to s tým, že takéto akumulácie deformácií vedú k lokálnemu zvýšeniu deformačného odporu a koncentrácii napätia. To ľahko vedie k lokálnym porušeniam súdržnosti materiálu.
+
+Lokálne hromadenie deformácie vzniká v dôsledku vonkajšieho trenia medzi nástrojom a tvárneným materiálom. Tento jav možno zreteľne pozorovať v jednoduchom prípade ubíjania valca ([obr. 131](#obr-131)). Vrstvy materiálu na čelných plochách valca sa v dôsledku trenia nemôžu voľne rozširovať do strán, čo je možné v strede výšky valca, a valec sa vyduje do súdkovitého tvaru. Vo zvislom reze potom možno nájsť približne kužeľové rozhranie medzi vrstvami materiálu, ktoré sa môžu voľne rozširovať, a vrstvami brzdenými trením na čelnej ploche. Deformácia nie je vo valci rozložená rovnomerne a kužeľové rozhranie predstavuje miesta zvýšeného deformačného odporu. Deformačný odpor sa zvyšuje najmä pri takom veľkom ubití, že sa vrcholy oboch deformačných kužeľov stretnú. Ak sa však valec na čelných plochách kužeľovite vyhĺbi, príčina zvýšeného deformačného odporu sa odstráni. Deformácia bude rovnomernejšia a valec bude mať lepšiu tvárniteľnosť.
+
+Tento prostriedok na zvýšenie plasticity sa niekedy používa napríklad pri kovaní ingotov z ťažko tvárniteľných zliatin. Na zlepšenie tvárniteľnosti stačí prehĺbenie na koncoch ingotov.
+
+Ak vonkajšie trenie klesne, deformácia tvárneného objemu sa vyrovnáva, čím sa vytvárajú vhodnejšie podmienky na zlepšenie tvárniaceho procesu. Preto je potrebné venovať značnú pozornosť vonkajšiemu treniu počas tvárniacich procesov. Rôzne mazivá, ktoré odolávajú vysokým teplotám, ako parafín, grafit a tekuté sklo, sa osvedčili. Osvedčili sa aj vložky z mäkkých kovov vložené medzi nástroj a tvárnený materiál.
+
+::: {#obr-131}
+![Obr. 131. Nerovnomernosť deformácie pri ubíjaní valca](../obrazky/obr131.png)
+:::
+
+Počas ubíjania sa podmienky rovnomernej deformácie môžu zlepšiť tým, že kovadlo má kužeľovitý alebo klinovitý tvar. Podobne pri valcovaní sa robia tzv. rezné kalibre s výstupkami, ktoré sa zarezávajú do materiálu a pomáhajú pri intenzívnom tvárnení.
+
+Rovnomernosť deformácie a napätia súvisí s akumuláciou napätí v bodoch povrchových defektov východiskového materiálu. Na miestach povrchu, kde vznikajú ťahové napätia, sa v materiáli tvoria trhliny. Preto je potrebné takéto povrchové defekty vopred odstrániť.
+
+Na zlepšenie plastických vlastností sa používajú tvárniace procesy, pri ktorých prevažujú tlakové napätia. Ide predovšetkým o procesy s trojosým tlakom.
+
+V technickej praxi sa triaxiálny tlak aplikuje ako schéma stavu napätosti pri pretláčaní. Ide o výrobné procesy, pri ktorých tlakové oktaedrické napätie dosahuje vysokú hodnotu a deformácia sa vyznačuje „únikom“ tvárneného kovu cez otvor matrice zo zásobníka. Na začiatku deformácie je kov v zásobníku ubíjaný a pri určitej úrovni oktaedrického napätia deformácia pokračuje výtokom materiálu z matrice.
+
+Ďalším prípadom priaznivého stavu napätosti s prevládajúcim tlakovým napätím je valcovanie v uzavretých kalibroch a ťahanie v prievlaku. V oboch prípadoch je kov vystavený vysokému biaxiálnemu tlaku, pričom deformácia sa vyznačuje najmä predĺžením. Ťahanie drôtu, rúrok a tyčí je umožnené práve vplyvom veľkého biaxiálneho tlaku. Počas valcovania tento vysoký biaxiálny tlak umožňuje valcovanie s vysokým koeficientom predĺženia.
+
 ### Rekryštalizačné diagramy ako kritérium plasticity {#sec-5-6-4}
+
+Vo väčšine prípadov tvárnenia je plastická deformácia rozložená nerovnomerne v tvárnenom objeme. Rôzne časti objemu sú vystavené rôznym stupňom deformácie. Rozdiel medzi najväčším a najmenším stupňom deformácie možno označiť ako stupeň nehomogenity tvárneného objemu.
+
+Stupeň deformačnej nehomogenity môže mať významný vplyv, najmä na rovnomernosť štruktúry a veľkosť zŕn. To súvisí aj s mechanickými a fyzikálnymi vlastnosťami polotovaru alebo výkovku. Na objasnenie pojmu „stupeň deformačnej nehomogenity“ si predstavme, že obdĺžnikový obrys telesa sa počas tvárnenia zmení na plne vytiahnutý obrys podľa [obr. 132](#obr-132). Je zrejmé, že v strede uvedeného obrysu bude stupeň deformácie najväčší, a to $\varphi_{\text{max}}$. Okrajové časti tohto obrysu budú mať najmenší stupeň deformácie $\varphi_{\text{min}}$. Stupeň nehomogenity deformácie sa podľa danej definície vyjadrí výrazom: $\Delta\varphi = \varphi_{\text{max}} - \varphi_{\text{min}}$
+
+::: {#obr-132}
+![Obr. 132. Nerovnomernosť deformácie](../obrazky/obr132.png)
+:::
+
+::: {#obr-133}
+![Obr. 133. Rekryštalizačný diagram: I – dynamické tvárnenie, II – statické tvárnenie](../obrazky/obr133.png)
+:::
+
+V závislosti od stupňa deformačnej nehomogenity môže tvárnenie za tepla pri nízkych teplotách viesť k štruktúre s rôznymi veľkosťami zŕn v dôsledku rekryštalizácie. To závisí od toho, či sa v niektorom bode tvárneného objemu dosiahne kritický stupeň deformácie. Preto je pre takéto tvárnenie potrebné použiť ako dodatočné kritérium technologickej tvárniteľnosti aj rekryštalizačný diagram príslušného kovu.
+
+Príklad diagramu rekryštalizácie pre danú tvárniacu teplotu je zobrazený na [obr. 133](#obr-133). Plná čiara platí pre dynamickú a prerušovaná čiara pre statickú deformačnú silu. Úsek stupňa deformácie medzi $\varphi_{1}$ a $\varphi_{2}$ predstavuje oblasť kritických deformácií. Pri nerovnomernej deformácii sa môžu vyskytnúť nasledujúce prípady rozdielov v stupňoch deformácie:
+
+1. Stupeň nehomogenity deformácie je malý a maximálna deformácia je menšia ako dolná hranica oblasti kritických deformácií:
+
+$$
+\begin{array}{l}\Delta\varphi=\varphi_{\mathrm{max}}-\varphi_{\mathrm{min}}\ \ldots\ \text{malé}\\ \varphi_{\mathrm{max}}<\varphi_{1}\end{array}
+$$
+
+V takom prípade štruktúra vôbec nezhrubne. Zrno bude mať jednotnú veľkosť v celom tvárnenom objeme v závislosti od teploty tvárnenia. To platí pri tvárnení pod dolnou hranicou teplôt rekryštalizácie.
+
+2. Stupeň nejednotnosti deformácie je malý, ale nachádza sa v oblasti kritických deformácií:
+
+$$
+\begin{array}{l}\Delta\varphi=\varphi_{\mathrm{max}}-\varphi_{\mathrm{min}}\dots\ \text{malé}\\\varphi_{\mathrm{max}}<\varphi_{2};\quad\varphi_{\mathrm{min}}>\varphi_{1}\end{array}
+$$
+
+V takom prípade bude štruktúra nerovná, hrubozrnná so zrnami rôznych veľkostí. To platí pri tvárnení v oblasti kritických stupňov deformácie.
+
+3. Stupeň deformačnej nehomogenity je malý, ale je nad hornou hranicou kritickej oblasti:
+
+$$
+\begin{array}{r}{\Delta\varphi=\varphi_{\mathrm{max}}-\varphi_{\mathrm{min}}\;\ldots\;\text{malé}}\\ {\varphi_{\mathrm{max}}>\varphi_{2}\;;\quad\varphi_{\mathrm{min}}>\varphi_{2}}\end{array}
+$$
+
+V takom prípade bude zrno malé a jeho veľkosť závisí od teploty tvárnenia. Štruktúra bude tým rovnomernejšia, čím vyššie je dolná hranica stupňa deformácie nad hornou hranicou kritickej oblasti.
+
+4. Stupeň nejednotnosti deformácie je veľký a je nad oblasťou kritických stupňov deformácie:
+
+$$
+\begin{array}{l}\Delta\varphi=\varphi_{\mathrm{max}}-\varphi_{\mathrm{min}}\dots\ \text{veľké}\\\varphi_{\mathrm{max}}>\varphi_{2};\quad\varphi_{\mathrm{min}}>\varphi_{2}\end{array}
+$$
+
+Štruktúra nebude hrubozrnná, ale bude dosť nerovnomerná.
+
+5. Stupeň nehomogenity deformácie je veľký a čiastočne zasahuje do oblasti kritických deformácií:
+
+$$
+\begin{array}{r}{\Delta\varphi=\varphi_{\mathrm{max}}-\varphi_{\mathrm{min}}\;\ldots\;\text{veľké}}\end{array}
+$$
+
+Pritom môžu nastať dva prípady:
+
+$$
+\begin{array}{l}\varphi_{\mathrm{min}}<\varphi_{1}\;;\quad\varphi_{1}<\varphi_{\mathrm{max}}<\varphi_{2}\\ \varphi_{\mathrm{max}}>\varphi_{2}\;;\quad\varphi_{2}>\varphi_{\mathrm{min}}>\varphi_{1}\end{array}
+$$
+
+V takom prípade bude štruktúra nerovná, dôjde k miestnemu zhrubnutiu štruktúry a mechanické vlastnosti tvárneného kovu sa výrazne zhoršia.
+
+V súvislosti s použitím rekryštalizačných diagramov na posúdenie vhodného tvárniaceho postupu je potrebné spomenúť jav, že pri dynamickom pôsobení tvárniaceho nástroja zrno rastie viac než pri statickom tvárnení. Ak sa kov s hrubou štruktúrou tvárni takými silnými nárazmi, že dochádza k deformácii v oblasti kritických deformácií, zrno naďalej rastie a súdržnosť kovu sa ľahko naruší. Táto situácia je obzvlášť závažná pri tvárnení liatych štruktúr.
+
+Z týchto dôvodov sa často odporúča tvárniť slabými údermi, ale len tak, aby tvárnenie nezasiahlo do oblasti kritickej deformácie. Dodržiavanie takéhoto postupu je zvyčajne náročné. Preto je výhodnejšie tvárniť silnými údermi s vysokým stupňom deformácie, ktorý presahuje oblasť kritických deformácií. S týmto postupom boli získané dobré skúsenosti napríklad pri tvárnení hliníkovo-niklových zliatin.

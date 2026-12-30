@@ -2,106 +2,3252 @@
 
 ## Všeobecné otázky výpočtov pri tvárnení kovov {#sec-7-1}
 
+Pri tvárnení kovov sa výpočtami pre daný výrobok a podmienky technologického tvárniaceho procesu určuje vonkajšia sila, ktorá spôsobí požadovanú zmenu tvaru tvárneného materiálu. V podstate to znamená výpočet merných tlakov na dotykovej ploche nástroja a tvárneného materiálu. Na základe takto určených silových a energetických podmienok tvárniaceho procesu sa určujú požadované kapacity tvárniacej techniky, vypočítajú sa rozmery funkčných častí a navrhne sa ich realizácia.
+
+Preto sa pri výpočtoch technologických tvárniacich procesov určujú predovšetkým základné napätia v tvárnenom objeme a diferenciálne rovnice rovnováhy sa riešia spoločne s matematickými podmienkami plasticity. Dôležitou úlohou je pritom určenie okrajových podmienok. Okrajové podmienky sú vzťahy medzi normálovými a tangenciálnymi napätiami na voľnom povrchu tvárneného telesa, ako aj na povrchu, ktorý je v dotyku s tvárniacim nástrojom.
+
 ### Predpoklady výpočtov {#sec-7-1-1}
 
+Všeobecné matematické riešenia problémov plastického tvárnenia kovov vedú k zložitým nelineárnym diferenciálnym rovniciam s parciálnymi deriváciami. Základom takýchto výpočtov sú sústavy rovníc (2.91) a [(2.99)](#rov-2-99). Riešenie týchto rovníc je vo všeobecnosti náročné. Preto je potrebné zaviesť určité zjednodušenia do výpočtov konkrétnych prípadov tvárniacich procesov.
+
+Zjednodušujúce fyzikálne predpoklady sa týkajú mechanických vlastností tvárneného materiálu a teplotných podmienok deformácie. Predpokladá sa predovšetkým, že mechanické vlastnosti sú jednotné v celom tvárnenom objeme, vyjadrené deformačným odporom materiálu za daných teplotných a rýchlostných podmienok deformácie. Ďalej sa predpokladá izotropia vlastností tvárneného kovu. Pri tvárnení za tepla sa spevnenie materiálu, nezohľadňuje a jeho deformačný odpor sa v skúmanej časti plastickej deformácie považuje za konštantný. Keďže v plastickej mechanike je veľkosť deformačného odporu vyjadrená intenzitou napätia, tento predpoklad vedie pri tvárnení za tepla k myšlienke konštantnej intenzity napätia v celom tvárnenom objeme. Pri tvárnení za studena sa deformačný odpor mení v dôsledku spevnenia kovu, t. j. intenzita napätia sa zvyšuje. Ak však uvažujeme malý interval deformácie, dá sa vypočítať s priemernou hodnotou intenzity napätia cez celý tvárnený objem. Táto priemerná intenzita napätia má potom konštantnú hodnotu. Tento predpoklad však platí len pre pomerne malé rozsahy deformácií.
+
+Ďalším zjednodušením pri tvárnení za tepla je predpoklad rovnomernej teploty v celom tvárnenom objeme a s tým súvisiaci rovnaký deformačný odpor. V technických výpočtoch vyjadrujeme účinok nerovnomernej teploty zavedením korekčných koeficientov do príslušných rovníc.
+
+Vonkajšie trenie zohráva významnú úlohu. Na riešenie systémov diferenciálnych rovníc predpokladáme v teoretických výpočtoch, že trenie na dotykovej ploche materiálu a nástroja je nulové. V aplikovaných a technických výpočtoch, kde je potrebné zohľadniť vonkajšie trenie, predpokladáme izotropiu trenia a konštantnú veľkosť jeho koeficientu.
+
+Zjednodušené predpoklady o geometrii tvárniaceho procesu sa týkajú tvaru pásma deformácie a priebehu deformácie v tomto pásme. Napríklad pri valcovaní pásov a plechov sa šírenie nezohľadňuje a počíta sa s dvojosovou, teda rovinnou deformáciou. Pri ťahaní sa predpokladá rovnomerné rozloženie deformácie v prievlaku v smere ťahania. Ďalším zjednodušujúcim predpokladom používaným v technických výpočtoch valcovacích procesov je nahradenie ubíjania medzi valcovými povrchmi ubíjaním medzi šikmými doskami.
+
+Zjednodušenie okrajových podmienok na dotykových plochách nástrojov a tvárneného materiálu sa týka rozloženia normálnych napätí a súvisiacich tangenciálnych napätí. Predpokladá sa, že tieto napätia sú rozložené rovnomerne, alebo podľa nejakého jednoduchého, napríklad lineárneho zákona. Na voľných plochách sa predpokladajú nulové tangenciálne napätia.
+
 ### Metodika výpočtov technologických tvárniacich procesov {#sec-7-1-2}
+
+Základom výpočtov je riešenie diferenciálnych rovníc (2.91) a [(2.99)](#rov-2-99) a ďalších rovníc [(2.100)](#rov-2-100) až [(2.102)](#rov-2-102) odvodených v druhej časti knihy. Tieto rovnice tvoria základ presných teoretických výpočtov a s istým zjednodušením aj základ technických výpočtov.
+
+Výpočtové metódy sa líšia hlavne tým, či sú založené na presných všeobecných diferenciálnych rovnovážnych rovniciach alebo na zjednodušených rovniciach platných len pre určité typické prípady tvárniacich procesov. Riešenie všeobecných diferenciálnych rovnovážnych rovníc zvyčajne vyžaduje použitie rôznych približných metód integrácie. To však neumožňuje rozbor všeobecných zákonov, ako napríklad to, ako sily potrebné na deformáciu závisia od rôznych vplyvov. Ak sa diferenciálne rovnice upravia na približné, ale zjednodušené výrazy, je možná presná integrácia takýchto rovníc a tým aj rozbor vplyvov, od ktorých závisia sily potrebné pre tvárniaci proces. Táto výpočtová metóda sa však dá aplikovať len na niektoré jednoduché prípady tvárniacich procesov. Presnosť výpočtov potom závisí od toho, do akej miery približné diferenciálne rovnovážne rovnice skutočne zachytávajú stavy napätosti v tvárnenom objeme.
+
+Teoreticky presné výpočtové metódy sú možné pre zjednodušené prípady rovinnej napätosti a deformácie, na ktoré je možné previesť mnohé tvárniace procesy. Takto bola vypracovaná takzvaná metóda charakteristík tangenciálnych napätí. Charakteristikami sú sklzové čiary.
+
+Metódy technických výpočtov prevádzajú schému deformácie tvárniaceho procesu na zjednodušený rovinný alebo osovo symetrický problém a sú založené na približných diferenciálnych rovnovážnych rovniciach. To ich odlišuje od teoretických výpočtov, ktoré sú založené na presných diferenciálnych rovnovážnych rovniciach.
 
 ## Odvodenie približných diferenciálnych rovníc rovnováhy {#sec-7-2}
 
 ### Zásady metodiky výpočtov {#sec-7-2-1}
 
+Metóda výpočtu síl a určovania podmienok pre plastické tvárnenie kovov podľa približných diferenciálnych rovníc prevádza riešenie problémov na prípady rovinných stavov napätia a deformácie, teda na tzv. rovinný problém, alebo na prípad osovo symetrickej deformácie. Typickým príkladom riešenia problému za predpokladu rovinného stavu napätia a deformácie je ubíjanie obdĺžnikovej dosky medzi dvoma paralelnými plochými kovadlami. Podobne typickým príkladom osovo symetrickej deformácie je lisovanie vo valcovom zásobníku alebo ťahanie plnej tyče či drôtu kruhového prierezu v kužeľovitom prievlaku.
+
+Samotné výpočty sú založené na približných diferenciálnych rovniciach. Tieto rovnice sú odvodené z presných diferenciálnych rovnovážnych rovníc v obdĺžnikových alebo polárnych súradniciach, platných pre rovinnú deformáciu a dvojosové stavy napätosti. Ide o rovnice [(2.45)](#rov-2-45), [(2.46)](#rov-2-46). Pre axiálne symetrický prípad deformácie vo valcových súradniciach je východiskovým bodom zjednodušená rovnica [(2.43)](#rov-2-43) a pre rovnaký prípad deformácie, ale v guľových (sférických) súradniciach, zjednodušená rovnica [(2.44)](#rov-2-44). Úprava všetkých týchto presných diferenciálnych rovnovážnych rovníc na približné tvary rovníc musí byť vykonaná samostatne pre každý konkrétny prípad procesu tvarovania alebo pre skupinu geometricky podobných procesov.
+
+Väčšina technologických tvárniacich procesov prebieha tak, že sa celý povrch tvárneného objemu alebo jeho časť dotýka pracovných plôch nástrojov. Normálne a tangenciálne napätia sa nepočítajú cez celý tvárnený objem, ale iba na dotykovej ploche. Jednou z úloh výpočtov je určiť veľkosť dotykovej plochy, teda jej kolmú projekciu na smer merného tlaku.
+
+Na určenie veľkosti vonkajšej tvárniacej sily je rozhodujúci merný tlak na dotykovú plochu. Preto uvažujeme stav napätosti na tejto dotykovej ploche. Takéto riešenie problému je prijateľné, pretože integrál normálových napätí na tejto ploche predstavuje výsledný tlakový účinok, teda výslednú hodnotu požadovanej tvárniacej sily, čo je hlavný cieľ týchto výpočtov. Merný tlak sa potom definuje ako pomer výslednej sily na dotykovej ploche určený integráciou k projekcii tejto plochy na rovinu kolmú na smer výslednej sily.
+
+Dotyčné napätia vyvolané silami vonkajšieho trenia dosahujú svoju maximálnu hodnotu na dotykovej ploche nástroja s tvárneným objemom, ale zvyčajne nie sú na tomto povrchu rovnomerne rozložené. Dá sa však predpokladať, že v určitom reze majú tieto napätia konštantnú maximálnu veľkosť a v neutrálnom reze na osi symetrie tvárneného objemu sa rovnajú nule. Rozloženie tangenciálnych napätí spôsobených vonkajšími trecími silami bolo rozobrané v predchádzajúcej časti knihy.
+
+Pri týchto výpočtoch je dôležitá správna voľba súradníc. Riadi sa tvarom pásma deformácie a charakterom toku tvárneného kovu. Zásadou je, že bez ohľadu na zvolený súradnicový systém majú osi súradníc ležať v rovnakom smere ako hlavné osi napätia. Keďže sa predpokladá presná alebo približná zhoda hlavných osí napätia a deformácie, smery súradníc sa zhodujú aj so smermi hlavných osí deformácie. Za týchto predpokladov možno použiť zjednodušené, t. j. približné diferenciálne rovnice. Výpočtové metódy, ktoré sa niekedy uvádzajú v literatúre a v ktorých sa súradnicové osi stotožňujú s osami tvárneného telesa bez ohľadu na hlavné osi napätia a deformácie, nie sú správne. K nesprávnym záverom vedie použitie približnej rovnice, pre ktorú nie je zvolený súradnicový systém zodpovedajúci priebehu tvárnenia. Nesprávne by napríklad bolo riešiť pretláčanie v kužeľovej matrici približnými rovnicami v pravouhlých súradniciach namiesto guľových súradníc.
+
 ### Odvodenie približnej diferenciálnej rovnice rovnováhy pre prípad rovinnej deformácie medzi dvoma rovnobežnými doskami {#sec-7-2-2}
+
+Uvažujme prípad ubíjania výkovku s obdĺžnikovým prierezom, ktorý sa dotýka rovných kovadiel po celej šírke, má dostatočne veľkú dĺžku a táto dĺžka zostáva počas ubíjania nezmenená. Zmena hrúbky (výšky) výkovku sa plne prejaví ako zväčšenie šírky a ide teda o rovinný stav deformácie. Predpokladajme, že v smere dĺžky výkovku nepôsobia ani žiadne napätia, čo znamená, že ide aj o rovinný stav napätosti.
+
+Podľa predchádzajúcich všeobecných pravidiel metodiky výpočtu je najprv potrebné objasniť predpoklady matematického riešenia problému, ktoré sa týkajú súradníc a normálových tlakových a tangenciálnych napätí na dotykových plochách nástroja a tvárneného materiálu.
+
+Pri výbere súradnicového systému je vhodné zvoliť obdĺžnikové súradnice. Os X je orientovaná v smere jednej hlavnej deformácie, t. j. zväčšujúca sa šírka b, a os Y v smere druhej hlavnej deformácie, t. j. mení výšku (hrúbku) h. Obe pravouhlé súradnicové osi sa zhodujú so smerom hlavných deformácií aj smerom hlavných napätí. Počiatok súradníc je pritom v geometrickom strede prierezu výkovku. Toto spĺňa predtým uvedenú požiadavku na výber správneho súradnicového systému a polohy súradnicových osí ([obr. 150](#obr-150)).
+
+::: {#obr-150}
+![Obr. 150. Ubíjanie obdĺžnikového výkovku medzi dvoma rovnobežnými doskami](../obrazky/obr150.png)
+:::
+
+Druhý predpoklad matematického riešenia sa týka normálneho tlaku na dotykovej ploche. Môžeme predpokladať, že tento tlak je rovnomerne rozložený na dotykovej ploche a má rovnakú veľkosť na celej ploche. Ide o merný tlak, ktorého veľkosť sa rovná pomeru sily P k dotykovej ploche U, ktorá je kolmá na vektor sily P.
+
+Tretí predpoklad sa týka tangenciálnych napätí na dotykovej ploche. Predpokladáme izotropiu trenia a rovnako veľký koeficient trenia vo všetkých bodoch dotykovej plochy. Tangenciálne napätia spôsobené pôsobením trecích síl ako súčin merného tlaku a koeficientu trenia majú rovnakú veľkosť na celej dotykovej ploche.
+
+Ďalšie predpoklady matematického riešenia sa týkajú rozloženia napätia po výške výkovku. Uvažujeme homogénny materiál s rovnakým deformačným odporom v celom tvárnenom objeme. Pri pomerne malej hrúbke h deformácia ovplyvňuje celú hrúbku. Predpokladá sa, že normálne napätie $\sigma_{y}$ bude rovnaké v ktoromkoľvek vodorovnom reze a bude rovné mernému tlaku na dotykovej ploche.
+
+Čo sa týka rozdelenia tangenciálneho napätia, predpokladá sa, že bude mať nad osou X rovnaké rozdelenie ako pod osou X. Najväčšie bude na povrchu na dotykovej ploche, kde sa rovná príslušnej elementárnej trecej sile, a v strede, pozdĺž osi X, bude mať nulovú hodnotu. V plastickom stave materiálu je maximálna hodnota tangenciálneho napätia rovná medzi klzu v šmyku $\tau_{K}$, ako už bolo odvodené. Rozloženie tangenciálneho napätia $\tau_{yx}$ po výške výkovku sa môže líšiť, ale bude rovnaké vo všetkých vertikálnych rezoch pre ľubovoľné x-súradnice, ktoré sa líšia v rozsahu od $-\frac{b}{2}$ do $\frac{b}{2}$. Obrázok zobrazuje lineárne rozdelenie $\left|\tau_{yx}\right| = \left|\tau_{xy}\right|$ napätia.
+
+Nakoniec je potrebný predpoklad o rozložení napätia $\sigma_x$ po výške výkovku. Pri zohľadnení predpokladu rovnomernosti deformačného odporu môžeme predpokladať, že napätie $\sigma_x$ nie je funkciou y-súradnice, ale iba x-súradnice.
+
+Pre matematické riešenie problému použijeme systém diferenciálnych rovníc [(2.45)](#rov-2-45) pre rovinné napätie:
+
+$$
+\frac{\partial\sigma_{x}}{\partial x}+\frac{\partial\tau_{y x}}{\partial y}=0
+$$
+
+$$
+\frac{\partial\sigma_{y}}{\partial y}+\frac{\partial\tau_{x y}}{\partial x}=0
+$$
+
+Podľa uvedených predpokladov sa parciálna derivácia $\frac{\partial \sigma_x}{\partial x}$ rovná úplnej derivácii $\frac{\mathrm{d}\sigma_x}{\mathrm{d}x}$. Parciálna derivácia $\frac{\partial \sigma_y}{\partial y}$ je vzhľadom na konštantnú hodnotu $\sigma_y$ nulová. Navyše $\tau_{yx}$ je len funkciou y, takže namiesto parciálnej derivácie $\frac{\partial \tau_{yx}}{\partial y}$ možno zapísať úplnú deriváciu $\frac{\mathrm{d}\tau_{yx}}{\mathrm{d}y}$. Z daných parciálnych diferenciálnych rovníc sa používa len prvá z oboch rovníc, a to v tvare úplných derivácií:
+
+::: {#rov-7-1}
+$$
+\frac{\mathrm{d}\sigma_{x}}{\mathrm{d}x}+\frac{\mathrm{d}\tau_{yx}}{\mathrm{d}y}=0
+\tag{7.1}
+$$
+:::
+
+Na odvodenie rovnovážnej rovnice musíme integrovať vzťah [(7.1)](#rov-7-1) v medziach y = 0 až y = $\frac{h}{2}$:
+
+$$
+\int\limits_{0}^{\frac{h}{2}}\frac{\mathrm{d}\sigma_{\mathrm{x}}}{\mathrm{d}x}\cdot\mathrm{d}y+\int\limits_{0}^{\frac{h}{2}}\frac{\mathrm{d}\tau_{\mathrm{yx}}}{\mathrm{d}y}\cdot\mathrm{d}y=0
+$$
+
+Pretože $\frac{\mathrm{d}\sigma_x}{\mathrm{d}x}$ nezávisí od y, vychádza po úprave
+
+$$
+\frac{\mathrm{d}\sigma_{\mathrm{x}}}{\mathrm{d}x}\cdot\int_{0}^{\frac{h}{2}}\mathrm{d}y+\int_{0}^{\tau_{\mathrm{K}}}\mathrm{d}\tau_{\mathrm{yx}}=0
+$$
+
+Po integrácii, dosadení medzí a úprave dostaneme:
+
+::: {#rov-7-2}
+$$
+\frac{\mathrm{d}\sigma_{\mathrm{x}}}{\mathrm{d}x}+\frac{2\tau_{\mathrm{K}}}{h}=0
+\tag{7.2}
+$$
+:::
+
+Toto je približná rovnovážna rovnica pre prípad ubíjania dosky bez šírenia medzi plochými rovnobežnými kovadlami.
+
+Výraz [(7.2)](#rov-7-2) možno odvodiť aj priamo, ak namiesto všeobecného priebehu $\tau_{yx}$ po hrúbke dosky uvažujeme lineárny priebeh tohto napätia. Ak je napätie na povrchu $\tau_{K}$, potom vo vzdialenosti y od osi X je napätie
+
+$$
+\tau_{\mathrm{yx}}=\tau_{\mathrm{K}}\cdot\frac{2y}{h}=\tau_{\mathrm{xy}}
+$$
+
+Diferenciáciou dostaneme
+
+$$
+\mathrm{d}\tau_{\mathrm{yx}}=\frac{2 \cdot \tau_{\mathrm{K}}}{h}\cdot\mathrm{d}y=\mathrm{d}\tau_{\mathrm{xy}}
+$$
+
+Ak tento výraz dosadíme do rovnice [(7.1)](#rov-7-1), po úprave dostaneme rovnicu [(7.2)](#rov-7-2).
+
+Ak priebeh napätia $\tau_{xy}$ po hrúbke dosky nie je lineárny, musíme integrovať výraz [(7.1)](#rov-7-1). Vzťah $\tau_{xy} = f(y)$ pritom nie je potrebné poznať, pretože riešime stav napätosti na dotykovej ploche.
 
 ### Odvodenie približnej diferenciálnej rovnice rovnováhy pre prípad deformácie medzi dvoma šikmými doskami {#sec-7-2-3}
 
+Ide o prípad ubíjania klinovitého výkovku, ako je znázornené na [obr. 151](#obr-151). Okrem výberu súradníc možno pre tento prípad deformácie prijať rovnaké matematické predpoklady ako v predchádzajúcom prípade. Na riešenie problému v prípade rovinnej deformácie a napätia však používame polárne súradnice $\varrho$ a $\varphi$ so stredom O v priesečníku obrysov oboch dosiek. Predpokladáme malý uhol $\alpha$. Polohu osi $\varrho$ volíme tak, aby bola osou symetrie tohto uhla.
+
+Dotyčné napätie je, podobne ako v predchádzajúcom prípade, rozdelené tak, že má najvyššiu hodnotu $\tau_{K}$ na dotykovej ploche a nulu na $\varrho$ osi, a má rovnaký priebeh v rezoch na ľubovoľnom polomere r.
+
+Pri riešení začíname sústavou rovníc [(2.46)](#rov-2-46):
+
+$$
+\frac{\partial\sigma_{\mathrm{r}}}{\partial r}+\frac{1}{r}\cdot\frac{\partial\tau_{\varphi}\mathrm{r}}{\partial\varphi}+\frac{\sigma_{\mathrm{r}}-\sigma_{\varphi}}{r}=0
+$$
+
+$$
+\frac{\partial\tau_{\mathrm{r}\varphi}}{\partial r}+\frac{1}{r}\cdot\frac{\partial\sigma_{\varphi}}{\partial\varphi}+\frac{2\tau_{\mathrm{r}\varphi}}{r}=0
+$$
+
+Analogicky k predchádzajúcemu prípadu ubíjania medzi rovnobežnými doskami predpokladáme, že normálové napätia závisia iba od polomeru r a nie od uhla $\varphi$. Potom na riešenie problému
+
+::: {#obr-151}
+![Obr. 151. Ubíjanie klinovitého výkovku medzi dvoma šikmými doskami](../obrazky/obr151.png)
+:::
+
+použijeme prvú zo sústavy rovníc [(2.46)](#rov-2-46), pretože v druhej rovnici sa prvý a druhý člen rovnajú nule, a teda aj tretí člen je nulový. Základná diferenciálna rovnica bude mať po vynásobení $\mathrm{d}\varphi$ a pri $|\tau_{\varphi r}| = |\tau_{r\varphi}|$ tento tvar:
+
+::: {#rov-7-3}
+$$
+\frac{\mathrm{d}\sigma_{\mathrm{r}}}{\mathrm{d}r}\cdot\mathrm{d}\varphi+\frac{1}{r}\cdot\mathrm{d}\tau_{\mathrm{r}\varphi}+\frac{\sigma_{\mathrm{r}}-\sigma_{\varphi}}{r}\cdot\mathrm{d}\varphi=0
+\tag{7.3}
+$$
+:::
+
+Túto rovnicu integrujeme v medziach uhla od $\varphi = 0$ do $\frac{\alpha}{2}$ a napätia od $\tau_{r\varphi} = 0$ do $\tau_{\mathrm{K}}$:
+
+$$
+\frac{\mathrm{d}\sigma_{\mathrm{r}}}{\mathrm{d}r}\cdot\frac{\alpha}{2}+\frac{1}{r}\cdot\tau_{\mathrm{K}}+\frac{\sigma_{\mathrm{r}}-\sigma_{\varphi}}{r}\cdot\frac{\alpha}{2}=0
+$$
+
+Ak tento vzťah vydelíme členom $\frac{\alpha}{2}$ dostaneme konečný tvar približnej diferenciálnej rovnice rovnováhy v polárnych súradniciach:
+
+::: {#rov-7-4}
+$$
+\frac{\mathrm{d}\sigma_{\mathrm{r}}}{\mathrm{d}r}+\frac{2\tau_{\mathrm{K}}}{r\cdot\alpha}+\frac{\sigma_{\mathrm{r}}-\sigma_{\varphi}}{r}=0
+\tag{7.4}
+$$
+:::
+
+Za predpokladu lineárneho rozdelenia napätia $\tau_{\varphi r}$ po hrúbke výkovku, t. j. v závislosti od uhla $\varphi$, rovnicu [(7.4)](#rov-7-4) možno odvodiť aj priamo bez integrácie počiatočnej diferenciálnej rovnice. V tomto prípade platí pre $\tau_{\varphi r}$ nasledujúci vzťah:
+
+$$
+\tau_{\varphi\mathrm{{r}}}=\frac{2\varphi}{\alpha}\cdot\tau_{\mathrm{K}}=\tau_{\mathrm{{r}}\varphi}
+$$
+
+Ak tento výraz diferencujeme podľa $\varphi$, dostaneme:
+
+$$
+\mathrm d\tau_{\varphi\mathrm r}=\frac{2\tau_{\mathrm K}}{\alpha}\cdot\mathrm d\varphi=\mathrm d\tau_{\mathrm r\varphi}
+$$
+
+Ak tento vzťah dosadíme do počiatočnej rovnice [(7.3)](#rov-7-3), po úprave dostaneme rovnicu [(7.4)](#rov-7-4).
+
+Opísaný prípad deformácie medzi dvoma naklonenými doskami sa tiež používa s určitým priblížením na riešenie problémov valcovania na hladkých valcoch bez šírenia. V tomto prípade je pásmo deformácie ohraničené dvoma kruhovými oblúkmi súmernými podľa osi valcovania. Keďže priemer valcov je zvyčajne veľký a záberový uhol malý, možno tieto oblúky s vhodným priblížením nahradiť tetivami, ktoré sa pretínajú v spoločnom bode na osi valcovania. Táto os ako os symetrie je osou $\varrho$. Týmto spôsobom sa všeobecne matematicky riešiteľný prípad dvojosovej, teda rovinnej deformácie pri valcovaní prevedie na rovinný problém v polárnych súradniciach.
+
 ### Odvodenie približnej diferenciálnej rovnice rovnováhy pre prípad pechovania kruhovej dosky medzi rovnobežnými kovadlami {#sec-7-2-4}
+
+V tomto prípade sa doska pri zmene hrúbky rozširuje rovnomerne po celom kruhovom obryse. Ide teda o prípad trojosovej deformácie a trojosovej napätosti. Deformácie sú však vo všetkých radiálnych smeroch rovnako veľké a na určitom polomere sú rovnako veľké aj radiálne napätia. Preto je možné matematické riešenie previesť na prípad osovo symetrickej deformácie vo valcových súradniciach. Osou symetrie je zvislá os kruhovej dosky. Je to os Z valcových súradníc. Pôsobia v nej výsledné vonkajšie sily P, takže napätia vo valcovom reze na ľubovoľnom polomere r sú rovnako veľké.
+
+Inak prijímame rovnaké predpoklady na riešenie problému týkajúceho sa normálnych a tangenciálnych napätí ako v predchádzajúcich príkladoch. Schéma ubíjania je znázornená na [obr. 152](#obr-152).
+
+::: {#obr-152}
+![Obr. 152. Ubíjanie kruhovej dosky medzi dvoma rovnobežnými kovadlami](../obrazky/obr152.png)
+:::
+
+Počiatočné všeobecné rovnice sú systémom parciálnych diferenciálnych rovníc [(2.43)](#rov-2-43):
+
+$$
+\frac{\partial\sigma_{\mathrm{r}}}{\partial r}+\frac{1}{r}\cdot\frac{\partial\tau_{\varphi\mathrm{r}}}{\partial\varphi}+\frac{\partial\tau_{\mathrm{zr}}}{\partial z}+\frac{\sigma_{\mathrm{r}}-\sigma_{\varphi}}{r}=0
+$$
+
+$$
+\frac{\partial\tau_{\mathrm{r}\varphi}}{\partial r}+\frac{1}{r}\cdot\frac{\partial\sigma_{\varphi}}{\partial\varphi}+\frac{\partial\tau_{\mathrm{z}\varphi}}{\partial z}+\frac{2\tau_{\mathrm{r}\varphi}}{r}=0
+$$
+
+$$
+\frac{\partial\tau_{\mathrm{rz}}}{\partial r}+\frac{1}{r}\cdot\frac{\partial\tau_{\varphi\mathrm{z}}}{\partial\varphi}+\frac{\partial\sigma_{\mathrm{z}}}{\partial z}+\frac{\tau_{\mathrm{rz}}}{r}=0
+$$
+
+Vzhľadom na symetriu deformácie okolo osi Z možno predpokladať, že napätie nezávisí od uhla $\varphi$. V takom prípade platí vzťah pre párové tangenciálne napätia:
+
+$$
+\tau_{\mathrm{r}\varphi}=\tau_{\varphi\mathrm{r}}=0
+$$
+
+Zadaný systém parciálnych diferenciálnych rovníc ako základné rovnice na riešenie osovo symetrického problému vo valcových súradniciach sa zjednodušuje na dve parciálne diferenciálne rovnice:
+
+::: {#rov-7-5}
+$$
+\left. \begin{array}{l l}{\displaystyle\frac{\partial\sigma_{\mathrm{r}}}{\partial\mathrm{r}}+\frac{\partial\tau_{\mathrm{zr}}}{\partial z}+\frac{\sigma_{\mathrm{r}}-\sigma_{\varphi}}{r}=0}\\ {\displaystyle\frac{\partial\tau_{\mathrm{rz}}}{\partial r}+\frac{\partial\sigma_{\mathrm{z}}}{\partial z}+\frac{\tau_{\mathrm{rz}}}{r}=0}\end{array}\right\}
+\tag{7.5}
+$$
+:::
+
+Pri riešení týchto parciálnych diferenciálnych rovníc môžeme z rovnakých dôvodov, ktoré vysvetľujeme pri riešení rovinnej deformácie medzi dvoma paralelnými doskami, predpokladať, že napätia v smere hrúbky kruhovej dosky sú konštantné. Potom sa na ďalší výpočet použije iba prvá z dvoch rovníc [(7.5)](#rov-7-5), pretože členy na ľavej strane druhej rovnice sú nulové. Prvú z dvoch rovníc [(7.5)](#rov-7-5) integrujeme v medziach od z = 0 do $\frac{h}{2}$:
+
+$$
+\int\limits_{0}^{\frac{h}{2}}\frac{\partial\sigma_{\mathrm{r}}}{\partial r}\cdot\mathrm{d}z+\int\limits_{0}^{\frac{h}{2}}\frac{\partial\tau_{\mathrm{rz}}}{\partial z}\cdot\mathrm{d}z+\int\limits_{0}^{\frac{h}{2}}\frac{\sigma_{\mathrm{r}}-\sigma_{\varphi}}{r}\cdot\mathrm{d}z=0
+$$
+
+Napätie $\sigma_{\mathrm{r}}$ je v tomto zjednodušenom prípade len funkciou r. Príslušná parciálna derivácia bude potom úplnou deriváciou $\frac{\mathrm{d}\sigma_{\mathrm{r}}}{\mathrm{d}r}$, nezávislou od súradnice z, a parciálny diferenciál súradnice z bude úplným diferenciálom dz. Uvedená rovnica bude mať teraz tento tvar:
+
+$$
+\frac{\mathrm{d}\sigma_{\mathrm{r}}}{\mathrm{d}r}\int\limits_{0}^{\frac{h}{2}}\mathrm{d}z+\int\limits_{0}^{\tau_{\mathrm{K}}}\mathrm{d}\tau_{\mathrm{rz}}+\frac{\sigma_{\mathrm{r}}-\sigma_{\varphi}}{r}\int\limits_{0}^{\frac{h}{2}}\mathrm{d}z=0
+$$
+
+Integráciou a úpravou získame približnú diferenciálnu rovnicu rovnováhy pre danú osovo symetrickú deformáciu:
+
+::: {#rov-7-6}
+$$
+\frac{\mathrm{d}\sigma_{\mathrm{r}}}{\mathrm{d}r}+\frac{2\tau_{\mathrm{K}}}{h}+\frac{\sigma_{\mathrm{r}}-\sigma_{\varphi}}{r}=0
+\tag{7.6}
+$$
+:::
+
+Ak je napätie $\tau_{rz}$ po výške dosky h rozdelené podľa priamky, môžeme vyššie uvedenú rovnicu odvodiť priamo pomocou vzťahu:
+
+$$
+\tau_{\mathrm{rz}}=\frac{2 \cdot z}{h}\cdot\tau_{\mathrm{K}}
+$$
+
+Postup riešenia je rovnaký ako pri ubíjaní výkovku s obdĺžnikovým prierezom medzi dvoma paralelnými kovadlami.
 
 ### Odvodenie približnej diferenciálnej rovnice rovnováhy pre prípad lisovania vo valcovom zásobníku {#sec-7-2-5}
 
+Takýto prípad lisovania, využívaný pri pretláčaní (vytláčaní), schematicky znázornený na [obr. 153](#obr-153), je tiež príkladom osovo-symetrickej deformácie. Na vyriešenie problému sa používajú valcové súradnice r, $\varphi$, z. Os Z sa zhoduje s osou zásobníka. Počiatok súradníc O sa vyberá na priesečníku osi Z a spodnej roviny zásobníka.
+
+V tomto prípade predpokladáme, že normálne napätia v rovinných prierezoch kolmých na os Z nezávisia od polomeru r. Preto predpokladáme, že normálne napätia spôsobené tlakom razníka sú rovnomerne rozložené v prierezoch a majú rovnakú veľkosť v celom priereze. Čo sa týka tangenciálnych napätí spôsobených trením na valcovú dotykovú plochu zásobníka, predpokladáme, že majú najväčšiu veľkosť na povrchu tvárneného materiálu a klesajú smerom k osi Z na nulu. Rozloženie dotyčných napätí $\tau_{rz}$ v priečnom priereze sa môže líšiť, v najjednoduchšom prípade lineárne, ako je znázornené na [obr. 153](#obr-153). Maximálna hodnota tohto šmykového napätia je $\tau_{K}$.
+
+Na výpočet tohto prípadu osovo symetrickej deformácie používame základné parciálne diferenciálne rovnice [(7.5)](#rov-7-5). Ak tieto rovnice vynásobíme r a z už uvedených dôvodov použijeme druhú z dvoch rovníc [(7.5)](#rov-7-5) na ďalšie riešenie,
+
+::: {#obr-153}
+![Obr. 153. Lisovanie vo valcovom zásobníku](../obrazky/obr153.png)
+:::
+
+prevedie sa problém na riešenie týchto integrálov:
+
+$$
+\int\limits_{0}^{\frac{d}{2}}\frac{\mathrm{d}\tau_{\mathrm{rz}}}{\mathrm{d}r}\cdot r\,\mathrm{d}r+\int\limits_{0}^{\frac{d}{2}}\frac{\mathrm{d}\sigma_{\mathrm{z}}}{\mathrm{d}z}\cdot r\,\mathrm{d}r+\int\limits_{0}^{\frac{d}{2}}\tau_{\mathrm{rz}}\,\mathrm{d}r=0
+$$
+
+Po úprave:
+
+$$
+\frac{\mathrm{d}\sigma_{\mathrm{z}}}{\mathrm{d}z}\int\limits_{0}^{\frac{d}{2}}r\,\mathrm{d}r+\int\limits_{0}^{\frac{d}{2}}\left(\frac{\mathrm{d}\tau_{\mathrm{rz}}}{\mathrm{d}r}\cdot r+\tau_{\mathrm{rz}}\right)\mathrm{d}r=0
+$$
+
+Výraz v zátvorke druhého integrálu je deriváciou súčinu
+
+$$
+\frac{\mathrm{d}(\tau_{\mathrm{rz}}\cdot r)}{\mathrm{d}r}
+$$
+
+Pomocou tohto vzťahu integrujeme výrazy:
+
+$$
+\begin{array}{c}\displaystyle\frac{\mathrm{d}\sigma_{\mathrm{z}}}{\mathrm{d}z}\int\limits_{0}^{\frac{d}{2}}r\cdot\mathrm{d}r+\int\limits_{0}^{\frac{d}{2}}\frac{\mathrm{d}(\tau_{\mathrm{rz}}\cdot r)}{\mathrm{d}r}\cdot\mathrm{d}r=0\\ \displaystyle\frac{\mathrm{d}\sigma_{\mathrm{z}}}{\mathrm{d}z}\left[\frac{r^{2}}{2}\right]_{0}^{\frac{d}{2}}+\Big[\tau_{\mathrm{rz}}\cdot r\Big]_{0}^{\frac{d}{2}}=0\end{array}
+$$
+
+Po úprave dostaneme tento konečný tvar približnej diferenciálnej rovnice:
+
+::: {#rov-7-7}
+$$
+\frac{\mathrm{d}\sigma_{\mathrm{z}}}{\mathrm{d}z}+\frac{4\tau_{\mathrm{K}}}{d}=0
+\tag{7.7}
+$$
+:::
+
+Podobne ako v predchádzajúcich prípadoch môžeme odvodiť rovnicu [(7.7)](#rov-7-7), ak predpokladáme lineárne rozdelenie tangenciálneho napätia $\tau_{rz}$ pozdĺž polomeru zásobníka:
+
+$$
+\tau_{\mathrm{rz}}=\frac{2\cdot r}{d}\cdot\tau_{\mathrm{K}}
+$$
+
+Diferenciáciou tohto vzťahu a dosadením príslušného diferenciálu do druhej rovnice sústavy [(7.5)](#rov-7-5) získame po úprave rovnicu [(7.7)](#rov-7-7).
+
+Opísaný prípad osovo symetrickej deformácie možno aplikovať aj na pretláčanie valcovou matricou a na ťahanie valcovým prievlakom.
+
 ### Odvodenie približnej diferenciálnej rovnice rovnováhy pre prípad pretláčania v kužeľovej matrici {#sec-7-2-6}
+
+Pri vytláčaní profilov a rúr s kruhovým prierezom je tvar výrobku určený kužeľovou matricou, ktorá uzatvára valcový zásobník. Tento technologický proces je schematicky zobrazený na [obr. 154](#obr-154). Opäť ide o príklad osovo symetrickej deformácie, ale na jeho riešenie sa používajú guľové súradnice $\varrho$, $\alpha$, $\varphi$, ktorých počiatok O je v spoločnom priesečníku povrchových priamok kužeľovej plochy matrice. Tento priesečník leží na spoločnej osi symetrie, ktorou je os matrice. V tomto prípade materiál tečie v smere sprievodiča $\varrho$. Preto možno toto tečenie nazvať radiálnym. Osovo symetrické radiálne tečenie materiálu v kužeľovej matrici sa vyznačuje tým, že nemusíme brať do úvahy závislosť napätia od uhla $\varphi$, pretože vplyv uhla plne vyjadruje závislosť napätia od uhla $\alpha$. Preto sú derivácie napätí podľa uhla $\varphi$ rovné nule. Platí tiež, že $\tau_{\varrho\varphi} = 0$ a $\tau_{\alpha\varphi} = 0$. Za týchto predpokladov sa sústava troch všeobecných diferenciálnych rovníc [(2.44)](#rov-2-44), ktoré platia pre guľové súradnice, redukuje pre osovo symetrickú deformáciu na dve rovnice:
+
+::: {#obr-154}
+![Obr. 154. Pretláčanie alebo ťahanie v kužeľovej matrici](../obrazky/obr154.png)
+:::
+
+::: {#rov-7-8}
+$$
+\left.\begin{array}{l}\displaystyle\frac{\partial\sigma_{\varrho}}{\partial\varrho}+\frac{1}{\varrho}\cdot\frac{\partial\tau_{\alpha\varrho}}{\partial\alpha}+\frac{1}{\varrho}\left[2\sigma_{\varrho}-\left(\sigma_{\alpha}+\sigma_{\varphi}\right)+\tau_{\alpha\varrho}\cdot\operatorname{cotg}\alpha\right]=0\\ \displaystyle\frac{\partial\tau_{\varrho\alpha}}{\partial\varrho}+\frac{1}{\varrho}\cdot\frac{\partial\sigma_{\alpha}}{\partial\alpha}+\frac{1}{\varrho}\left[3\tau_{\alpha\varrho}+\left(\sigma_{\alpha}-\sigma_{\varphi}\right)\cdot\operatorname{cotg}\alpha\right]=0\end{array}\right\}
+\tag{7.8}
+$$
+:::
+
+Tretie členy všetkých troch rovníc sústavy [(2.44)](#rov-2-44) sú nulové, pretože vyjadrujú parciálnu deriváciu napätí $\tau_{\varphi\varrho}$, $\tau_{\varphi\alpha}$ a $\sigma_{\varphi}$ podľa uhla $\varphi$. Ostatné členy tretej rovnice sústavy [(2.44)](#rov-2-44) sú tiež nulové, pretože obsahujú napätia $\tau_{\varrho\varphi}$ a $\tau_{\alpha\varphi}$ rovné nule.
+
+Odvodené parciálne diferenciálne rovnice [(7.8)](#rov-7-8) sa používajú na ďalší výpočet osovo symetrického radiálneho tečenia. Musíme brať do úvahy, že hlavné pomerné deformácie $\varepsilon_{\alpha}$ a $\varepsilon_{\varphi}$ sú rovnako veľké. Preto sú rovnaké aj zodpovedajúce hlavné normálové napätia $\sigma_{\alpha} = \sigma_{\varphi}$. Takýto prípad, keď sú dve hlavné normálové napätia rovnako veľké, sa v teórii plasticity vyjadruje ako tzv. „plná plasticita“.
+
+Pretože podľa prijatých predpokladov je $\tau_{\varrho\alpha}$ malé, je prvý člen druhej rovnice nulový, rovnako ako prvý člen v zátvorke. Za predpokladu $\sigma_{\alpha} = \sigma_{\varphi}$ je nulový aj ich rozdiel v zátvorke. To vedie k tomu, že aj druhý člen druhej rovnice [(7.8)](#rov-7-8) je nulový a na ďalšie riešenie problému možno použiť len prvú z oboch rovníc. Túto rovnicu možno integrovať v medziach uhla od $\alpha = 0$ do $\frac{\beta}{2}$ pre úplný diferenciál $\mathrm{d}\alpha$:
+
+$$
+\int\limits_{0}^{\frac{\beta}{2}}\frac{\partial\sigma_{\varrho}}{\partial\varrho}\cdot\mathrm{d}\alpha+\frac{1}{\varrho}\int\limits_{0}^{\frac{\beta}{2}}\frac{\partial\tau_{\alpha\varrho}}{\partial\alpha}\cdot\mathrm{d}\alpha+\frac{1}{\varrho}\int\limits_{0}^{\frac{\beta}{2}}\left[2\sigma_{\varrho}-(\sigma_{\alpha}+\sigma_{\varphi})+\tau_{\alpha\varrho}\cdot\operatorname{cotg}\alpha\right]\mathrm{d}\alpha=0
+$$
+
+Pri riešení týchto integrálov použijeme nasledujúce zjednodušujúce predpoklady:
+
+a) Dotyčné napätie je najväčšie na dotykovej ploche a rovná sa medzi klzu v šmyku $\tau_K$, zatiaľ čo na osi symetrie je nulové. Jeho rozloženie v objeme tvárneného kovu sa môže líšiť, ale pre jednoduchosť predpokladáme lineárne rozdelenie. V tomto prípade platí nasledujúci vzťah:
+
+$$
+\tau_{\alpha\varrho}=\frac{2\alpha}{\beta}\cdot\tau_{\mathrm{K}}
+$$
+
+b) Uhol $\alpha$ považujeme za malý, takže nasledujúci vzťah možno zapísať s vhodným priblížením:
+
+$$
+\operatorname{cotg}\alpha\doteq\frac{1}{\alpha}
+$$
+
+Pri všetkých predpokladoch prijatých na riešenie tohto prípadu tvárniaceho procesu je normálové napätie $\sigma_{\varrho}$ len funkciou $\varrho$ a parciálna derivácia $\tau_{\alpha\varrho}$ je úplnou deriváciou podľa $\alpha$. Potom môžeme dané integrály upraviť do tohto tvaru:
+
+$$
+\frac{\mathrm{d}\sigma_{\varrho}}{\mathrm{d}\varrho}\int\limits_{0}^{\frac{\beta}{2}}\mathrm{d}\alpha+\frac{1}{\varrho}\int\limits_{0}^{\tau_{\mathrm{K}}}\mathrm{d}\tau_{\alpha\varrho}+\frac{2\sigma_{\varrho}}{\varrho}\int\limits_{0}^{\frac{\beta}{2}}\mathrm{d}\alpha-\frac{2\sigma_{\alpha}}{\varrho}\int\limits_{0}^{\frac{\beta}{2}}\mathrm{d}\alpha+\frac{2\tau_{\mathrm{K}}}{\varrho\cdot\beta}\int\limits_{0}^{\frac{\beta}{2}}\frac{1}{\alpha}\cdot\alpha\cdot\mathrm{d}\alpha=0
+$$
+
+Výpočtom týchto integrálov a úpravou výrazu získame túto približnú diferenciálnu rovnicu rovnováhy:
+
+::: {#rov-7-9}
+$$
+\frac{\mathrm{d}\sigma_{\varrho}}{\mathrm{d}\varrho}+\frac{4\tau_{\mathrm{K}}}{\varrho\cdot\beta}+\frac{2(\sigma_{\varrho}-\sigma_{\alpha})}{\varrho}=0
+\tag{7.9}
+$$
+:::
+
+Ak uvažujeme lineárny priebeh dotyčných napätí medzi osou a povrchom tvárneného materiálu, t. j. keď prijmeme vzťah
+
+$$
+\tau_{\alpha\varrho}=\frac{2\alpha}{\beta}\cdot\tau_{\mathrm{K}}
+$$
+
+môžeme rovnicu [(7.9)](#rov-7-9) odvodiť priamo bez integrácie východiskovej diferenciálnej rovnice [(7.8)](#rov-7-8). Výraz pre $\tau_{\alpha\varrho}$ diferencujeme a v ďalšom riešení postupujeme podobne ako v predchádzajúcich prípadoch.
+
+Odvodená diferenciálna rovnica rovnováhy [(7.9)](#rov-7-9) platí len pre malé uhly $\alpha$ ak platí vzťah
+
+$$
+\operatorname{cotg}\alpha\doteq\frac{1}{\alpha}
+$$
+
+Až do uhla $\alpha \leq 30^\circ$ nepresahuje odchýlka medzi kotangensom a prevrátenou hodnotou uhla 10 %. V takom prípade je možné vychádzať z uvedených zjednodušujúcich predpokladov, najmä z predpokladu „plnej plasticity“, a pri výpočte približnej diferenciálnej rovnice použiť postup, ktorým bola odvodená rovnica [(7.9)](#rov-7-9).
+
+Pri pretláčaní ocele sa používajú matrice, kde je uhol $\frac{\beta}{2}$, teda polovica vrcholového uhla, najčastejšie $22^\circ 30'$ až 30°. Pre ťahanie za studena rúr je tento uhol zvyčajne 12 až 14°. Preto je uvedený postup na odvodenie približných diferenciálnych rovníc pre oba spôsoby tvárnenia dobre použiteľný.
 
 ### Presnosť odvodených približných diferenciálnych rovníc rovnováhy {#sec-7-2-7}
 
+Pri odvodení boli prijaté určité zjednodušujúce mechanické a matematické predpoklady, a to v prípade približných diferenciálnych rovnovážnych rovníc [(7.2)](#rov-7-2), [(7.4)](#rov-7-4), [(7.6)](#rov-7-6), [(7.7)](#rov-7-7) a [(7.9)](#rov-7-9). To ovplyvňuje presnosť odvodených rovníc z hľadiska matematického vyjadrenia vzájomných vzťahov jednotlivých napätí v určitom bode tvárneného objemu. To potom určí presnosť výpočtov merných tlakov a síl potrebných pre technologický proces tvárnenia.
+
+Takto chápaná presnosť približných rovníc sa musí posudzovať vo vzťahu k presným diferenciálnym rovnovážnym rovnicam [(2.42)](#rov-2-42), [(2.43)](#rov-2-43) a [(2.44)](#rov-2-44) v druhej časti knihy. Tieto tri sústavy rovníc v pravouhlých, valcových a guľových súradniciach popisujú matematicky presné všeobecné stavy priestorového napätia. Vo všeobecnosti nie sú riešiteľné; pre určité tvárniace procesy závisí presnosť výsledkov od spôsobu ich integrácie.
+
+Druhá skupina pozostáva z rovníc [(2.45)](#rov-2-45), [(2.46)](#rov-2-46) pre rovinné stavy napätosti v pravouhlých a polárnych súradniciach a rovníc [(7.5)](#rov-7-5) a [(7.8)](#rov-7-8) pre osovo symetrické prípady deformácie. Tieto rovnice, hoci odvodené za určitých zjednodušujúcich predpokladov, matematicky presne zachytávajú rovnovážne podmienky. Diferenciálne rovnice z nich odvodené matematicky veľmi presne zachytávajú pomery napätí na dotykovej ploche nástroja a tvárneného materiálu pre prípady rovinnej deformácie a napätia, ako aj pre prípady osovo symetrickej deformácie pri ubíjaní kruhovej dosky. Ide o rovnice [(7.2)](#rov-7-2), [(7.4)](#rov-7-4) a [(7.6)](#rov-7-6). Merné tlaky a vonkajšie sily vypočítané s ich pomocou veľmi dobre zodpovedajú skutočným podmienkam počas zvažovaných tvárniacich procesov, ale dostatočne presne nezachytávajú stavy napätosti vo tvárnenom objeme. Technické výpočty sa však zameriavajú na určenie merných tlakov a výsledných tlakov na nástroj a na tento účel tieto diferenciálne rovnice plne postačujú.
+
+Rovnice [(7.7)](#rov-7-7) a [(7.9)](#rov-7-9) pre osovo symetrickú deformáciu vo valcovom zásobníku a v kužeľovej matrici (prievlaku) sú odvodené zo základných parciálnych diferenciálnych rovníc na základe ďalších zjednodušujúcich predpokladov, ktoré skutočným pomerom napätí v tvárnenom objeme zodpovedajú len približne.
+
+Pri odvodení diferenciálnej rovnice [(7.7)](#rov-7-7) sa predpokladalo, že normálne napätie v rovinných prierezoch kolmých na os Z nezávisí od polomeru r. Tento predpoklad je len približný. Ak porovnáme plastický tok kovov vo valcovom zásobníku s viskóznym tečením kvapalín, musíme podľa hydrauliky zvážiť rozloženie napätia zodpovedajúce rozloženiu rýchlostí pri laminárnom tečení viskóznej kvapaliny v kruhovom potrubí. Tieto rýchlosti klesajú od osi potrubia k jej stenám v dôsledku trenia na stenách. Vo všeobecnosti predpokladáme, že rýchlosti sú rozdelené podľa zákona paraboly. Rovnaké rozdelenie by sa malo zvážiť pre normálne napätia pri viskóznom tečení a podľa toho aj pre pre príslušné integrály počiatočných parciálnych diferenciálnych rovníc.
+
+Podobné nepresnosti vznikli pri odvodení rovnice [(7.9)](#rov-7-9) pre tečenie kovov v kužeľovej matrici. Aj v tomto prípade sa predpokladalo, že radiálne napätie $\sigma_{\varrho}$ je len funkciou $\varrho$ a nie uhla $\alpha$. Pri presnejšom riešení by sa malo aj tu uvažovať parabolické rozdelenie napätia $\sigma_{\varrho}$ pozdĺž oblúka s polomerom $\varrho$, s maximom na osi a najmenšou hodnotou na dotykovej ploche nástroja.
+
+S takýmto priblížením je možné použiť obe diferenciálne rovnice pre technické výpočty pri určovaní merných tlakov a vonkajších síl. Rovnice [(7.7)](#rov-7-7) a [(7.9)](#rov-7-9) len približne vyjadrujú skutočné pomery síl a pomery vo vnútri tvárneného objemu presne nezachytávajú.
+
 ## Približné podmienky plasticity {#sec-7-3}
+
+V predchádzajúcej kapitole boli odvodené približné diferenciálne rovnice pre niektoré typické prípady tvárnenia. Tieto rovnice vyjadrujú matematické vzťahy rovnováhy napätia v bode tvárneného objemu. Integráciou za určitých okrajových podmienok určujeme pomery síl na voľnej ploche tvárneného objemu a na dotykovej ploche materiálu a nástroja. Okrem toho je potrebné určiť stavy napätia, pri ktorých dochádza k plastickej deformácii. To znamená, že aj podmienky plasticity musia byť matematicky vyjadrené pomocou napätí vypočítaných z približných diferenciálnych rovníc. Preto označujeme príslušné matematické vzťahy ako približné podmienky plasticity.
+
+Podmienky plasticity možno vyjadriť zložkami napätia v ľubovoľnom súradnicovom systéme. Normálové napätia boli označené v pravouhlých súradniciach $\sigma_x$, $\sigma_y$, $\sigma_z$, vo valcových súradniciach $\sigma_r$, $\sigma_{\varphi}$, $\sigma_z$, v guľových súradniciach $\sigma_{\varrho}$, $\sigma_{\varphi}$, $\sigma_{\alpha}$. Podobne boli označené aj zložky tangenciálnych napätí. Vďaka invariantnosti napätia je možné podmienky plasticity matematicky formulovať v ľubovoľnom súradnicovom systéme pomocou rovníc odvodených v tretej časti knihy pre pravouhlé súradnice napätia. Vo všeobecnom stave napätosti a pri najčastejšie používaných hypotézach stálosti šmykových napätí alebo stálosti intenzity napätia sú to rovnice [(3.1)](#rov-3-1) a [(3.6)](#rov-3-6), alebo [(3.15)](#rov-3-15), keď je trojosový stav napätosti vyjadrený len hlavnými napätiami $\sigma_1$, $\sigma_2$, $\sigma_3$.
+
+Pre ďalší rozbor matematických vzťahov podmienok plasticity označme všeobecne normálové napätia $\sigma_l$, $\sigma_m$, $\sigma_n$ a tangenciálne napätia $|\tau_{lm}| = |\tau_{ml}|$, $|\tau_{mn}| = |\tau_{nm}|$, $|\tau_{nl}| = |\tau_{ln}|$. Toto všeobecné označenie znamená v pravouhlých súradniciach normálové napätia $\sigma_x$, $\sigma_y$, $\sigma_z$ a dotyčné napätia $|\tau_{xy}| = |\tau_{yx}|$, $|\tau_{yz}| = |\tau_{zy}|$ atď. Vo valcových súradniciach sú to napätia $\sigma_r$, $\sigma_{\varphi}$, $\sigma_z$, $|\tau_{r\varphi}| = |\tau_{\varphi r}|$ atď., v guľových súradniciach $\sigma_{\varrho}$, $\sigma_{\varphi}$, $\sigma_{\alpha}$, $|\tau_{\varrho\varphi}| = |\tau_{\varphi\varrho}|$ atď. Pri označení napätí všeobecnými indexmi l, m, n je možné matematicky formulovať podmienky plasticity tak, aby sa tieto podmienky dali zmenou indexov aplikovať na ktorýkoľvek súradnicový systém.
 
 ### Odvodenie všeobecných približných rovníc plasticity {#sec-7-3-1}
 
+Všeobecné približné rovnice plasticity tu znamenajú matematické vzťahy platné pre ľubovoľné súradnicové systémy. Tieto rovnice, prepísané podľa uvažovaných súradníc, sa používajú pri integrácii približných diferenciálnych rovnovážnych rovníc.
+
+Vychádzame z energetickej hypotézy plasticity, ktorá presnejšie popisuje stav napätosti pri vzniku plastického stavu a zároveň vyjadruje energetické podmienky tohto stavu. Jeho matematickú podmienku plasticity možno všeobecne zapísať podľa rovnice [(3.14)](#rov-3-14) takto:
+
+::: {#rov-7-10}
+$$
+\begin{array}{l}(\sigma_{l}-\sigma_{m})^{2}+(\sigma_{m}-\sigma_{n})^{2}+(\sigma_{n}-\sigma_{l})^{2}+\\ +6(\tau_{lm}^{2}+\tau_{mn}^{2}+\tau_{nl}^{2})=2\sigma_{\mathrm{K}}^{2}\end{array}
+\tag{7.10}
+$$
+:::
+
+Túto rovnicu aplikujeme na prípady rovinnej a osovo symetrickej deformácie.
+
+**a) Rovinná deformácia pri rovinnom stave napätosti**
+
+V tomto prípade sú napätia $\sigma_m$, $\tau_{lm}$ a $\tau_{mn}$ nulové, a preto možno použiť predtým odvodené rovnice (3.18). Podmienka plasticity bude mať nasledujúci tvar:
+
+::: {#rov-7-11}
+$$
+\sigma_{l}^{2}+\sigma_{n}^{2}-\sigma_{l}\cdot\sigma_{n}+3\tau_{ln}^{2}=\sigma_{\mathrm{K}}^{2}
+\tag{7.11}
+$$
+:::
+
+**b) Rovinná deformácia pri priestorovom stave napätosti**
+
+V tomto prípade sa napätie $\sigma_m$ vypočíta zo vzťahu odvodeného v druhej časti knihy v kapitole o rovinnej deformácii:
+
+$$
+\sigma_{m}=\frac{\sigma_{l}+\sigma_{n}}{2}
+$$
+
+Napätia $\tau_{lm}$ a $\tau_{mn}$ sa rovnako ako v predchádzajúcom prípade rovnajú nule.
+
+Pomocou týchto vzťahov získame tento výraz z rovnice [(7.10)](#rov-7-10) ako matematickú podmienku plasticity:
+
+::: {#rov-7-12}
+$$
+(\sigma_{l}-\sigma_{n})^{2}+4\tau_{ln}^{2}=\frac{4}{3}\cdot\sigma_{\mathrm{K}}^{2}
+\tag{7.12}
+$$
+:::
+
+**c) Osovo symetrická deformácia**
+
+Uvažujeme prípad plnej plasticity, pri ktorom platia aj vzťahy $\sigma_l = \sigma_m$ alebo $\sigma_m = \sigma_n$. Ďalej sú napätia $\tau_{lm}$ a $\tau_{mn}$ rovné nule. Za týchto predpokladov vychádza rovnica plasticity:
+
+::: {#rov-7-13}
+$$
+(\sigma_{l}-\sigma_{n})^{2}+3\tau_{ln}^{2}=\sigma_{\mathrm{K}}^{2}
+\tag{7.13}
+$$
+:::
+
+Rovnice [(7.11)](#rov-7-11) až [(7.13)](#rov-7-13) sa používajú pri integrácii približných rovnovážnych rovníc [(7.2)](#rov-7-2), [(7.4)](#rov-7-4), [(7.6)](#rov-7-6), [(7.7)](#rov-7-7) a [(7.9)](#rov-7-9) v závislosti od typu deformácie a stavu napätosti.
+
 ### Vplyv tangenciálnych napätí na podmienky plasticity {#sec-7-3-2}
+
+Ak vezmeme do úvahy stav napätosti vyjadrený iba hlavnými napätiami, t. j. keď pri určitej orientácii súradnicových osí sú dotyčné napätia nulové, môžeme rovnice [(7.10)](#rov-7-10) až [(7.13)](#rov-7-13) prepísať do týchto tvarov:
+
+::: {#rov-7-10a}
+$$
+(\sigma_{l}-\sigma_{m})^{2}+(\sigma_{m}-\sigma_{n})^{2}+(\sigma_{n}-\sigma_{l})^{2}=2\sigma_{\mathrm{K}}^{2}
+\tag{7.10a}
+$$
+:::
+
+::: {#rov-7-11a}
+$$
+\sigma_{l}^{2}+\sigma_{n}^{2}-\sigma_{l}\cdot\sigma_{n}=\sigma_{\mathrm{K}}^{2}
+\tag{7.11a}
+$$
+:::
+
+::: {#rov-7-12a}
+$$
+(\sigma_{l}-\sigma_{n})^{2}=\frac{4}{3}\sigma_{\mathrm{K}}^{2}
+\tag{7.12a}
+$$
+:::
+
+::: {#rov-7-13a}
+$$
+(\sigma_{l}-\sigma_{n})^{2}=\sigma_{\mathrm{K}}^{2}
+\tag{7.13a}
+$$
+:::
+
+Tieto rovnice vyjadrujú podmienky plasticity vtedy, keď je možné zvoliť také naklonené rovinné rezy, v ktorých pôsobia len normálové napätia. To je zvyčajne možné len vo vnútri tvárneného objemu. Tieto rovnice však nemožno použiť na určenie podmienok plasticity na dotykovej ploche nástroja a tvárneného materiálu, pretože nezahŕňajú vplyv tangenciálnych napätí, ktoré na dotykovej ploche vždy existujú v dôsledku vonkajšieho trenia. Preto v technických výpočtoch zameraných na pomery na dotykových plochách nie je možné použiť rovnice [(7.10a)](#rov-7-10a) až [(7.13a)](#rov-7-13a), ako sa to často uvádza v odbornej literatúre. Vždy je potrebné použiť rovnice [(7.10)](#rov-7-10) až [(7.13)](#rov-7-13), ktoré zohľadňujú vplyv tangenciálnych napätí spôsobených trením.
+
+Na posúdenie vplyvu tangenciálnych napätí tieto rovnice usporiadame tak, aby členy s tangenciálnymi napätiami boli oddelené. Namiesto veľkosti $\sigma_{K}$ zapíšeme plastickú konštantu k, ktorá za energetickej podmienky plasticity podľa vzťahov (3.5) a [(3.6)](#rov-3-6) zodpovedá medzi klzu pri jednoduchom šmyku.
+
+Pre priestorový stav napätosti dostaneme po odmocnení tento vzťah:
+
+::: {#rov-7-14}
+$$
+\frac{1}{k}\cdot\sqrt{\frac{(\sigma_{l}-\sigma_{m})^{2}+(\sigma_{m}-\sigma_{n})^{2}+(\sigma_{n}-\sigma_{l})^{2}}{2}}=\pm\sqrt{3-\frac{3\cdot\tau^{2}}{k^{2}}}
+\tag{7.14}
+$$
+:::
+
+V tejto rovnici je
+
+$$
+\tau^{2}=\tau_{lm}^{2}+\tau_{mn}^{2}+\tau_{ln}^{2}
+$$
+
+Pre rovinnú deformáciu pri rovinnom stave napätosti vzniká nasledujúca rovnica:
+
+::: {#rov-7-15}
+$$
+\frac{1}{k}\cdot\sqrt{\sigma_{l}^{2}+\sigma_{n}^{2}-\sigma_{l}\cdot\sigma_{n}}=\pm\sqrt{3-\frac{3\cdot\tau_{ln}^{2}}{k^{2}}}
+\tag{7.15}
+$$
+:::
+
+Pre rovinnú deformáciu a priestorový stav napätosti vyplýva nasledujúca rovnica:
+
+::: {#rov-7-16}
+$$
+\frac{\sigma_{l}-\sigma_{n}}{k}\cdot\frac{\sqrt{3}}{2}=\pm\sqrt{3-\frac{3\cdot\tau_{ln}^{2}}{k^{2}}}
+\tag{7.16}
+$$
+:::
+
+Pre osovo symetrickú deformáciu dostaneme tento výraz:
+
+::: {#rov-7-17}
+$$
+\frac{\sigma_{l}-\sigma_{n}}{k}=\pm\sqrt{3-\frac{3\cdot\tau_{ln}^{2}}{k^{2}}}
+\tag{7.17}
+$$
+:::
+
+Pravé strany týchto rovníc majú rovnaký tvar a pre rovnice [(7.15)](#rov-7-15) až [(7.17)](#rov-7-17), pre rovinnú a osovo symetrickú deformáciu, majú rovnakú veľkosť. Na dotykovej ploche tvárneného materiálu dosahuje dotyčné napätie $\tau_{ln}$ veľkosť $\tau_{K}$ medze klzu v šmyku, ktorá predstavuje maximálnu veľkosť tangenciálneho napätia a má konštantnú hodnotu. Ak teraz diferencujeme rovnice [(7.16)](#rov-7-16) a [(7.17)](#rov-7-17), platné pre tie prípady deformácie, pre ktoré boli v predchádzajúcej kapitole odvodené približné diferenciálne rovnovážne rovnice, získame tento vzťah:
+
+$$
+\mathrm{d}\sigma_{l}-\mathrm{d}\sigma_{n}=0
+$$
+
+alebo
+
+::: {#rov-7-18}
+$$
+\mathrm{d}\sigma_{l}=\mathrm{d}\sigma_{n}
+\tag{7.18}
+$$
+:::
+
+Táto rovnica predstavuje v diferenciálnom tvare zovšeobecnenú podmienku plasticity, vyjadrenú rovnicami [(7.12)](#rov-7-12) a [(7.13)](#rov-7-13), alebo po úprave rovnicami [(7.16)](#rov-7-16) a [(7.17)](#rov-7-17).
+
+E. P. UNKSOV skúmal veľkosť chyby, ktorá vzniká pri určovaní podmienok plasticity, pričom zohľadnil iba hlavné normálové napätia a vychádzal z rovníc [(7.10a)](#rov-7-10a) až [(7.13a)](#rov-7-13a), bez zohľadnenia vplyvu tangenciálnych napätí.
+
+Výrazy na pravej strane rovníc [(7.14)](#rov-7-14) až [(7.17)](#rov-7-17) sa dajú prepísať do všeobecnej formy
+
+$$
+\frac{1}{\sqrt{3}}\cdot\varphi(m)=\sqrt{1-m^{2}}
+$$
+
+pričom
+
+$$
+m=\frac{\tau}{k}\quad\text{alebo}\quad m=\frac{\tau_{ln}}{k}
+$$
+
+Ak znázorníme túto funkciu pre m v rozsahu od nuly do jednej v súradniciach m a $\sqrt{1-m^{2}}$, dostaneme diagram na [obr. 155](#obr-155). Krivka $\Delta$ predstavuje strednú chybu pri rôznych hodnotách m.
+
+Pomocou matematických metód výpočtu chýb sa zistilo, že už pri veľkosti m = 0,7 presahuje priemerná chyba $\Delta$ 10 % a absolútna chyba 30 %. Sú to odchýlky medzi hodnotami určenými z presných a z približných podmienok plasticity. Z priebehu krivky $\Delta$ na [obr. 155](#obr-155) je zrejmé, že táto chyba sa s rastúcou veličinou m postupne zväčšuje, t. j. pri $\tau \to k$, alebo $\tau_{ln} \to k$. V tomto prípade nie je podmienka plasticity vyjadrená rovnicami [(7.12a)](#rov-7-12a) a [(7.13a)](#rov-7-13a), ale výrazom
+
+::: {#obr-155}
+![Obr. 155. Diagram funkcie $\varphi(m)=\sqrt{1-m^2}$](../obrazky/obr155.png)
+:::
+
+::: {#rov-7-19}
+$$
+\sigma_{l}-\sigma_{n}=0
+\tag{7.19}
+$$
+:::
+
+Táto rovnica poskytuje úplne presné výsledky, keď $\tau_{ln} = k$, alebo $\tau = k$. Rovnica [(7.18)](#rov-7-18) je jej zovšeobecnením v diferenciálnom tvare.
+
+Pri veľkosti veličiny $m = m_0 = 0{,}952$ dosahuje stredná chyba 18 %. Z týchto zistení vyplýva:
+
+Ak pri numerickom určovaní podmienok plasticity pripustíme možnosť určitej priemernej chyby, ktorá by nemala byť väčšia ako 10 %, možno použiť rovnicu plasticity [(7.12a)](#rov-7-12a) alebo [(7.16)](#rov-7-16) pre hodnoty veličiny $m \leq 0{,}7$. Dá sa prepísať v tomto tvare:
+
+$$
+\sigma_{l}-\sigma_{n}=\frac{2}{\sqrt{3}}\cdot\sigma_{\mathrm{K}}
+$$
+
+Pre rovnakú prípustnú priemernú chybu, ale pre veličinu m väčšiu ako 0,7, t. j. pre 0,7 $\leq$ m $\leq$ 1, sa musí použiť upravená rovnica [(7.19)](#rov-7-19)
+
+$$
+\sigma_{l}-\sigma_{n}=0
+$$
 
 #### Vonkajšie trenie a podmienky plasticity na dotykovej ploche {#sec-7-3-2-1}
 
+Pri matematickom riešení rovnovážnych podmienok na dotykovej ploche tvárneného materiálu je potrebné rozlíšiť dva prípady tangenciálnych napätí spôsobených pôsobením nástroja:
+
+a) Tangenciálne napätie je spôsobené silami vonkajšieho trenia, ktoré predpokladáme, že je izotropné a úmerné normálnemu tlaku. Koeficient trenia $\mu$ je pritom konštantný. Tangenciálne napätie sa rovná súčinu $\mu \cdot \sigma_{n}$.
+
+Pri nízkych hodnotách koeficientu vonkajšieho trenia vychádza $\mu \cdot \sigma_{n} \leq 0{,}7 \cdot k$. Ak sa teda pripustí priemerná chyba 10 %, možno na vyjadrenie podmienky plasticity použiť rovnicu
+
+$$
+\sigma_{l}-\sigma_{n}=\frac{2}{\sqrt{3}}\cdot\sigma_{\mathrm{K}}
+$$
+
+Pri vyšších hodnotách koeficientu trenia sa veličina $\mu \cdot \sigma_{n}$ pohybuje v rozsahu (0,7 až 1) k. V tomto prípade sa použije podmienka plasticity vyjadrená rovnicou
+
+$$
+\sigma_{l}-\sigma_{n}=0
+$$
+
+ak priemerná chyba nesmie prekročiť 10 %.
+
+V oboch prípadoch ide teda o približné vyjadrenie podmienok plasticity. Podmienka plasticity
+
+$$
+\sigma_{l}-\sigma_{n}=\frac{2}{\sqrt{3}}\cdot\sigma_{\mathrm{K}}
+$$
+
+sa môže použiť pre vonkajší koeficient trenia $\mu \leq 0{,}25$, čo je napríklad v prípade valcovania za studena pásov alebo v prípade ťahania za studena drôtov, rúr a tyčí. Ak je koeficient trenia vyšší, t. j. $\mu > 0{,}25$, ale nepresahuje 0,4, tento vzťah sa musí použiť pre podmienku plasticity
+
+$$
+\sigma_{l}-\sigma_{n}=0
+$$
+
+Toto je bežný prípad pri tvárnení za tepla, pri kovaní, valcovaní a pretláčaní, pokiaľ sa na zníženie trenia nepoužívajú mazivá, napríklad zmes mazacieho oleja a grafitu. Rovnaký matematický vzťah sa používa ako podmienka plasticity aj pre koeficient trenia $\mu > 0{,}4$, ako je to pri valcovaní za tepla a pretláčaní, ak okuje tento koeficient zvyšujú.
+
+Diferenciáciou prepísanej rovnice [(7.12a)](#rov-7-12a) alebo [(7.16)](#rov-7-16) a rovnice [(7.19)](#rov-7-19) získame rovnaký vzťah, aký vyjadruje rovnica [(7.18)](#rov-7-18) ako podmienku plasticity. Táto rovnica však tiež vyjadruje približnú podmienku plasticity.
+
+b) Tangenciálne napätie má na celej dotykovej ploche svoju maximálnu veľkosť, ktorá je konštantná, alebo je úmerná nejakému parametru, napríklad vzdialenosti od stredu plochy. V oboch prípadoch však tangenciálne napätie nezávisí od normálového napätia $\sigma_n$ a neplatí preň vzťah $\tau = \mu \cdot \sigma_n$.
+
+V tomto prípade sa na vyjadrenie podmienky plasticity používa vzťah [(7.18)](#rov-7-18) v diferenciálnej forme. Tento vzťah predstavuje presnú podmienku plasticity pre všetky body dotykovej plochy.
+
+Uvedené prípady tangenciálneho rozloženia napätia na dotykovej ploche zodpovedajú maximálnym možným normálnym napätiam, teda najväčším silovým efektom, ktoré uvedú teleso do plastického stavu.
+
 ## Okrajové podmienky výpočtov {#sec-7-4}
+
+Okrajové podmienky vo výpočtoch sa vzťahujú na napätia na voľných a dotykových plochách tvárneného kovu.
+
+Na voľných plochách tvárneného telesa je normálové napätie rovné nule. Ide o normálové napätie kolmé na povrch voľnej časti tvárneného telesa. Predpokladá sa tiež, že dotyčné napätia na týchto plochách sú nulové.
+
+Na dotykových plochách materiálu a nástroja sú normálne tlakové napätia kolmé na povrch a tangenciálne napätia spôsobené vonkajším trením. Okrajové podmienky sa vzťahujú na rozloženie dotyčných napätí na dotykovej ploche. Je potrebné poznať zákonitosti tohto rozdelenia. Toto je jedna zo základných otázok vo výpočtoch technologických tvárniacich procesov.
 
 ### Tangenciálne napätia na dotykových plochách {#sec-7-4-1}
 
+Rozloženie dotyčných napätí závisí od rozloženia normálnych tlakových napätí $\sigma_n$ kolmých na povrch a od izotropie trenia určenej koeficientom $\mu$. Vonkajšie trenie bolo podrobne rozobrané v šiestej časti knihy.
+
+Predpokladá sa, že dotyčné napätia spôsobené vonkajším trením sú úmerné jeho koeficientu a normálnemu tlaku podľa vzťahu
+
+$$
+\tau=\mu\cdot \sigma_{\mathrm{n}}
+$$
+
+Z podmienky plasticity vyplýva, že toto tangenciálne napätie môže dosiahnuť najvyššiu hodnotu $\tau_{K}$, t. j. medzu klzu v šmyku, ktorá má konštantnú hodnotu. Podľa hypotézy plasticity, ktorá predpokladá stabilitu tangenciálnych napätí, sa táto hranica rovná konštante plasticity k. Je teda jasné, že pre každý bod dotykovej plochy platí nerovnosť
+
+$$
+\mu\cdot \sigma_{\mathrm{n}}\leq k
+$$
+
+Ak je súčin $\mu \cdot \sigma_{n}$ väčší ako konštanta k, podmienka plastického tečenia materiálu na dotykovej ploche je už porušená. Povrchová vrstva materiálu sa prichytí na dotykovú plochu a jav plastického tečenia sa prenáša do hlbších vrstiev materiálu. Riešenie približných diferenciálnych rovníc v povrchovej vrstve už za týchto okolností nie je možné.
+
+Rozloženie dotyčných napätí na dotykovej ploche možno odvodiť z deformácie povrchových vrstiev tvárneného kovu, ako je uvedené v šiestej časti knihy. Na základe najnovších experimentálnych zistení môžeme rozlíšiť tri pásma:
+
+a) pásmo sklzu na vonkajšom okraji dotykovej plochy, kde sú dotyčné napätia úmerné normálovým napätiam podľa vzťahu
+
+::: {#rov-7-20}
+$$
+\tau=\mu\cdot \sigma_{\mathrm{n}}
+\tag{7.20}
+$$
+:::
+
+Jeho veľkosť rastie od okraja povrchu smerom k neutrálnej osi až do $\tau_{K}$. Dotyčné napätie na neutrálnej osi je nulové.
+
+b) Pásmo priľnutia v strede dotykovej plochy, kde tangenciálne napätia nie sú úmerné normálnemu tlaku. Ich maximálna veľkosť je na okraji pásma, čo zodpovedá najvyššej hodnote tangenciálneho napätia $\tau_K$.
+
+Dotyčné napätia v tomto pásme sú rozložené lineárne a nulové pozdĺž neutrálnej osi.
+
+c) Prechodové pásmo medzi dvoma predchádzajúcimi pásmami. Charakterizuje sa tým, že tangenciálne napätia v ňom majú konštantnú maximálnu hodnotu $\tau_{K}$.
+
+Priebeh normálnych a dotyčných napätí je znázornený na [obr. 135](#obr-135). Treba poznamenať, že v závislosti od geometrických podmienok tvárniaceho procesu, t. j. pomeru dotykovej plochy k voľnej ploche a veľkosti koeficientu trenia, môžu mať tri pásma rôzne veľkosti a niektoré z nich môžu byť aj nulové. Sú možné nasledujúce prípady:
+
+a) na dotykovej ploche existujú všetky tri pásma , t. j. pásmo sklzu, pásmo priľnutia a prechodové pásmo;
+
+b) existuje len pásmo sklzu a pásmo priľnutia a nie je prechodové pásmo;
+
+c) vytvorí sa len pásmo priľnutia a prechodové pásmo;
+
+d) existuje len jedno pásmo, a to pásmo priľnutia.
+
+Podmienka plasticity, matematicky vyjadrená rovnicou [(7.18)](#rov-7-18), platí presne pre prechodové pásmo a pásmo priľnutia. Pre pásmo sklzu platí približne.
+
 ## Pechovanie hranola medzi rovnobežnými kovadlami {#sec-7-5}
 
+Uvažujme prípad ubíjania hranola medzi rovnobežnými plochými kovadlami, kde je deformácia zabraňovaná v jednom smere, teda v smere dĺžky l. Menia sa iba hrúbka (výška) telesa h a šírka b. Ide teda o rovinnú deformáciu medzi paralelnými doskami. Teleso má počiatočné rozmery $h_0$, $b_0$, $l_0$.
+
+Rozloženie normálových napätí $\sigma_y$ a tangenciálnych napätí $\tau_{yx}$ v priečnom reze hranola na jeho dotykovej ploche s kovadlom je zobrazené na [obr. 156](#obr-156) pre rôzne pomery $\frac{b_0}{h_0}$.
+
+Prvý obrázok A sa vzťahuje na $\frac{b_0}{h_0}$ > 6, druhý obrázok B pre $\frac{b_0}{h_0}$ = 5 a tretí obrázok C pre $\frac{b_0}{h_0}$ < 2.
+
+Uvedený priebeh napätí $\sigma_{y}$ a $\tau_{yx}$ bol experimentálne potvrdený pri ubíjaní bez mazania dotykového povrchu. Podobný priebeh bol zistený aj pri ubíjaní s mazaním, len rozsah jednotlivých pásiem bol v dôsledku zmeny koeficientu trenia $\mu$ odlišný.
+
+Ako je zrejmé z diagramu, pomer $\frac{b_{0}}{h_{0}}$ má významný vplyv na rozloženie oboch napätí. V prvom prípade existujú všetky tri pásma deformácie, v druhom prípade len dve pásma a prechodové pásmo zaniká, v treťom prípade je len vnútorné pásmo priľnutia.
+
+::: {#obr-156}
+![Obr. 156. Rozloženie normálových a tangenciálnych napätí na dotykovej ploche: A – tri pásma deformácie (sklzu, prechodové a priľnutia), B – dve pásma deformácie (sklzu a priľnutia), C – jedno pásmo (priľnutia)](../obrazky/obr156.png)
+:::
+
 ### Rozdelenie normálových a tangenciálnych napätí {#sec-7-5-1}
+
+V prvom prípade, pri veľkom pomere $\frac{b_0}{h_0}$, má normálové napätie $\sigma_y$ od vonkajšieho obrysu telesa zakrivený priebeh $\overline{A_1B_1}$. Šírka tohto úseku, ktorý je pásmom sklzu, bude tým väčšia, čím menšie je trenie na dotykovej ploche. V úseku $\overline{B_1C_1}$ sa napätie $\sigma_y$ rozdeľuje podľa priamky. Dĺžka tohto úseku, ktorý je prechodovým pásmom, bude tým väčšia, čím väčší je pomer $\frac{b_0}{h_0}$. S klesajúcim pomerom sa zmenšuje, až kým pri určitej veľkosti tohto pomeru prechodové pásmo úplne nezmizne. Stredný úsek $\overline{C_1O}$ má opäť zakrivený priebeh $\sigma_y$ s maximálnou hodnotou na neutrálnej osi.
+
+Pri veľmi malých pomeroch $\frac{b_0}{h_0}$ sú normálové napätia $\sigma_y$ po celej šírke telesa rozložené len podľa krivky $\overline{C_1O}$ pásma priľnutia, ako je znázornené na spodnom obrázku.
+
+Pre dotyčné napätia v pásme sklzu $\overline{a_{1}b_{1}}$, ktoré budeme označovať len $\tau$ namiesto $\tau_{xy}$, platí podľa predchádzajúcej kapitoly tento vzťah:
+
+$$
+\tau=\pm\mu\cdot\sigma_{\mathrm{y}}
+$$
+
+Keďže $\sigma_{y}$ je premenlivé, má aj $\tau$ zakrivený priebeh. V prechodovom pásme $\overline{b_{1}c_{1}}$ dosahuje dotyčné napätie maximálnu hodnotu medze klzu v šmyku $\tau_{K}$ a zostáva konštantné. Podľa hypotézy plasticity o stálej intenzite napätia je v súlade s rovnicami uvedenými v tretej časti knihy
+
+::: {#rov-7-21}
+$$
+\tau_{\mathrm{K}}=\pm\frac{\sigma_{\mathrm{K}}}{\sqrt{3}}
+\tag{7.21}
+$$
+:::
+
+Znamienko sa riadi znamienkom $\sigma_{K}$.
+
+V pásme priľnutia $c_{1}O$ klesá tangenciálne napätie z hodnoty $\tau_K$ na nulu. Ak predpokladáme lineárny priebeh, možno pre tento úsek napísať túto rovnicu:
+
+::: {#rov-7-22}
+$$
+\tau=\pm\frac{\sigma_{\mathrm{K}}}{\sqrt{3}}\cdot\frac{x}{x_{\mathrm{c}}}
+\tag{7.22}
+$$
+:::
+
+kde x je ľubovoľná vzdialenosť od neutrálnej osi a $x_c$ vzdialenosť bodu $c_1$. Podľa experimentov vychádza $x_c \approx h$. Tento vzťah použijeme v ďalšom riešení.
 
 ### Odvodenie rovníc pre napätia na dotykovej ploche {#sec-7-5-2}
 
 #### Výpočet normálových napätí {#sec-7-5-2-1}
 
+Základom technických výpočtov sú približné diferenciálne rovnice. Pre uvažovaný prípad ubíjania je to rovnica [(7.2)](#rov-7-2). Riešime ju spolu s podmienkou plasticity podľa rovnice [(7.18)](#rov-7-18). Okrajové podmienky integrácie sú vyjadrené rovnicami [(7.20)](#rov-7-20) až [(7.22)](#rov-7-22).
+
+Normálne tlakové napätie $\sigma_{y}$ na vonkajšom okraji hranola, teda napätie v bodoch $A_{1}, A_{2}$, sa určuje z podmienky, že plastická deformácia musí nastať aj na okrajoch. Používame rovnice [(7.12a)](#rov-7-12a), kde $\sigma_{y} \equiv \sigma_{l}$. Napätie $\sigma_{x} \equiv \sigma_{n}$ sa rovná nule, pretože je to normálové napätie na voľnom povrchu, ktoré má podľa predpokladov predchádzajúcej kapitoly nulovú hodnotu.
+
+Z rovnice [(7.12a)](#rov-7-12a) vyplýva
+
+$$
+|\sigma_{\mathrm{y}}|=\frac{2}{\sqrt{3}}\cdot\sigma_{\mathrm{K}}
+$$
+
+V ďalšom riešení je potrebné integrovať približnú diferenciálnu rovnicu rovnováhy [(7.2)](#rov-7-2). Z podmienky plasticity [(7.18)](#rov-7-18) vyplýva, že $\mathrm{d}\sigma_{x} = \mathrm{d}\sigma_{y}$. Do rovnice [(7.2)](#rov-7-2) je ďalej možné za $\tau$ dosadiť podľa vzťahu [(7.20)](#rov-7-20) výraz $-\mu \cdot \sigma_{y}$. Mínusové znamienko sa vzťahuje na tlakové napätie $\sigma_{y}$. Tak získame tento tvar diferenciálnej rovnice rovnováhy:
+
+$$
+\frac{\mathrm{d}\sigma_{\mathrm{y}}}{\mathrm{d}x}-\frac{2\mu}{h}\cdot\sigma_{\mathrm{y}}=0\quad\Big|\cdot\frac{\mathrm{d}x}{\sigma_{\mathrm{y}}}
+$$
+
+$$
+\frac{\mathrm{d}\sigma_{\mathrm{y}}}{\sigma_{\mathrm{y}}}-\frac{2\mu}{h}\cdot\mathrm{d}x=0
+$$
+
+Túto rovnicu integrujeme v úseku $\overline{A_1B_1}$, v ktorom $\frac{b}{2} \geq x \geq x_b$. Pri $x = \frac{b}{2}$ je $\sigma_y = \frac{2}{\sqrt{3}} \cdot \sigma_K$:
+
+$$
+\int\limits_{\frac{2}{\sqrt{3}}\sigma_{\mathrm{K}}}^{\sigma_{\mathrm{y}}}\frac{\mathrm{d}\sigma_{\mathrm{y}}}{\sigma_{\mathrm{y}}}=\frac{2\mu}{h}\int\limits_{\frac{b}{2}}^{x}\mathrm{d}x
+$$
+
+Po integrácii vychádza:
+
+$$
+\ln\sigma_{\mathrm{y}}-\ln\frac{2}{\sqrt{3}}\sigma_{\mathrm{K}}=-\frac{2\mu}{h}\left(x-\frac{b}{2}\right)
+$$
+
+Úpravou tohto vzťahu získame rovnicu pre tlakové napätie $\sigma_{y}$ v úseku $\overline{A_{1}B_{1}}$:
+
+::: {#rov-7-23}
+$$
+\sigma_{\mathrm{y}}=-\frac{2}{\sqrt{3}}\cdot\sigma_{\mathrm{K}}\cdot\exp\frac{2\mu}{h}\left(\frac{b}{2}-x\right)
+\tag{7.23}
+$$
+:::
+
+V druhom úseku $\overline{B_1C_1}$, kde $x_b \geq x \geq x_c$, platí $\tau_K = \pm k = \pm \frac{\sigma_K}{\sqrt{3}}$. Diferenciálna rovnica rovnováhy [(7.2)](#rov-7-2) má pre tento úsek pri podmienke plasticity [(7.18)](#rov-7-18) $\mathrm{d}\sigma_x = \mathrm{d}\sigma_y$ a pri $\sigma_K < 0$ tento tvar:
+
+$$
+\frac{\mathrm{d}\sigma_{\mathrm{y}}}{\mathrm{d}x}-\frac{2\sigma_{\mathrm{K}}}{h\sqrt{3}}=0\quad\Big|\cdot\mathrm{d}x
+$$
+
+$$
+\mathrm{d}\sigma_{\mathrm{y}}=\frac{2\sigma_{\mathrm{K}}}{h\sqrt{3}}\cdot\mathrm{d}x
+$$
+
+Integráciou získame tento vzťah:
+
+$$
+\sigma_{\mathrm{b}}-\sigma_{\mathrm{y}}=\frac{2\sigma_{\mathrm{K}}}{h\sqrt{3}}(x_{\mathrm{b}}-x)
+$$
+
+Veľkosť napätia $\sigma_b$ sa určí z tejto úvahy: Je to napätie na okraji prvého pásma, kde $\tau_{K} = \mu \cdot \sigma_{b}$, alebo $\sigma_{b} = \frac{\tau_{K}}{\mu}$. Tento výraz dosadíme do uvedenej rovnice. Po jej úprave dostaneme rovnicu pre tlakové napätie $\sigma_{y}$ v úseku $\overline{B_{1}C_{1}}$:
+
+::: {#rov-7-24}
+$$
+\sigma_{\mathrm{y}}=-\frac{\sigma_{\mathrm{K}}}{\mu\sqrt{3}}\left[1+\frac{2\mu}{h}\left(x_{\mathrm{b}}-x\right)\right]
+\tag{7.24}
+$$
+:::
+
+V treťom úseku $\overline{C_1O}$, kde $x_c \geq x \geq 0$, platí pre $\tau_K$ vzťah [(7.22)](#rov-7-22):
+
+$$
+\tau_{\mathrm{K}}=-\frac{\sigma_{\mathrm{K}}}{\sqrt{3}}\cdot\frac{x}{x_{\mathrm{c}}}
+$$
+
+Mínusové znamienko sa vzťahuje na tlakové napätie $\sigma_K$. Pri riešení normálového tlakového napätia $\sigma_y$ v tomto úseku vychádzame opäť z rovníc [(7.2)](#rov-7-2) a [(7.18)](#rov-7-18):
+
+$$
+\begin{array}{l}\displaystyle\frac{\mathrm{d}\sigma_{\mathrm{y}}}{\mathrm{d}x}-\frac{2\sigma_{\mathrm{K}}}{h\sqrt{3}}\cdot\frac{x}{x_{\mathrm{c}}}=0\quad\Big|\cdot\mathrm{d}x\\ \displaystyle\mathrm{d}\sigma_{\mathrm{y}}=\frac{2\sigma_{\mathrm{K}}}{h\sqrt{3}}\cdot\frac{x}{x_{\mathrm{c}}}\cdot\mathrm{d}x\end{array}
+$$
+
+Túto rovnicu integrujeme v medziach od $\sigma_{c}$ do $\sigma_{y}$ a od $x_{c}$ do x. Napätie $\sigma_{c}$ sa vypočíta z rovnice [(7.24)](#rov-7-24):
+
+$$
+\sigma_{\mathrm{c}}=-\frac{\sigma_{\mathrm{K}}}{\mu\sqrt{3}}\left[1+\frac{2\mu}{h}\left(x_{\mathrm{b}}-x_{\mathrm{c}}\right)\right]
+$$
+
+Už bolo uvedené, že možno predpokladať $x_{c} \approx h$. Potom má rovnica pre normálové napätie v bode C tento tvar:
+
+$$
+\sigma_{\mathrm{c}}\doteq-\frac{\sigma_{\mathrm{K}}}{\mu\sqrt{3}}\left[1+\frac{2\mu}{h}\left(x_{\mathrm{b}}-h\right)\right]
+$$
+
+Integráciou odvodenej diferenciálnej rovnice pre $\mathrm{d}\sigma_y$ a jej úpravou získame túto rovnicu pre normálové tlakové napätie v úseku $\overline{C_{1}O}$:
+
+::: {#rov-7-25}
+$$
+\sigma_{\mathrm{y}}=\sigma_{\mathrm{c}}-\frac{\sigma_{\mathrm{K}}}{h^{2}\cdot\sqrt{3}}(h^{2}-x^{2})
+\tag{7.25}
+$$
+:::
+
+Z rovníc [(7.23)](#rov-7-23), [(7.24)](#rov-7-24) a [(7.25)](#rov-7-25) je zrejmé, že v prvom úseku, v pásme sklzu, má normálové tlakové napätie $\sigma_y$ exponenciálny priebeh, v druhom úseku, v prechodovom pásme, je jeho priebeh lineárny a v treťom úseku, v pásme priľnutia, sa jeho priebeh riadi kvadratickou parabolou.
+
 #### Výpočet tangenciálnych napätí {#sec-7-5-2-2}
+
+V prvom úseku platí medzi normálovým a tangenciálnym napätím vzťah [(7.20)](#rov-7-20), v druhom úseku má tangenciálne napätie konštantnú hodnotu a vypočíta sa z rovnice [(7.21)](#rov-7-21), v treťom úseku sa dotyčné napätie vypočíta z rovnice [(7.22)](#rov-7-22). Tieto vzťahy použijeme aj na určenie hraníc jednotlivých úsekov.
+
+Na rozhraní medzi prvým a druhým pásmom dosahuje tangenciálne napätie svoju maximálnu hodnotu
+
+$$
+|\tau_{\kappa}|=k=\frac{|\sigma_{\kappa}|}{\sqrt{3}}
+$$
+
+Pre začiatok druhého pásma, kde $x = x_b$, platí
+
+$$
+\mu\cdot|\sigma_{\mathrm{y}}|=\frac{|\sigma_{\mathrm{K}}|}{\sqrt{3}}
+$$
+
+kde platí aj rovnica [(7.23)](#rov-7-23). Použitím tejto rovnice získame tento vzťah medzi $x_b$ a $h \approx x_c$:
+
+::: {#rov-7-26}
+$$
+\frac{x_{b}}{h}=\frac{b}{2h}-\psi(\mu)
+\tag{7.26}
+$$
+:::
+
+Funkcia $\psi(\mu)$ sa rovná výrazu
+
+::: {#rov-7-27}
+$$
+\psi(\mu)=-\frac{\ln2\mu}{2\mu}
+\tag{7.27}
+$$
+:::
+
+Z tejto rovnice je zrejmé, že koeficient trenia môže teoreticky dosiahnuť maximálnu hodnotu 0,5.
+
+[Tabuľka 14](#tab-14) uvádza číselné hodnoty $\psi(\mu)$ funkcií pre rôzne veľkosti vonkajšieho koeficientu trenia $\mu$. Pre $\mu = 0$ vedie $\psi(\mu)$ k neurčitému výrazu, pre $\mu = 0{,}5$ je $\psi(\mu) = 0$.
+
+::: {#tab-14}
+| $\mu$ | 0,05 | 0,10 | 0,15 | 0,20 | 0,25 | 0,30 | 0,35 | 0,40 | 0,45 | 0,50 |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| $\psi(\mu)$ | 23,0 | 8,05 | 4,02 | 2,30 | 1,39 | 0,85 | 0,51 | 0,28 | 0,12 | 0,00 |
+
+: Tabuľka 14. Závislosť funkcie $\psi(\mu)$ od koeficientu vonkajšieho trenia $\mu$
+:::
+
+V skutočnosti môže koeficient vonkajšieho trenia dosiahnuť výrazne vyššiu hodnotu ako 0,50, niekedy dokonca vyššiu ako jedna. V takom prípade však tangenciálne napätie prekročí veľkosť, pri ktorej na dotykovej ploche stále dochádza k sklzu materiálu. Matematický vzťah [(7.20)](#rov-7-20) už nebude platiť. To znamená, že sklz nastáva iba v hlbších vrstvách pod povrchom. Medzné tangenciálne napätie, pri ktorom sklz povrchových vrstiev na dotykovej ploche už nevystupuje, je $|\tau_K| = k$.
+
+Podľa uvedeného vysvetlenia sa tangenciálne napätie v okolí neutrálnej osi (pri neutrálnom reze) začína od $x_c \approx h$ zmenšovať na nulu. Pomocou rovnice [(7.26)](#rov-7-26) je možné pre daný koeficient trenia $\mu$ určiť najmenšiu veľkosť pomeru $\frac{b}{h}$, pri ktorej tangenciálne napätie na dotykovej ploche dosiahne svoju maximálnu hodnotu $\max |\tau| = k = \tau_K$. Tento medzný pomer vyjadruje rovnica:
+
+::: {#rov-7-28}
+$$
+n_{0}=\left(\frac{b}{h}\right)_{\tau=\tau_{\mathrm{K}}}=2[\psi(\mu)+1]
+\tag{7.28}
+$$
+:::
 
 ### Výpočet merných tlakov na dotykovej ploche {#sec-7-5-3}
 
+V predchádzajúcej kapitole bolo odvodené, že rozloženie tangenciálnych napätí na dotykovej ploche závisí od pomeru $\frac{b}{h}$. Keďže toto rozdelenie tangenciálnych napätí určuje, ktoré pásma deformácie budú existovať v povrchovej vrstve dotykovej plochy a ich rozsah, je potrebné podrobnejšie objasniť vplyv pomeru $\frac{b}{h}$ a veľkosti vonkajšieho koeficientu trenia $\mu$. Získané zistenia sa používajú na výpočet merných tlakov.
+
 #### Pásma deformácie v povrchovej vrstve na dotykovej ploche {#sec-7-5-3-1}
+
+V závislosti od veľkosti a pomeru šírky k hrúbke ubíjaného materiálu rozlišujeme tri prípady deformácie v povrchovej vrstve:
+
+a) Prvý prípad $\frac{b}{h} > n_{0}$
+
+Pri pomere $\frac{b}{h}$ väčšom ako medzný pomer $n_0$ možno na dotykovej ploche rozlíšiť tri pásma, a teda tri úseky priebehu normálových a tangenciálnych napätí. Normálové tlakové napätia sa vypočítajú z rovníc [(7.23)](#rov-7-23), [(7.24)](#rov-7-24) a [(7.25)](#rov-7-25). Pozri tiež [obr. 156](#obr-156) A.
+
+Podľa rovnice [(7.27)](#rov-7-27) pri koeficiente trenia $\mu = 0{,}50$ už prvý úsek tangenciálnych napätí neexistuje. Na dotykovej ploche existuje len prechodové pásmo a pásmo priľnutia. Priebeh tangenciálneho napätia má len dva úseky: úsek stáleho napätia $\tau = \tau_K$ a úsek, v ktorom napätie klesá na nulu.
+
+Krivka normálových napätí má tiež len dva úseky: úsek s lineárnym a úsek s parabolickým priebehom. Normálové napätia sa vypočítajú z rovníc [(7.24)](#rov-7-24) a [(7.25)](#rov-7-25), dotyčné napätia z rovníc [(7.21)](#rov-7-21) a [(7.22)](#rov-7-22). Dosadíme $\mu = 0{,}5$ a $x_b = \frac{b}{2}$.
+
+b) Druhý prípad $n_0 \geq \frac{b}{h} \geq 2$
+
+Ak pomer šírky k hrúbke leží v uvedenom rozsahu, možno na dotykovej ploche rozlíšiť dva úseky priebehu normálových a tangenciálnych napätí: vonkajší úsek, zodpovedajúci pásmu sklzu, a vnútorný úsek, zodpovedajúci pásmu priľnutia. Stredné prechodové pásmo chýba. Pozri [obr. 156](#obr-156) B.
+
+Krivka normálových napätí má dva úseky: úsek s exponenciálnym priebehom a úsek s parabolickým priebehom. Tangenciálne napätia v prvom pásme rastú, avšak nedosahujú hodnotu $\tau = \tau_K$, v druhom pásme klesajú na nulu na neutrálnej osi.
+
+Pre prvý úsek $\frac{b}{2} \geq x \geq h$ sa použijú nasledujúce rovnice:
+
+::: {#rov-7-29}
+$$
+\left.\begin{array}{l}\tau=\pm\mu\cdot\sigma_{\mathrm{y}}\\ \displaystyle\sigma_{\mathrm{y}}=-\frac{2}{\sqrt{3}}\cdot\sigma_{\mathrm{K}}\cdot\exp\frac{2\mu}{h}\left(\frac{b}{2}-x\right)\end{array}\right\}
+\tag{7.29}
+$$
+:::
+
+Pre druhý úsek $h \geq x \geq 0$ sa použijú nasledujúce rovnice:
+
+::: {#rov-7-30}
+$$
+\left. \begin{array}{l l}{\tau=\pm\mu\cdot\sigma_{\mathrm{c}}\cdot\frac{x}{h}}&{}\\ {\sigma_{\mathrm{y}}=\sigma_{\mathrm{c}}\left[1+\frac{\mu}{h^{2}}\left(h^{2}-x^{2}\right)\right]}&{}\end{array}\right\}
+\tag{7.30}
+$$
+:::
+
+Napätie $\sigma_{c}$ sa pritom vypočíta z rovnice
+
+::: {#rov-7-31}
+$$
+\sigma_{c}=-\frac{2}{\sqrt{3}}\cdot\sigma_{K}\cdot\exp\frac{2\mu}{h}\left(\frac{b}{2}-h\right)
+\tag{7.31}
+$$
+:::
+
+c) Tretí prípad $\frac{b}{h} \leq 2$
+
+Krivky priebehu oboch napätí majú len jeden úsek, ako je znázornené na [obr. 156](#obr-156) C. Krivka normálových napätí má len parabolický úsek a krivka dotyčných napätí len ten úsek, v ktorom napätie klesá z hodnoty $\tau = \tau_K$ na nulu na neutrálnej osi.
+
+Na výpočet napätia sa používajú nasledujúce rovnice:
+
+::: {#rov-7-32}
+$$
+\left. \begin{array}{l}\tau=\pm\frac{2}{\sqrt{3}}\cdot\sigma_{\mathrm{K}}\cdot\mu\cdot\frac{2x}{b}\\ \sigma_{\mathrm{y}}=-\frac{2}{\sqrt{3}}\cdot\sigma_{\mathrm{K}}\left[1+\frac{2\mu}{b\cdot h}\left(\frac{b^{2}}{4}-x^{2}\right)\right]\end{array}\right\}
+\tag{7.32}
+$$
+:::
 
 #### Výpočet merných tlakov {#sec-7-5-3-2}
 
+Pri výpočte merných tlakov musíme brať do úvahy, že krivky normálových napätí môžu mať niekoľko úsekov a pre každý úsek platí iná výpočtová rovnica. V rovinnom stave napätosti závisí výpočet merného tlaku od určenia plochy ohraničenej krivkou normálnych napätí a jej vydelenia šírkou b. Ide teda o výpočet priemerného merného tlaku na šírku b. Podľa predchádzajúceho delenia pásiem deformácie na dotykovej ploche môžeme rozlíšiť tri prípady:
+
+a) Prvý prípad $\frac{b}{h} \geq n_0$
+
+Toto je najvšeobecnejší prípad, keď sa na krivke normálových napätí $\sigma_{y}$ rozlišujú tri úseky. Na výpočet merného tlaku sa používajú rovnice [(7.23)](#rov-7-23) až [(7.25)](#rov-7-25).
+
+Výpočtom podľa vyššie uvedených princípov bola odvodená nasledujúca rovnica pre merný tlak:
+
+::: {#rov-7-33}
+$$
+\begin{aligned}&p=\frac{2}{\sqrt{3}}\cdot\sigma_{\mathrm{K}}\cdot\frac{h}{\mu b}\left\{\left(\frac{1}{2\mu}-1\right)+\left(\frac{b}{2h}-\psi-1\right)\left[1+\right. \right. \\&\left.+\mu\left(\frac{b}{2h}-\psi-1\right)\right]+2\mu\left[\left(\frac{1}{2\mu}+\frac{1}{3}\right)+\left(\frac{b}{2h}-\psi-1\right)\right]\Big\}\\ \end{aligned}
+\tag{7.33}
+$$
+:::
+
+b) Druhý prípad $n_0 \geq \frac{b}{h} \geq 2$
+
+Výpočet pomocou rovníc [(7.29)](#rov-7-29) a [(7.30)](#rov-7-30) poskytuje tento výraz pre merný tlak:
+
+::: {#rov-7-34}
+$$
+\begin{array}{l}p=\frac{2}{\sqrt{3}}\cdot\sigma_{\mathrm{K}}\cdot\frac{h}{\mu b}\left[\left(1+2\mu+\right. \right. \\\left. \left.+\frac{4}{3}\mu^{2}\right)\cdot\exp\frac{2\mu}{h}\left(\frac{b}{2}-h\right)-1\right]\end{array}
+\tag{7.34}
+$$
+:::
+
+c) Tretí prípad $1 \leq \frac{b}{h} \leq 2$
+
+Integrujeme rovnicu [(7.32)](#rov-7-32) a prevodom na jednotku dotykovej plochy (na jednotku šírky) získame rovnicu pre merný tlak v tomto tvare:
+
+::: {#rov-7-35}
+$$
+p=\frac{2}{\sqrt{3}}\cdot\sigma_{\mathrm{K}}\left(1+\frac{\mu}{3}\cdot\frac{b}{h}\right)
+\tag{7.35}
+$$
+:::
+
 #### Približné rovnice na výpočet merných tlakov {#sec-7-5-3-3}
+
+Rovnice [(7.33)](#rov-7-33) až [(7.35)](#rov-7-35) veľmi presne vyjadrujú kvalitatívnu a kvantitatívnu závislosť merného tlaku od pomeru $\frac{b}{h}$ a koeficientu vonkajšieho trenia $\mu$. Rovnice [(7.33)](#rov-7-33) a [(7.34)](#rov-7-34) sú však pre bežné technické výpočty dosť zložité a zdĺhavé. E. P. UNKSOV pripúšťa pri pomere $\frac{b}{h} > 8$ určité zjednodušenie týchto rovníc bez toho, aby výsledná chyba (pod 3 %) výrazne narušila presnosť výpočtu. Možno zanedbať strednú časť šírky 2h, kde dotyčné napätia klesajú na nulu na neutrálnej osi. Podľa pomeru $\frac{b}{h}$ vznikajú dva zjednodušené výrazy pre merný tlak.
+
+Pre pomer $\frac{b}{h} > 2\psi(\mu)$ má krivka dotyčných napätí dve vetvy: jednu vetvu $a_{1}b_{1}$ s exponenciálnym nárastom tangenciálneho napätia a druhú vetvu z bodu $b_{1}$ po os Y s konštantným tangenciálnym napätím. Približná rovnica na výpočet merného tlaku bude mať tento tvar:
+
+::: {#rov-7-36}
+$$
+p=\frac{2}{\sqrt{3}}\sigma_{\mathrm{K}}\cdot\frac{h}{\mu b}\left\{\left(\frac{1}{2\mu}-1\right)+\left(\frac{b}{2h}-\psi\right)\left[1+\mu\left(\frac{b}{2h}-\psi\right)\right]\right\}
+\tag{7.36}
+$$
+:::
+
+Pre pomer $2\psi(\mu) \geq \frac{b}{h} \geq 2$ má krivka dotyčných napätí len jednu rastúcu vetvu, ktorá v žiadnom bode nepretína vodorovnú priamku $\left|\tau_K\right| = k$. Približná rovnica na výpočet merného tlaku bude mať tento tvar:
+
+::: {#rov-7-37}
+$$
+p=\frac{2}{\sqrt{3}}\sigma_{\mathrm{K}}\cdot\frac{h}{\mu b}\cdot\left(\exp\frac{\mu b}{h}-1\right)
+\tag{7.37}
+$$
+:::
+
+Z údajov v [tabuľke 14](#tab-14) vyplýva, že tento prípad je možný len pre $\mu \leq 0{,}28$, pretože pri $\mu = 0{,}28$ je $2\psi \doteq 2$.
+
+Rovnice [(7.36)](#rov-7-36) a [(7.37)](#rov-7-37) sú zjednodušením rovníc [(7.33)](#rov-7-33) a [(7.34)](#rov-7-34).
+
+Na uľahčenie výpočtu funkcie $p = f\left(\frac{b}{h}, \mu\right)$ zostrojil E. P. UNKSOV diagram rovnice [(7.37)](#rov-7-37) pre $1 \leq \frac{b}{h} \leq 20$ a $\mu = 0$ až 0,5. Tento diagram je zobrazený na [obr. 157](#obr-157). Z diagramu je zrejmé, že až do hodnoty $\mu = 0{,}25$ je vplyv vonkajšieho trenia veľmi výrazný, pri vyšších hodnotách koeficientu vonkajšieho trenia je tento vplyv menší. Z toho vyplýva, že pri technologických tvárniacich procesoch sa treba snažiť znížiť koeficient trenia $\mu$ pod 0,25 opracovaním pracovných plôch nástrojov a ich dôkladným mazaním.
+
+::: {#obr-157}
+![Obr. 157. Závislosť stredného merného tlaku od pomeru $\frac{b}{h}$](../obrazky/obr157.png)
+:::
+
+Diagram ďalej ukazuje, že pre koeficienty trenia od 0,25 už závislosť merného tlaku od pomeru $\frac{b}{h}$ nie je zakrivená, ale lineárna. To znamená, že pri $\mu > 0{,}25$ a $\frac{b}{h} > 8$ možno merný tlak vypočítať z tejto približnej rovnice:
+
+::: {#rov-7-38}
+$$
+p=\frac{2}{\sqrt{3}}\sigma_{\mathrm{K}}\left[(0{,}8\ \text{až}\ 1{,}0)+\frac{b}{4h}\right]
+\tag{7.38}
+$$
+:::
+
+Správnosť a presnosť odvodených rovníc na výpočet stredných merných tlakov bola experimentálne overená. Zistilo sa, že hodnoty normálových a tangenciálnych napätí vypočítané z rovníc [(7.20)](#rov-7-20) až [(7.22)](#rov-7-22) a [(7.23)](#rov-7-23) až [(7.25)](#rov-7-25) sa zhodujú s experimentálne stanovenými hodnotami.
+
+Pri tvárnení za tepla je vzhľadom na pomerne drsný povrch nástrojov, a teda vysoký koeficient vonkajšieho trenia, tangenciálne napätie na dotykovej ploche konštantné a má maximálnu veľkosť $\max |\tau| = \tau_{K} = k$. Rovnicu [(7.33)](#rov-7-33) na výpočet merného tlaku možno potom zjednodušiť, ak vezmeme do úvahy hodnotu koeficientu vonkajšieho trenia $\mu = 0{,}5$. V takom prípade je $\psi(\mu) = 0$. Za tohto predpokladu získame z rovnice [(7.33)](#rov-7-33) tento zjednodušený výraz na výpočet stredného merného tlaku:
+
+::: {#rov-7-39}
+$$
+p=\frac{2}{\sqrt{3}}\sigma_{\mathrm{K}}\left(1+\frac{b}{4h}-\frac{h}{3b}\right)
+\tag{7.39}
+$$
+:::
+
+Túto rovnicu používame pre pomer $\frac{b}{h} < 8$. Pri väčšom pomere, t. j. $\frac{b}{h} > 8$, má tretí člen v zátvorke už veľmi malú hodnotu, a preto ho nemusíme zohľadňovať. Tým dostaneme ďalšiu zjednodušenú rovnicu:
+
+::: {#rov-7-40}
+$$
+p=\frac{2}{\sqrt{3}}\sigma_{\mathrm{K}}\left(1+\frac{b}{4h}\right)
+\tag{7.40}
+$$
+:::
+
+Pre veľmi malú hodnotu pomeru $\frac{b}{h}$, t. j. $\frac{b}{h} \leq 1$, možno zanedbať aj druhý člen v zátvorke. Získame ďalšiu zjednodušenú rovnicu
+
+::: {#rov-7-41}
+$$
+p=\frac{2}{\sqrt{3}}\sigma_{\mathrm{K}}
+\tag{7.41}
+$$
+:::
+
+Týmto spôsobom sme získali niekoľko rovníc na výpočet stredného merného tlaku pri koeficiente vonkajšieho trenia $\mu = 0{,}5$. S takýmto koeficientom sa počíta pri ubíjaní za tepla. V závislosti od veľkosti pomeru $\frac{b}{h}$ možno na výpočet použiť niektorú z odvodených zjednodušených rovníc:
+
+- pre $\frac{b}{h} > 8$ rovnicu [(7.40)](#rov-7-40),
+
+- pre $8 \geq \frac{b}{h} \geq 2$ rovnicu [(7.39)](#rov-7-39),
+
+- pre $2 \geq \frac{b}{h} \geq 1$ rovnicu [(7.35)](#rov-7-35),
+
+- pre $\frac{b}{h} < 1$ rovnicu [(7.41)](#rov-7-41).
 
 ## Predlžovanie pri kovaní {#sec-7-6}
 
+Dôležitou základnou kovacou operáciou je predlžovanie výkovku na plochých alebo tvarových kovadlách. Podmienkou je, aby kovadlá boli úzke, užšie ako priečne rozmery výkovku.
+
+Pre ocele (a to aj pre legované ocele) je šírka kovadla zvyčajne 0,6 až 0,8 priečneho rozmeru, t. j. strany štvorcového prierezu alebo priemeru kruhového prierezu výkovku. Táto šírka nezahŕňa šírku zaoblenia, len šírku rovnej časti, ktorá je v dotyku s tvárneným materiálom.
+
+Predlžovanie spočíva najmä v deformácii v smere šírky kovadla. V smere priečnom na šírku kovadla je deformácia, teda šírenie materiálu, veľmi malá, a preto zanedbateľná. Tým sa predlžovanie pri kovaní mení na prípad rovinnej deformácie, ktorú možno potom riešiť podľa zásad ubíjania dlhého hranola medzi rovnobežnými kovadlami, alebo pri tvarových kovadlách podľa zásad osovo symetrickej deformácie.
+
 ### Predlžovanie na plochých kovadlách {#sec-7-6-1}
 
+Predlžovanie na plochých kovadlách je schematicky znázornené na [obr. 158](#obr-158). Účinná šírka kovadla je označená $b_0$. Problém sa rieši ako rovinná deformácia medzi rovnobežnými plochými kovadlami. Pri výpočte sily a merného tlaku je možné vychádzať z približnej rovnice [(7.25)](#rov-7-25) pre normálové napätia a [(7.22)](#rov-7-22) pre tangenciálne napätia, keďže pomer $\frac{b_{0}}{h} \leq 2$. Normálové napätia sú po celej šírke $b_{0}$ rozdelené podľa paraboly a tangenciálne napätia podľa priamky s maximom na okrajoch $\max |\tau| = \tau_{K}$ a nulou uprostred. Tým je určená poloha neutrálnej osi Y.
+
+Dotyčné napätie vo vzdialenosti x od neutrálnej osi Y, ktorá je osou symetrie kovadla, sa vypočíta podľa rovnice [(7.22)](#rov-7-22) z tohto výrazu:
+
+::: {#rov-7-42}
+$$
+\tau=\pm\frac{2}{\sqrt{3}}\sigma_{\mathrm{K}}\cdot\mu\cdot\frac{2\cdot x}{b_{0}}
+\tag{7.42}
+$$
+:::
+
+Tento výraz dosadíme do približnej diferenciálnej rovnice rovnováhy [(7.2)](#rov-7-2) pre prípad rovinnej deformácie medzi rovnobežnými kovadlami. Ako podmienku plasticity používame vzťah [(7.18)](#rov-7-18), ktorý tu platí presne, pretože v tomto prípade tangenciálne napätie nezávisí od normálového napätia. Diferenciálna rovnica pre normálové napätie $\sigma_{y}$ bude mať tento tvar:
+
+::: {#obr-158}
+![Obr. 158. Predlžovanie na plochých kovadlách](../obrazky/obr158.png)
+:::
+
+$$
+\frac{\mathrm{d}\sigma_{\mathrm{y}}}{\mathrm{d}x}\pm\frac{2}{h}\cdot\frac{2}{\sqrt{3}}\sigma_{\mathrm{K}}\cdot\mu\cdot\frac{2\cdot x}{b_{0}}=0\quad\Big|\cdot\mathrm{d}x
+$$
+
+$$
+\mathrm{d}\sigma_{\mathrm{y}}=\mp\frac{8}{\sqrt{3}}\cdot\frac{\mu\cdot\sigma_{\mathrm{K}}}{h\cdot b_{0}}\cdot x\,\mathrm{d}x
+$$
+
+Integráciou tejto diferenciálnej rovnice v medziach od $x = \frac{b_0}{2}$ do x a od $\sigma_y = \frac{2}{\sqrt{3}}\sigma_K$ do $\sigma_y$ dostaneme po úprave túto rovnicu pre $\sigma_y$, ktorá vyjadruje jeho priebeh po šírke kovadla $b_0$:
+
+::: {#rov-7-43}
+$$
+\sigma_{\mathrm{y}}=-\frac{2}{\sqrt{3}}\sigma_{\mathrm{K}}\left[1+\frac{2\mu}{h \cdot b_{0}}\left(\frac{b_{0}^{2}}{4}-x^{2}\right)\right]
+\tag{7.43}
+$$
+:::
+
+Z tejto rovnice je zrejmé, že napätie $\sigma_y$ je po šírke kovadla $b_0$ rozložené podľa paraboly.
+
+Z rovnice [(7.43)](#rov-7-43) možno priemerný merný tlak vypočítať ako normálne napätie na jednotku plochy $b_{0}$ šírky. Integrujeme rovnicu [(7.43)](#rov-7-43) a výsledok vydelíme šírkou $b_{0}$:
+
+::: {#rov-7-44}
+$$
+p=\frac{2}{\sqrt{3}}\sigma_{\mathrm{K}}\left(1+\frac{\mu}{3}\cdot\frac{b_{0}}{h}\right)
+\tag{7.44}
+$$
+:::
+
+Ak je dĺžka výkovku v dotyku s kovadlom $a_0$, určí sa tlak pri kovaní ako súčin plochy $b_0 \cdot a_0$ a merného tlaku p:
+
+::: {#rov-7-45}
+$$
+P=\frac{2}{\sqrt{3}}\sigma_{\mathrm{K}}\cdot a_{0}\cdot b_{0}\left(1+\frac{\mu}{3}\cdot\frac{b_{0}}{h}\right)
+\tag{7.45}
+$$
+:::
+
 ### Predlžovanie v tvarových kovadlách {#sec-7-6-2}
+
+Pri predlžovaní v tvarových kovadlách sa používajú kovadlá s klinovými alebo valcovými výrezmi. Týmito kovadlami sa dosahuje výrazné predĺženie výkovku. Kovadlá s valcovými výrezmi, ktoré obopínajú výkovok v uhle $\alpha$ ([obr. 159](#obr-159)), musia byť úzke. Ich šírka $b_0 < 2D$, kde D je priemer výkovku.
+
+V tomto prípade je vhodné na riešenie problému použiť približné diferenciálne rovnice rovnováhy vo valcových súradniciach. Kovadlá obopínajú výkovok takmer po celom jeho obvode. Ide teda o prípad osovo symetrickej deformácie vo valcovom priestore so zložkami v radiálnom smere a v smere osi Z. Východiskovou rovnicou je teda rovnica [(7.7)](#rov-7-7), ktorej člen s tangenciálnym napätím sa musí korigovať pomerom $\frac{\alpha}{\pi}$:
+
+$$
+\frac{\mathrm{d}\sigma_{z}}{\mathrm{d}z}+\frac{4\tau_{\mathrm{K}}}{D}\cdot\frac{\alpha}{\pi}=0
+$$
+
+Ako podmienku plasticity používame vzťah [(7.18)](#rov-7-18):
+
+$$
+\mathrm{d}\sigma_{\mathrm{r}}=\mathrm{d}\sigma_{\mathrm{z}}
+$$
+
+Keďže kovadlo je úzke, možno predpokladať, že dotyčné napätia po šírke $b_{0}$ sú rozložené tak, ako je znázornené na diagrame na [obr. 156](#obr-156) C. Na okrajoch kovadiel pri $z = \frac{b_0}{2}$ má radiálne napätie veľkosť
+
+$$
+\sigma_{\mathrm{r}}=-\frac{2}{\sqrt{3}}\sigma_{\mathrm{K}}
+$$
+
+a maximálne dotyčné napätie $|\tau| = \tau_{K}$ veľkosť
+
+$$
+\tau_{\mathrm{K}}=\mu\cdot\frac{2}{\sqrt{3}}\sigma_{\mathrm{K}}
+$$
+
+::: {#obr-159}
+![Obr. 159. Predlžovanie v tvarových kovadlách](../obrazky/obr159.png)
+:::
+
+Vo vzdialenosti z od osi symetrie Y, t. j. neutrálnej osi, je veľkosť dotyčného napätia
+
+$$
+\tau=\tau_{\mathrm{K}}\cdot\frac{2 \cdot z}{b_{0}}=\frac{2}{\sqrt{3}}\cdot\mu\cdot\sigma_{\mathrm{K}}\cdot\frac{2 \cdot z}{b_{0}}
+$$
+
+Tieto vzťahy dosadíme do upravenej rovnice [(7.7)](#rov-7-7). Namiesto $\mathrm{d}\sigma_{z}$ je možné zapísať $\mathrm{d}\sigma_{r}$. Približná diferenciálna rovnica rovnováhy má potom tento tvar:
+
+$$
+\mathrm{d}\sigma_{\mathrm{r}}=-\frac{16}{\sqrt{3}}\cdot\frac{\alpha}{\pi}\cdot\frac{1}{D\cdot b_{0}}\cdot\mu\sigma_{\mathrm{K}}\cdot z\cdot\mathrm{d}z
+$$
+
+Po integrácii v medziach od $z=\frac{b_{0}}{2}$ do z dostaneme po úprave túto rovnicu:
+
+::: {#rov-7-46}
+$$
+\sigma_{\mathrm{r}}=-\frac{2}{\sqrt{3}}\sigma_{\mathrm{K}}\left[1+\frac{4\mu\alpha}{\pi D b_{0}}\cdot\left(\frac{b_{0}^{2}}{4}-z^{2}\right)\right]
+\tag{7.46}
+$$
+:::
+
+Táto rovnica má rovnaký tvar ako rovnica [(7.43)](#rov-7-43) a vyjadruje parabolický priebeh radiálneho napätia po šírke kovadla.
+
+Pri výpočte celkového a merného tlaku musíme brať do úvahy, že kovadlo obopína materiál len na oblúku $D \cdot \frac{\alpha}{\pi}$. Celkový tlak nástroja na materiál sa vypočíta integráciou rovnice [(7.46)](#rov-7-46) po celej šírke kovadla:
+
+$$
+P=\frac{2}{\sqrt{3}}\sigma_{\mathrm{K}}\cdot\int\limits_{0}^{\frac{b_{0}}{2}}2\cdot D\frac{\alpha}{\pi}\cdot\left[1+\frac{4\mu\alpha}{\pi D b_{0}}\cdot\left(\frac{b_{0}^{2}}{4}-z^{2}\right)\right]\cdot\mathrm{d}z
+$$
+
+Po integrácii a úprave dostaneme nasledujúcu rovnicu na výpočet požadovanej vonkajšej sily:
+
+::: {#rov-7-47}
+$$
+P=\frac{2}{\sqrt{3}}\sigma_{\mathrm{K}}\cdot\frac{\alpha}{\pi}D\cdot b_{0}\left[1+\frac{2}{3}\cdot\frac{\mu\alpha}{\pi}\cdot\frac{b_{0}}{D}\right]
+\tag{7.47}
+$$
+:::
+
+Ak je $U = D \cdot b_0 \cdot \frac{\alpha}{\pi}$ priemet valcového povrchu, na ktorý pôsobí celkový tlak nástroja P, vypočítame stredný merný tlak vydelením tohto tlaku priemetom povrchu:
+
+::: {#rov-7-48}
+$$
+\begin{array}{l}\displaystyle\displaystyle p=\frac{P}{D\cdot b_0\cdot\frac{\alpha}{\pi}}\\\displaystyle\displaystyle p=\frac{2}{\sqrt{3}}\sigma_{\mathrm{K}}\left(1+\frac{2}{3}\cdot\frac{\mu\alpha}{\pi}\cdot\frac{b_0}{D}\right)\end{array}
+\tag{7.48}
+$$
+:::
+
+Rovnice [(7.47)](#rov-7-47) a [(7.48)](#rov-7-48) na výpočet kovacej sily a priemerného merného tlaku počas predĺženia, ako aj rovnice [(7.44)](#rov-7-44) a [(7.45)](#rov-7-45) pre ploché kovadlá, môžu byť použité iba pre úzke kovadlá, kde možno predpokladať rozloženie normálnych a tangenciálnych napätí podľa [obr. 156](#obr-156) C. Pri bežnej konštrukcii kovadiel je to tak vždy.
 
 ## Pechovanie valcových výkovkov {#sec-7-7}
 
 ### Rozdelenie deformácie a napätí v telese pri pechovaní {#sec-7-7-1}
 
+Proces deformácie pri ubíjaní valcových telies, hoci ide o jednoduchú technologickú operáciu, je pomerne zložitý. Závisí od pomeru priemeru valca k jeho výške, stupňa deformácie vyjadreného ako úmerné zníženie výšky a vonkajšieho koeficientu trenia dotykovej plochy valca a kovadlá. Preto je stav napätosti v rôznych bodoch tvárneného objemu zložitý a premenlivý. Ide o trojosový stav osovo symetrickej deformácie a trojosový stav napätosti. Rozhodujúci vplyv na proces deformácie má pomer počiatočného priemeru valca $d_{0}$ k výške $h_{0}$.
+
+Pri pomere $\frac{d_0}{h_0} < \frac{1}{2}$ a pomerne malom stupni ubitia (20 až 25 %) sa v blízkosti čelných plôch objaví dvojité súdkovité vydutie ([obr. 160](#obr-160)). Len pri väčšom ubíjaní (40 až 50 %) sa deformácia rozšíri po celom objeme a valec získa známy súdkovitý tvar. Pri pomere $\frac{d_0}{h_0} > 1$ sa vytvorí sudovitý tvar aj pri malom stupni deformácie.
+
+Ak sa ubíja valec s pomerom počiatočných rozmerov $\frac{d_0}{h_0} < 1$, dochádza k deformácii aj vo vrstvách materiálu susediacich s dotykovými plochami. Tieto vrstvy sa preto deformujú radiálne a susedné časti materiálu, ktoré boli pred ubíjaním na plášti valca, prechádzajú na okraj čelnej plochy. Takáto deformácia je podmienená vonkajším trením na dotykovej ploche.
+
+Na čelnej strane ubíjaného valca môžeme predovšetkým rozoznať vnútorné pásmo, v ktorom je tečenie materiálu v radiálnom smere zastavené, pretože materiál priľne ku kovadlu. Na okraji čelnej plochy je vonkajšie pásmo deformácie, kde dochádza k sklzu materiálu.
+
+::: {#obr-160}
+![Obr. 160. Ubíjanie valca: A – $\frac{d_0}{h_0}<\frac{1}{2}$, B – $\frac{d_0}{h_0}>\frac{1}{2}$](../obrazky/obr160.png)
+:::
+
+Priebeh deformácie týchto povrchových vrstiev závisí od rozmerov valca a od veľkosti vonkajšieho trenia. Podľa výsledkov mnohých experimentov, ktoré vykonali J. M. OCHRIMENKO, I. J. TARNOVSKIJ a E. P. UNKSOV, treba predpokladať, že pri pomere $\frac{d_0}{h_0} < 2$ existuje na celej čelnej ploche ubíjaného valca len pásmo priľnutia. Pri ubíjaní nízkych valcov s pomerom $\frac{d_0}{h_0} > 4$ je však pásmo priľnutia len v strede čelnej plochy, zatiaľ čo na jej okrajoch je zrejmý sklz materiálu. Takýto priebeh deformácie však závisí aj od stupňa ubíjania a veľkosti vonkajšieho trenia.
+
+::: {#obr-161}
+![Obr. 161. Rozdelenie deformácie v ubíjanom valci](../obrazky/obr161.png)
+:::
+
+Ak preskúmame deformáciu v celom objeme ubíjaného valca, zistíme, že jej priebeh je ešte zložitejší. V osovom reze ubíjaného valca možno rozoznať tri časti objemu s rôznym priebehom deformácie ([obr. 161](#obr-161)). V časti I prakticky nedochádza k deformácii. Ide o časti objemu, v ktorých materiál na čelnej ploche priľne k nástroju (pásmo priľnutia). V časti II dochádza k intenzívnej deformácii, ktorá preniká až na čelnú plochu, kde v okrajových vrstvách pozdĺž dotykovej plochy nástroja vzniká sklz materiálu (pásmo sklzu). V tejto časti objemu prebieha deformácia nielen v radiálnom smere, ale aj šikmo smerom k čelným plochám. V časti III sa valec deformuje radiálne, ale táto deformácia je menej intenzívna ako v časti II.
+
+So zväčšujúcim sa pomerom $\frac{d_0}{h_0}$ sa veľkosť prvej časti objemu I zmenšuje. Aj tretia časť objemu III je malá a prevláda časť objemu II s intenzívnou deformáciou. Deformácia v tvárnenom objeme je teda rozložená oveľa rovnomernejšie.
+
+Uvedený zložitý priebeh deformácie na dotykových plochách aj v celom ubíjanom valci je spojený so zložitým a veľmi variabilným stavom napätosti. To výrazne komplikuje analytické riešenie priebehu napätí a síl, hoci z technologického hľadiska ide o jednoduchú metódu tvárnenia.
+
 ### Výpočet tangenciálnych a normálových napätí pri pechovaní valcových telies {#sec-7-7-2}
+
+Počiatočná diferenciálna rovnica rovnováhy na vyriešenie tohto problému je približná rovnica [(7.6)](#rov-7-6) pre osovo symetrickú deformáciu medzi plochými rovnobežnými kovadlami. Na vyriešenie tejto rovnice musíme zvážiť doplnkovú podmienku $\sigma_{r} = \sigma_{\varphi}$, ktorá vyplýva zo symetrického priebehu deformácie a teda zo symetrického rozdelenia napätia. Tým sa tretí člen tejto rovnice eliminuje.
+
+Čo sa týka deformácií, keď sa výška h zmení na nekonečne malú hodnotu dh, polomer r sa zväčší o nekonečne malú hodnotu dr. Zároveň dochádza aj k tangenciálnej deformácii v obvodovom smere kružnice s polomerom r. V rovine kolmej na smer ubíjania sa deformácie vyskytujú iba v radiálnom a tangenciálnom smere. Podľa vzťahov pre pomerné deformácie, ktoré boli odvodené v druhej časti knihy, musí platiť
+
+$$
+\varepsilon_{\mathrm{r}}=\varepsilon_{\phi}
+$$
+
+ak $\varepsilon_{r}$ je pomerná deformácia v radiálnom a $\varepsilon_{\varphi}$ v tangenciálnom smere. Ak sú tieto dve deformácie rovnaké, napätia $\sigma_{r}$ a $\sigma_{\varphi}$ musia byť tiež rovné, ako vyplýva zo vzťahu [(2.84)](#rov-2-84). To potvrdzuje predpoklad, ktorý sme prijali ako dodatočnú podmienku.
+
+Približná diferenciálna rovnica rovnováhy [(7.6)](#rov-7-6) bude mať pre prípad ubíjania kruhového valca nasledujúcu zjednodušenú formu:
+
+::: {#rov-7-49}
+$$
+\frac{\mathrm{d}\sigma_{\mathrm{r}}}{\mathrm{d}r}+\frac{2\tau_{\mathrm{K}}}{h}=0
+\tag{7.49}
+$$
+:::
+
+Ako podmienku plasticity potrebnú na riešenie používame matematický vzťah [(7.18)](#rov-7-18). Treba však brať do úvahy, že v pásme sklzu, kde platí úmernosť medzi trením a normálovým napätím, platí vzťah [(7.18)](#rov-7-18) len približne. Na vyjadrenie vzťahu medzi normálovými napätiami v radiálnom smere a v smere výšky valca používame pre pásmo sklzu rovnicu [(7.13)](#rov-7-13), v ktorej je člen s tangenciálnym napätím nulový, keďže $\sigma_r$ a $\sigma_z$ sú hlavné normálové napätia. Z rovnice [(7.13)](#rov-7-13) potom vyplýva tento vzťah:
+
+$$
+\sigma_{\mathrm{r}}-\sigma_{\mathrm{z}}=\sigma_{\mathrm{K}}
+$$
+
+V pásme priľnutia majú na jeho okraji tangenciálne napätia svoju maximálnu konštantnú veľkosť. V tomto pásme bude presne platiť podmienka plasticity [(7.18)](#rov-7-18). Vzťah medzi normálovými napätiami bude vyjadrený rovnicou [(7.19)](#rov-7-19).
+
+V prechodovom pásme možno vzťah medzi normálnymi napätiami vyjadriť vyššie uvedenou rovnicou odvodenou z rovnice [(7.13)](#rov-7-13). Podmienku plasticity vyjadruje matematický vzťah [(7.18)](#rov-7-18).
+
+Na základe týchto objasnených podmienok plasticity a rovníc pre normálne napätia v jednotlivých pásmach deformácie na dotykovej ploche materiálu a nástroja je potom možné začať integrovať diferenciálnu rovnicu [(7.49)](#rov-7-49). Integrácia musí byť vykonaná samostatne pre každé pásmo.
+
+a) Pásmo sklzu, $r_b \leq r \leq \frac{d}{2}$
+
+Označenie zodpovedá označeniu na [obr. 156](#obr-156) A, $r_{\mathrm{b}} \equiv x_{\mathrm{b}}$, $\frac{d}{2} \equiv \frac{b}{2}$. V tomto pásme platí medzi normálovým napätím $\sigma_{z}$ a tangenciálnym napätím $\tau$ tento vzťah:
+
+::: {#rov-7-50a}
+$$
+\tau=\pm\mu\cdot\sigma_{\mathrm{z}}
+\tag{7.50a}
+$$
+:::
+
+Tento výraz dosadíme do rovnice [(7.49)](#rov-7-49). Z daného vzťahu $\sigma_r - \sigma_z = \sigma_K$ vyplýva, že $\mathrm{d}\sigma_r = \mathrm{d}\sigma_z$. Tento vzťah tiež dosadíme do rovnice [(7.49)](#rov-7-49), ktorá bude mať po úprave tento tvar:
+
+$$
+\frac{\mathrm{d}\sigma_{\mathrm{z}}}{\sigma_{\mathrm{z}}}=\pm\frac{2\mu}{h}\cdot\mathrm{d}r
+$$
+
+Okrajové podmienky integrácie sú určené nasledovne: Na vonkajšom okraji pásma sklzu, t. j. pre $r = \pm \frac{d}{2}$, ktorý je voľnou plochou, nemôžu byť žiadne normálové napätia, teda $\sigma_r = 0$. Preto tu platí, že $\sigma_z = -\sigma_K$. Integrujeme teda v medziach od $-\sigma_K$ do $\sigma_z$ a od $\frac{d}{2}$ do r. Potom získame túto rovnicu pre normálové napätia v smere ubíjania:
+
+::: {#rov-7-50b}
+$$
+\sigma_{z}=-\sigma_{K} \cdot \exp\frac{2\mu}{h}\left(\frac{d}{2}-r\right)
+\tag{7.50b}
+$$
+:::
+
+b) Prechodové pásmo, $r_c \leq r \leq r_b$
+
+V tomto pásme platí pre tangenciálne napätie
+
+::: {#rov-7-51a}
+$$
+\tau=\pm k=\tau_{\mathrm{K}}=\pm\frac{\sigma_{\mathrm{K}}}{\sqrt{3}}
+\tag{7.51a}
+$$
+:::
+
+Dosadením tohto vzťahu do rovnice [(7.49)](#rov-7-49) pri $\mathrm{d}\sigma_{r} = \mathrm{d}\sigma_{z}$ dostaneme diferenciálnu rovnicu pre normálové napätie $\sigma_{z}$:
+
+$$
+\mathrm{d}\sigma_{\mathrm{z}}=+\frac{2}{h}\cdot\frac{\sigma_{\mathrm{K}}}{\sqrt{3}}\cdot\mathrm{d}r
+$$
+
+Po integrácii v medziach pre $\sigma_{z}$ od $\sigma_{b}$ do $\sigma_{z}$ a pre r od $r_{b}$ do r a po príslušnej úprave dostaneme túto rovnicu pre $\sigma_{z}$ v prechodovom pásme:
+
+::: {#rov-7-51b}
+$$
+\sigma_{\mathrm{z}}=-\frac{\sigma_{\mathrm{K}}}{\mu\sqrt{3}}\left[1+\frac{2\mu}{h}\left(r_{\mathrm{b}}-r\right)\right]
+\tag{7.51b}
+$$
+:::
+
+c) Pásmo priľnutia, $0 \leq r \leq r_{\mathrm{c}}$
+
+Podľa predchádzajúcich úvah a [obr. 156](#obr-156) A možno v tomto pásme predpokladať lineárne rozdelenie dotyčných napätí. Preto platí nasledujúci vzťah:
+
+::: {#rov-7-52a}
+$$
+\tau=\pm\tau_{\mathrm{K}}\cdot\frac{r}{h}=\pm\frac{\sigma_{\mathrm{K}}}{\sqrt{3}}\cdot\frac{r}{h}
+\tag{7.52a}
+$$
+:::
+
+V piatej kapitole tejto časti knihy bolo odôvodnené, že pri tenkých výkovkoch možno namiesto veličiny $x_c$ písať h. V skúmanom prípade možno prijať vzťah $r_c \approx h$, ktorý použijeme pri integrácii rovnice [(7.49)](#rov-7-49) ako jednu z medzí premennej r. Tým sa matematické riešenie problému pre toto pásmo prevádza na prípad ubíjania hranola, pre ktorý bol už odvodený vzťah [(7.25)](#rov-7-25). Príslušná rovnica pre normálové napätie bude mať tento tvar:
+
+::: {#rov-7-52b}
+$$
+\sigma_{z}=\sigma_{c}-\frac{\sigma_{\mathrm{K}}}{h^{2}\cdot\sqrt{3}}(h^{2}-r^{2})
+\tag{7.52b}
+$$
+:::
+
+pričom
+
+::: {#rov-7-52c}
+$$
+\sigma_{\mathrm{c}}=-\frac{\sigma_{\mathrm{K}}}{\mu\sqrt{3}}\left[1+\frac{2\mu}{h}\left(r_{\mathrm{b}}-h\right)\right]
+\tag{7.52c}
+$$
+:::
+
+Sústava rovníc (7.50a, b) až (7.52a, b, c) určuje priebeh a veľkosť dotyčných a normálových napätí na dotykovej ploche ubíjaného valca v najvšeobecnejšom prípade, keď možno rozlíšiť tri pásma deformácie: pásmo sklzu, pásmo priľnutia a prechodové pásmo.
+
+Súradnicu bodu b na diagrame tangenciálnych napätí ([obr. 156](#obr-156) A), teda bodu, v ktorom toto napätie dosahuje maximálnu veľkosť, spoločnú pre pásmo sklzu aj prechodové pásmo, možno vypočítať z podmienky, že maximálna hodnota tangenciálneho napätia sa rovná konštante plasticity.
+
+::: {#rov-7-53}
+$$
+k=\pm\frac{\sigma_{K}}{\sqrt{3}}
+\tag{7.53}
+$$
+:::
+
+Ak teraz riešime rovnicu
+
+$$
+\max|\tau|=k=\tau_{\mathrm{K}}=\mu\cdot \sigma_{\mathrm{z}}=-\frac{\sigma_{\mathrm{K}}}{\sqrt{3}}
+$$
+
+s použitím vzťahu pre $\sigma_{z}$ podľa rovnice [(7.50b)](#rov-7-50b) pri $r = r_{b}$, získame vzťah medzi polomerom $r_{b}$ a okamžitou výškou ubíjaného valca h:
+
+::: {#rov-7-54}
+$$
+\frac{r_{\mathrm{b}}}{h}=\frac{d}{2h}-\varphi(\mu)
+\tag{7.54}
+$$
+:::
+
+pričom
+
+::: {#rov-7-55}
+$$
+\varphi(\mu)=-\frac{1}{2\mu}\cdot\ln\frac{\mu\sigma_{\mathrm{K}}}{k}=-\frac{1}{2\mu}\cdot\ln\mu\sqrt{3}
+\tag{7.55}
+$$
+:::
+
+::: {#tab-15}
+| $\mu$ | 0,05 | 0,10 | 0,15 | 0,20 | 0,25 | 0,30 | 0,35 | 0,40 | 0,45 | 0,50 | 0,58 |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| $\varphi$ ( $\mu$) | 24,42 | 8,78 | 4,48 | 2,66 | 1,67 | 1,09 | 0,71 | 0,46 | 0,28 | 0,14 | 0,00 |
+
+: Tabuľka 15. Závislosť funkcie $\varphi(\mu)$ od koeficientu vonkajšieho trenia $\mu$
+:::
+
+Funkcia $\varphi(\mu)$ má značný význam pri riešení problémov osovo symetrických deformácií. Pomocou nej vypočítame medznú hodnotu polomeru r, pri ktorej končí pásmo sklzu a dotyčné napätie dosahuje svoju maximálnu hodnotu, ktorú už neprekračuje. Číselné hodnoty tejto funkcie sú zostavené v [tabuľke 15](#tab-15) pre rôzne veľkosti koeficientu trenia $\mu = 0{,}05$ až 0,58. Z údajov v tejto tabuľke, vypočítaných z rovnice [(7.55)](#rov-7-55), je zrejmé, že pri $\mu = \frac{1}{\sqrt{3}} \doteq 0{,}58$ je $\varphi(\mu) = 0$, a teda $r_{\mathrm{b}} = \frac{d}{2}$, čiže $d_{\mathrm{b}} = d$. Hranica pásma sklzu sa stotožňuje s vonkajším obrysom valca. V takom prípade nie je na čelnej ploche žiadne pásmo sklzu, len pásmo priľnutia a prechodové pásmo.
 
 ### Výpočet merných tlakov a síl pri pechovaní valcových telies {#sec-7-7-3}
 
+Pri výpočte merných tlakov a síl používame rovnice (7.50) až [(7.53)](#rov-7-53). V závislosti od pomeru $\frac{d_0}{h_0}$ počiatočných rozmerov valca a veľkosti funkcie $\varphi(\mu)$ môžu mať tangenciálne a normálové napätia na čelnej ploche rôzny priebeh. Rozloženie normálnych napätí ovplyvňuje veľkosť stredného merného tlaku, a teda aj veľkosť sily potrebnej na ubíjanie.
+
 #### Na čelnej dotykovej ploche existujú tri pásma deformácie {#sec-7-7-3-1}
 
-#### Na čelnej dotykovej ploche existuje len pásmo prilnutia a pásmo sklzu {#sec-7-7-3-2}
+Aby sa všetky tri pásma deformácie, teda pásmo sklzu, prechodové pásmo a pásmo priľnutia, vytvorili v povrchovej vrstve materiálu na čelnej strane valca, musia byť splnené nasledujúce podmienky podľa rovníc [(7.54)](#rov-7-54) a [(7.55)](#rov-7-55):
 
-#### Na čelnej ploche existuje len pásmo prilnutia {#sec-7-7-3-3}
+$$
+\begin{array}{l}\mu<0{,}58\\\frac{d}{h}>2[\varphi(\mu)+1]\end{array}
+$$
+
+Pri výpočte sily na ubíjanie a priemerného merného tlaku vychádzame z rovníc (7.50) až [(7.53)](#rov-7-53).
+
+Vďaka symetrii účinku výslednej sily P pozdĺž osi Z valca a symetrii deformácie okolo tejto osi je celkový účinok sily P geometricky reprezentovaný objemom telesa vytvoreného rotáciou krivky $\sigma_z$ okolo osi Z nad čelnou plochou valca. Keďže ide o tlak, označujeme ho –P:
+
+::: {#rov-7-56}
+$$
+\begin{aligned}&-P=\int\limits_{\frac{d}{2}}^{0}\sigma_{\mathrm{z}}\cdot2\pi r\mathrm{d}r=\\&=\int\limits_{\frac{d}{2}}^{r_{\mathrm{b}}}\sigma_{\mathrm{z}}\cdot2\pi r\mathrm{d}r+\int\limits_{r_{\mathrm{b}}}^{r_{\mathrm{c}}}\sigma_{\mathrm{z}}\cdot2\pi r\mathrm{d}r+\int\limits_{r_{\mathrm{c}}}^{0}\sigma_{\mathrm{z}}2\pi r\mathrm{d}r\\ \end{aligned}
+\tag{7.56}
+$$
+:::
+
+Za $\sigma_{z}$ dosadíme do prvého integrálu výraz [(7.50b)](#rov-7-50b), do druhého [(7.51b)](#rov-7-51b) a do tretieho [(7.52b)](#rov-7-52b).
+
+Priemerný merný tlak p sa vypočíta vydelením celkového tlaku P veľkosťou čelnej plochy. Na začiatku ubíjania je to plocha $U_{0} = \frac{\pi \cdot d_{0}^{2}}{4}$; počas ubíjania, pri zväčšovaní priemeru, plocha $U = \frac{\pi \cdot d^{2}}{4}$. Pritom $d_{0} = 2 \cdot r_{0}$ a $d = 2 \cdot r$.
+
+V rovnici [(7.56)](#rov-7-56) sú polomery hraníc $r_{b}$ a $r_{c}$, ktorým zodpovedajú priemery $d_{b}$ a $d_{c}$. Pre veľkosť polomeru $r_{c}$ možno použiť približný vzťah $r_{c} \approx h$. Priemer $d_{b}$ sa vypočíta z rovnice [(7.54)](#rov-7-54) pomocou číselných údajov z [tabuľky 15](#tab-15).
+
+Nasledujúci vzťah platí pre stredný merný tlak:
+
+$$
+p=\frac{4 \cdot P}{\pi d^{2}}
+$$
+
+Veličina P je súčtom troch integrálov: $\mathcal{J}_1$ pre sklzové pásmo, $\mathcal{J}_2$ pre prechodové pásmo a $\mathcal{J}_3$ pre pásmo priľnutia.
+
+pásmo sklzu:
+
+$$
+\mathcal{J}_{1}=\int\limits_{\frac{d}{2}}^{r_{\mathrm{b}}}\sigma_{\mathrm{K}}\cdot\exp\frac{2\mu}{h}\left(\frac{d}{2}-r\right)\cdot 2\pi r\,\mathrm{d}r
+$$
+
+prechodové pásmo:
+
+$$
+\mathcal{J}_{2}=\int\limits_{r_{\mathrm{b}}}^{r_{\mathrm{c}}}\frac{\sigma_{\mathrm{K}}}{\mu\sqrt{3}}\left[1+\frac{2\mu}{h}\left(r_{\mathrm{b}}-r\right)\right]\cdot 2\pi r\,\mathrm{d}r
+$$
+
+pásmo priľnutia:
+
+$$
+\mathcal{J}_{3}=\int\limits_{r_{\mathrm{c}}}^{0}\left[\sigma_{\mathrm{c}}-\frac{\sigma_{\mathrm{K}}}{h^{2}\sqrt{3}}\left(h^{2}-r^{2}\right)\right]\cdot 2\pi r\,\mathrm{d}r
+$$
+
+Výpočet týchto integrálov je veľmi zdĺhavý a komplikuje ho to, že medznú veličinu $r_b$ treba nahradiť výrazom z rovníc [(7.54)](#rov-7-54) a [(7.55)](#rov-7-55), v ktorých je polomer $r_b$ funkciou logaritmu koeficientu trenia. V literatúre sú uvedené zjednodušené riešenia, napríklad táto rovnica pre stredný merný tlak p:
+
+::: {#rov-7-57}
+$$
+\begin{aligned}p&=2\sigma_{\mathrm{K}}\cdot\frac{h^{2}}{\mu^{2}d^{2}}\left[\frac{1}{\mu\sqrt{3}}\left(1+\frac{\mu\cdot d_{\mathrm{b}}}{h}\right)-\left(1+\frac{\mu d}{h}\right)\right]+\\ &+\frac{\sigma_{\mathrm{K}}}{\mu\sqrt{3}}\cdot\frac{d_{\mathrm{b}}^{2}}{d^{2}}\left[\left(1+\frac{\mu\cdot d_{\mathrm{b}}}{3h}\right)-\frac{4h^{2}}{d_{\mathrm{b}}^{2}}\left(1+\frac{\mu d_{\mathrm{b}}}{h}-\frac{4}{3}\mu\right)\right]+\\ &+\frac{4\sigma_{\mathrm{K}}}{\mu\sqrt{3}}\cdot\frac{h^{2}}{d^{2}}\left[1+\frac{\mu\sqrt{3}}{h}\left(\frac{d_{\mathrm{b}}}{2}-h\right)+\frac{\mu}{2}\right]\end{aligned}
+\tag{7.57}
+$$
+:::
+
+Avšak aj táto zjednodušená rovnica je pre technické výpočty dosť zložitá. Jasne ukazuje, od ktorých faktorov závisí priemerný merný tlak.
+
+Ak vonkajšie trenie dosiahne veľkosť $\mu = \frac{1}{\sqrt{3}} \doteq 0{,}58$, posunie sa hraničný priemer $d_b$ až na vonkajší obrys valca. Pásmo sklzu zmizne. Tangenciálne napätie bude mať na okrajoch čelnej plochy valca svoju maximálnu konštantnú hodnotu. V strede tejto plochy klesne toto napätie na osi valca na nulu. Pre tento prípad bola z rovnice [(7.57)](#rov-7-57) odvodená táto zjednodušená rovnica stredného merného tlaku:
+
+::: {#rov-7-58}
+$$
+p=\sigma_{\mathrm{K}}\left[1+0{,}19\cdot\frac{d}{h}-0{,}32\cdot\frac{h}{d}\left(1-0{,}75\cdot\frac{h}{d}\right)\right]
+\tag{7.58}
+$$
+:::
+
+Ani táto rovnica však nie je vhodná pre technické výpočty. Až jej ďalšie zjednodušenie, ktoré uviedol E. P. UNKSOV v tvare
+
+::: {#rov-7-59}
+$$
+p=\sigma_{\mathrm{K}}\left(1+0{,}2\cdot\frac{d}{h}-0{,}4\frac{h}{d}\right)
+\tag{7.59}
+$$
+:::
+
+je jednoduchá a technicky použiteľná rovnica. Číselné hodnoty stredného merného tlaku vypočítané z tejto rovnice sa nelíšia o viac ako 5 % od výsledkov rovnice [(7.58)](#rov-7-58), čo je plne uspokojivá presnosť pre technické výpočty.
+
+#### Na čelnej dotykovej ploche existuje len pásmo priľnutia a pásmo sklzu {#sec-7-7-3-2}
+
+Na vytvorenie len dvoch pásiem deformácie na čelnej ploche valca musia byť splnené nasledujúce podmienky pre pomer priemeru a výšky valca:
+
+$$
+2[\varphi(\mu)+1]\geqq\frac{d}{h}\geqq2
+$$
+
+Ak táto nerovnosť platí, tangenciálne napätie v žiadnom bode na čelnej ploche nedosiahne svoju maximálnu hodnotu $\tau_{K} = k = \frac{\sigma_{K}}{\sqrt{3}}$. Tangenciálne napätia $\tau$ a normálové napätia $\sigma_{z}$ sa vypočítajú z týchto rovníc:
+
+a) v pásme sklzu, $r_c \leq r \leq \frac{d}{2}$
+
+$$
+\tau=\mu\cdot\sigma_{z}
+$$
+
+$$
+\sigma_{\mathrm{z}}=-\sigma_{\mathrm{K}} \cdot \exp\frac{2\mu}{h}\left(\frac{d}{2}-r\right)
+$$
+
+b) v pásme priľnutia, $0 \leq r \leq r_{\mathrm{c}}$
+
+$$
+\tau=\mu\cdot\sigma_{\mathrm{c}}\cdot\frac{r}{h}
+$$
+
+$$
+\sigma_{\mathrm{{z}}}=\sigma_{\mathrm{{c}}}\left[1+\frac{\mu}{h^{2}}\left(h^{2}-r^{2}\right)\right]
+$$
+
+kde
+
+$$
+\sigma_{\mathrm{c}}=-\sigma_{\mathrm{K}}\cdot\exp\frac{2\mu}{h}\left(\frac{d}{2}-h\right)
+$$
+
+$$
+r_{\mathrm{c}}\approx h
+$$
+
+Pre priemerný merný tlak vypočítaný pre takýto prípad deformácie a rozdelenia napätia uvádza E. P. Unksov túto rovnicu:
+
+::: {#rov-7-60}
+$$
+\begin{aligned}p&=2\sigma_{\mathrm{K}}\cdot\frac{h^{2}}{\mu^{2}\cdot d^{2}}\left[(2\mu+1)\exp\frac{2\mu}{h}\left(\frac{d}{2}-h\right)-\frac{\mu d}{h}-1\right]+\\ &+\frac{4h^{2}}{d^{2}}\cdot\sigma_{\mathrm{K}}\left(1+\frac{\mu}{2}\right)\exp\frac{2\mu}{h}\left(\frac{d}{2}-h\right)\end{aligned}
+\tag{7.60}
+$$
+:::
+
+Prvý člen na pravej strane tejto rovnice predstavuje podiel normálového napätia v pásme sklzu, druhý člen podiel v pásme priľnutia.
+
+#### Na čelnej ploche existuje len pásmo priľnutia {#sec-7-7-3-3}
+
+Pre takýto priebeh deformácie musí byť splnená nasledujúca podmienka:
+
+$$
+2\geqq\frac{d}{h}\geqq1
+$$
+
+Pre dotyčné napätia platí tento vzťah:
+
+$$
+\tau=-\mu\sigma_{\mathrm{K}}\cdot\frac{2r}{d}
+$$
+
+a pre normálne napätia
+
+$$
+\sigma_{z}=-\sigma_{K}\left[1+\frac{2\mu}{d \cdot h}\left(\frac{d^{2}}{4}-r^{2}\right)\right]
+$$
+
+Priebeh normálových napätí na čelnej ploche valca je daný povrchom rotačného paraboloidu. Ak vypočítame objem tohto paraboloidu integráciou predchádzajúcej rovnice a vydelíme ju veľkosťou čelnej plochy, dostaneme túto rovnicu pre stredný merný tlak:
+
+::: {#rov-7-61}
+$$
+p=\sigma_{\mathrm{K}}\left(1+\frac{\mu}{4}\cdot\frac{d}{h}\right)
+\tag{7.61}
+$$
+:::
 
 #### Zjednodušenie a rozbor rovníc na výpočet stredného merného tlaku {#sec-7-7-3-4}
 
+Rovnice [(7.57)](#rov-7-57) a [(7.60)](#rov-7-60) na výpočet stredného merného tlaku, ktoré najvernejšie vyjadrujú stav napätosti na dotykovej ploche, sú príliš zložité a zdĺhavé pre technické výpočty.
+
+Avšak s pomerom $\frac{d_0}{h_0} > 8$ je možné tieto rovnice zjednodušiť bez straty presnosti výpočtov.
+
+Pri zjednodušovaní rovníc zanedbáme pásmo priľnutia, teda stredný úsek diagramu tangenciálneho napätia (pozri [obr. 156](#obr-156)). Potom $x_c = 0$. V tomto prípade musíme predpokladať, že dotyčné napätie sa na neutrálnej osi mení skokom, nie postupne, napríklad podľa priamky prechádzajúcej na neutrálnej osi nulou. Ak v takom prípade tangenciálne napätie dosiahne na dotykovej ploche svoju maximálnu hodnotu, možno z výrazu [(7.57)](#rov-7-57) odvodiť túto rovnicu pre stredný merný tlak:
+
+::: {#rov-7-62}
+$$
+\begin{aligned}p&=2\sigma_{\mathrm{K}}\cdot\frac{h^{2}}{\mu^{2}d^{2}}\left[\frac{1}{\mu\sqrt{3}}\left(1+\frac{\mu d_{\mathrm{b}}}{h}\right)-\left(1+\frac{\mu d}{h}\right)\right]+\\ &+\frac{\sigma_{\mathrm{K}}}{\mu\sqrt{3}}\cdot\frac{d_{\mathrm{b}}^{2}}{d^{2}}\left(1+\frac{\mu}{3}\cdot\frac{d_{\mathrm{b}}}{h}\right)\end{aligned}
+\tag{7.62}
+$$
+:::
+
+Ak dotyčné napätie nedosiahne svoju maximálnu hodnotu $\tau_{K} = k$ v žiadnom bode dotykovej plochy, rovnicu [(7.60)](#rov-7-60) možno zjednodušiť za predpokladu, že nie je pásmo priľnutia:
+
+::: {#rov-7-63}
+$$
+p=2\sigma_{\mathrm{K}}\cdot\frac{h^{2}}{\mu^{2}\cdot d^{2}}\left[\exp\frac{\mu d}{h}-\left(\frac{\mu d}{h}+1\right)\right]
+\tag{7.63}
+$$
+:::
+
+V rovniciach [(7.62)](#rov-7-62) a [(7.63)](#rov-7-63) je merný tlak funkciou pomeru $\frac{d}{h}$ a koeficientu trenia $\mu$. Dá sa zapísať v tomto všeobecnom tvare:
+
+$$
+\frac{p}{\sigma_{\mathrm{K}}}=f\left(\frac{d}{h},\ \mu\right)
+$$
+
+Táto funkčná závislosť je znázornená na [obr. 162](#obr-162) pre pomer $\frac{d}{h}$ od 1 do 20 a pre koeficient trenia $\mu$ v rozsahu 0 až 0,58. Priebeh a poloha jednotlivých kriviek zreteľne ukazujú významný vplyv pomeru $\frac{d}{h}$, pričom vplyv koeficientu trenia je obzvlášť zrejmý pri malých číselných hodnotách $\mu = 0$ až 0,25. Pri $\mu > 0{,}25$ už stredný merný tlak prakticky nezávisí od koeficientu trenia. Možno to vysvetliť tým, že prechodové pásmo, v ktorom dochádza k brzdeniu sklzu, zaberá pri $\mu \geq 0{,}25$ prakticky celú dotykovú plochu. Predpokladá sa, že za týchto okolností majú tangenciálne napätia na celej ploche konštantnú maximálnu hodnotu $\tau_{K} = k$.
+
+::: {#obr-162}
+![Obr. 162. Závislosť stredného merného tlaku od pomeru $\frac{d}{h}$](../obrazky/obr162.png)
+:::
+
+Z diagramu na [obr. 162](#obr-162) je ďalej zrejmé, že pri $\mu \geq 0{,}3$ a $\frac{d}{h} > 5$ sa krivka závislosti $\frac{p}{\sigma_K}$ mení na priamku.
+
+Za prevádzkových podmienok je pri tvárnení za tepla na lisoch veľmi ťažké znížiť koeficient trenia pod 0,3 bez osobitných opatrení. Len ak sa kovadlá lisu predhrejú alebo ak sa medzi ne a lisovaný materiál vloží doska z mäkkého kovu, môže mať koeficient nižšiu hodnotu. Preto sa v takom prípade odporúča uvažovať hornú hranicu koeficientu podľa [tabuľky 15](#tab-15), t. j. $\mu = 0{,}58$. V tomto prípade je vhodné použiť na výpočet stredného merného tlaku tieto rovnice:
+
+a) Pre pomer priemeru k výške valca $8 \geq \frac{d}{h} \geq 2$ najlepšie vyhovuje rovnica [(7.59)](#rov-7-59)
+
+$$
+p=\sigma_{\mathrm{K}}\left(1+0{,}2\cdot\frac{d}{h}-0{,}4\cdot\frac{h}{d}\right)
+$$
+
+b) pre pomer $\frac{d}{h} > 8$ možno použiť túto zjednodušenú rovnicu
+
+::: {#rov-7-64}
+$$
+p=\sigma_{\mathrm{K}}\left(1+0{,}2\cdot\frac{d}{h}\right)
+\tag{7.64}
+$$
+:::
+
+c) Ak je pomer rozmerov valca $\frac{d}{h} \geq 1$ ale $\leq 2$, rovná sa stredný merný tlak s dostatočnou presnosťou medzi klzu v tlaku, t.j. $p = \sigma_{K}$.
+
+Tieto rovnice na výpočet stredného merného tlaku poskytujú úplne spoľahlivé výsledky, čo potvrdzujú experimenty a merania aj za prevádzkových podmienok.
+
+V technických výpočtoch sa veľmi často používa rovnica odvodená E. SIEBELOM na výpočet stredného merného tlaku:
+
+::: {#rov-7-65}
+$$
+p=\sigma_{\mathrm{K}}\left(1+\frac{\mu}{3}\cdot\frac{d}{h}\right)
+\tag{7.65}
+$$
+:::
+
+Táto rovnica je podobná rovnici [(7.64)](#rov-7-64) a bola odvodená na základe výsledkov experimentov, pri ktorých sa predpokladalo, že trenie zostáva konštantné na celej dotykovej ploche.
+
+Rovnica [(7.65)](#rov-7-65) zodpovedá lineárnemu priebehu normálnych napätí v radiálnych rezoch ubíjaného valca. Experimentálne získané hodnoty stredného merného tlaku dokazujú, že pri koeficiente trenia $\mu$ < 0,3 dáva Siebelova rovnica [(7.65)](#rov-7-65) veľmi nízke hodnoty merného tlaku. Ak do tejto rovnice dosadíme $\mu$ = 0,58, dostaneme pri veľkých pomeroch $\frac{d}{h}$ hodnoty, ktoré úplne zodpovedajú výsledkom podľa rovnice [(7.64)](#rov-7-64) a len málo sa líšia od hodnôt podľa rovnice [(7.59)](#rov-7-59). Pri malých hodnotách pomeru $\frac{d}{h}$, napríklad pri $\frac{d}{h} = 2$, Siebelova rovnica [(7.65)](#rov-7-65) a rovnica [(7.64)](#rov-7-64) dávajú výsledky, ktoré sa líšia od hodnôt podľa rovnice [(7.59)](#rov-7-59) v priemere o 20 %.
+
 ## Výpočty pri plastickom tvárnení kovov metódou charakteristík {#sec-7-8}
+
+V predchádzajúcich kapitolách bola opísaná metóda výpočtu napätí, merných tlakov a síl na základe približných diferenciálnych rovníc rovnováhy a približných podmienok plasticity. Táto metóda sa potom použila na riešenie konkrétnych problémov, ktoré možno previesť na prípady rovinnej napätosti a deformácie alebo na prípady deformácie prebiehajúcej symetricky podľa jednej zo súradnicových osí. Pre takéto prípady napätosti a deformácie, najmä pre rovinné problémy, bola vypracovaná aj ďalšia výpočtová metóda. Je to tzv. metóda charakteristík, nazvaná podľa charakteristík diferenciálnych rovníc, ktorými sú sklzové čiary.
 
 ### Základy teórie čiar sklzu {#sec-7-8-1}
 
+Uvažujme rovinný prípad napätia a plastickej deformácie a pravouhlý súradnicový systém. Stav napätosti v ľubovoľnom bode telesa je zvyčajne určený zložkami napätia $\sigma_x$, $\sigma_y$ a $\tau_{xy}$. Pri takejto orientácii osí X, Y, kde sú tieto osi hlavnými osami, je stav napätosti určený hlavnými normálovými napätiami $\sigma_1$, $\sigma_2$. V rovinných rezoch, v ktorých tieto napätia pôsobia, neexistujú žiadne tangenciálne napätia. Ale v rezoch, ktoré tvoria uhol $\frac{\pi}{4} = 45^\circ$ s hlavnými smermi, dosahujú dotyčné napätia svoju maximálnu hodnotu, medzu klzu v šmyku $\tau_K$, ktorá sa rovná plastickej konštante k. Ak uvažujeme podmienku plasticity podľa hypotézy stability najväčších šmykových napätí, maximálne šmykové napätie má nasledujúcu veľkosť:
+
+$$
+\max|\tau|=\tau_{\mathrm{K}}=k=\frac{\sigma_{\mathrm{K}}}{2}
+$$
+
+kde $\sigma_{K}$ je medza klzu v ťahu (tlaku).
+
+Podľa hypotézy stálej intenzity napätia má toto medzné šmykové napätie veľkosť
+
+$$
+\max\left|\tau\right|=\tau_{\mathrm{K}}=k=\frac{\sigma_{\mathrm{K}}}{\sqrt{3}}
+$$
+
+V ľubovoľnom bode A [x, y] je hlavné normálne napätie funkciou súradníc x, y a nejakého parametra a:
+
+$$
+\sigma_{1}=f(x,\ y,\ a)
+$$
+
+Aj druhé hlavné napätie $\sigma_{2}$ v tomto bode je funkciou súradníc a toho istého parametra a:
+
+$$
+\sigma_{2}=\varphi(x,\ y,\ a)
+$$
+
+Pretože $\sigma_1 \perp \sigma_2$, je aj smernica $f'(x, y, a)$ kolmá na smernicu $\varphi'(x, y, a)$.
+
+Funkcie $f(x, y, a)$ a $\varphi(x, y, a)$ predstavujú rovinné krivky. Pre každý bod týchto kriviek musí platiť $f'(x, y, a) \perp \varphi'(x, y, a)$. Matematicky to možno vyjadriť takto:
+
+$$
+f'(x,\ y,\ a)=\operatorname{tg}\alpha
+$$
+
+$$
+\varphi'(x,\ y,\ a)=\operatorname{tg}\beta
+$$
+
+$$
+\operatorname{tg}\alpha \cdot \operatorname{tg}\beta=-1
+$$
+
+Funkcie $\sigma_1 = f(x, y, a)$ a $\sigma_2 = \varphi(x, y, a)$ tvoria sústavu navzájom kolmých kriviek v rovine pri rôznych parametroch a. Ide o ortogonálne trajektórie hlavných normálových napätí.
+
+Vo všetkých bodoch tejto sústavy kriviek hlavných normálových napätí sú rezy naklonené voči smerom $\sigma_1$, $\sigma_2$ pod uhlom $45^\circ$, v ktorých pôsobia maximálne tangenciálne napätia.
+
+::: {#obr-163}
+![Obr. 163. Ortogonálne trajektórie normálových a tangenciálnych napätí](../obrazky/obr163.png)
+:::
+
+Vektory týchto maximálnych tangenciálnych (šmykových) napätí preto vytvárajú sústavu rovinných, navzájom kolmých kriviek. Táto sieť kriviek tvorí ortogonálne trajektórie hlavných tangenciálnych napätí.
+
+Ak bol v jednotlivých bodoch telesa vyvolaný taký stav napätosti, že maximálne šmykové napätia dosiahli svoju medznú hodnotu, t. j. medzu klzu v šmyku $\tau_{K}$ (rovnú konštante plasticity k), dostal sa tvárnený objem do plastického stavu. Ortogonálne trajektórie tangenciálnych napätí sú v tomto prípade šmykové čiary, čiže sklzové čiary. Šmykové čiary sú známe ako Lüdersove alebo Černovove čiary.
+
+Sústava ortogonálnych trajektórií normálových a tangenciálnych napätí vo zvolenom bode A [x, y] tvárneného objemu je zobrazená na [obr. 163](#obr-163). Trajektórie normálových napätí sú znázornené plnými hrubými čiarami a smery hlavných šmykových napätí tenkými čiarami. Majú smery dotyčníc k ortogonálnym trajektóriám tangenciálnych napätí, ktoré sú vyznačené čiarkovane.
+
+Existenciu šmykových čiar možno potvrdiť aj experimentálne vhodným naleptaním výbrusu v mieste, kde bol vyvolaný plastický stav. Príkladom je výbrus pretrhnutej skrutky na [obr. 164](#obr-164), ktorá bola uťahovaním matice namáhaná tak silno, že sa pred pretrhnutím čiastočne trvalo zdeformovala. Obrázok ukazuje, že toto namáhanie pôsobilo excentricky mimo osi skrutky.
+
+::: {#obr-164}
+![Obr. 164. Sklzové čiary na pretrhnutej skrutke](../obrazky/obr164.png)
+:::
+
+Sieť ortogonálnych trajektórií možno zostrojiť aj na základe matematických vzťahov. Uvažujme opäť bod A telesa, ktorým prechádzajú dve ortogonálne trajektórie hlavných tangenciálnych napätí $\xi$ a $\eta$ ([obr. 165](#obr-165)), kde má toto napätie svoju medznú hodnotu $\tau_{K} = k$. Krivky $\xi$ a $\eta$ sú teda sklzové čiary. Dotyčnica T v bode A ku krivke $\xi$ zviera so súradnicovou osou X uhol $\alpha$. Dotyčnica k druhej sklzovej čiare $\eta$ zviera s osou X uhol ($\alpha$ + $\pi$/2). Je to uhol normály N.
+
+Ide o rovinný problém, a preto môžeme podmienky rovnováhy aplikovať na elementárny štvorec $\overline{PSQR}$, ktorým nahradíme geometrický hmotný bod A, podobne ako pri priestorovej napätosti nahrádzame hmotný bod elementárnym hranolom ([obr. 166](#obr-166)). Na stranách elementárneho štvorca rovnobežných so súradnicovými osami pôsobia napätia $\sigma_x$, $\sigma_y$, $|\tau_{xy}| = |\tau_{yx}|$. Podmienky rovnováhy sa určujú jednak pre rez určený dotyčnicou T, jednak pre rez kolmý na predchádzajúci, určený normálou N. Na tento účel najprv uvažujeme rovnováhu síl na trojuholníku $\overline{PQR}$, ktorého prepona je dotyčnicou T. Šmykové napätie pôsobiace v smere tejto dotyčnice je medzným napätím, ktoré spôsobuje posuv, a teda plastickú deformáciu. Jeho veľkosť sa rovná konštante plasticity k. V smere normály N pôsobí normálové napätie $\sigma$.
+
+::: {#obr-165}
+![Obr. 165. Napätie v priesečníku A sklzových čiar $\xi$ a $\eta$](../obrazky/obr165.png)
+:::
+
+::: {#obr-166}
+![Obr. 166. Rovnováha síl v bode telesa pri rovinnej napätosti](../obrazky/obr166.png)
+:::
+
+Uvažujme, že dĺžka prepony $\overline{PQ}$ sa rovná jednej. Potom má odvesna $\overline{RQ}$ dĺžku $\overline{PQ} \cdot \cos \alpha = \cos \alpha$ a odvesna $\overline{PR}$ dĺžku $\overline{PQ} \cdot \sin \alpha = \sin \alpha$. Z rovnováhy síl v smere normály N vyplýva, že:
+
+::: {#rov-7-66}
+$$
+\sigma=\sigma_{\mathrm{x}} \cdot \sin^{2}\alpha+\sigma_{\mathrm{y}} \cdot \cos^{2}\alpha-\tau_{\mathrm{yx}} \cdot \sin2\alpha
+\tag{7.66}
+$$
+:::
+
+Z tohto vzťahu odvodíme závislosť normálového napätia $\sigma$ od jeho polohy na sklzovej čiare $\xi$, teda pre rôzne body tejto krivky. V podstate ide o závislosť napätia $\sigma$ od polohy dotyčnice T k trajektórii $\xi$, t. j. závislosť od smerového uhla $\alpha$. Preto rovnicu [(7.66)](#rov-7-66) diferencujeme podľa $\alpha$, čo vedie k tomuto vzťahu:
+
+::: {#rov-7-67}
+$$
+\frac{\mathrm{d}\sigma}{\mathrm{d}\alpha}=(\sigma_{\mathrm{x}}-\sigma_{\mathrm{y}}) \cdot\sin2\alpha-2\tau_{\mathrm{yx}} \cdot\cos2\alpha
+\tag{7.67}
+$$
+:::
+
+V tejto rovnici sú $\sigma_{x}$, $\sigma_{y}$ a $\tau_{yx}$ neznáme veličiny, ktoré vypočítame z rovnováhy síl pôsobiacich na trojuholník $\overline{AQM}$, určený dotyčnicou T a normálou N v bode A ([obr. 166](#obr-166)). Tento trojuholník je znova nakreslený na [obr. 167](#obr-167) s vyznačenými vektormi napätia. Príslušný stav napätosti je znázornený Mohrovou kružnicou na [obr. 168](#obr-168). Rovinným rezom $\overline{AQ}$ a $\overline{AM}$ s maximálnymi šmykovými napätiami zodpovedajú napätia v bodoch E a F tejto kružnice. V týchto bodoch majú šmykové napätia najväčšiu hodnotu rovnú konštante plasticity $\tau_{max} = k$. Obom bodom E a F zodpovedajú normálové napätia $\sigma$, ktoré sa rovnajú aritmetickému priemeru hlavných napätí $\sigma_{1}$ a $\sigma_{2}$. Je to (záporný) hydrostatický tlak –p pre rovinnú napätosť:
+
+::: {#obr-167}
+![Obr. 167. Určenie rovnováhy síl pôsobiacich na trojuholník](../obrazky/obr167.png)
+:::
+
+$$
+-p=\sigma=\frac{\sigma_{1}+\sigma_{2}}{2}
+$$
+
+To znamená, že v oboch rezoch $\overline{AQ}$ a $\overline{AM}$ sú rovnako veľké normálové napätia $\sigma$. Keďže ide o hydrostatický tlak a v Mohrovej kružnici o normálové napätie určené súradnicou jej stredu C, rovná sa normálové napätie $\sigma$ aj aritmetickému priemeru zložiek $\sigma_{x}$ a $\sigma_{y}$:
+
+$$
+\sigma=\frac{\sigma_{\mathrm{x}}+\sigma_{\mathrm{y}}}{2}
+$$
+
+Opäť predpokladáme, že prepona $\overline{MQ}$ sa rovná jednej. Odvesna $\overline{AQ} = \overline{MQ} \cdot \cos \alpha = \cos \alpha$, odvesna $\overline{AM} = \overline{MQ} \cdot \sin \alpha = \sin \alpha$. Z rovnováhy síl v smere osi Y vyplýva výraz pre $\sigma_{y}$:
+
+$$
+\sigma_{y}=\sigma\cdot\cos^{2}\alpha+\sigma\cdot\sin^{2}\alpha-2k\cdot\sin\alpha\cdot\cos\alpha
+$$
+
+::: {#obr-168}
+![Obr. 168. Normálové napätie v reze najväčších šmykových napätí](../obrazky/obr168.png)
+:::
+
+Po úprave dostaneme túto rovnicu:
+
+::: {#rov-7-68}
+$$
+\sigma_{y}=\sigma-k\cdot \sin2\alpha
+\tag{7.68}
+$$
+:::
+
+Z rovnováhy síl v smere osi X vychádza tento vzťah:
+
+$$
+\tau=\sigma\cdot\cos\alpha\cdot\sin\alpha-\sigma\cdot\sin\alpha\cdot\cos\alpha-k\cdot\cos^{2}\alpha+k\cdot\sin^{2}\alpha
+$$
+
+Po úprave:
+
+::: {#rov-7-69}
+$$
+\tau = -k\cdot\cos2\alpha
+\tag{7.69}
+$$
+:::
+
+Pomocou vzťahu $\sigma = \frac{\sigma_x + \sigma_y}{2}$ môžeme vypočítať napätie $\sigma_x$, ak za $\sigma_y$ dosadíme výraz [(7.68)](#rov-7-68):
+
+::: {#rov-7-70}
+$$
+\sigma_{\mathrm{x}}=\sigma+k\cdot\sin2\alpha
+\tag{7.70}
+$$
+:::
+
+Rovnice [(7.68)](#rov-7-68) až [(7.70)](#rov-7-70) vyjadrujú rovnovážne podmienky napätia v bode A. Dosadením týchto výrazov do rovnice [(7.67)](#rov-7-67) získame diferenciálnu rovnovážnu rovnicu pre sklzovú čiaru $\xi$:
+
+$$
+(\mathrm{d}\sigma)_{\xi}=2k\,\mathrm{d}\alpha
+$$
+
+Ak je prepona trojuholníka podľa [obr. 166](#obr-166) dotyčnicou k sklzovej čiare $\eta$, zviera táto dotyčnica s osou X uhol ($\alpha$ + $\pi$/2). V tomto prípade platí nasledovné:
+
+$$
+(\mathrm{d}\sigma)_{\eta}=-2k\cdot \mathrm{d}\alpha
+$$
+
+Pre obe sklzové čiary je teda možné zapísať jednu spoločnú diferenciálnu rovnicu v tomto tvare:
+
+::: {#rov-7-71}
+$$
+\mathrm{d}\sigma=\pm2k\cdot\mathrm{d}\alpha
+\tag{7.71}
+$$
+:::
+
+Táto diferenciálna rovnica vyjadruje závislosť zmeny normálneho napätia od zmeny sklonu dotyčnice k sklzovej čiare. Túto rovnicu môžeme upraviť vynásobením a súčasným vydelením elementárnym prírastkom dĺžky sklzovej čiary ds. To nám dáva vzťah medzi zmenou veľkosti normálového napätia a zmenou dĺžky sklzovej čiary:
+
+::: {#rov-7-72}
+$$
+\mathrm{d}\sigma=\pm2k\cdot\frac{\mathrm{d}\alpha}{\mathrm{d}s}\cdot\mathrm{d}s=\pm2k\cdot\varkappa\cdot\mathrm{d}s
+\tag{7.72}
+$$
+:::
+
+Veličina $\varkappa = \frac{\mathrm{d}\alpha}{\mathrm{d}s}$ v tejto rovnici je krivosť sklzovej čiary.
+
+Rovnica [(7.72)](#rov-7-72) je diferenciálna rovnica sklzových čiar a súčasne diferenciálnou rovnicou rovnováhy napätí. Keďže obsahuje konštantu plasticity k, vyjadruje aj podmienku plasticity.
+
+Ak zvolíme dva koncové body na sklzovej čiare, A a B, integráciou danej diferenciálnej rovnice [(7.71)](#rov-7-71), získame vzťah medzi strednými normálnymi napätiami v týchto bodoch. Dotyčnice k sklzovej čiare v bodoch A a B zvierajú uhol $\alpha_{ab}$:
+
+::: {#rov-7-73}
+$$
+\sigma_{\mathrm{a}}-\sigma_{\mathrm{b}}=\pm2k\cdot\alpha_{\mathrm{ab}}
+\tag{7.73}
+$$
+:::
+
+Rovnica [(7.73)](#rov-7-73) je integrálom diferenciálnej podmienky rovnováhy a plasticity a nazýva sa integrál rovnice plasticity. V tomto tvare ju odvodil H. HENCKY, a preto sa nazýva aj Henckyho integrál. Je použiteľná na analýzu sústavy sklzových čiar, ktoré predstavujú sieť ortogonálnych trajektórií. Takáto sieť je znázornená na [obr. 169](#obr-169).
+
 #### Vlastnosti čiar sklzu {#sec-7-8-1-1}
+
+Sústava sklzových čiar, tvoriaca sieť ortogonálnych trajektórií, zodpovedá diferenciálnym rovniciam, podmienkam plasticity a okrajovým podmienkam na obryse tvárneného telesa pri rovinnej napätosti. Vyznačuje sa niektorými všeobecne platnými vlastnosťami, ktoré umožňujú grafickú konštrukciu týchto ortogonálnych trajektórií pre konkrétne prípady tvárniacich procesov.
+
+::: {#obr-169}
+![Obr. 169. Sústava sklzových čiar](../obrazky/obr169.png)
+:::
+
+Prvá charakteristická vlastnosť vyplýva zo všeobecnej vlastnosti ortogonálnych trajektórií. Súvisí s tým, že ide o sústavu čiar v rovine, ktoré sa pretínajú pod pravým uhlom. Dve trajektórie zväzku $\xi$ a dve trajektórie zväzku $\eta$ vymedzujú podľa [obr. 169](#obr-169) štvoruholník abcd. Podľa rovnice [(7.73)](#rov-7-73) možno pre trajektórie v bodoch a, c, d odvodiť tento vzťah:
+
+$$
+\frac{\sigma_{\mathrm{a}}-\sigma_{\mathrm{d}}}{2k}=\frac{(\sigma_{\mathrm{a}}-\sigma_{\mathrm{c}})+(\sigma_{\mathrm{c}}-\sigma_{\mathrm{d}})}{2k}=-(\alpha_{\mathrm{c}\eta}-\alpha_{\mathrm{a}\eta})+(\alpha_{\mathrm{d}\xi}-\alpha_{\mathrm{c}\xi})
+$$
+
+V tomto vzťahu je $\alpha$ uhol, ktorý zviera dotyčnica v daných bodoch trajektórie s osou X. Pritom platí
+
+$$
+\alpha_{\mathrm{c}\eta}=\alpha_{\mathrm{c}\xi}+\frac{\pi}{2}
+$$
+
+$$
+\alpha_{\mathrm{a}\eta}=\alpha_{\mathrm{a}\xi}+\frac{\pi}{2}
+$$
+
+Ak tieto vzťahy dosadíme do odvodenej rovnice, dostaneme výraz:
+
+$$
+\frac{\sigma_{\mathrm{a}}-\sigma_{\mathrm{d}}}{2k}=-2\alpha_{\mathrm{c}\xi}+\alpha_{\mathrm{a}\xi}+\alpha_{\mathrm{d}\xi}
+$$
+
+Podobný výraz možno odvodiť aj pre trajektórie v bodoch a, b, d:
+
+$$
+\begin{array}{l}\frac{\sigma_{\mathrm{a}}-\sigma_{\mathrm{d}}}{2k}=\frac{\left(\sigma_{\mathrm{a}}-\sigma_{\mathrm{b}}\right)+\left(\sigma_{\mathrm{b}}-\sigma_{\mathrm{d}}\right)}{2k}=\\ \quad=\left(\alpha_{\mathrm{b}\xi}-\alpha_{\mathrm{a}\xi}\right)-\left(\alpha_{\mathrm{d}\eta}-\alpha_{\mathrm{b}\eta}\right)=2\alpha_{\mathrm{b}\xi}-\alpha_{\mathrm{a}\xi}-\alpha_{\mathrm{d}\xi}\end{array}
+$$
+
+Ak porovnáme pravé strany oboch rovníc, ktorých ľavé strany sa rovnajú $\frac{\sigma_a - \sigma_d}{2k}$, dostaneme tento vzťah:
+
+::: {#rov-7-74}
+$$
+\begin{array}{l}-2\alpha_{\mathrm{c}\xi}+\alpha_{\mathrm{a}\xi}+\alpha_{\mathrm{d}\xi}=2\alpha_{\mathrm{b}\xi}-\alpha_{\mathrm{a}\xi}-\alpha_{\mathrm{d}\xi}\\ \alpha_{\mathrm{b}\xi}-\alpha_{\mathrm{a}\xi}=\alpha_{\mathrm{d}\xi}-\alpha_{\mathrm{c}\xi}\end{array}
+\tag{7.74}
+$$
+:::
+
+Z tejto rovnice vyplýva, že uhly medzi dotyčnicami dvoch susedných trajektórií toho istého zväzku sú rovné:
+
+::: {#rov-7-75}
+$$
+\begin{array}{l}\Delta\alpha_{\mathrm{ab}}=\Delta\alpha_{\mathrm{cd}}\\ \Delta\alpha_{\mathrm{ac}}=\Delta\alpha_{\mathrm{bd}}\end{array}
+\tag{7.75}
+$$
+:::
+
+Z rovníc [(7.74)](#rov-7-74) a [(7.75)](#rov-7-75) vyplýva prvá vlastnosť sklzových čiar:
+
+*Uhol, ktorý zvierajú dotyčnice dvoch susedných sklzových čiar jedného zväzku v priesečníkoch s čiarami druhého zväzku, zostáva rovnaký po celom priebehu týchto čiar.*
+
+Táto vlastnosť sklzových čiar, na ktorú poukázal H. HENCKY a ktorá sa preto nazýva Henckyho veta o sklzových čiarach, vedie k nasledujúcemu záveru:
+
+*Ak je v niektorom zväzku sklzových čiar jedna z čiar priamkou, skladá sa celý tento zväzok sklzových čiar z priamok.*
+
+Uvažujme dva páry nekonečne blízkych sklzových čiar oboch zväzkov $\xi_{1}$, $\xi_{2}$ a $\eta_{1}$, $\eta_{2}$ ([obr. 170](#obr-170)). Ak sú uhly $\mathrm{d}\varphi$ a $\mathrm{d}\psi$ nekonečne malé, možno oblúky $\overline{ab}$, $\overline{cd}$, $\overline{ad}$, $\overline{bc}$ stotožniť s dotyčnicami k týmto čiaram. Pretože ide o ortogonálne trajektórie, sú dotyčnice jednej sústavy normálami druhej sústavy. Z [obr. 170](#obr-170) vyplýva:
+
+::: {#obr-170}
+![Obr. 170. Polomery zakrivenia sklzových čiar](../obrazky/obr170.png)
+:::
+
+$$
+\begin{array}{c}\overline{ad}\doteq\overline{bc}=\mathrm{d}s_{1}\\ \overline{dc}\doteq\overline{ab}=\mathrm{d}s_{2}\end{array}
+$$
+
+Ak je $\overline{ab}$ elementárnym prírastkom $R_{1}$ a $\overline{bc}$ prírastkom $R_{2}$, možno napísať vzťah
+
+::: {#rov-7-76}
+$$
+\left. \begin{array}{l}{\mathrm{d}R_{1}=\mathrm{d}s_{2}}\\ {\mathrm{d}R_{2}=d s_{1}}\end{array}\right\}
+\tag{7.76}
+$$
+:::
+
+V tomto vzťahu sú $\mathrm{d}R_1$ a $\mathrm{d}R_2$ diferenciály polomeru zakrivenia prvého a druhého zväzku sklzových čiar, $\mathrm{d}s_1$ a $\mathrm{d}s_2$ sú diferenciály oblúkov týchto čiar.
+
+Z rovníc [(7.76)](#rov-7-76) vyplýva ďalšia vlastnosť sklzových čiar (nazývaná Henckyho druhá veta):
+
+*Ak sledujeme sklzovú čiaru jedného zväzku, menia sa polomery zakrivenia sklzových čiar druhého zväzku v priesečníkoch oboch zväzkov o hodnoty zodpovedajúce zmene dĺžky oblúka sklzovej čiary prvého zväzku.*
+
+Pozrime sa ďalej na geometrické miesto stredov zakrivenia sklzových čiar jedného zväzku na dvoch nekonečne blízkych čiarach druhého zväzku ([obr. 171](#obr-171)). Dotyčnice k dvom blízkym sklzovým čiaram $\xi_{1}$, $\xi_{2}$ v priesečníkoch s čiarami druhého zväzku sa pretínajú v stredoch zakrivenia $O_{1}$, $O_{2}$, $O_{3}$, $O_{4}$. Geometrickým miestom týchto stredov je krivka evolventa. Táto vlastnosť sústavy sklzových čiar sa nazýva Prandtlova veta, ktorú možno vyjadriť takto:
+
+*Stredy zakrivenia sklzových čiar jedného zväzku v priesečníkoch s určitou sklzovou čiarou druhého zväzku ležia na evolvente tejto sklzovej čiary.*
+
+Použitie vlastností sklzových čiar na výpočet napätí a síl na povrchu tvárneného objemu si vyžaduje, aby sme určili aj okrajové podmienky pre vonkajší obrys tvárneného objemu. Sklzová čiara tu musí spadať do smeru dotyčných napätí.
+
+Ak na vonkajšej kontúre telesa nie je vonkajšie trenie, zvierajú sklzové čiary s týmto obrysom uhol 45°. To vyplýva z rovnice [(7.69)](#rov-7-69). Ak na dotykovej ploche nie je vonkajšie trenie, je $\tau = 0$, a teda
+
+::: {#obr-171}
+![Obr. 171. Geometrické miesto stredov zakrivenia sklzových čiar](../obrazky/obr171.png)
+:::
+
+$$
+\cos2\alpha=0\;;\quad\alpha=\pm\frac{\pi}{4}
+$$
+
+To platí na voľnom povrchu tvárneného objemu alebo na dotykovom obryse v ideálnom prípade bez vonkajšieho trenia.
+
+Naopak, ak vonkajšie trenie na dotykovej kontúre dosiahne svoju maximálnu hodnotu v závislosti od fyzikálnych vlastností dotykovej plochy, najväčšie šmykové napätie má veľkosť
+
+$$
+\tau_{\mathrm{max}}=\pm k
+$$
+
+V tomto prípade vyplýva z rovnice [(7.69)](#rov-7-69), že
+
+$$
+\pm k=-k\cdot\cos 2\alpha
+$$
+
+$$
+\cos2\alpha=\pm1
+$$
+
+$$
+\alpha_{1}=0~;~~\alpha_{2}=\frac{\pi}{2}
+$$
+
+Šmykové čiary zvierajú s dotykovým obrysom telesa uhol 0 a 90°. Jeden zväzok sklzových čiar je kolmý na povrch, druhý zväzok sa dotýka dotykového obrysu.
+
+Odvodené prípady polohy sklzových čiar sú medzné prípady. Dotyčné napätie je spôsobené trením. Ak je trenie úmerné normálnemu napätiu, tangenciálne napätie sa môže meniť vo veľkosti v rámci rozsahu
+
+$$
+0<\tau<k
+$$
+
+a sklzové čiary zvierajú s dotykovým obrysom rôzne uhly od 45 do 90°.
+
+Z popísaných vlastností sklzových čiar, ako aj z podrobnej matematickej analýzy, ktorá tu nie je uvedená, je zrejmé, že šmykové čiary sú charakteristikami parciálnych diferenciálnych rovníc, ktoré opisujú stavy napätosti v plastickom stave. Ich platnosť je však obmedzená na rovinné stavy napätosti. Možno ich použiť aj na riešenie problémov osovo symetrických deformácií.
 
 ### Základné spôsoby výpočtov pomocou metódy charakteristík {#sec-7-8-2}
 
+Základné problémy plastického tvárnenia kovov pomocou charakteristík diferenciálnych rovníc rovnováhy napätí riešili H. HENCKY, L. PRANDTL, W. PRAGER, A. D. TOMLENOV a ďalší. Tieto riešenia sa týkajú najmä niektorých základných metód tvárnenia kovov, ale boli použité aj pri zložitých prípadoch hlbokého ťahania a ohýbania a pri iných metódach spracovania plechu.
+
 #### Vtláčanie tŕňa s rovnou čelnou plochou {#sec-7-8-2-1}
+
+Predpokladáme, že tŕň tvaru hranola s rovnou čelnou plochou vniká do tvárneného materiálu s neobmedzenou šírkou a hrúbkou. Vzhľadom na symetriu deformácie v rovinných rezoch vedených osou tŕňa možno problém riešiť ako rovinný v súradnicovom systéme osí X a Y ([obr. 172](#obr-172)). Preto možno na riešenie použiť metódu charakteristík. Uvažujeme idealizovaný prípad bez vonkajšieho trenia.
+
+Na dotykovú plochu pôsobia normálové napätia $-\sigma_{y}$, vyvolané tlakovým účinkom tŕňa. Smery súradnicových osí sú hlavnými smermi, v ktorých nepôsobia žiadne tangenciálne napätia. Najväčšie šmykové napätia vznikajú v smeroch, ktoré zvierajú s osami X a Y uhol $\alpha = \frac{\pi}{4} = 45^{\circ}$. $\sigma_{y}$ je hlavné normálové napätie. Jeden zo zväzkov sklzových čiar má ako ortogonálnu trajektóriu zvislú priamku, ktorá vychádza z bodu dotyku hrany tŕňa s vodorovnou rovinou a je pokračovaním bočného obrysu tŕňa. Podľa vety o sklzových čiarach sú preto aj ostatné trajektórie tohto zväzku priamky. Druhý zväzok trajektórií tangenciálnych napätí zviera s obrysom polopriestoru uhol 45°, čo vyplýva aj z vety o sklzových čiarach. Preto aj krajná trajektória prvého zväzku sklzových čiar, vychádzajúca z okrajového bodu čela tŕňa, musí zvierať s vodorovnou osou uhol 45°, aby bola kolmá na trajektórie druhého zväzku. Medzi nimi tvoria sklzové čiary kruhové oblúky, ktoré sú kolmé na všetky lúče vychádzajúce z okrajových bodov tŕňa. Tieto lúče sú trajektóriami prvého zväzku sklzových čiar.
+
+::: {#obr-172}
+![Obr. 172. Sklzové čiary pri zatláčaní tŕňa s rovnou čelnou plochou](../obrazky/obr172.png)
+:::
+
+Uvažujme stav napätosti na koncoch jednej sklzovej čiary v bodoch A a B. V bode A pôsobí zvisle normálové tlakové napätie $\sigma_y$ a v smeroch pod uhlom $45^\circ$ najväčšie šmykové napätie $\tau_{\max} = k$. Z rovnice [(7.68)](#rov-7-68) vypočítame napätie $\sigma_y$ dosadením $\alpha = \frac{\pi}{4}$:
+
+$$
+\sigma_{y}=\sigma_{a}-k\cdot\sin\frac{\pi}{2}=\sigma_{a}-k
+$$
+
+Priemerné normálne napätie (hydrostatický tlak) v bode A je teda rovné
+
+$$
+\sigma_{\mathrm{a}}=\sigma_{\mathrm{y}}+k
+$$
+
+Podobne vypočítame stredné normálne napätie na druhom konci sklzovej čiary B, kde $\sigma_{y} = 0$ a príslušný uhol má veľkosť $\left(\alpha + \frac{\pi}{2}\right)$:
+
+$$
+\begin{array}{l}0=\sigma_{\mathrm{b}}-k\;.\sin\displaystyle\frac{3\pi}{2}=\sigma_{\mathrm{b}}+k\\\sigma_{\mathrm{b}}=-k\end{array}
+$$
+
+Na základe týchto odvodených vzťahov môžeme stavy napätosti v oboch bodoch znázorniť Mohrovými kružnicami. [Obr. 173](#obr-173) ukazuje kružnicu napätí pre bod A a [obr. 174](#obr-174) pre bod B.
+
+::: {#obr-173}
+![Obr. 173. Stav napätosti v bode A podľa obr. 172](../obrazky/obr173.png)
+:::
+
+::: {#obr-174}
+![Obr. 174. Stav napätosti v bode B podľa obr. 172](../obrazky/obr174.png)
+:::
+
+Dané hodnoty stredných napätí $\sigma_{a}$ a $\sigma_{b}$ dosadíme do rovnice [(7.73)](#rov-7-73), pričom so zreteľom na vzťah $\sigma_{a} < \sigma_{b} < 0$ musíme na pravej strane rovnice uvažovať mínusové znamienko:
+
+::: {#rov-7-77}
+$$
+\begin{array}{c}\sigma_{\mathrm{y}}+k+k=-2k\cdot\alpha_{\mathrm{ab}}\\ \sigma_{\mathrm{y}}=-2k(1+\alpha_{\mathrm{ab}})\end{array}
+\tag{7.77}
+$$
+:::
+
+Keďže uhol $\alpha_{ab} = \frac{\pi}{2}$, môžeme túto rovnicu prepísať do tvaru
+
+$$
+\sigma_{\mathrm{y}}=-k(2+\pi)
+$$
+
+Táto rovnica na výpočet normálového tlaku je vhodná pre prípady, keď na jednom konci charakteristiky (sklzová čiara) je normálové tlakové napätie a v zodpovedajúcej rovine tohto napätia nepôsobí tangenciálne napätie a keď druhý koniec sklzovej čiary vychádza na voľnú plochu.
+
+Ak je normálové napätie v bode A oproti predchádzajúcemu prípadu ťahové a v bode B je jedno normálové napätie nulové, rovná sa stredné napätie v bode A rozdielu
+
+$$
+\sigma_{\mathrm{a}}=|\sigma_{\mathrm{y}}|-k
+$$
+
+a stredné normálové napätie v bode B
+
+$$
+\sigma_{b}=-k
+$$
+
+V tomto prípade je $\sigma_{a} > \sigma_{b}$, a teda podľa rovnice [(7.73)](#rov-7-73) vychádza:
+
+::: {#rov-7-73a}
+$$
+\sigma_{\mathrm{a}}-\sigma_{\mathrm{b}}=2k\cdot\alpha_{\mathrm{ab}}
+\tag{7.73a}
+$$
+:::
+
+Rovnica [(7.73a)](#rov-7-73a), identická s rovnicou [(7.73)](#rov-7-73), sa pri zohľadnení kladnej hodnoty jej pravej strany používa pri riešení problémov hlbokého ťahania plechu.
 
 #### Aplikácia základného spôsobu výpočtu metódou charakteristík {#sec-7-8-2-2}
 
+Predchádzajúce vzťahy možno použiť v niektorých jednoduchých výpočtových prípadoch, keď je dotyková plocha rovinou kolmou na smer vonkajšej sily. Tu je niekoľko príkladov dierovania a ubíjania, opäť bez trenia na dotykovej ploche.
+
+Zvážme prípad ubíjania telesa s obdĺžnikovým prierezom podľa [obr. 175](#obr-175). Keďže uvažujeme prípad, keď na čelnej dotykovej ploche nepôsobí vonkajšie trenie, majú sklzové čiary tvar priamok naklonených pod uhlom $45^{\circ}$. Podľa obrázka je uhol medzi dotyčnicami sklzovej čiary v bodoch A a B nulový:
+
+::: {#obr-175}
+![Obr. 175. Ubíjanie telesa obdĺžnikového prierezu](../obrazky/obr175.png)
+:::
+
+::: {#obr-176}
+![Obr. 176. Ubíjanie telesa lichobežníkového prierezu](../obrazky/obr176.png)
+:::
+
+$$
+\alpha_{a b}=0
+$$
+
+Na určenie napätia $\sigma_y$ možno použiť rovnicu [(7.77)](#rov-7-77). S prihliadnutím na to, že $\alpha_{ab} = 0$, dostaneme tento vzťah:
+
+::: {#rov-7-78}
+$$
+\sigma_{\mathrm{y}}=-2k
+\tag{7.78}
+$$
+:::
+
+Ak má ubíjané teleso podľa [obr. 176](#obr-176) lichobežníkový prierez, ktorého strany sú naklonené vzhľadom na os pod uhlom $\gamma$, budú mať sklzové čiary priebeh uvedený na [obrázku 176](#obr-176). Keďže sa vonkajšie trenie nezohľadňuje, majú na dotykovej ploche sklon 45°. Pod uhlom 45° sú naklonené aj voči voľnej ploche.
+
+::: {#obr-177}
+![Obr. 177. Vnikanie tŕňa do priehlbiny v materiáli](../obrazky/obr177.png)
+:::
+
+Uhol medzi smermi sklzových čiar v bodoch A a B je $\gamma$. Pre napätie $\sigma_y$ na čelnej ploche vychádza z rovnice [(7.77)](#rov-7-77) tento výraz:
+
+::: {#rov-7-79}
+$$
+\sigma_{y}=-2k(1+\gamma)
+\tag{7.79}
+$$
+:::
+
+Ďalším prípadom použitia tejto výpočtovej metódy je vnikanie tŕňa s rovnou čelnou plochou do priehlbiny v materiáli podľa [obr. 177](#obr-177). Uhol natočenia sklzových čiar v bodoch A a B je
+
+::: {#obr-178}
+![Obr. 178. Dierovanie tŕňom s rovnou čelnou plochou](../obrazky/obr178.png)
+:::
+
+$$
+\alpha_{\mathrm{ab}}=\frac{\pi}{2}+\gamma
+$$
+
+Z rovnice [(7.77)](#rov-7-77) vyplýva táto rovnica na výpočet napätia $\sigma_{y}$ na dotykovej ploche:
+
+::: {#rov-7-80}
+$$
+\sigma_{\mathrm{y}}=-2k\left(1+\frac{\pi}{2}+\gamma\right)
+\tag{7.80}
+$$
+:::
+
+[Obrázok 178](#obr-178) ukazuje ďalší prípad dierovania tŕňom s rovnou čelnou plochou. Sklon steny otvoru je veľmi malý, a teda zanedbateľný. Uhol medzi dotyčnicami sklzových čiar v bodoch A a B je $\alpha_{ab} \doteq \pi$.
+
+Normálové napätie $\sigma_{y}$ na čelnej ploche tŕňa sa v tomto prípade vypočíta z rovnice:
+
+::: {#rov-7-81}
+$$
+\sigma_{\mathrm{y}}=-2k(1+\pi)
+\tag{7.81}
+$$
+:::
+
+Podľa tejto rovnice nezávisí normálové tlakové napätie $\sigma_{y}$ od hĺbky otvoru. To sa dobre zhoduje s výsledkami skúšok.
+
+Rovnice [(7.78)](#rov-7-78) až [(7.81)](#rov-7-81) na výpočet $\sigma_y$ vyjadrujú závislosť tohto napätia od veľkosti k, ktorá je konštantná na celej dotykovej ploche pre daný tvárnený materiál. Preto tieto rovnice určujú normálne tlakové napätie v ľubovoľnom bode dotykového obrysu. Pre uvedený prípad bez trenia na dotykovej ploche je to stredný merný tlak, pri ktorom vzniká plastický stav materiálu.
+
 #### Výpočet merného tlaku pri dierovaní tŕňom s guľovým zakončením {#sec-7-8-2-3}
+
+Príkladom zložitejšej dráhy sklzovej čiary, opäť bez trenia na dotykovej ploche, je dierovanie valcovým tŕňom s guľovým zakončením. Počiatočná fáza tejto operácie je znázornená na [obr. 179](#obr-179). Opäť predpokladáme, že tvárnený materiál má neobmedzenú šírku a hrúbku. Keďže ide o deformáciu symetrickú podľa zvislej osi tŕňa, môžeme ju považovať za rovinnú deformáciu v osovom reze tŕňa.
+
+V sieti sklzových čiar zviera jeden zväzok s povrchom polopriestoru a obrysom guľovej časti tŕňa uhly 45°. Druhý zväzok pozostáva z čiar kolmých na čiary prvého zväzku. Vzhľadom na zakrivený obrys tŕňa sa veľkosť uhlov medzi dotyčnicami k sklzovým čiaram v bodoch A a B mení. Ak zviera sprievodič bodu A so zvislou osou Y uhol $\gamma$, rovná sa uhol vzájomného natočenia dotyčníc sklzovej čiary v bodoch A a B rozdielu
+
+::: {#obr-179}
+![Obr. 179. Dierovanie tŕňom s guľovým zakončením](../obrazky/obr179.png)
+:::
+
+$$
+\alpha_{\mathrm{ab}}=\frac{\pi}{2}-\gamma
+$$
+
+Normálne napätie na obryse tŕňa v bode A sa vypočíta z rovnice [(7.77)](#rov-7-77), do ktorej dosadíme odvodený výraz za $\alpha_{ab}$:
+
+::: {#rov-7-82}
+$$
+\sigma_{\mathrm{y}}=-2k\left(1+\frac{\pi}{2}-\gamma\right)
+\tag{7.82}
+$$
+:::
+
+Merný tlak na dotykovú plochu závisí od jej tvaru. Pri výpočtoch určujeme stredný merný tlak na jednotku kolmého priemetu plochy. V rovinnom probléme je to jednotka dĺžky priemetu dotykového oblúka. Uvažujeme prípad, keď je vtlačená celá guľová časť s priemerom d = 2r. Prvok dĺžky oblúka so stredovým uhlom $\mathrm{d}\gamma$ je $r \cdot \mathrm{d}\gamma$.
+
+Zvislá zložka sily pôsobiacej na prvok povrchu premietnutý na rovinu kolmú na smer tlaku tŕňa P sa vypočíta z výsledného tlaku na elementárnu dĺžku oblúka
+
+$$
+\sigma_{y} \cdot r \cdot d\gamma
+$$
+
+a obvodu kružnice s polomerom
+
+$$
+r\cdot\sin\gamma
+$$
+
+Zvislá zložka výslednej sily na ploche prvku
+
+$$
+\mathrm{d}U=2\pi\cdot r\cdot\sin\gamma\cdot r\cdot\mathrm{d}\gamma
+$$
+
+sa vypočíta zo vzťahu
+
+$$
+\mathrm{d}P=-\sigma_{\mathrm{y}}\cdot\mathrm{d}U\cdot\cos\gamma=-\sigma_{\mathrm{y}}\cdot 2\pi\cdot r\cdot\sin\gamma\cdot r\cdot\cos\gamma\cdot\mathrm{d}\gamma
+$$
+
+Dosadením $\sigma_{y}$ z rovnice [(7.82)](#rov-7-82) vychádza:
+
+$$
+\mathrm{d}P=2k\left(1+\frac{\pi}{2}-\gamma\right)\cdot 2\pi\cdot r^{2}\cdot\sin\gamma\cdot\cos\gamma\cdot\mathrm{d}\gamma
+$$
+
+Priemerný merný tlak sa vypočíta zo vzťahu:
+
+$$
+p=\frac{\int\limits_{0}^{\gamma_{0}}d P}{\pi\,r^{2}}
+$$
+
+Po dosadení a úprave vznikne tento výraz:
+
+$$
+p=4k\int\limits_{0}^{\gamma_{0}}\left(1+\frac{\pi}{2}-\gamma\right)\cdot\sin\gamma\cdot\cos\gamma\cdot\mathrm{d}\gamma
+$$
+
+Po integrácii, dosadení medzí a úprave dostaneme túto rovnicu pre stredný merný tlak:
+
+::: {#rov-7-83}
+$$
+p=2k\cdot\left[\left(1+\frac{\pi}{2}-\gamma_{0}\right)\cdot\sin^{2}\gamma_{0}+\frac{2\gamma_{0}-\sin 2\gamma_{0}}{4}\right]
+\tag{7.83}
+$$
+:::
+
+Keďže sme predpokladali, že tŕň sa vtlačí do materiálu celou svojou guľovou časťou, musíme za $\gamma_{0}$ dosadiť uhol $\frac{\pi}{2}$. V takom prípade má rovnica na výpočet stredného merného tlaku tento zjednodušený tvar:
+
+::: {#rov-7-84}
+$$
+p=\left(1+\frac{\pi}{4}\right)\cdot 2k
+\tag{7.84}
+$$
+:::
+
+Porovnaním rovnice [(7.84)](#rov-7-84) s rovnicou [(7.77)](#rov-7-77) vidíme, že uhol natočenia charakteristiky (sklzovej čiary), zodpovedajúci strednému mernému tlaku, je
+
+$$
+\alpha_{s}^{\prime}=\frac{\pi}{4}
+$$
+
+Keď tŕň vniká do materiálu ďalej, otočí sa sklzová čiara podľa [obr. 180](#obr-180) o ďalší uhol $\frac{\pi}{2}$. Uhol natočenia charakteristiky, ktorý teraz zodpovedá strednému mernému tlaku, bude
+
+::: {#obr-180}
+![Obr. 180. Dierovanie tŕňom s guľovým zakončením pri väčšej hĺbke vtlačenia](../obrazky/obr180.png)
+:::
+
+$$
+\alpha_{s}^{\prime\prime}=\alpha_{s}^{\prime}+\frac{\pi}{2}=\frac{3\pi}{4}
+$$
+
+V dôsledku tejto ďalšej rotácie sklzovej čiary sa zvyšuje priemerný merný tlak.
+
+Závislosť stredného merného tlaku od hĺbky h vtlačenia tŕňa do materiálu je graficky znázornená na [obr. 181](#obr-181). V polohe a, na začiatku vtláčania, sa $p_{a}$ rovná nule. V polohe b, keď je vtlačená celá guľová časť tŕňa,
+
+je stredný merný tlak
+
+$$
+p_{\mathrm{b}}=2k\left(1+\frac{\pi}{4}\right)
+$$
+
+V polohe c, keď sú sklzové čiary úplne natočené, keď sa tŕň vtlačí do hĺbky
+
+::: {#obr-181}
+![Obr. 181. Závislosť stredného merného tlaku od hĺbky vtlačenia tŕňa s guľovým zakončením](../obrazky/obr181.png)
+:::
+
+$$
+h=0{,}5\cdot d+\frac{\pi}{4}\cdot d=\left(0{,}5+\frac{\pi}{4}\right)\cdot d,
+$$
+
+vychádza stredný merný tlak
+
+$$
+p_{\mathrm{c}}=2k\left(1+\frac{3\pi}{4}\right)
+$$
+
+Toto je najvyššia hodnota priemerného merného tlaku, ktorá sa nezvyšuje s ďalším vnikaním tŕňa do materiálu.
+
+Uvedený priebeh priemerného merného tlaku v závislosti od hĺbky h sa veľmi dobre zhoduje s experimentálne získanými výsledkami. Experimentálne stanovené hodnoty stredného merného tlaku sú však stále ovplyvnené vonkajším trením, ktoré sme v predchádzajúcich teoretických odvodeniach nezohľadnili.
 
 ### Pechovanie plochej dosky s jednou ohraničujúcou bočnou stenou {#sec-7-8-3}
 
+V predchádzajúcich úvahách sa pri riešení problémov metódou charakteristík nezohľadňoval vplyv vonkajšieho trenia. Vonkajšie trenie má však významný vplyv na deformáciu a napätie pri ubíjaní telies tvaru dosky, ktorých šírka je mnohonásobne väčšia ako hrúbka. Preto uvažujme prípad ubíjania dosky medzi rovnobežnými kovadlami, pri ktorom je celý povrch tvárneného materiálu v dotyku s nástrojom, takže neexistujú voľné konce. Predpokladajme teoretický prípad dosky s nekonečnou šírkou, ohraničenej na jednej strane rovinou.
+
 #### Poloha čiar sklzu vzhľadom na dotykovú plochu {#sec-7-8-3-1}
+
+Šmykové napätia, ktoré vznikajú pri ubíjaní na dotykovej ploche, môžu dosiahnuť maximálnu veľkosť určenú podmienkou plasticity. Tejto podmienke zodpovedá určitá medzná veľkosť šmykového napätia, pri ktorej dochádza k trvalej deformácii. Ak sa materiál nespevňuje, zostáva táto medzná hodnota šmykového napätia konštantná.
+
+Podľa predtým odvodených zákonitostí vonkajšieho trenia je toto medzné šmykové napätie $\tau_{K}$ maximálnou veľkosťou jednotkovej trecej sily na hranici pásma, kde platí vzťah úmernosti medzi normálovým napätím $\sigma_{y}$ a šmykovým napätím $\tau$. Túto úmernosť vyjadruje koeficient vonkajšieho trenia $\mu$. Všeobecne označme medznú hodnotu šmykového napätia ako konštantu plasticity k a medznú hodnotu príslušného normálového napätia ako medzu klzu $\sigma_{K}$. Medzná hodnota koeficientu vonkajšieho trenia $\mu_{K}$, pri ktorej je jednotková trecia sila taká veľká, že vznikne plastický stav kovu v dotykovej vrstve, sa rovná podielu:
+
+::: {#obr-182}
+![Obr. 182. Závislosť šmykového napätia od vonkajšieho trenia ($\mu$ = 0,5 alebo 0,58)](../obrazky/obr182.png)
+:::
+
+::: {#obr-183}
+![Obr. 183. Elementárny trojuholník ohraničený sklzovými čiarami](../obrazky/obr183.png)
+:::
+
+::: {#rov-7-85}
+$$
+\mu_{\mathrm{K}}=\frac{k}{\sigma_{\mathrm{K}}}
+\tag{7.85}
+$$
+:::
+
+Podľa zvolenej hypotézy plasticity sa táto medzná hodnota $\mu_{K}$ koeficientu trenia môže líšiť vo veľkosti. Podľa hypotézy stálosti najväčšieho šmykového napätia je $k = 0{,}5 \cdot \sigma_{K}$. Príslušná medzná hodnota koeficientu trenia je potom
+
+$$
+\mu_{\mathrm{K}}=\frac{0{,}5\cdot \sigma_{\mathrm{K}}}{\sigma_{\mathrm{K}}}=0{,}5
+$$
+
+Podľa hypotézy intenzity konštantného napätia platí k = $\frac{\sigma_K}{\sqrt{3}}$. Príslušná medzná hodnota koeficientu trenia je
+
+$$
+\mu_{\mathrm{K}}=\frac{\sigma_{\mathrm{K}}}{\sigma_{\mathrm{K}} \cdot \sqrt{3}}\doteq0{,}58
+$$
+
+Závislosť šmykového napätia spôsobeného vonkajším trením od veľkosti koeficientu trenia možno znázorniť priamkou podľa [obr. 182](#obr-182). Z tohto diagramu vyplýva pre $\mu < \mu_K$:
+
+$$
+\tau=2\mu\cdot k=\mu\cdot\sigma_{\mathrm{K}}
+$$
+
+alebo
+
+$$
+\tau=\sqrt{3}\cdot\mu\cdot k=\mu\cdot\sigma_{\mathrm{K}}
+$$
+
+Vonkajšie trenie ovplyvňuje polohu sklzovej čiary vzhľadom na obrys dotykovej plochy. Uvažujme všeobecný prípad zakriveného obrysu dotykovej plochy L a dvoch sklzových čiar $\xi$ a $\eta$, ktoré pretínajú obrys L v bodoch A a B. Samy sa pretínajú kolmo v bode C ([obr. 183](#obr-183)). Dotyčnice k obrysu L a k čiare $\eta$ v bode A zvierajú uhol $\alpha_k$. Ak je trojuholník ABC veľmi malý, t. j. ak ide o elementárny trojuholník, možno ho s vhodným priblížením nahradiť pravouhlým trojuholníkom $\overline{A'B'C}$, ohraničeným dotyčnicami k čiaram $\xi$ a $\eta$ v bode C a dotyčnicou k oblúku L. Na preponu tohto elementárneho pravouhlého trojuholníka pôsobí normálové napätie $\sigma_y$ a tangenciálne napätie $\tau$, na jeho odvesny pôsobí normálové napätie $\sigma$ a maximálne dotyčné napätie, ktoré sa rovná konštante plasticity k. Dotyčnica k čiare $\eta$ v bode C a dotyčnica k obrysu L zvierajú uhol $\alpha$.
+
+Z podmienky rovnováhy síl pôsobiacich na elementárny trojuholník vyplýva
+
+::: {#rov-7-86}
+$$
+\begin{array}{c}\tau=\mu\cdot 2k=k\cdot\cos^{2}\alpha-k\cdot\sin^{2}\alpha\\ \text{alebo}\\ \tau=\mu\cdot\sqrt{3}\cdot k=k\cdot\cos^{2}\alpha-k\cdot\sin^{2}\alpha\\ 2\mu=\cos 2\alpha\\ \mu\cdot\sqrt{3}=\cos 2\alpha\end{array}
+\tag{7.86}
+$$
+:::
+
+Z tejto rovnice sa vypočíta uhol $\alpha$, pod ktorým sklzová čiara pretína obrys dotykovej plochy pri rôznych veľkostiach koeficientu trenia $\mu$.
+
+Ak $\mu$ = 0, vychádza z týchto rovníc $\alpha$ = $\pi$/4 = 45°. Pre najvyšší koeficient trenia $\mu_{K}$ = 0,5 a $\mu_{K}$ = 0,58 je $\alpha$ = $\pi$/2 = 90°, resp. 0°. Preto môžu sklzové čiary pretínať obrys dotykovej plochy tvárneného materiálu pod uhlom 45 až 90°.
 
 #### Stanovenie čiar sklzu a výpočet napätí {#sec-7-8-3-2}
 
+Uvažujme priebeh sklzových čiar (charakteristík) v bodoch tvárneného materiálu, ktoré sú pomerne vzdialené od okrajov. Súradnicové osi umiestnime tak, aby prechádzali stredom ubíjanej dosky ([obr. 184](#obr-184)). Obrázok ukazuje charakteristiky oboch zväzkov, ktoré pretínajú obrys dotykových plôch pod uhlom $\alpha_{k}$, pre ktorý platí tento vzťah:
+
+$$
+\frac{\pi}{4}<\alpha_{k}<\frac{\pi}{2}
+$$
+
+Pri riešení problému vychádzame zo základných diferenciálnych rovníc rovnováhy pre rovinnú napätosť:
+
+$$
+\frac{\partial\sigma_{x}}{\partial x}+\frac{\partial\tau}{\partial y}=0
+$$
+
+$$
+\frac{\partial\sigma_{y}}{\partial y}+\frac{\partial\tau}{\partial x}=0
+$$
+
+Na vyjadrenie podmienky plasticity používame rovnicu [(7.12)](#rov-7-12), platnú pre rovinnú deformáciu pri priestorovom stave napätosti, avšak s použitím hypotézy stálosti najväčšieho šmykového napätia. Zodpovedajúca rovnica plasticity má tento tvar:
+
+::: {#obr-184}
+![Obr. 184. Zväzok sklzových čiar pri ubíjaní dosky](../obrazky/obr184.png)
+:::
+
+::: {#rov-7-87}
+$$
+(\sigma_{\mathrm{x}}-\sigma_{\mathrm{y}})^{2}+4\tau_{\mathrm{xy}}^{2}=4k^{2}
+\tag{7.87}
+$$
+:::
+
+V nasledujúcom texte namiesto $\tau_{xy}$ budeme písať len $\tau$. Ak diferenciálne rovnice rovnováhy diferencujeme podľa y a podľa x, dostaneme po ich odčítaní tento vzťah:
+
+$$
+\frac{\partial^{2}}{\partial x\,\cdot\,\partial y}\,\left(\sigma_{x}-\sigma_{y}\right)=\frac{\partial^{2}\tau}{\partial x^{2}}-\frac{\partial^{2}\tau}{\partial y^{2}}
+$$
+
+Rozdiel napätí ($\sigma_{x}$ – $\sigma_{y}$) sa vypočíta z vyššie uvedenej rovnice plasticity
+
+$$
+\sigma_{x}-\sigma_{y}=\pm2\sqrt{k^{2}-\tau^{2}}
+$$
+
+Ak ho dosadíme do odvodenej parciálnej diferenciálnej rovnice:
+
+::: {#rov-7-88}
+$$
+\pm2\cdot\frac{\partial^{2}}{\partial x\cdot\partial y}\sqrt{k^{2}-\tau^{2}}=\frac{\partial^{2}\tau}{\partial x^{2}}-\frac{\partial^{2}\tau}{\partial y^{2}}
+\tag{7.88}
+$$
+:::
+
+Ide o základnú parciálnu diferenciálnu rovnicu druhého stupňa, ktorá vyjadruje priebeh šmykových napätí v rôznych bodoch hrúbky h a v rezoch v rôznych vzdialenostiach od osi Y.
+
+Podľa daného predpokladu uvažujeme rovinnú dosku s jednou ohraničujúcou plochou a nekonečnou šírkou. Počiatok pravouhlých súradníc O sa nachádza na priesečníku horizontálnej osi symetrie X s ohraničujúcim obrysom, ktorý tvorí zvislú súradnicovú os Y ([obr. 185](#obr-185)). Tento obrázok súčasne ukazuje rozloženie dotyčných napätí $\tau$ na dotykovom obryse dosky. V takom prípade závisí šmykové napätie pozdĺž výšky dosky len od y-súradnice a nezávisí od x-súradnice. Potom má daná parciálna diferenciálna rovnica [(7.88)](#rov-7-88) tento jednoduchý tvar:
+
+::: {#obr-185}
+![Obr. 185. Šmykové napätia na dotykovom obryse ubíjanej dosky](../obrazky/obr185.png)
+:::
+
+$$
+\frac{\partial^{2}\tau}{\partial y^{2}}=0
+$$
+
+Dvojitou integráciou vzniká rovnica:
+
+$$
+\tau=C_{1} \cdot y+C_{2}
+$$
+
+Táto rovnica dokazuje, že dotyčné napätia sú po výške dosky h za daných predpokladov rozdelené podľa priamky. Vďaka symetrii dosky sú osi X a Y hlavné osi. Pre $y = 0$ je to $\tau = 0$, pretože ide o tangenciálne napätie v rovine totožnej s osou X a kolmé na os Y. Preto je integračná konštanta $C_2$ tiež nulová.
+
+Druhá integračná konštanta sa určuje z podmienok pre dotyčné napätie na dotykovej ploche. Na obryse tejto plochy sa šmykové napätie v plastickom stave materiálu rovná medzi klzu v šmyku, t. j. $\tau = \tau_{K} = k$. Porovnaním s predchádzajúcimi rovnicami získame pre $y = \frac{h}{2}$ vzťah:
+
+$$
+\tau=k=C_{1} \cdot y=C_{1}\cdot\frac{h}{2}
+$$
+
+Z toho vyplýva výraz pre integračnú konštantu:
+
+$$
+C_{1}=\frac{2k}{h}
+$$
+
+Dosadením $\tau$ do všeobecnej rovnice dostaneme tento konečný tvar rovnice šmykového napätia:
+
+::: {#rov-7-89}
+$$
+\tau=\frac{2k}{h}\cdot y
+\tag{7.89}
+$$
+:::
+
+Dosadme túto veličinu, alebo skôr jej prvú deriváciu, do diferenciálnej rovnice rovnováhy:
+
+$$
+\begin{aligned}\frac{\partial\sigma_{x}}{\partial x}&=-\frac{2k}{h}\\ \frac{\partial\sigma_{y}}{\partial y}&=0\end{aligned}
+$$
+
+Integráciou týchto výrazov vznikajú tieto vzťahy pre napätia $\sigma_x$ a $\sigma_y$ v smere súradnicových osí:
+
+$$
+\sigma_{\mathrm{x}}=-\frac{2 \cdot k}{h}\cdot x+\varphi_{1}(y)
+$$
+
+$$
+\sigma_{y}=\varphi_{2}(x)
+$$
+
+Funkcie $\varphi_{1}(y)$ a $\varphi_{2}(x)$ sa vypočítajú z rovnice [(7.87)](#rov-7-87), ktorá vyjadruje podmienku plasticity. Po dosadení odvodených výrazov pre $\sigma_{x}$, $\sigma_{y}$ a $\tau$ dostaneme rovnicu plasticity v tomto tvare:
+
+::: {#rov-7-90}
+$$
+\left[-\frac{2k}{h}\cdot x+\varphi_{1}(y)-\varphi_{2}(x)\right]^{2}+\frac{16\cdot k^{2}}{h^{2}}\cdot y^{2}=4k^{2}
+\tag{7.90}
+$$
+:::
+
+Táto rovnica platí pre všetky hodnoty súradníc $x \geq a$ a $|y| \leq \frac{h}{2}$, t. j. pre ďalšie pásmo ubíjanej dosky, kde má dotyčné napätie konštantnú hodnotu $\tau_{K}$. Rozhranie medzi týmto pásmom a pásmom, v ktorom $\tau = \mu \cdot \sigma_{y}$, má súradnicu x = a. Rovnica [(7.90)](#rov-7-90) je pre $\varphi_{1}(y)$ a $\varphi_{2}(x)$ rovnicou druhého stupňa. Pre medzné hodnoty súradníc x = a a y = 0 možno podľa tejto rovnice napísať výrazy pre obe funkcie v tomto tvare:
+
+$$
+\begin{array}{l}\varphi_{1}(y)=C_{3}\pm2k\cdot\sqrt{1-\frac{4y^{2}}{h^{2}}}\\ \varphi_{2}(x)=C_{4}-\frac{2k}{h}\cdot x\end{array}
+$$
+
+Použitím zadaných výrazov získame tieto rovnice pre normálne napätia $\sigma_x$ a $\sigma_y$ v ľubovoľnom zvislom reze:
+
+$$
+\begin{array}{l}\displaystyle\sigma_{\mathrm{x}}=-\frac{2k}{h}\cdot x\pm 2k\sqrt{1-\frac{4y^{2}}{h^{2}}}+C_{3}\\ \displaystyle\sigma_{\mathrm{y}}=-\frac{2k}{h}\cdot x+C_{4}\end{array}
+$$
+
+Na dotykovom obryse ubíjanej dosky pri $y = \pm \frac{h}{2}$ vyplýva z rovnice [(7.89)](#rov-7-89), že $|\tau| = k$. Ďalej vychádza
+
+$$
+\begin{array}{c}\sigma_{\mathrm{x}}=-\frac{2k}{h}\cdot x+C_{3}\\\sigma_{\mathrm{y}}=-\frac{2k}{h}\cdot x+C_{4}\end{array}
+$$
+
+V rezoch s čistým šmykom je $|\sigma_x| = |\sigma_y|$. Z toho vyplýva konštanta $C_3 = C_4 = C$. Za všeobecného predpokladu $|\sigma_y| > |\sigma_x|$ musí mať druhý člen kladné znamienko pre $\sigma_x$ v danej rovnici.
+
+Z odvodených vzťahov a vzťahov [(7.89)](#rov-7-89) môžeme použiť nasledujúce rovnice na určenie normálnych zložiek napätia a tangenciálneho napätia:
+
+::: {#rov-7-91}
+$$
+\left.\begin{array}{l}\displaystyle\sigma_{\mathrm{x}}=-\frac{2k}{h}\cdot x+2k\sqrt{1-\frac{4y^{2}}{h^{2}}}+C\\ \displaystyle\sigma_{\mathrm{y}}=-\frac{2k}{h}\cdot x+C\\ \displaystyle\tau=\frac{2k}{h}\cdot y\end{array}\right\}
+\tag{7.91}
+$$
+:::
+
+Vo vzdialenosti $x = a$ má normálové tlakové napätie $\sigma_{y}$ hodnotu $-\sigma_{a}$. Medzi $\sigma_{a}$ a napätím $\tau_{K} = k$ platí vzťah:
+
+$$
+-\sigma_{\mathrm{a}}=-\frac{k}{\mu}
+$$
+
+Ak tento výraz dosadíme do rovnice
+
+$$
+\sigma_{y}=-\frac{2k}{h}\cdot x+C
+$$
+
+môžeme určiť veľkosť konštanty C:
+
+$$
+C=\frac{2k\cdot a}{h}-\frac{k}{\mu}
+$$
+
+Použitím tohto vzťahu majú rovnice [(7.91)](#rov-7-91) nasledujúci konečný tvar:
+
+::: {#rov-7-92}
+$$
+\left.\begin{array}{l}\displaystyle\sigma_{\mathrm{x}}=-\frac{2k}{h}(x-a)+2k\sqrt{1-\frac{4y^{2}}{h^{2}}}-\frac{k}{\mu}\\ \displaystyle\sigma_{\mathrm{y}}=-\frac{2k}{h}(x-a)-\frac{k}{\mu}\end{array}\right\}
+\tag{7.92}
+$$
+:::
+
+Podľa týchto rovníc je možné urobiť rozbor priebehu a veľkosti napätí v tých častiach ubíjanej dosky, kde $x \geq a$. Vo vodorovnej rovine prechádzajúcej osou X, t. j. pre $y = 0$, má napätie $\sigma_x$ túto veľkosť:
+
+$$
+\sigma_{\mathrm{x}}=-\frac{2k}{h}\left(x-a\right)+k\left(2-\frac{1}{\mu}\right)
+$$
+
+Na dotykovej ploche, teda pre $y = \frac{h}{2}$, má napätie $\sigma_x$ túto veľkosť:
+
+$$
+\sigma_{x}=-\frac{2k}{h}(x-a)-\frac{k}{\mu}
+$$
+
+Vo zvislom reze x = a na dotykovej ploche (pri $\mu = 0{,}5$) je tlakové napätie vo vodorovnom smere
+
+$$
+\sigma_{\mathrm{x}}=-\frac{k}{\mu}=-2k
+$$
+
+Pre výpočet merného tlaku na dotykovú plochu je rozhodujúce normálové napätie $\sigma_y$ v smere zvislej osi Y. Vo vzdialenosti a od okraja má napätie $\sigma_y$ túto veľkosť:
+
+$$
+\sigma_{\mathrm{y}}=-\frac{k}{\mu}
+$$
+
+a pri $\mu = 0{,}5$
+
+$$
+\sigma_{\mathrm{y}}=-2k
+$$
+
+Dotyčné napätie na dotykovej ploche, teda pre $y = \frac{h}{2}$, dosahuje veľkosť $|\tau| = k$.
+
 #### Rovnice čiar sklzu (charakteristík) pri pechovaní dosky {#sec-7-8-3-3}
+
+Na určenie rovníc sklzových čiar v úsekoch s konštantnou hodnotou dotyčného napätia $\tau_{K}$, ktoré sú od bočného obrysu dosky vzdialené o x > a, použijeme skôr odvodené rovnice [(7.68)](#rov-7-68) až [(7.70)](#rov-7-70) a sústavu rovníc [(7.91)](#rov-7-91):
+
+$$
+\begin{array}{l}\sigma_{\mathrm{x}}=\sigma+k\cdot\sin2\alpha\\\sigma_{\mathrm{y}}=\sigma-k\cdot\sin2\alpha\\\tau=-k\cdot\cos2\alpha\\\sigma_{\mathrm{x}}=-\frac{2k}{h}\cdot x+2k\sqrt{1-\frac{4y^{2}}{h^{2}}}+C\\\sigma_{\mathrm{y}}=-\frac{2k}{h}\cdot x+C\\\tau=\frac{2k}{h}\cdot y\end{array}
+$$
+
+Pre sklzové čiary ako ortogonálne trajektórie platí:
+
+$$
+\frac{\mathrm{d}y}{\mathrm{d}x}=\operatorname{tg}\alpha;\quad\frac{\mathrm{d}y}{\mathrm{d}x}=-\operatorname{cotg}\alpha
+$$
+
+Z daných sústav rovníc pre $\sigma_{x}$, $\sigma_{y}$ a $\tau$ vyplýva, že:
+
+$$
+\tau = -k \cdot \cos 2\alpha = \frac{2k}{h} \cdot y
+$$
+
+$$
+y = - \frac{h}{2} \cdot \cos 2 \alpha
+$$
+
+Po diferenciácii tejto rovnice podľa x dostaneme výraz:
+
+$$
+\frac{\mathrm{d}y}{\mathrm{d}x}=h\cdot\sin2\alpha\cdot\frac{\mathrm{d}\alpha}{\mathrm{d}x}=\operatorname{tg}\alpha
+$$
+
+$$
+h\cdot\sin 2\alpha\cdot\frac{\mathrm{d}\alpha}{\mathrm{d}x}=-\operatorname{cotg}\alpha
+$$
+
+Z prvej z oboch rovníc vypočítame integráciou veličinu x prvého zväzku sklzových čiar, pričom $\sin 2\alpha$ nahradíme výrazom $2 \cdot \sin \alpha \cdot \cos \alpha$:
+
+$$
+\begin{array}{l}\mathrm{d}x=2h\cdot\cos^{2}\alpha\cdot\mathrm{d}\alpha\\ \displaystyle x=2h\int\cos^{2}\alpha\cdot\mathrm{d}\alpha=2h\int\frac{\cos 2\alpha+1}{2}\cdot\mathrm{d}\alpha\\ \displaystyle x=\frac{h}{2}\left(2\alpha+\sin 2\alpha\right)+C\end{array}
+$$
+
+Prvý zväzok sklzových čiar vyjadruje v pravouhlom súradnicovom systéme táto sústava rovníc:
+
+::: {#rov-7-93}
+$$
+\left.\begin{array}{l}\displaystyle x=\frac{h}{2}(2\alpha+\sin 2\alpha)+C\\ \displaystyle y=-\frac{h}{2}\cdot\cos 2\alpha\end{array}\right\}
+\tag{7.93}
+$$
+:::
+
+Z druhej odvodenej diferenciálnej rovnice charakteristík
+
+$$
+\frac{\mathrm{d}y}{\mathrm{d}x}=h\cdot\sin 2\alpha\cdot\frac{\mathrm{d}\alpha}{\mathrm{d}x}=-\operatorname{cotg}\alpha
+$$
+
+vypočítame opäť integráciou veličinu x druhého zväzku sklzových čiar:
+
+$$
+\mathrm{d}x=-2h\cdot\sin^{2}\alpha\cdot\mathrm{d}\alpha
+$$
+
+$$
+\begin{array}{l}x=-2h\displaystyle\int\frac{1-\cos2\alpha}{2}\cdot\mathrm{d}\alpha\\x=-\frac{h}{2}\left(2\alpha-\sin2\alpha\right)+C\end{array}
+$$
+
+Druhý zväzok sklzových čiar je v obdĺžnikovom súradnicovom systéme vyjadrený nasledujúcimi rovnicami
+
+::: {#rov-7-94}
+$$
+\left.\begin{array}{l}\displaystyle x=-\frac{h}{2}\left(2\alpha-\sin 2\alpha\right)+C\\ \displaystyle y=-\frac{h}{2}\cdot\cos 2\alpha\end{array}\right\}
+\tag{7.94}
+$$
+:::
+
+Diferencovaním rovníc [(7.93)](#rov-7-93) a [(7.94)](#rov-7-94) možno dokázať, že ide o sústavu kolmo sa pretínajúcich čiar. Z rovníc [(7.93)](#rov-7-93) prvého zväzku vyplýva:
+
+$$
+\left(\frac{\mathrm{d}y}{\mathrm{d}x}\right)_{1}=\frac{\sin2\alpha}{1+\cos2\alpha}
+$$
+
+Z rovnice [(7.94)](#rov-7-94) druhého zväzku vyplýva:
+
+$$
+\left(\frac{\mathrm{d}y}{\mathrm{d}x}\right)_{2}=-\frac{\sin2\alpha}{1-\cos2\alpha}
+$$
+
+Ak vynásobíme obe rovnice, dostaneme tento vzťah:
+
+$$
+\begin{aligned}&\left(\frac{\mathrm{d}y}{\mathrm{d}x}\right)_{1}\cdot\left(\frac{\mathrm{d}y}{\mathrm{d}x}\right)_{2}=\frac{\sin2\alpha}{1+\cos2\alpha}\cdot\frac{-\sin2\alpha}{1-\cos2\alpha}\\ &=-\frac{\sin^{2}2\alpha}{1-\cos^{2}2\alpha}=-\frac{\sin^{2}2\alpha}{\sin^{2}2\alpha}=-1\\ \end{aligned}
+$$
+
+Tým je dokázané, že rovnice [(7.93)](#rov-7-93) a [(7.94)](#rov-7-94) skutočne predstavujú systém ortogonálnych trajektórií.
+
+Ak v rovniciach [(7.93)](#rov-7-93) a [(7.94)](#rov-7-94) označíme výraz $\frac{h}{2}$ ako veličinu r a výraz $2\alpha$ ako veličinu t,
+
+budú mať rovnice charakteristík tento zjednodušený tvar:
+
+a) Prvá sada charakteristík
+
+::: {#rov-7-93a}
+$$
+\left. \begin{array}{l}{x=r(t+\sin t)+C}\\ {y=-r\cdot \cos t}\end{array}\right\}
+\tag{7.93a}
+$$
+:::
+
+b) Druhá sada charakteristík
+
+::: {#rov-7-94a}
+$$
+\left.\begin{array}{l}x=-r\cdot(t-\sin t)+C\\ y=-r\cdot\cos t\end{array}\right\}
+\tag{7.94a}
+$$
+:::
+
+Sú to rovnice cykloíd s polomerom r. Pri ubíjaní plochej dosky teda charakteristiky tvoria sústavu pravouhlých cykloíd, ktoré opisuje bod na kružnici s polomerom $r = \frac{h}{2}$, kde h je hrúbka dosky.
+
+::: {#obr-186}
+![Obr. 186. Cykloidy ako charakteristiky (sklzové čiary): 1 – prvá sústava charakteristík, 2 – druhá sústava charakteristík](../obrazky/obr186.png)
+:::
+
+Takéto cykloidy sú zobrazené na [obr. 186](#obr-186). Na tomto obrázku sú nakreslené cykloidy 1 prvého zväzku a cykloidy 2 druhého zväzku. Pre rôzne hodnoty konštanty C získame celú sústavu cykloíd, ako je znázornené na [obr. 184](#obr-184). Tento obrázok veľmi dobre zodpovedá priebehu sklzových čiar, ktoré sa zistia po vhodnom naleptaní výbrusu dosky ubíjanej za studena.
 
 ### Pechovanie plochej dosky konečnej šírky s dvoma ohraničujúcimi stenami {#sec-7-8-4}
 
+Pri ubíjaní dosky konečnej šírky medzi dvoma paralelnými plochými kovadlami možno predpokladať, že deformácia je symetricky rozložená vzhľadom na centrálnu vertikálnu os symetrie. Na dotykovej ploche sú zvyčajne všetky tri pásma deformácie, t. j. v strede je pásmo priľnutia, na okraji pásmo sklzu a medzi nimi prechodové pásmo. Preto je potrebné vypočítať napätie v každom z týchto pásiem a potom určiť charakteristiky v celom zvislom reze ubíjanej dosky na ich základe.
+
 #### Výpočet napätí na dotykovej ploche {#sec-7-8-4-1}
+
+V pásme okrajovej deformácie na dotykovej ploche, teda v pásme sklzu, je dotyčné napätie $\tau$ úmerné normálovému tlakovému napätiu $\sigma_{y}$ ([obr. 187](#obr-187)). Koeficientom úmernosti je koeficient trenia $\mu$. Pre toto pásmo platí vzťah
+
+$$
+\tau=\mu\cdot\sigma_{y}
+$$
+
+V prechodovej zóne má tangenciálne napätie svoju konštantnú maximálnu hodnotu, rovnakú ako konštanta plasticity
+
+$$
+k=\frac{\sigma_{\mathrm{K}}}{2}\quad\text{alebo}\quad k=\frac{\sigma_{\mathrm{K}}}{\sqrt{3}}
+$$
+
+V pásme priľnutia sa tangenciálne napätia $\tau$ smerom k stredu pásma zmenšujú. Toto pásmo je pásmom plastickej rovnováhy.
+
+Na okraji pásma plastickej rovnováhy, teda na jeho hranici s prechodovým pásmom, má tangenciálne napätie hodnotu $\tau_{K} = k$. Toto napätie klesá na nulu v strede pásma, na osi symetrie ubíjanej dosky. S určitým priblížením možno predpokladať, že dotyčné napätia sú úmerné len súradnici x. Parciálna diferenciálna rovnica rovnováhy [(7.88)](#rov-7-88) sa potom zmení na zjednodušený tvar
+
+$$
+\frac{\partial^{2}\tau}{\partial x^{2}}=0
+$$
+
+Integráciou dostaneme pre tangenciálne napätie túto rovnicu:
+
+$$
+\tau=C_{1}\cdot x+C_{2}
+$$
+
+Z tejto rovnice je zrejmé, že v strednom pásme plastickej rovnováhy (v pásme priľnutia) sa tangenciálne napätie rozdeľuje podľa priamky. Pri prechode cez stredovú os symetrie mení napätie $\tau$ znamienko. Preto musí byť na tejto osi, t. j. pre x = 0, nulové. Z toho je zrejmé, že konštanta $C_2$ sa rovná nule, a pre napätie $\tau$ teda platí rovnica
+
+::: {#obr-187}
+![Obr. 187. Priebeh normálových napätí $\sigma_y$ a tangenciálnych napätí $\tau$ pri ubíjaní dosky konečnej šírky](../obrazky/obr187.png)
+:::
+
+$$
+\tau=C_{1}x
+$$
+
+Veľkosť konštanty $C_{1}$ sa určí z okrajovej podmienky, že pri $x = \frac{b}{2}$, kde b je šírka stredného pásma, má napätie $\tau$ veľkosť $\tau_{K} = k$. Preto
+
+$$
+C_{1}=\frac{2k}{b}
+$$
+
+Po dosadení získame tento konečný tvar rovnice pre tangenciálne napätie v strednom pásme priľnutia (v pásme plastickej rovnováhy):
+
+$$
+\tau=\frac{2k}{b}\cdot x
+$$
+
+Z analógie týchto rovníc s rovnicami na výpočet $\tau$ v predchádzajúcej kapitole môžeme predpokladať, že po výške prierezu dosky závisia normálové napätia len od y. Potom možno podľa rovnice [(7.91)](#rov-7-91) pre daný prípad ubíjania dosky s konečnou šírkou napísať tieto výrazy pre zložky normálových napätí, ak namiesto h píšeme b. Pretože je $|\sigma_{y}| > |\sigma_{x}|$, má druhý člen na pravej strane rovnice pre $\sigma_{y}$ mínusové znamienko:
+
+$$
+\begin{array}{l}\sigma_{\mathrm{y}}=-\frac{2k}{b}\cdot y-2k\sqrt{1-\frac{4x^{2}}{b^{2}}}+C\\\sigma_{\mathrm{x}}=-\frac{2k}{b}\cdot y+C\end{array}
+$$
+
+Na dotykovom obryse stredného pásma, kde $y = \frac{h}{2}$, získame tieto rovnice na určenie normálových napätí:
+
+::: {#rov-7-95}
+$$
+\left. \begin{array}{l}{\displaystyle\sigma_{\mathbf{y}}=-\frac{k\cdot h}{b}-2k\sqrt{1-\frac{4x^{2}}{b^{2}}}+C}\\ {\displaystyle\sigma_{\mathbf{x}}=-\frac{k\cdot h}{b}+C}\end{array}\right\}
+\tag{7.95}
+$$
+:::
+
+Z týchto rovníc vyplýva, že vodorovné normálové napätie $\sigma_x$ má na dotykovom obryse stredného pásma konštantnú veľkosť. Napätie $\sigma_y$ sa mení podľa prvej z rovníc [(7.95)](#rov-7-95). Pri konštantnej hodnote prvého člena na pravej strane možno túto rovnicu prepísať na jednoduchý tvar:
+
+$$
+\sigma_{y}=-2k\sqrt{1-\frac{4x^{2}}{b^{2}}}+C_{5}
+$$
+
+Veľkosť konštanty $C_{5}$ sa určí z okrajovej podmienky pre $x = \frac{b}{2}$, keď je napätie $\sigma_{y} = \sigma_{b}$. Napätie $\sigma_{b}$ je normálové tlakové napätie na dotykovom obryse dosky na rozhraní pásma priľnutia a prechodového pásma. Z rovnice pre $\sigma_{y}$ vychádza veľkosť konštanty
+
+$$
+C_{5}=\sigma_{\mathrm{b}}
+$$
+
+Konečná rovnica na výpočet normálneho tlakového napätia na dotykovom obryse má potom nasledujúci tvar:
+
+::: {#rov-7-96}
+$$
+\sigma_{y}=-2k\sqrt{1-\frac{4x^{2}}{b^{2}}}+\sigma_{b}
+\tag{7.96}
+$$
+:::
+
+Umocnením ju možno upraviť na tento tvar:
+
+::: {#rov-7-97}
+$$
+\frac{(\sigma_{\mathrm{y}}-\sigma_{\mathrm{b}})^{2}}{(2k)^{2}}+\frac{x^{2}}{\left(\frac{b}{2}\right)^{2}}=1
+\tag{7.97}
+$$
+:::
+
+Je to rovnica elipsy s poloosami 2k a $\frac{b}{2}$. Normálové napätie $\sigma_y$ sa teda na dotykovom obryse pásma priľnutia rozdeľuje podľa eliptického oblúka.
+
+Priebeh normálových napätí $\sigma_{y}$ a tangenciálnych (šmykových) napätí $\tau$ na celom dotykovom obryse ubíjanej dosky, ohraničenej dvoma bočnými rovinami, je zobrazený na [obr. 187](#obr-187). Na základe tohto obrázka je potom možné urobiť rozbor napätí v jednotlivých čiastkových pásmach deformácie.
+
+**a) Okrajové pásmo sklzu**
+
+Vo vonkajšom okrajovom pásme sklzu so šírkou a platí na dotykovom obryse úmernosť medzi normálovým napätím $\sigma_{y}$ a tangenciálnym napätím $\tau$:
+
+$$
+\frac{\tau}{\sigma_{\mathrm{y}}}=\mu
+$$
+
+kde má koeficient vonkajšieho trenia $\mu$ konštantnú hodnotu. Preto sú súradnice $\tau$ a $\sigma_y$ vo všetkých bodoch úseku a úmerné koeficientu $\mu$ a za predpokladu, že napätie $\tau$ má na povrchu dosky v úseku a lineárny priebeh, má lineárny priebeh aj napätie $\sigma_y$.
+
+Na vonkajšom okraji má normálové napätie $\sigma_{y}$ veľkosť $\sigma_{0}$. Keďže plastická deformácia prebieha aj na tomto vonkajšom obryse, je napätie $\sigma_{0}$ úmerné medzi klzu $\sigma_{K}$:
+
+$$
+\sigma_{0}=\psi\cdot\sigma_{\mathbf{K}}
+$$
+
+Veličina $\psi$ závisí od veľkosti koeficientu trenia. Aby sa splnila podmienka, že plastická deformácia prebieha aj na vonkajšom okraji dosky, musí sa $\sigma_0$ rovnať aspoň $\sigma_K$, t. j. veličina $\psi \geq 1$. Vyjadrenie jej závislosti od koeficientu trenia $\mu$ je uvedené ďalej.
+
+Tangenciálne napätie na okraji dotykovej plochy má veľkosť $\tau_{0}$:
+
+$$
+\tau_{0}=\mu\cdot\sigma_{0}=\mu\cdot\psi\cdot\sigma_{\mathrm{K}}
+$$
+
+**b) Prechodové pásmo**
+
+Na rozhraní pásma sklzu a a prechodového pásma c dosahuje dotyčné napätie svoju maximálnu hodnotu $\tau_{K} = k$, ktorá zostáva konštantná po celej šírke prechodového pásma. Koeficient trenia má v tomto bode hodnotu $\mu = \mu_{k}$. Na výpočet normálového tlakového napätia v tomto bode možno použiť rovnicu [(7.92)](#rov-7-92). Pre x = a z nej vyplýva
+
+$$
+|\sigma_{\mathrm{a}}|=\frac{k}{\mu_{\mathrm{k}}}=\frac{\sigma_{\mathrm{K}}}{2}\cdot\frac{1}{\mu_{\mathrm{k}}}
+$$
+
+Ak vezmeme hodnotu koeficientu $\mu_{k}=0{,}5$, je
+
+$$
+|\sigma_{\mathrm{a}}|=\sigma_{\mathrm{K}}
+$$
+
+Pre $\mu_{k}=0{,}58 \doteq \frac{1}{\sqrt{3}}$ je
+
+$$
+|\sigma_{\mathrm{a}}|=\frac{\sqrt{3}}{2}\cdot\sigma_{\mathrm{K}}
+$$
+
+Tomuto normálovému tlakovému napätiu zodpovedá tangenciálne napätie:
+
+$$
+\tau_{\mathrm{a}}=\tau_{\mathrm{K}}=\mu_{\mathrm{k}}\cdot\frac{\sigma_{\mathrm{K}}}{2}\cdot\frac{1}{\mu_{\mathrm{k}}}=\frac{\sigma_{\mathrm{K}}}{2}
+$$
+
+Teraz je možné nakresliť priebeh napätia $\tau$ v úsekoch a, c a priebeh napätia $\sigma_{y}$ v úseku a. Na vykreslenie priebehu napätia $\sigma_{y}$ v úseku c potrebujeme poznať veľkosť napätia $\sigma_{b}$ na hranici medzi prechodovým pásmom a vnútorným pásmom priľnutia.
+
+**c) Vnútorné pásmo priľnutia**
+
+Toto pásmo je pásmom plastickej rovnováhy. Napätie $\tau$ na dotykovom obryse je rozložené podľa priamky. Najväčšiu hodnotu $\tau_{K}$ má na rozhraní oboch pásiem vo vzdialenosti $\frac{b}{2}$ od osi symetrie O a nulovú hodnotu na tejto osi:
+
+$$
+\tau_{\mathrm{b}}=\tau_{\mathrm{K}}=\frac{\sigma_{\mathrm{K}}}{2}
+$$
+
+$$
+\tau_{\mathrm{c}}=0
+$$
+
+Na výpočet normálového tlakového napätia $\sigma_{b}$ použijeme druhú rovnicu pre $\sigma_{y}$ zo sústavy rovníc [(7.92)](#rov-7-92):
+
+::: {#rov-7-92a}
+$$
+|\sigma_{\mathrm{b}}|=\frac{k}{\mu_{\mathrm{k}}}+\frac{2k}{h}\left[\frac{B}{2}-\left(a+\frac{b}{2}\right)\right]
+\tag{7.92a}
+$$
+:::
+
+$$
+|\sigma_{\mathrm{b}}|=\sigma_{\mathrm{a}}+\sigma_{\mathrm{K}}\cdot\frac{\frac{B}{2}-a-\frac{b}{2}}{h}
+$$
+
+Ak poznáme napätie $\sigma_b$, môžeme nakresliť diagram priebehu $\sigma_y$ v prechodovom pásme.
+
+Keďže $\tau$ má v tomto pásme konštantnú hodnotu, je priebeh $\sigma_y$ lineárny.
+
+Zostáva určiť normálne tlakové napätie na osi symetrie Y. Toto napätie sa rovná
+
+$$
+|\sigma_{\mathrm{c}}|=\sigma_{\mathrm{b}}+2k
+$$
+
+ako vyplýva z rovnice [(7.97)](#rov-7-97). Keďže podľa tejto rovnice je napätie $\sigma_{y}$ v susednom strednom pásme rozdelené podľa elipsy, ktorej vrcholy a obe osi sú známe, môžeme nakresliť aj diagram rozloženia normálového tlakového napätia na dotykovom obryse stredného pásma ubíjanej dosky.
 
 #### Výpočet napätí na dotykovej ploche z podmienok plasticity {#sec-7-8-4-2}
 
+Napätie v strednom pásme deformácie, v pásme priľnutia, teda v pásme plastickej rovnováhy, možno vypočítať aj z podmienok plasticity pri rovinnom stave deformácie. Príslušnú podmienku plasticity možno matematicky formulovať podľa rovnice [(7.12)](#rov-7-12) a pomocou hypotézy stálosti najväčších šmykových napätí (hypotézy stálosti rozdielu hlavných napätí) takto:
+
+$$
+(\sigma_{y}-\sigma_{x})^{2}+4\tau^{2}=4k^{2}
+$$
+
+Vo zvislom reze vo vzdialenosti $\frac{b}{2}$ od osi symetrie O má dotyčné napätie najväčšiu veľkosť $\tau = \tau_K = k$. Plastickú deformáciu tu vyvoláva najväčšie šmykové napätie, pričom v prípade čistého šmyku platí $|\sigma_{y}| = |\sigma_{x}| = \sigma_{b}$. Na dotykovom obryse stredného pásma ubíjanej dosky, resp. v povrchovej vrstve materiálu na šírke b, je dotyčné napätie $\tau$ úmerné len vzdialenosti x od osi O. Je lineárnou funkciou tejto súradnice podľa vzťahu
+
+$$
+\tau=2k\cdot\frac{x}{b}
+$$
+
+Ak dosadíme veličiny $\sigma_{b}$ a $\tau$ do uvedenej rovnice plasticity, dostaneme matematickú podmienku plasticity v tomto tvare:
+
+$$
+(\sigma_{\mathrm{y}}-\sigma_{\mathrm{b}})^{2}+16 \cdot k^{2}\cdot\frac{x^{2}}{b^{2}}=4k^{2}
+$$
+
+Táto rovnica sa dá upraviť nasledovne:
+
+$$
+\frac{(\sigma_{\mathrm{y}}-\sigma_{\mathrm{b}})^{2}}{(2k)^{2}}+\frac{x^{2}}{\left(\frac{b}{2}\right)^{2}}=1
+$$
+
+Je to tá istá rovnica elipsy ako rovnica [(7.97)](#rov-7-97) s poloosami $2k = \sigma_{K}$ a $\frac{b}{2}$.
+
+Os symetrie O a os X sú hlavné osi. Preto je na osi O jedným hlavným napätím $\sigma_{y} = \sigma_{c} = \sigma_{1}$ a druhým hlavným napätím $\sigma_{x} = \sigma_{b} = \sigma_{2}$. Rozdiel hlavných napätí sa podľa zvolenej hypotézy plasticity rovná konštante rovnej medzi klzu $\sigma_{K}$:
+
+$$
+\sigma_{1}-\sigma_{2}=\sigma_{\mathrm{K}}=2k
+$$
+
+To znamená
+
+$$
+\sigma_{\mathrm{c}}-\sigma_{\mathrm{b}}=2k
+$$
+
+Z toho vychádza
+
+$$
+\sigma_{\mathrm{c}}=\sigma_{\mathrm{b}}+2k=\sigma_{\mathrm{b}}+\sigma_{\mathrm{K}}
+$$
+
+Tieto vzťahy potvrdzujú správnosť rovnice pre $\sigma_{y}$, ktorá je rovnicou elipsy, pretože vyplýva z [obr. 187](#obr-187), že
+
+$$
+\sigma_{\mathrm{c}}=\sigma_{\mathrm{b}}+2k=\sigma_{\mathrm{b}}+\sigma_{\mathrm{K}}
+$$
+
 #### Výpočet napätí na dotykovej ploche z diferenciálnych rovníc rovnováhy napätí {#sec-7-8-4-3}
 
+Parciálna diferenciálna rovnica rovnováhy, ktorá sa v tomto prípade ubíjania vzťahuje na stredné pásmo deformácie, je prvou zo sústavy rovníc [(2.45)](#rov-2-45), ktorá sa použila aj na odvodenie výrazu [(7.2)](#rov-7-2). Všeobecná diferenciálna rovnica rovnováhy má teda tento tvar:
+
+$$
+\frac{\partial\sigma_{x}}{\partial x}+\frac{\partial\tau}{\partial y}=0
+$$
+
+kde pre $\tau$ platí vzťah
+
+$$
+\tau=2k\cdot\frac{x}{b}
+$$
+
+Keďže $\tau$ nie je funkciou súradnice y, druhý člen danej parciálnej diferenciálnej rovnice sa rovná nule, takže platí nasledujúca diferenciálna rovnica:
+
+$$
+\frac{\partial\sigma_{x}}{\partial x}=0
+$$
+
+takže
+
+$$
+\sigma_{x}=f(y)
+$$
+
+Funkcia $f(y)$ má pre dotykový obrys, kde $y = \frac{h}{2} = \mathrm{konst}$, po celej šírke b konštantnú hodnotu:
+
+$$
+f(y)=\sigma_{x}=C
+$$
+
+Túto hodnotu $\sigma_{x}$ dosadíme do matematickej podmienky plasticity
+
+$$
+(\sigma_{\mathrm{x}}-\sigma_{\mathrm{y}})^{2}+4\tau^{2}=4k^{2}
+$$
+
+Riešením tejto rovnice vyplýva po dosadení $\sigma_{x} = C$
+
+$$
+\sigma_{\mathrm{y}}=-2k\sqrt{1-\frac{4x^{2}}{b^{2}}}+C
+$$
+
+Vo vzdialenosti $x = \frac{b}{2}$ od osi symetrie O je $\sigma_{y} = \sigma_{b}$, z čoho vypočítame veľkosť konštanty C:
+
+$$
+\sigma_{\mathrm{b}}=-2k\sqrt{1-\frac{4}{b^{2}}\cdot\frac{b^{2}}{4}}+C
+$$
+
+$$
+C=\sigma_{\mathrm{b}}
+$$
+
+Ak tento výraz dosadíme do rovnice vyjadrujúcej podmienku plasticity, po úprave dostaneme túto rovnicu:
+
+$$
+\frac{(\sigma_{\mathrm{y}}-\sigma_{\mathrm{b}})^{2}}{(2k)^{2}}+\frac{x^{2}}{\left(\frac{b}{2}\right)^{2}}=1
+$$
+
+To je opäť známa rovnica elipsy s poloosami 2k a $\frac{b}{2}$.
+
 #### Stanovenie čiar sklzu pri pechovaní plochej dosky ohraničenej dvoma bočnými rovinami {#sec-7-8-4-4}
+
+V prechodovom pásme šírky c, kde $\tau = \tau_{K} = \mathrm{konst} = k$, sú sklzové čiary (charakteristiky) tvorené cykloidami, ktoré sa pretínajú kolmo, ako ukazujú rovnice [(7.93a)](#rov-7-93a) a [(7.94a)](#rov-7-94a). Ich priebeh je zrejmý z [obr. 184](#obr-184) a 186.
+
+Teraz uvažujme susedné pásmo priľnutia. Vzhľadom na symetriu deformácie stačí sklzové čiary študovať len v jeho polovici podľa [obr. 188](#obr-188). Ako súradnicové osi zvolíme vodorovnú os symetrie X a zvislú os Y umiestnime vo vzdialenosti $\frac{b}{2}$ od zvislej osi symetrie O. Pri takto zvolených súradnicových osiach bude mať cykloida 1 ako sklzová čiara (charakteristika) túto rovnicu:
+
+$$
+x = \frac{h}{2} (t + \sin t)
+$$
+
+$$
+y=-\frac{h}{2}\cdot\cos t
+$$
+
+Je to posledná z charakteristík podľa rovnice [(7.93a)](#rov-7-93a), ktorá vychádza z priesečníka osi Y s dolným obrysom dosky, t. j. z bodu B, ktorý je na hranici medzi pásmom c a pásmom $\frac{b}{2}$. Rovnica [(7.93a)](#rov-7-93a) platí pre pásmo c, a preto musí platiť aj pre tento hraničný bod. Táto cykloida pretína os X práve v jej priesečníku s osou symetrie O.
+
+::: {#obr-188}
+![Obr. 188. Rozdelenie tangenciálnych napätí a sklzové čiary v pásme priľnutia pri ubíjaní dosky konečnej šírky](../obrazky/obr188.png)
+:::
+
+Z daných rovníc cykloidy 1 vychádza jej uhol v priesečníku osí X a O pre y = 0:
+
+$$
+y=0=-\frac{h}{2}\cdot\cos t
+$$
+
+$$
+\cos t=0,\quad t=\frac{\pi}{2}
+$$
+
+$$
+t=2\alpha=\frac{\pi}{2}
+$$
+
+$$
+\alpha=\frac{\pi}{4}
+$$
+
+Cykloida 1 pretína osi X a O pod uhlom $\frac{\pi}{4}$. Ak dosadíme vypočítanú hodnotu veličiny t do rovnice pre x, dostaneme túto rovnicu:
+
+::: {#rov-7-98}
+$$
+\begin{aligned}x&=\frac{b}{2}=\frac{h}{2}\left(\frac{\pi}{2}+1\right)\\b&=h\left(\frac{\pi}{2}+1\right)\end{aligned}
+\tag{7.98}
+$$
+:::
+
+Je to šírka stredného pásma, v ktorom cykloidy pretínajú dotykový obrys pod určitým uhlom. Tento uhol má nulovú veľkosť pri súradnici x = 0, t. j. v priesečníku obrysu s osou Y. Dolný obrys dosky je dotyčnicou k cykloide 1. Pre súradnice x > 0, ale $x < \frac{b}{2}$ sa tento uhol zväčšuje a sklzové čiary pretínajú dotykový obrys pod stále väčšími uhlami.
+
+Šmykové napätia $\tau$ majú svoju maximálnu hodnotu $\tau_{K} = k$ na sklzovej čiare 1.
+
+Pretože os X je vodorovnou osou symetrie ubíjanej dosky vo vzdialenosti $y = \frac{h}{2}$ od dolného aj horného dotykového obrysu, platia rovnaké vzťahy a závery aj pre druhý zväzok sklzových čiar 2.
+
+Týmto spôsobom sa na dotykovej ploche ubíjanej dosky vytvoria tri úseky pásma deformácie: vnútorné pásmo so šírkou $\frac{b}{2}$ (ak uvažujeme len polovicu celej šírky dosky), ohraničené priesečníkom osi symetrie O s dotykovým obrysom a bodmi dotyku sklzových čiar 1 a 2 s týmto obrysom; prechodové pásmo so šírkou c, ktoré sa opäť vyznačuje cykloidami dotýkajúcimi sa jedného obrysu a kolmými na druhý obrys; tretím pásmom je vonkajšie pásmo sklzu so šírkou a.
+
+Na určenie rozsahu týchto troch pásiem deformácie v povrchovej vrstve ubíjanej dosky musíme vypočítať ešte šírku okrajového pásma sklzu a. Použijeme rovnicu rovnováhy síl vo vodorovnom smere. V tomto smere pôsobí na povrch na vonkajšom okraji dotyčné napätie $\tau_0$ a vo vzdialenosti a od okraja dotyčné napätie $\tau_a$ ([obr. 188](#obr-188)). Ďalej v tomto smere pôsobí napätie $\sigma_x$ rozložené po výške dosky $\frac{h}{2}$. Podmienku rovnováhy možno matematicky vyjadriť ako rovnosť plôch napätí $\tau$ a $\sigma_x$ v úseku a týmto vzťahom:
+
+$$
+\frac{\tau_{0}+\tau_{\mathrm{a}}}{2}\cdot a=\int\limits_{0}^{\frac{h}{2}}\sigma_{\mathrm{x}}\cdot\mathrm{d}y
+$$
+
+Ako bolo odvodené, napätie $\tau_0 = -\mu \cdot \sigma_0 = -\mu \cdot \psi \cdot \sigma_K = -\mu \cdot \psi \cdot 2k$. Mínusové znamienko treba písať preto, že $\sigma_0$ je normálové tlakové napätie na okraji dosky.
+
+Napätie $\tau_a = \frac{\sigma_K}{2} = k$. Napätie $\sigma_x$ možno vyjadriť z rovnice [(7.92)](#rov-7-92) pre x = a výrazom
+
+$$
+\sigma_{x}=2k\sqrt{1-\frac{4y^{2}}{h^{2}}}-\frac{k}{\mu}
+$$
+
+Po dosadení všetkých týchto výrazov do danej rovnovážnej rovnice dostaneme tento vzťah:
+
+$$
+k\cdot a(\psi\cdot \mu+0{,}5)=\frac{2k}{h}\int\limits_{0}^{\frac{h}{2}}\sqrt{h^{2}-4y^{2}}~,\mathrm{d}y-\frac{k}{\mu}\int\limits_{0}^{\frac{h}{2}}\mathrm{d}y
+$$
+
+Prvý člen pravej strany rovnice možno tiež zapísať v tomto tvare:
+
+$$
+\frac{k}{h}\cdot\int\limits_{0}^{\frac{h}{2}}\sqrt{h^{2}-4y^{2}}\;\mathrm{d}(2y)
+$$
+
+Jeho integráciou vychádza tento výraz:
+
+$$
+\frac{k}{h}\cdot\left[y\sqrt{h^{2}-4y^{2}}+\frac{h^{2}}{2}\cdot\arcsin\frac{2y}{h}\right]_{0}^{\frac{h}{2}}
+$$
+
+Integráciou druhého člena rovnice dostaneme výraz:
+
+$$
+-\frac{k}{\mu}\Big[y\Big]_{0}^{\frac{h}{2}}
+$$
+
+Po integrácii pravej strany a dosadení medzí má teda rovnica tvar:
+
+$$
+k\cdot a(\psi\cdot\mu+0{,}5)=\frac{k\cdot\pi\cdot h}{4}-\frac{k\cdot h}{2\mu}
+$$
+
+Výpočtom a úpravou týchto vzťahov získame rovnicu na určenie šírky a okrajového pásma sklzu:
+
+::: {#rov-7-99}
+$$
+a=\frac{2-\mu\pi}{2\mu(1+2\psi\mu)}\cdot h
+\tag{7.99}
+$$
+:::
+
+Z tejto rovnice je zrejmé, že šírka pásma sklzu a závisí od hrúbky dosky h, koeficientu trenia $\mu$ a veličiny $\psi$.
+
+::: {#obr-189}
+![Obr. 189. Priebeh sklzových čiar v priereze ubíjanej dosky so šírkou B](../obrazky/obr189.png)
+:::
+
+Rozloženie a priebeh sklzových čiar v celom priereze ubíjanej dosky šírky B je znázornený na [obr. 189](#obr-189). Sklzové čiary vychádzajúce z hraničných bodov O, A, B dotykového obrysu dosky vymedzujú v ploche prierezu štyri čiastkové pásma s rôznym priebehom charakteristík, t. j. s rôznym priebehom plastickej deformácie:
+
+**1. Pásma I na okraji ubíjanej dosky**
+
+Ide o pásma s voľným zvislým obrysom. V takom prípade musia charakteristiky pretínať tento zvislý obrys, na ktorom nepôsobí vonkajšie trenie, pod uhlom $\frac{\pi}{4} = 45^{\circ}$, ako už bolo odvodené. Preto je toto pásmo ohraničené vzájomne kolmými priamkami naklonenými k obrysu pod uhlom $45^{\circ}$, ktoré vychádzajú z koncových bodov O.
+
+Podľa opísaných vlastností charakteristík pozostáva ich sústava v pásme I zo vzájomne kolmých priamok naklonených k obrysu pod uhlom $45^{\circ}$.
+
+**2. Pásma II medzi pásmami I a dotykovými obrysmi dosky**
+
+Šmykové čiary ohraničujúce tieto pásma musia byť pokračovaním šmykových čiar ohraničujúcich pásma I. Šmykové čiary ohraničujúce pásma I sú teda ich dotyčnicami. Šmykové čiary, ktoré ohraničujú toto pásmo v bodoch A, musia byť ďalej podľa vysvetlených vlastností charakteristík kolmé na dotykový obrys, pretože v bode A dosahuje šmykové napätie $\tau$ svoju maximálnu hodnotu $\tau = \tau_{K} = k$. Tieto podmienky spĺňa kruhový oblúk opísaný z koncových bodov O.
+
+Podľa vlastností charakteristík je v pásme II jeden zväzok sklzových čiar tvorený oblúkmi opísanými z bodov O a druhý zväzok, kolmý na predchádzajúci, musí byť tvorený lúčmi (polomermi) vychádzajúcimi z bodov O.
+
+**3. Pásma III s charakteristikami, ktorými sú cykloidy**
+
+Ide o charakteristiky, ktoré vychádzajú z bodov obrysu medzi hraničnými bodmi A a B. Ako bolo odvodené pre sklzové čiary prechodového pásma, jednotlivé cykloidy sa dotýkajú obrysu AB a boli by ohraničené druhým obrysom. Ohraničujú ich však cykloidy vychádzajúce z bodov B, ktoré sa pretínajú v strede dosky, teda v priesečníku osí symetrie X a O.
+
+**4. Pásma IV s charakteristikami, ktorými sú cykloidy**
+
+Ide o charakteristiky zodpovedajúce strednému pásmu plastickej rovnováhy. Pásma IV sú ohraničené cykloidami vychádzajúcimi z bodov B na dotykovom obryse a týmto obrysom. Sú to cykloidy 1 a 2 podľa [obr. 188](#obr-188). Ostatné cykloidy týchto pásiem pretínajú dotykový obrys pod zväčšujúcim sa uhlom.
+
+Opísaný priebeh charakteristík v pásmach I a II sa použije na určenie veličiny $\psi$.
+
+::: {#obr-190}
+![Obr. 190. Charakteristiky pásiem I a II](../obrazky/obr190.png)
+:::
+
+V rovnici [(7.99)](#rov-7-99) je $\psi$ bezrozmerná veličina, ktorej veľkosť určíme z tejto úvahy. Normálové napätie $\sigma_{P}$ v koncovom bode P sklzovej čiary MNP má podľa integrálu rovnice plasticity [(7.73)](#rov-7-73) túto veľkosť ([obr. 190](#obr-190)):
+
+$$
+\sigma_{\mathrm{P}}=\sigma_{\mathrm{M}}+2k\cdot \alpha_{\mathrm{MP}}
+$$
+
+Stredné normálové napätie $\sigma_n$ na dotykovom obryse sa v bode P rovná napätiu $\sigma_P$:
+
+$$
+\sigma_{\mathrm{n}}=\sigma_{\mathrm{P}}
+$$
+
+Stredné normálové napätie v začiatočnom bode M sklzovej čiary sa rovná konštante plasticity:
+
+$$
+\sigma_{M}=k
+$$
+
+Uhol natočenia sklzovej čiary $\overline{MNP}$ medzi bodmi $M$ a $P$ je $\frac{\pi}{4}$.
+
+Ak všetky tieto veličiny dosadíme do integrálu rovnice plasticity, dostaneme výraz pre stredné normálne napätie $\sigma_n$:
+
+$$
+\begin{array}{l}\sigma_{\mathrm{n}}=k+2k\cdot\frac{\pi}{4}=k\left(1+\frac{\pi}{2}\right)=2{,}57 \cdot k=\\=1{,}285\cdot\sigma_{\mathrm{K}}=\psi\cdot\sigma_{\mathrm{K}}\end{array}
+$$
+
+Z týchto vzťahov vyplýva, že pri konštantnej hodnote jednotkovej trecej sily, ktorú predstavuje šmykové napätie $\tau = k$, má veličina $\psi$ číselnú veľkosť 1,285.
+
+Podľa iného odvodenia sa však normálové napätie v bode P rovná aj veličine
+
+$$
+\sigma_{\mathrm{P}}=\frac{\sigma_{\mathrm{K}}}{2\mu}
+$$
+
+Pri konštantnej jednotkovej trecej sile na dotykovom obryse platí rovnosť napätí $\sigma_n$, $\sigma_0$, $\sigma_P$:
+
+$$
+\sigma_{\mathrm{n}}=\sigma_{0}=\sigma_{\mathrm{P}}=\frac{\sigma_{\mathrm{K}}}{2\mu}
+$$
+
+Pretože $\sigma_{n} = \psi \cdot \sigma_{K}$ je možné zapísať aj tento vzťah:
+
+$$
+\psi\cdot\sigma_{\mathrm{K}}=\frac{\sigma_{\mathrm{K}}}{2\mu}
+$$
+
+Odtiaľ možno vypočítať veľkosť koeficientu trenia $\mu$ pre veľkosť veličiny $\psi = 1{,}285$:
+
+$$
+\mu=\frac{1}{2\psi}=\frac{1}{2\cdot 1{,}285}\doteq 0{,}388
+$$
+
+Predtým bolo dokázané, že pri ubíjaní bez trenia, teda $\mu = 0$, je veličina $\psi = 1$. Predpokladáme lineárnu závislosť $\psi$ od $\mu$:
+
+$$
+\psi=C_{1}+C_{2}\cdot\mu
+$$
+
+Veľkosti konštánt $C_{1}$ a $C_{2}$ sa vypočítajú zo známych hodnôt $\psi$ a $\mu$. Pre $\mu = 0$ je $\psi = 1$; pre $\mu = 0{,}388$ je $\psi = 1{,}285$:
+
+$$
+\begin{array}{l}1{,}285=1+C_{2}\cdot 0{,}388\\ C_{2}=0{,}735\end{array}
+$$
+
+Konečná rovnica na určenie veličiny $\psi$ má teraz nasledujúci tvar
+
+$$
+\psi=1+0{,}735\cdot\mu
+$$
+
+Táto rovnica platí pre koeficient trenia $\mu$, ktorý sa pohybuje medzi 0 a 0,388.
+
+$$
+0\leqq\mu\leqq0{,}388
+$$
+
+Použitím týchto hodnôt možno z rovnice [(7.99)](#rov-7-99) vypočítať šírku a okrajového pásma sklzu. Z rovnice [(7.98)](#rov-7-98) vypočítame šírku vnútorného pásma a z ostatných uvedených rovníc zodpovedajúce normálové a tangenciálne napätia v hraničných bodoch O, A, B, C dotykového obrysu. To umožňuje zostrojiť diagramy priebehu napätí $\tau$ a $\sigma_y$.
+
+Rovnica [(7.97)](#rov-7-97), podľa ktorej sa napätie $\sigma_y$ v strednom pásme dosky rozdeľuje podľa elipsy, platí len za predpokladov použitých pri odvodení tejto rovnice. V odbornej literatúre sa uvádzajú aj ďalšie predpoklady o rozdelení normálového tlakového napätia $\sigma_{y}$ na dotykovom obryse stredného pásma. Podľa [obr. 187](#obr-187) možno pre napätie $\sigma_{y}$ v rozsahu $\frac{b}{2}$ napísať tento vzťah:
+
+::: {#obr-191}
+![Obr. 191. Rozloženie normálových tlakových napätí na doske štvorcového alebo obdĺžnikového prierezu](../obrazky/obr191.png)
+:::
+
+::: {#obr-192}
+![Obr. 192. Rozloženie normálových tlakových napätí na kruhovej doske](../obrazky/obr192.png)
+:::
+
+$$
+\sigma_{\mathrm{y}}=\sigma_{\mathrm{b}}+\Delta\sigma_{\mathrm{y}}(x)
+$$
+
+kde $\Delta\sigma_{y}(x)$ vyjadruje prírastok normálového napätia ako funkciu súradnice x (pre x = 0 až $\frac{b}{2}$). Predpokladá sa, že prírastok napätia $\Delta\sigma_{y}$ sa rozdeľuje podľa krivky vyššieho stupňa, pre ktorú platí všeobecná rovnica
+
+$$
+-\Delta\sigma_{\mathrm{y}}=A+B\cdot x^{2}+C\cdot x^{4}
+$$
+
+V takom prípade bola pre $\Delta\sigma_{y}$ odvodená táto rovnica:
+
+::: {#rov-7-100}
+$$
+-\frac{\Delta\sigma_{\mathrm{y}}}{k}=1{,}7-1{,}3\cdot\frac{x^{2}}{h^{2}}+0{,}17\cdot\frac{x^{4}}{h^{4}}
+\tag{7.100}
+$$
+:::
+
+V tejto rovnici je k konštanta plasticity.
+
+Táto krivka sa viac približuje k parabolickému rozloženiu napätia $\sigma_y$ v strednom pásme ubíjanej dosky, ktoré vychádza z výpočtových metód založených na približných diferenciálnych rovniciach a je uvedené v diagramoch napätí na [obr. 156](#obr-156). Rozdiel je aj v tom, že podľa matematických vzťahov k [obr. 156](#obr-156) sú vo vonkajšom okrajovom pásme sklzu napätia $\tau$ a $\sigma_y$ rozdelené podľa krivky, zatiaľ čo výpočty metódou charakteristík ukazujú rozloženie napätia podľa priamky.
+
+Ak poznáme rozloženie normálnych tlakových napätí $\sigma_y$ na dotykovom obryse, môžeme určiť stredný merný tlak p na dotykovej ploche.
+
+Pri doskách so štvorcovým alebo obdĺžnikovým pôdorysom sa napätie $\sigma_{y}$ rozdeľuje podľa rovnakých zákonitostí v oboch navzájom kolmých rezoch, ako je znázornené na [obr. 191](#obr-191). Pri kruhových doskách sa napätie $\sigma_{y}$ rozdeľuje podľa rovnakých zákonitostí vo všetkých osových rezoch ([obr. 192](#obr-192)). Stredný merný tlak p sa vypočíta ako pomer objemu telesa ohraničeného krivkami priebehu $\sigma_{y}$ k dotykovej ploche. Objem telesa nad touto plochou predstavuje v určitej mierke celkový výsledný tlak nástroja.
